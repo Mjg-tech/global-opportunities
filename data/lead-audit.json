@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "entries": [
     {
       "id": "724c7aa70a44",
@@ -2629,6 +2629,24 @@
       "url": "https://opportunitydesk.org/2026/11/28/ai-diffusion-pathways-for-agriculture-2027/",
       "reason": "no_opportunity_word",
       "detail": ""
+    },
+    {
+      "id": "1469667dec55",
+      "date": "2026-11-29",
+      "source": "Opportunity Desk",
+      "title": "Hoffmann Leaders for Planetary Futures 2027",
+      "url": "https://opportunitydesk.org/2026/11/28/hoffmann-leaders-for-planetary-futures-2027/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "b075febfeb35",
+      "date": "2026-11-29",
+      "source": "Opportunities for Youth",
+      "title": "UNESCO Thailand Is Recruiting an Education Statistics Officer in Bangkok: International UN Volunteer Opportunity for Experienced Education and Data Professionals",
+      "url": "https://opportunitiesforyouth.org/2026/11/29/unesco-thailand-is-recruiting-an-education-statistics-officer-in-bangkok-international-un-volunteer-opportunity-for-experienced-education-and-data-professionals/",
+      "reason": "not_opportunity",
+      "detail": "Recruit"
     }
   ]
 }

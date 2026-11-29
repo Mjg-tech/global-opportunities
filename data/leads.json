@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "leads": [
     {
       "id": "fdd9afdcc7e3",
@@ -180,7 +180,7 @@
       "language": "en",
       "published": "2026-11-24",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "status": "NEW",
       "score": 65,
       "flags": []
@@ -292,6 +292,34 @@
       "official_page": "https://ieo.shou.edu.cn/2026/0828/c18223a354919/page.htm"
     },
     {
+      "id": "b08acdb9b5ba",
+      "title": "Law AI Summer Fellowship 2027 in UK (Fully Funded)",
+      "url": "https://opportunitiescorners.com/law-ai-summer-fellowship-2027-in-uk/",
+      "source": "Opportunities Corners",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-11-29",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "16624a3cd069",
+      "title": "One Future Conference Switzerland 2027 (Fully Funded)",
+      "url": "https://opportunitiescorners.com/one-future-conference-switzerland-2027/",
+      "source": "Opportunities Corners",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-11-29",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
       "id": "9dae5ac01ca9",
       "title": "RIPS Summer Internship 2027 in USA (Fully Funded)",
       "url": "https://opportunitiescorners.com/rips-summer-internship-2027/",
@@ -300,7 +328,7 @@
       "language": "en",
       "published": "2026-11-28",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -314,7 +342,7 @@
       "language": "en",
       "published": "2026-11-27",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -328,7 +356,7 @@
       "language": "en",
       "published": "2026-11-28",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -342,7 +370,7 @@
       "language": "en",
       "published": "2026-11-27",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -356,13 +384,14 @@
       "language": "en",
       "published": "2026-11-27",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "status": "NEW",
       "score": 60,
       "flags": [],
       "also_seen_in": [
         "Opportunities for Youth",
-        "Opportunity Desk"
+        "Opportunity Desk",
+        "OYA Opportunities"
       ]
     },
     {
@@ -374,7 +403,7 @@
       "language": "en",
       "published": "2026-11-27",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -522,7 +551,7 @@
       "language": "en",
       "published": "2026-11-24",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -536,7 +565,7 @@
       "language": "en",
       "published": "2026-11-24",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -564,7 +593,7 @@
       "language": "en",
       "published": "2026-11-23",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -929,7 +958,7 @@
       "status": "NEW",
       "score": 60,
       "flags": [],
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "also_seen_in": [
         "OYA Opportunities"
       ]
@@ -1467,7 +1496,7 @@
       "language": "en",
       "published": "2026-11-28",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "status": "NEW",
       "score": 58,
       "flags": [],
@@ -2311,7 +2340,7 @@
       ],
       "score": 55,
       "flags": [],
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-11-29"
     },
     {
       "id": "cf982339968d",
@@ -2833,6 +2862,62 @@
       "last_seen": "2026-10-22"
     },
     {
+      "id": "ecbeafc1f6f7",
+      "title": "Stage international en communication à distance chez Cultural Survival – Printemps 2027 : 6 mois avec une indemnité totale de 1 000 $",
+      "url": "https://www.lesopportunites.com/opportunite/afrique/stages/communication/stage-international-en-communication-a-distance-chez-cultural-survival-printemps-2027-6-mois-avec-une-indemnite-totale-de-1-000/",
+      "source": "Opportunites du Monde",
+      "source_tier": 3,
+      "language": "fr",
+      "published": "2026-11-28",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "NEW",
+      "score": 53,
+      "flags": []
+    },
+    {
+      "id": "b4e954b31ace",
+      "title": "2027 Chase Leadership Development Program in the USA: Full-Time Analyst Opportunity in Communications at JPMorgan Chase",
+      "url": "https://opportunitiesforyouth.org/2026/11/28/2027-chase-leadership-development-program-in-the-usa-full-time-analyst-opportunity-in-communications-at-jpmorgan-chase/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-11-28",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "NEW",
+      "score": 53,
+      "flags": []
+    },
+    {
+      "id": "5d6b8b7f0754",
+      "title": "The IASA Young Scientists Summer Program (YSSP) 2027 for doctoral students worldwide (Funded)",
+      "url": "https://www.opportunitiesforafricans.com/the-iasa-young-scientists-summer-program-yssp-2027/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-11-28",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "NEW",
+      "score": 53,
+      "flags": []
+    },
+    {
+      "id": "080bc27d836e",
+      "title": "Hoffmann Leaders for Planetary Futures 2027 | World Economic Forum",
+      "url": "https://oyaop.com/opportunity/conferences/hoffmann-leaders-for-planetary-futures-2027-world-economic-forum/",
+      "source": "OYA Opportunities",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-11-29",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "NEW",
+      "score": 53,
+      "flags": []
+    },
+    {
       "id": "b4138327165c",
       "title": "The WEF Hoffmann Leaders for Planetary Futures Programme 2027 for emerging leaders worldwide.",
       "url": "https://www.opportunitiesforafricans.com/the-wef-hoffmann-leaders-for-planetary-futures-programme-2027/",
@@ -2841,7 +2926,7 @@
       "language": "en",
       "published": "2026-11-27",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -2855,7 +2940,7 @@
       "language": "en",
       "published": "2026-11-27",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -2869,7 +2954,7 @@
       "language": "en",
       "published": "2026-11-27",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -2941,7 +3026,7 @@
       "language": "en",
       "published": "2026-11-27",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -2983,12 +3068,13 @@
       "language": "en",
       "published": "2026-11-26",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "status": "NEW",
       "score": 53,
       "flags": [],
       "also_seen_in": [
-        "Opportunity Desk"
+        "Opportunity Desk",
+        "OYA Opportunities"
       ]
     },
     {
@@ -3087,7 +3173,7 @@
       "language": "en",
       "published": "2026-11-24",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "status": "NEW",
       "score": 53,
       "flags": [],
@@ -4249,6 +4335,34 @@
       "last_seen": "2026-10-22"
     },
     {
+      "id": "f1c7901d15f6",
+      "title": "The 1954 Project Luminary Award 2026: Apply for $1 Million in Unrestricted Funding and Three Years of Strategic Support for Education Leaders",
+      "url": "https://opportunitiesforyouth.org/2026/11/29/the-1954-project-luminary-award-2026-apply-for-1-million-in-unrestricted-funding-and-three-years-of-strategic-support-for-education-leaders/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-11-29",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "NEW",
+      "score": 45,
+      "flags": []
+    },
+    {
+      "id": "406a8f2cbab0",
+      "title": "Samsung Solve for Tomorrow 2026–2027 Competition: Win Up to $50,000 for Your School Through STEM and AI Innovation",
+      "url": "https://opportunitiesforyouth.org/2026/11/29/samsung-solve-for-tomorrow-2026-2027-competition-win-up-to-50000-for-your-school-through-stem-and-ai-innovation/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-11-29",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "NEW",
+      "score": 45,
+      "flags": []
+    },
+    {
       "id": "70528d73ba10",
       "title": "KM International organise à N’Djamena une formation certifiante en bureautique et création graphique",
       "url": "https://www.lesopportunites.com/opportunite/tchad/formation/informatique-electronique/km-international-organise-a-ndjamena-une-formation-certifiante-en-bureautique-et-creation-graphique/",
@@ -4257,7 +4371,7 @@
       "language": "fr",
       "published": "2026-11-27",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -4285,7 +4399,7 @@
       "language": "en",
       "published": "2026-11-26",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -4341,7 +4455,7 @@
       "language": "en",
       "published": "2026-11-25",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "status": "NEW",
       "score": 45,
       "flags": [],
@@ -4789,7 +4903,7 @@
       "language": "fr",
       "published": "2026-11-27",
       "first_seen": "2026-11-27",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "status": "NEW",
       "score": 40,
       "flags": [
@@ -5150,7 +5264,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "status": "NEW",
       "score": 40,
       "flags": [],
@@ -5760,11 +5874,14 @@
       "language": "en",
       "published": "2026-11-27",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "status": "NEW",
       "score": 33,
       "flags": [
         "audience:level-only:doctoral"
+      ],
+      "also_seen_in": [
+        "Opportunity Desk"
       ]
     },
     {
@@ -5792,11 +5909,46 @@
       "language": "en",
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-11-29",
       "status": "NEW",
       "score": 28,
       "flags": [
         "audience:level-only:Researchers"
+      ],
+      "also_seen_in": [
+        "Opportunities Corners"
+      ]
+    },
+    {
+      "id": "ea4cf0169c3f",
+      "title": "The Mono Fellowship Programme 2027 for early-career Nigerian professionals (Monthly stipend available)",
+      "url": "https://www.opportunitiesforafricans.com/the-mono-fellowship-programme-2027/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-11-29",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "NEW",
+      "score": 25,
+      "flags": [
+        "audience:nationality:Nigerian professionals"
+      ]
+    },
+    {
+      "id": "cd4dc9fe22de",
+      "title": "The Innocent Chukwuma Social Impact Chair and Fellowship (ICSICF) 2027 for young Nigerians.",
+      "url": "https://www.opportunitiesforafricans.com/the-innocent-chukwuma-social-impact-chair-and-fellowship-icsicf-2027-for-young-nigerians/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-11-29",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "NEW",
+      "score": 25,
+      "flags": [
+        "audience:nationality:for young Nigerians"
       ]
     },
     {
@@ -5848,6 +6000,22 @@
       ]
     },
     {
+      "id": "f29b72c46b38",
+      "title": "The Cell C Emerging Talent Programme 2027 for young South Africans.",
+      "url": "https://www.opportunitiesforafricans.com/the-cell-c-emerging-talent-programme-2027-for-young-south-africans/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-11-28",
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-11-29",
+      "status": "NEW",
+      "score": 18,
+      "flags": [
+        "audience:nationality:for young South Africans"
+      ]
+    },
+    {
       "id": "baf9b0c23eb7",
       "title": "The Diamond Trust Bank (DTB) Graduate Management Trainee Program 2027 for young Kenyan graduates.",
       "url": "https://www.opportunitiesforafricans.com/the-diamond-trust-bank-dtb-graduate-management-trainee-program-2027/",
@@ -5872,11 +6040,14 @@
       "language": "en",
       "published": "2026-11-28",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "status": "NEW",
       "score": 18,
       "flags": [
         "audience:nationality:for young Nigerian"
+      ],
+      "also_seen_in": [
+        "Opportunity Desk"
       ]
     },
     {
@@ -5888,7 +6059,7 @@
       "language": "en",
       "published": "2026-11-27",
       "first_seen": "2026-11-28",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-11-29",
       "status": "NEW",
       "score": 18,
       "flags": [
@@ -6019,7 +6190,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-11-29",
       "status": "NEW",
       "score": 15,
       "flags": [
