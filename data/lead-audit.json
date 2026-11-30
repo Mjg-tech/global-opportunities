@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "entries": [
     {
       "id": "724c7aa70a44",
@@ -2647,6 +2647,69 @@
       "url": "https://opportunitiesforyouth.org/2026/11/29/unesco-thailand-is-recruiting-an-education-statistics-officer-in-bangkok-international-un-volunteer-opportunity-for-experienced-education-and-data-professionals/",
       "reason": "not_opportunity",
       "detail": "Recruit"
+    },
+    {
+      "id": "32e09be1ccc1",
+      "date": "2026-11-30",
+      "source": "Organisation internationale de la Francophonie",
+      "title": "Rapport de la Secrétaire générale (2024-2026)",
+      "url": "https://www.francophonie.org/node/8803",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "ba98a3d8ba07",
+      "date": "2026-11-30",
+      "source": "Opportunities for Africans",
+      "title": "The Smart Africa Markets for All (SAMA) Innovation Café for young African Innovators.",
+      "url": "https://www.opportunitiesforafricans.com/the-smart-africa-markets-for-all-sama-innovation-cafe-for-young-african-innovators/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "2e6a2a62b728",
+      "date": "2026-11-30",
+      "source": "Opportunites du Monde",
+      "title": "Noé Tchad lance un avis d’appel d’offres pour la sélection des fournisseurs qualifiés chargés de fournir divers articles à N’Djamena, Sarh et Léré",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/appel-doffres/achat-transport/noe-tchad-lance-un-avis-dappel-doffres-pour-la-selection-des-fournisseurs-qualifies-charges-de-fournir-divers-articles-a-ndjamena-sarh-et-lere/",
+      "reason": "not_opportunity",
+      "detail": "avis d’appel"
+    },
+    {
+      "id": "527043b8ad82",
+      "date": "2026-11-30",
+      "source": "Opportunites du Monde",
+      "title": "Diakonie Katastrophenhilfe (DKH) recrute un(e) Consultant(e) principal(e) ou un Bureau d’études pour l’évaluation finale externe du projet régional Tchad–Niger",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/appel-doffres/prestation-de-service/diakonie-katastrophenhilfe-dkh-recrute-une-consultante-principale-ou-un-bureau-detudes-pour-levaluation-finale-externe-du-projet-regional-tchad-niger/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "920b59244d78",
+      "date": "2026-11-30",
+      "source": "Opportunites du Monde",
+      "title": "Diakonie Katastrophenhilfe (DKH) au Tchad lance un appel d’offres pour le recrutement d’une société de gardiennage et de sécurité à Klemat",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/appel-doffres/securite-privee/diakonie-katastrophenhilfe-dkh-au-tchad-lance-un-appel-doffres-pour-le-recrutement-dune-societe-de-gardiennage-et-de-securite-a-klemat/",
+      "reason": "not_opportunity",
+      "detail": "appel d’offres"
+    },
+    {
+      "id": "8d634c7e4e19",
+      "date": "2026-11-30",
+      "source": "Opportunites du Monde",
+      "title": "Cours en ligne gratuits de l’UNICEF (Agora) avec certificats – 2026",
+      "url": "https://www.lesopportunites.com/opportunite/afrique/formation/achat-transport/cours-en-ligne-gratuits-de-lunicef-agora-avec-certificats-2026/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "614a0dbf017e",
+      "date": "2026-11-30",
+      "source": "Organisation internationale de la Francophonie - Portail jeunesse - opportunités",
+      "title": "Appel à candidatures Bourses de recherche doctorale et postdoctorale \"Eugen Ionescu\" 2026-2027",
+      "url": "https://jeunesse.francophonie.org/opportunites-jeunesse/item/bourses-de-recherche-doctorale-et-postdoctorale-eugen-ionescu-2026-2027",
+      "reason": "not_opportunity",
+      "detail": "postdoc"
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_refresh": "2026-11-29T14:15:37Z",
+  "last_refresh": "2026-11-30T16:56:06Z",
   "counts": {
     "total": 95,
-    "archived": 17,
+    "archived": 18,
     "by_status": {
       "OPEN": 26,
-      "CLOSING SOON": 13,
-      "UPCOMING": 42,
+      "CLOSING SOON": 12,
+      "UPCOMING": 43,
       "DEADLINE PASSED": 5,
       "ROLLING": 3,
       "DATE UNKNOWN": 6
@@ -28,8 +28,8 @@
       "INSUFFICIENT INFORMATION": 7
     },
     "by_verification": {
-      "VERIFIED": 42,
-      "PARTIALLY VERIFIED": 47,
+      "VERIFIED": 41,
+      "PARTIALLY VERIFIED": 48,
       "NEEDS VERIFICATION": 6
     },
     "travel_funded": 41
@@ -44,21 +44,20 @@
     "14": [
       "gates-cambridge-2027",
       "maastricht-nl-high-potential-2027",
-      "mastercard-foundation-scholars-cambridge-2027",
-      "ned-hurford-youth-fellows-2027"
+      "mastercard-foundation-scholars-cambridge-2027"
     ],
     "7": [
-      "mcw-global-young-leaders-fellowship-2027",
+      "ned-hurford-youth-fellows-2027",
       "obama-foundation-leaders"
     ],
     "3": [
-      "jim-leech-mastercard-foundation-fellowship-2027",
-      "mundus-mapp-2027",
-      "wageningen-africa-scholarship-programme-2027"
+      "mcw-global-young-leaders-fellowship-2027"
     ],
     "1": [
-      "sciences-po-emile-boutmy-masters-2027",
+      "jim-leech-mastercard-foundation-fellowship-2027",
+      "mundus-mapp-2027",
       "un-young-professionals-programme-2026",
+      "wageningen-africa-scholarship-programme-2027",
       "wff-youth-policy-board-2027-2028",
       "yenching-academy-2027"
     ]
@@ -91,7 +90,7 @@
     {
       "id": "turkiye-burslari-2027",
       "type": "source_changed",
-      "since": "2026-11-29",
+      "since": "2026-11-30",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {
@@ -109,13 +108,13 @@
     {
       "id": "raisina-young-fellows-2027-pcns",
       "type": "dead_link",
-      "since": "2026-11-29",
+      "since": "2026-11-30",
       "detail": "Official page returned HTTP 404 on two runs."
     },
     {
       "id": "eu-delegation-drc-subsidised-internship",
       "type": "source_changed",
-      "since": "2026-11-27",
+      "since": "2026-11-30",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {
@@ -137,8 +136,8 @@
         "too_old": 10
       },
       "empty_streak": 0,
-      "stale_streak": 13,
-      "alert": "only stale items for 13 runs"
+      "stale_streak": 14,
+      "alert": "only stale items for 14 runs"
     },
     {
       "name": "Organisation internationale de la Francophonie",
@@ -161,9 +160,9 @@
       "tier": 3,
       "status": 200,
       "items": 10,
-      "new": 0,
+      "new": 4,
       "skipped": {
-        "no_opportunity_word": 3
+        "no_opportunity_word": 1
       },
       "empty_streak": 0,
       "stale_streak": 0,
@@ -176,7 +175,9 @@
       "status": 200,
       "items": 10,
       "new": 4,
-      "skipped": {},
+      "skipped": {
+        "no_opportunity_word": 1
+      },
       "empty_streak": 0,
       "stale_streak": 0,
       "alert": ""
@@ -185,25 +186,23 @@
       "name": "Global South Opportunities",
       "url": "https://www.globalsouthopportunities.com/feed/",
       "tier": 3,
-      "status": 415,
+      "status": 200,
       "items": 0,
       "new": 0,
       "skipped": {},
-      "empty_streak": 13,
+      "empty_streak": 14,
       "stale_streak": 0,
-      "alert": "no items for 13 runs"
+      "alert": "no items for 14 runs"
     },
     {
       "name": "Opportunities for Youth",
       "url": "https://opportunitiesforyouth.org/feed/",
       "tier": 3,
-      "status": 200,
-      "items": 10,
-      "new": 3,
-      "skipped": {
-        "not_opportunity": 2
-      },
-      "empty_streak": 0,
+      "status": 403,
+      "items": 0,
+      "new": 0,
+      "skipped": {},
+      "empty_streak": 1,
       "stale_streak": 0,
       "alert": ""
     },
@@ -218,8 +217,8 @@
         "too_old": 12
       },
       "empty_streak": 0,
-      "stale_streak": 13,
-      "alert": "only stale items for 13 runs"
+      "stale_streak": 14,
+      "alert": "only stale items for 14 runs"
     },
     {
       "name": "OYA Opportunities",
@@ -227,7 +226,7 @@
       "tier": 3,
       "status": 200,
       "items": 10,
-      "new": 1,
+      "new": 0,
       "skipped": {},
       "empty_streak": 0,
       "stale_streak": 0,
@@ -239,7 +238,7 @@
       "tier": 3,
       "status": 200,
       "items": 6,
-      "new": 2,
+      "new": 1,
       "skipped": {},
       "empty_streak": 0,
       "stale_streak": 0,
@@ -253,7 +252,8 @@
       "items": 10,
       "new": 1,
       "skipped": {
-        "not_opportunity": 7
+        "not_opportunity": 6,
+        "no_opportunity_word": 1
       },
       "empty_streak": 0,
       "stale_streak": 0,
@@ -267,9 +267,9 @@
       "items": 10,
       "new": 0,
       "skipped": {
-        "no_opportunity_word": 4,
+        "no_opportunity_word": 3,
         "not_opportunity": 2,
-        "too_old": 4
+        "too_old": 5
       },
       "empty_streak": 0,
       "stale_streak": 0,
@@ -283,9 +283,9 @@
       "items": 0,
       "new": 0,
       "skipped": {},
-      "empty_streak": 13,
+      "empty_streak": 14,
       "stale_streak": 0,
-      "alert": "no items for 13 runs"
+      "alert": "no items for 14 runs"
     },
     {
       "name": "Partiu Intercambio",
@@ -298,8 +298,8 @@
         "too_old": 10
       },
       "empty_streak": 0,
-      "stale_streak": 8,
-      "alert": "only stale items for 8 runs"
+      "stale_streak": 9,
+      "alert": "only stale items for 9 runs"
     },
     {
       "name": "Becas para todos",
@@ -312,93 +312,173 @@
         "too_old": 10
       },
       "empty_streak": 0,
-      "stale_streak": 13,
-      "alert": "only stale items for 13 runs"
+      "stale_streak": 14,
+      "alert": "only stale items for 14 runs"
     },
     {
       "name": "Mas Oportunidades",
       "url": "https://www.masoportunidades.org/feed/",
       "tier": 3,
-      "status": 415,
-      "items": 0,
+      "status": 200,
+      "items": 15,
       "new": 0,
-      "skipped": {},
-      "empty_streak": 1,
-      "stale_streak": 0,
+      "skipped": {
+        "too_old": 15
+      },
+      "empty_streak": 0,
+      "stale_streak": 1,
       "alert": ""
     }
   ],
   "reseen": [
     {
-      "id": "un-young-professionals-programme-2026",
-      "title": "United Nations Young Professionals Programme (YPP) 2026–2027",
-      "url": "https://oyaop.com/opportunity/exchange-programs/united-nations-young-professionals-programme-ypp-2026-2027/",
-      "source": "OYA Opportunities",
-      "seen": "2026-11-29"
+      "id": "mandela-washington-fellowship-2027",
+      "title": "Mandela Washington Fellowship Academic and leadership training for accomplished leaders ages 25-35. More about the Mandela Washington Fellowship",
+      "url": "https://yali.state.gov/mwf/",
+      "source": "Young African Leaders Initiative (US Department of State) - YALI programmes and courses",
+      "seen": "2026-11-30"
     },
     {
-      "id": "france-excellence-eiffel-2027",
-      "title": "Bourse d'excellence Eiffel Développé par le ministère en charge des affaires étrangères, le programme de bourses d'excellence Eiffel permet chaque année de former les futurs décideurs étrangers, des secteurs publics et p",
-      "url": "https://www.rdc.campusfrance.org/bourse-d-excellence-eiffel",
-      "source": "Campus France RDC - Bourses et formations",
-      "seen": "2026-11-29"
+      "id": "yali-network-online-courses",
+      "title": "Mental Health and Wellness In this five-part course on Mental Health and Wellness, learners will explore topics about mental health and its importance to us as individuals and to our communities. Mental Health and Wellne",
+      "url": "https://yali.state.gov/courses/course-5417/",
+      "source": "Young African Leaders Initiative (US Department of State) - YALI programmes and courses",
+      "seen": "2026-11-30"
+    },
+    {
+      "id": "yali-network-online-courses",
+      "title": "Organizational Development for Volunteer-Based Initiatives This course will help those seeking to create a successful plan for their community-oriented, volunteer-based initiatives. Organizational Development for Volunte",
+      "url": "https://yali.state.gov/courses/course-5361/",
+      "source": "Young African Leaders Initiative (US Department of State) - YALI programmes and courses",
+      "seen": "2026-11-30"
+    },
+    {
+      "id": "turkiye-burslari-2027",
+      "title": "Why Türkiye Scholarships?",
+      "url": "https://www.turkiyeburslari.gov.tr/whyturkiyescholarships",
+      "source": "Presidency for Turks Abroad and Related Communities (Türkiye Scholarships) - Türkiye Scholarships",
+      "seen": "2026-11-30"
+    },
+    {
+      "id": "mastercard-foundation-scholars-cambridge-2027",
+      "title": "Mastercard Foundation Scholars Program",
+      "url": "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-scholars-program/",
+      "source": "Mastercard Foundation - News and programmes",
+      "seen": "2026-11-30"
     }
   ],
-  "new_leads_last_run": 11,
+  "new_leads_last_run": 12,
   "leads": {
-    "active": 418,
+    "active": 430,
     "archived_total": 45,
     "retired_this_run": 0,
     "rejected_this_run": {
-      "too_old": 47,
-      "no_opportunity_word": 27,
-      "not_opportunity": 11
+      "too_old": 70,
+      "no_opportunity_word": 70,
+      "not_opportunity": 10
     },
-    "audit_entries": 294,
+    "audit_entries": 301,
     "sources": {
-      "registered": 29,
-      "scanned": 3,
-      "failed": [
-        "oif-jeunesse",
-        "afdb-news-events"
-      ],
-      "new_leads": 0,
+      "registered": 30,
+      "scanned": 9,
+      "failed": [],
+      "new_leads": 2,
       "rows": [
         {
           "id": "oif-jeunesse",
           "name": "Organisation internationale de la Francophonie - Portail jeunesse - opportunités",
           "status": "active",
           "http": 200,
-          "items": 0,
-          "new": 0,
+          "items": 19,
+          "new": 2,
           "would_add": 0,
-          "note": "robots.txt allows"
+          "note": ""
         },
         {
-          "id": "rdc-campusfrance",
-          "name": "Campus France RDC - Bourses et formations",
+          "id": "au-announcements",
+          "name": "African Union Commission - Announcements (calls for applications)",
           "status": "active",
           "http": 200,
-          "items": 13,
+          "items": 10,
           "new": 0,
           "would_add": 0,
           "note": ""
         },
         {
-          "id": "afdb-news-events",
-          "name": "African Development Bank Group - News and events",
+          "id": "mo-ibrahim-news",
+          "name": "Mo Ibrahim Foundation - News and calls",
           "status": "active",
-          "http": 403,
-          "items": 0,
+          "http": 200,
+          "items": 14,
           "new": 0,
           "would_add": 0,
-          "note": "no robots.txt"
+          "note": ""
+        },
+        {
+          "id": "yali-state-gov",
+          "name": "Young African Leaders Initiative (US Department of State) - YALI programmes and courses",
+          "status": "active",
+          "http": 200,
+          "items": 17,
+          "new": 0,
+          "would_add": 0,
+          "note": ""
+        },
+        {
+          "id": "turkiye-burslari",
+          "name": "Presidency for Turks Abroad and Related Communities (Türkiye Scholarships) - Türkiye Scholarships",
+          "status": "active",
+          "http": 200,
+          "items": 10,
+          "new": 0,
+          "would_add": 0,
+          "note": ""
+        },
+        {
+          "id": "wbi-news",
+          "name": "Wallonie-Bruxelles International - Actualités (stages, bourses)",
+          "status": "active",
+          "http": 200,
+          "items": 7,
+          "new": 0,
+          "would_add": 0,
+          "note": ""
+        },
+        {
+          "id": "mastercard-foundation-news",
+          "name": "Mastercard Foundation - News and programmes",
+          "status": "active",
+          "http": 200,
+          "items": 11,
+          "new": 0,
+          "would_add": 0,
+          "note": ""
+        },
+        {
+          "id": "un-youth-affairs",
+          "name": "United Nations Office of the Secretary-General's Envoy on Youth - Youth affairs",
+          "status": "active",
+          "http": 200,
+          "items": 26,
+          "new": 0,
+          "would_add": 0,
+          "note": ""
+        },
+        {
+          "id": "china-embassy-kinshasa",
+          "name": "Embassy of the People's Republic of China in the Democratic Republic of the Congo - Embassy home page (French)",
+          "status": "proposed",
+          "http": 200,
+          "items": 17,
+          "new": 0,
+          "would_add": 2,
+          "note": ""
         }
       ]
     }
   },
   "upcoming": {
-    "generated": "2026-11-29",
+    "generated": "2026-11-30",
     "items": [
       {
         "id": "pan-african-university-scholarships",
@@ -417,7 +497,7 @@
         "window_text": "around December 2026 (closing)",
         "expected_deadline_month": "2026-12",
         "pattern": "one earlier cycle",
-        "days_until": 16,
+        "days_until": 15,
         "check_now": true
       },
       {
@@ -433,7 +513,7 @@
         "url": "https://www.tonyelumelufoundation.org/tef-entrepreneurship-programme",
         "phase": "Opening announced",
         "window_text": "opens 2027-01-01",
-        "days_until": 33,
+        "days_until": 32,
         "check_now": false
       },
       {
@@ -453,7 +533,7 @@
         "window_text": "around January 2027 (closing)",
         "expected_deadline_month": "2027-01",
         "pattern": "one earlier cycle",
-        "days_until": 47,
+        "days_until": 46,
         "check_now": true
       },
       {
@@ -473,7 +553,7 @@
         "window_text": "around January 2027 (closing)",
         "expected_deadline_month": "2027-01",
         "pattern": "one earlier cycle",
-        "days_until": 57,
+        "days_until": 56,
         "check_now": true
       },
       {
@@ -493,7 +573,7 @@
         "window_text": "around February 2027 (closing)",
         "expected_deadline_month": "2027-02",
         "pattern": "one earlier cycle",
-        "days_until": 83,
+        "days_until": 82,
         "check_now": true
       },
       {
@@ -509,7 +589,7 @@
         "url": "https://clide.umk.pl/",
         "phase": "Opening announced",
         "window_text": "opens 2027-02-22",
-        "days_until": 85,
+        "days_until": 84,
         "check_now": false
       },
       {
@@ -525,7 +605,7 @@
         "url": "https://www.mandelarhodes.org/scholarship/apply/",
         "phase": "Opening announced",
         "window_text": "opens 2027-03-09",
-        "days_until": 100,
+        "days_until": 99,
         "check_now": false
       },
       {
@@ -541,7 +621,7 @@
         "url": "https://www.icann.org/fellowshipprogram",
         "phase": "Opening announced",
         "window_text": "opens 2027-03-22",
-        "days_until": 113,
+        "days_until": 112,
         "check_now": false
       },
       {
@@ -561,7 +641,7 @@
         "window_text": "around March 2027 (closing)",
         "expected_deadline_month": "2027-03",
         "pattern": "one earlier cycle",
-        "days_until": 122,
+        "days_until": 121,
         "check_now": false
       },
       {
@@ -581,7 +661,7 @@
         "window_text": "around April 2027 (closing)",
         "expected_deadline_month": "2027-04",
         "pattern": "one earlier cycle",
-        "days_until": 148,
+        "days_until": 147,
         "check_now": false
       },
       {
@@ -602,7 +682,7 @@
         "window_text": "around May 2027 (closing)",
         "expected_deadline_month": "2027-05",
         "pattern": "2 earlier cycles, same time of year",
-        "days_until": 162,
+        "days_until": 161,
         "check_now": false
       },
       {
@@ -622,7 +702,7 @@
         "window_text": "around May 2027 (closing)",
         "expected_deadline_month": "2027-05",
         "pattern": "one earlier cycle",
-        "days_until": 181,
+        "days_until": 180,
         "check_now": false
       },
       {
@@ -642,7 +722,7 @@
         "window_text": "around June 2027 (closing)",
         "expected_deadline_month": "2027-06",
         "pattern": "one earlier cycle",
-        "days_until": 204,
+        "days_until": 203,
         "check_now": false
       },
       {
@@ -663,7 +743,7 @@
         "window_text": "around June 2027 (closing)",
         "expected_deadline_month": "2027-06",
         "pattern": "2 earlier cycles, months vary by 2",
-        "days_until": 211,
+        "days_until": 210,
         "check_now": false
       },
       {
@@ -683,7 +763,7 @@
         "window_text": "around July 2027 (closing)",
         "expected_deadline_month": "2027-07",
         "pattern": "one earlier cycle",
-        "days_until": 244,
+        "days_until": 243,
         "check_now": false
       },
       {
@@ -703,7 +783,7 @@
         "window_text": "around August 2027 (closing)",
         "expected_deadline_month": "2027-08",
         "pattern": "one earlier cycle",
-        "days_until": 258,
+        "days_until": 257,
         "check_now": false
       },
       {
@@ -723,7 +803,7 @@
         "window_text": "around September 2027 (closing)",
         "expected_deadline_month": "2027-09",
         "pattern": "one earlier cycle",
-        "days_until": 282,
+        "days_until": 281,
         "check_now": false
       },
       {
@@ -743,7 +823,7 @@
         "window_text": "around September 2027 (closing)",
         "expected_deadline_month": "2027-09",
         "pattern": "one earlier cycle",
-        "days_until": 285,
+        "days_until": 284,
         "check_now": false
       },
       {
@@ -763,7 +843,7 @@
         "window_text": "around September 2027 (closing)",
         "expected_deadline_month": "2027-09",
         "pattern": "one earlier cycle",
-        "days_until": 304,
+        "days_until": 303,
         "check_now": false
       },
       {
@@ -783,7 +863,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "one earlier cycle",
-        "days_until": 310,
+        "days_until": 309,
         "check_now": false
       },
       {
@@ -803,7 +883,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "one earlier cycle",
-        "days_until": 311,
+        "days_until": 310,
         "check_now": false
       },
       {
@@ -824,7 +904,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "2 earlier cycles, same time of year",
-        "days_until": 316,
+        "days_until": 315,
         "check_now": false
       },
       {
@@ -844,7 +924,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "one earlier cycle",
-        "days_until": 318,
+        "days_until": 317,
         "check_now": false
       },
       {
@@ -864,7 +944,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "one earlier cycle",
-        "days_until": 324,
+        "days_until": 323,
         "check_now": false
       },
       {
@@ -884,7 +964,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "one earlier cycle",
-        "days_until": 330,
+        "days_until": 329,
         "check_now": false
       },
       {
@@ -904,7 +984,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "one earlier cycle",
-        "days_until": 331,
+        "days_until": 330,
         "check_now": false
       },
       {
@@ -924,7 +1004,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "one earlier cycle",
-        "days_until": 335,
+        "days_until": 334,
         "check_now": false
       },
       {
@@ -944,7 +1024,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "one earlier cycle",
-        "days_until": 336,
+        "days_until": 335,
         "check_now": false
       },
       {
@@ -964,7 +1044,7 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 337,
+        "days_until": 336,
         "check_now": false
       },
       {
@@ -984,7 +1064,7 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 338,
+        "days_until": 337,
         "check_now": false
       },
       {
@@ -1004,7 +1084,7 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 341,
+        "days_until": 340,
         "check_now": false
       },
       {
@@ -1024,7 +1104,7 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 344,
+        "days_until": 343,
         "check_now": false
       },
       {
@@ -1044,7 +1124,7 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 344,
+        "days_until": 343,
         "check_now": false
       },
       {
@@ -1064,7 +1144,27 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 347,
+        "days_until": 346,
+        "check_now": false
+      },
+      {
+        "id": "kectil-program-2027",
+        "title": "The Kectil Program 2027",
+        "organization": "Malmar Knowles Family Foundation",
+        "state": "EXPECTED NEXT CYCLE",
+        "basis": "pattern",
+        "history": [
+          "2026-11-15"
+        ],
+        "eligibility_for_me": "POSSIBLY ELIGIBLE",
+        "funding_type": "Fully Funded",
+        "organiser_text": "Recurring programme; previous cycle closed on 2026-11-15.",
+        "url": "https://kectil.com/program/who-can-apply",
+        "phase": "Expected again (estimate)",
+        "window_text": "around November 2027 (closing)",
+        "expected_deadline_month": "2027-11",
+        "pattern": "one earlier cycle",
+        "days_until": 350,
         "check_now": false
       },
       {
@@ -1124,11 +1224,6 @@
         "organiser_text": ""
       },
       {
-        "id": "kectil-program-2027",
-        "title": "The Kectil Program 2027",
-        "organiser_text": ""
-      },
-      {
         "id": "mastercard-foundation-scholars-mcgill-2027",
         "title": "Mastercard Foundation Scholars Program at McGill University (master's, Fall 2027 cohort)",
         "organiser_text": "McGill page: 'we invite you to visit our website regularly in Spring 2027 for information about the next recruitment cycle.' No dates for the next cycle are given."
@@ -1157,6 +1252,11 @@
         "id": "schwarzman-scholars-2028",
         "title": "Schwarzman Scholars (Class of 2028-2029)",
         "organiser_text": "Class of 2028-2029: Global application open April 2027 to September 2027 (official admissions page); interviews late October (London) and early November (New York). Exact deadline not yet published."
+      },
+      {
+        "id": "sciences-po-emile-boutmy-masters-2027",
+        "title": "Sciences Po Émile Boutmy Scholarship for two-year master's programmes (2027 entry)",
+        "organiser_text": ""
       },
       {
         "id": "volontaires-unis-pour-la-francophonie",

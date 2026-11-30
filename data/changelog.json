@@ -2,6 +2,14 @@
   "schema_version": 1,
   "entries": [
     {
+      "date": "2026-11-30",
+      "id": "kectil-program-2027",
+      "title": "The Kectil Program 2027",
+      "field": "(cycle closed)",
+      "old": "2026-11-15",
+      "new": "rolled to next cycle"
+    },
+    {
       "date": "2026-11-26",
       "id": "dalai-lama-fellows-2027",
       "title": "Dalai Lama Fellows Program (2027-2028)",
@@ -4465,14 +4473,6 @@
       "field": "eligibility_for_me",
       "old": "LIKELY ELIGIBLE",
       "new": "POSSIBLY ELIGIBLE"
-    },
-    {
-      "date": "2026-11-23",
-      "id": "fortis-fellowship-2027",
-      "title": "Fortis Fellowship 2027",
-      "field": "(cycle closed)",
-      "old": "2026-11-08",
-      "new": "rolled to next cycle"
     }
   ]
 }

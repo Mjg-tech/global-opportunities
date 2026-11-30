@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "opportunities": [
     {
       "id": "mckinsey-forward-fall-2026",
@@ -2500,6 +2500,145 @@
       ],
       "archive_id": "dalai-lama-fellows-2027@2026-11-11",
       "archived_on": "2026-11-26"
+    },
+    {
+      "id": "kectil-program-2027",
+      "title": "The Kectil Program 2027",
+      "organization": "Malmar Knowles Family Foundation",
+      "overview": "One-year online leadership programme for young people aged 17 to 26 in developing and least developed countries. Free for accepted applicants.",
+      "category": [
+        "Leadership",
+        "Training"
+      ],
+      "subcategory": [
+        "Online programme",
+        "Youth"
+      ],
+      "education_levels": [
+        "Open to all"
+      ],
+      "country": "Online",
+      "city": "Online",
+      "region": "Global",
+      "continent": "Global",
+      "location_type": "Remote",
+      "delivery_mode": "Online",
+      "program_dates": "2027 programme year",
+      "application_deadline": "2026-11-15",
+      "deadline_utc": "",
+      "deadline_text": "Applications are now available to youth leaders ages 17-26. Applications close November 15, 2026. (wording read on 9 November 2026). On 21 November 2026 the official site shows '2027 applications closed' and says 'The 2027 application portal is closed'; it states no new date.",
+      "deadline_timezone": "Unknown / Not specified",
+      "opens_on": "",
+      "open_now": false,
+      "rolling": false,
+      "recurring": true,
+      "expected_next_cycle": "",
+      "last_cycle_deadline": "",
+      "status": "DEADLINE PASSED",
+      "funding_type": "Fully Funded",
+      "funding_details": [
+        "'The 2027 Program is provided free to accepted applicants.'"
+      ],
+      "coverage": {
+        "tuition": "Covered",
+        "stipend": "Not applicable",
+        "flight": "Not applicable",
+        "accommodation": "Not applicable",
+        "meals": "Not applicable",
+        "visa": "Not applicable",
+        "insurance": "Not applicable",
+        "local_transport": "Not applicable"
+      },
+      "travel_funded": false,
+      "flight_funded": false,
+      "accommodation_funded": false,
+      "meals_funded": false,
+      "visa_funded": false,
+      "insurance_funded": false,
+      "local_transport_funded": false,
+      "participation_fee": "None",
+      "stipend": "Unknown / Not specified",
+      "eligibility": [
+        "High-potential youth aged 17 to 26",
+        "Living in a least developed or developing country",
+        "Demonstrated talent and passion for leadership, scholarship or innovation",
+        "Proficient in English, with access to a computer and the internet"
+      ],
+      "nationality_requirements": [
+        "Residents of least developed and developing countries"
+      ],
+      "age_requirement": "17 to 26",
+      "education_requirement": "Unknown / Not specified",
+      "experience_requirement": "Unknown / Not specified",
+      "language_requirement": "English",
+      "other_requirements": [],
+      "documents_required": [],
+      "application_process": [
+        "Apply on the Kectil site before 15 November 2026"
+      ],
+      "official_application_url": "https://kectil.com/apply",
+      "official_information_url": "https://kectil.com/program/who-can-apply",
+      "source_url": "https://kectil.com/",
+      "source_type": "Official",
+      "source_confidence": "HIGH",
+      "verification": "VERIFIED",
+      "sources": [
+        {
+          "label": "Kectil Program",
+          "url": "https://kectil.com/",
+          "type": "Official"
+        },
+        {
+          "label": "Who can apply",
+          "url": "https://kectil.com/program/who-can-apply",
+          "type": "Official"
+        },
+        {
+          "label": "Apply page (2027 application portal closed)",
+          "url": "https://kectil.com/apply",
+          "type": "Official"
+        }
+      ],
+      "eligibility_for_me": "POSSIBLY ELIGIBLE",
+      "eligibility_reason": "Country and language fit. The upper age limit is 26, so 'under 30' does not settle it: the exact age decides.",
+      "potential_issues": [
+        "Age limit of 26",
+        "Requires a computer and internet access for webcasts",
+        "The 2027 cycle is closed: the official site (read 21 November 2026) shows '2027 applications closed' and states no date for a next call"
+      ],
+      "benefits": [
+        "Year-long leadership curriculum",
+        "Community projects and essays",
+        "International peer group"
+      ],
+      "relevance": {
+        "academic": "Low",
+        "career": "Medium",
+        "travel": "Low",
+        "networking": "Medium",
+        "funding": "High",
+        "accessibility": "Very High",
+        "profile_fit": "Medium"
+      },
+      "relevance_reason": "Easy to join and free, but aimed at a slightly younger group than a 2024 graduate.",
+      "travel_value": "Low",
+      "career_value": "Medium",
+      "academic_value": "Low",
+      "networking_value": "Medium",
+      "visa": {
+        "required": "No",
+        "support": "Not applicable (online)"
+      },
+      "upfront_cost_risk": "None stated.",
+      "action": "The 2027 application portal is closed (stored deadline 15 November 2026; the official site announces no new call). Check kectil.com again before the next programme year.",
+      "last_verified": "2026-11-21",
+      "date_discovered": "2026-10-02",
+      "notes": "9 November 2026: who-can-apply and home pages re-read; deadline (15 November 2026), ages 17-26 and 'provided free to accepted applicants' unchanged. 21 November 2026: home, who-can-apply, apply, program and news pages re-read. The 2027 portal is closed ('2027 applications closed', 'The 2027 application portal is closed'); no 2028 cycle or reopening date is stated anywhere on the site; the closing date 15 November 2026 is no longer written on the pages; ages 17-26, developing and least developed countries, English, computer and internet, and 'provided free to accepted applicants' ('fully supported by the Malmar Knowles Family Foundation') are unchanged. The apply page lists 'Congo - Kinshasa' among the countries 'that have already applied' (an applicant list, not an eligibility list).",
+      "match_keywords": [
+        "kectil"
+      ],
+      "archive_id": "kectil-program-2027@2026-11-15",
+      "archived_on": "2026-11-30"
     }
   ]
 }
