@@ -101,6 +101,875 @@
         "The PCNS call page returned HTTP 404 on 29 and 30 November 2026 (removed after the cycle closed); the cycle's facts can no longer be re-read on the organiser's site"
       ],
       "action": "Nothing to do now: the 2027 call closed on 2 November 2026 and the PCNS call page has been removed. Look for a 2028 call on policycenter.ma in October 2027."
+    },
+    {
+      "id": "maastricht-nl-high-potential-2027",
+      "evidence": {
+        "criteria": [
+          {
+            "criterion": "nationality",
+            "requirement": "A nationality outside the EU/EEA, Switzerland or Surinam, and able to obtain a Dutch entry visa and residence permit.",
+            "applicant": "Citizen of the Democratic Republic of the Congo.",
+            "assessment": "UNKNOWN",
+            "missing": "The page excludes EU/EEA, Switzerland and Surinam but names no country list and not the DRC; the visa and residence permit requirements are not recorded as met.",
+            "quote": "You hold a nationality in a country outside the EU/EEA, Switzerland or Surinam and meet the requirements for obtaining an entry visa and residence permit for the Netherlands.",
+            "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+          },
+          {
+            "criterion": "age",
+            "requirement": "Not older than 35 on 1 September 2027.",
+            "applicant": "Recorded only as under 30.",
+            "assessment": "MET",
+            "quote": "You are not older than 35 years of age on 1 September 2027.",
+            "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+          },
+          {
+            "criterion": "education",
+            "requirement": "Admission to a participating full-time master's programme for 2027-2028, file complete before 10 December 2026.",
+            "applicant": "Bachelor's degree (Licence) in Business Administration, obtained in 2024; no application recorded.",
+            "assessment": "UNKNOWN",
+            "missing": "Whether the applicant has applied to, or been admitted to, a participating master's programme and meets its specific admission requirements.",
+            "quote": "You have applied for admission to a participating full-time master's programme at Maastricht University for the 2027-2028 academic year",
+            "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+          },
+          {
+            "criterion": "education",
+            "requirement": "Latest grade transcript showing a GPA of 7.5 out of 10 or higher (75% or 3 out of 4).",
+            "applicant": "Degree grade not recorded.",
+            "assessment": "UNKNOWN",
+            "missing": "The Licence grade, converted to the percentage or GPA scale.",
+            "quote": "We only accept applications with a GPA of 7.5 out of 10 or higher.",
+            "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+          },
+          {
+            "criterion": "other",
+            "requirement": "Never in a degree-seeking higher education programme in the Netherlands; preference for candidates without a Master's degree.",
+            "applicant": "No Dutch degree programme recorded; highest degree is a Bachelor's.",
+            "assessment": "UNKNOWN",
+            "missing": "Whether the applicant has ever taken part in a degree-seeking programme in the Netherlands (the profile does not say).",
+            "quote": "You have never participated in a degree-seeking higher education programme in the Netherlands.",
+            "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+          },
+          {
+            "criterion": "language",
+            "requirement": "English requirements are those of the chosen master's programme (not stated on the scholarship page).",
+            "applicant": "French, English, Swahili and Lingala; no test score recorded.",
+            "assessment": "UNKNOWN",
+            "missing": "The chosen programme's English requirement and whether the applicant has a qualifying test score (none recorded).",
+            "quote": "You meet the specific admission requirements of the UM master's programme to which you have applied.",
+            "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+          },
+          {
+            "criterion": "enrolment",
+            "requirement": "Applicant need not be a current student; the transcript is that of the home university.",
+            "applicant": "Not recorded as enrolled.",
+            "assessment": "NOT STATED"
+          }
+        ],
+        "funding": [
+          {
+            "item": "tuition",
+            "arrangement": "Paid directly by organiser",
+            "amount": "",
+            "currency": "",
+            "conditions": "Tuition fee waiver for the scholarship duration; awarded to about 2% of applicants.",
+            "quote": "offers 18 full scholarships, including tuition fee waiver and monthly stipend",
+            "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+          },
+          {
+            "item": "daily_allowance",
+            "arrangement": "Covered through an allowance",
+            "amount": "1550",
+            "currency": "EUR",
+            "conditions": "Per month; EUR 20,150 for 13 months or EUR 38,750 for 25 months, paid by the UM International Services Desk; amounts subject to change for 2028-2029.",
+            "quote": "Paid to students by the UM International Services Desk",
+            "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+          },
+          {
+            "item": "accommodation",
+            "arrangement": "Partially covered",
+            "amount": "960",
+            "currency": "EUR",
+            "conditions": "A UM room is mandatory and allocated to 16 July 2028; the housing share of the stipend is EUR 960 per month; the cleaning fee (about EUR 75) is paid upfront by the student; in a two-year programme the student finds housing for the second year.",
+            "quote": "Cleaning fee (approx. € 75) is not included in the Scholarship and has to be paid to Maastricht Housing upfront.",
+            "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+          },
+          {
+            "item": "meals",
+            "arrangement": "Covered through an allowance",
+            "amount": "160",
+            "currency": "EUR",
+            "conditions": "Groceries and personal hygiene share of the monthly stipend; no separate meals payment.",
+            "quote": "Groceries and personal hygiene: € 160",
+            "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+          },
+          {
+            "item": "insurance",
+            "arrangement": "Paid directly by organiser",
+            "amount": "700",
+            "currency": "EUR",
+            "conditions": "Health and liability insurance; amount subject to change for 2028-2029.",
+            "quote": "Arranged for and paid by the UM International Services Desk",
+            "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+          },
+          {
+            "item": "visa_fees",
+            "arrangement": "Paid directly by organiser",
+            "amount": "",
+            "currency": "",
+            "conditions": "Listed in the table 'Amount of the UM NL-High Potential scholarship programme' as 'At cost' (the actual cost); who pays it to whom is not stated.",
+            "quote": "Visa application costs",
+            "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+          },
+          {
+            "item": "airfare",
+            "arrangement": "Not covered",
+            "amount": "",
+            "currency": "",
+            "conditions": "Air tickets are paid by the candidate.",
+            "quote": "Please note that air tickets are not included and must be paid by the candidate.",
+            "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+          },
+          {
+            "item": "local_transport",
+            "arrangement": "Covered through an allowance",
+            "amount": "100",
+            "currency": "EUR",
+            "conditions": "Travel share of the monthly stipend; no separate payment.",
+            "quote": "Travel: € 100",
+            "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+          },
+          {
+            "item": "study_materials",
+            "arrangement": "Covered through an allowance",
+            "amount": "90",
+            "currency": "EUR",
+            "conditions": "Books and study materials share of the monthly stipend.",
+            "quote": "Books and study materials: € 90",
+            "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+          },
+          {
+            "item": "training",
+            "arrangement": "Partially covered",
+            "amount": "",
+            "currency": "",
+            "conditions": "Pre-Academic Training (ISAP) is listed 'At cost for first block only'.",
+            "quote": "At cost for first block only",
+            "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+          },
+          {
+            "item": "participation_fee",
+            "arrangement": "Not covered",
+            "amount": "",
+            "currency": "",
+            "conditions": "Any handling fee a programme requires is not covered by UM; whether the chosen programme has one is not known.",
+            "quote": "the UM International Services Desk does not cover handling fees",
+            "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+          }
+        ],
+        "out_of_pocket": "Return flight (amount not stated on the page); cleaning fee of about EUR 75 upfront; any programme handling fee (amount not stated); housing in year two of a two-year programme. Unknown beyond these.",
+        "cycles": [
+          {
+            "cycle": "2027-2028",
+            "state": "CONFIRMED CURRENT CYCLE",
+            "opens_on": "2026-10-01",
+            "deadline": "2026-12-10",
+            "quote": "before 10 December 2026",
+            "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+          },
+          {
+            "cycle": "2027-2028 scholarship form",
+            "state": "CONFIRMED CURRENT CYCLE",
+            "opens_on": "2026-10-01",
+            "deadline": "2027-02-01",
+            "quote": "Applications are open from 1 October 2026 until 1 February 2027 23:59 CET.",
+            "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+          }
+        ]
+      }
+    },
+    {
+      "id": "france-excellence-eiffel-2027",
+      "evidence": {
+        "criteria": [
+          {
+            "criterion": "nationality",
+            "requirement": "Foreign (non-French) students; the page names no country list.",
+            "applicant": "Citizen of the Democratic Republic of the Congo.",
+            "assessment": "UNKNOWN",
+            "missing": "A sentence naming the DRC or all nationalities; the page says only 'foreign students' and states no country list.",
+            "quote": "enable French higher education institutions to attract top foreign students to enroll in their masters and PhD programs",
+            "page": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program"
+          },
+          {
+            "criterion": "other",
+            "requirement": "Only a French higher education institution may submit the application; students cannot apply directly.",
+            "applicant": "No French admission or nomination recorded.",
+            "assessment": "UNKNOWN",
+            "missing": "Whether any French institution admits the applicant and chooses to nominate them.",
+            "quote": "Only applications submitted by French higher education institutions are accepted.",
+            "page": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program"
+          },
+          {
+            "criterion": "age",
+            "requirement": "The programme encourages applicants up to 29 at master's level and up to 35 at PhD level.",
+            "applicant": "Recorded only as under 30 (29 or younger).",
+            "assessment": "MET",
+            "quote": "encourages applicants from foreign countries up to 29 years old at master’s level, and applicants up to 35 years old at PhD level",
+            "page": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program"
+          },
+          {
+            "criterion": "education",
+            "requirement": "Enrolment in a master's or PhD programme at a French institution (a nominating institution admits the candidate).",
+            "applicant": "Bachelor's degree (Licence) in Business Administration, obtained in 2024; no French admission recorded.",
+            "assessment": "UNKNOWN",
+            "missing": "Admission to a French master's programme and whether the institution nominates the applicant.",
+            "quote": "enable French higher education institutions to attract top foreign students to enroll in their masters and PhD programs",
+            "page": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program"
+          },
+          {
+            "criterion": "discipline",
+            "requirement": "Priority areas of study.",
+            "applicant": "Business Administration.",
+            "assessment": "UNKNOWN",
+            "missing": "The list of priority fields, which this page does not give.",
+            "quote": "It gives opportunity to the future foreign decision-makers of the private and public sectors, in priority areas of study",
+            "page": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program"
+          },
+          {
+            "criterion": "language",
+            "requirement": "No language requirement stated on the programme or implementation pages.",
+            "applicant": "French, English, Swahili and Lingala.",
+            "assessment": "NOT STATED"
+          }
+        ],
+        "funding": [
+          {
+            "item": "tuition",
+            "arrangement": "Partially covered",
+            "amount": "",
+            "currency": "",
+            "conditions": "Exemption applies to national diplomas (master, doctorate) or accredited engineering degrees in public institutions under the Ministry of Higher Education and Research; other programme costs are not covered.",
+            "quote": "Except as set forth above, program costs are not covered by the France Excellence Eiffel program.",
+            "page": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-implementation"
+          },
+          {
+            "item": "daily_allowance",
+            "arrangement": "Covered through an allowance",
+            "amount": "1200",
+            "currency": "EUR",
+            "conditions": "Monthly allowance at master's level (from January 2026); EUR 2,000 at doctoral level.",
+            "quote": "Master level: Eiffel scholarship recipients receive a monthly allowance of €1,200 (from January 2026)",
+            "page": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-implementation"
+          },
+          {
+            "item": "airfare",
+            "arrangement": "Reimbursed after purchase",
+            "amount": "",
+            "currency": "",
+            "conditions": "Least-expensive class; reimbursed on receipts up to 50% of the Ministry's maximum rate for the country; return flight depends on academic results.",
+            "quote": "the cost of airfare incurred by recipients will be reimbursed in an amount not to exceed 50% of the maximum rate set by the Ministry for Europe and Foreign Affairs",
+            "page": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-implementation"
+          },
+          {
+            "item": "local_transport",
+            "arrangement": "Reimbursed after purchase",
+            "amount": "",
+            "currency": "",
+            "conditions": "Domestic travel from the arrival airport to the academic location, based on second-class train or bus fares.",
+            "quote": "Reimbursement will be based on the cost of second class train or bus travel from the arrival airport to the academic location.",
+            "page": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-implementation"
+          },
+          {
+            "item": "insurance",
+            "arrangement": "Paid directly by organiser",
+            "amount": "",
+            "currency": "",
+            "conditions": "Temporary plan until national scheme (Securite Sociale) coverage starts; supplemental scheme at no cost once proof of national coverage is submitted; accompanying family members excluded.",
+            "quote": "recipients will be enrolled in a supplemental health insurance scheme at no cost to the recipient (excluding accompanying family members)",
+            "page": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-implementation"
+          },
+          {
+            "item": "accommodation",
+            "arrangement": "Unknown",
+            "amount": "",
+            "currency": "",
+            "conditions": "Campus France offers a choice of CROUS dormitory or private housing; the page does not say who pays the rent.",
+            "quote": "Campus France offers recipients a choice of housing in student dormitories managed by CROUS (the national student housing agency) or in private homes",
+            "page": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-implementation"
+          }
+        ],
+        "out_of_pocket": "Unknown. Tuition for programmes outside national diplomas at public institutions, other programme costs, rent, airfare above 50% of the Ministry's cap and visa costs are not stated as covered; no amounts are given.",
+        "cycles": [
+          {
+            "cycle": "2027 session",
+            "state": "CONFIRMED CURRENT CYCLE",
+            "opens_on": "2026-10-02",
+            "deadline": "2027-01-06",
+            "quote": "Date limite de dépôt par les établissements des dossiers de candidatures auprès de Campus France : mercredi 6 janvier 2027 inclus",
+            "page": "https://www.campusfrance.org/fr/le-programme-de-bourses-d-excellence-eiffel"
+          }
+        ]
+      },
+      "source_url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program"
+    },
+    {
+      "id": "gates-cambridge-2027",
+      "evidence": {
+        "criteria": [
+          {
+            "criterion": "nationality",
+            "requirement": "A citizen of any country outside the United Kingdom.",
+            "applicant": "Citizen of the Democratic Republic of the Congo.",
+            "assessment": "MET",
+            "quote": "a citizen of any country outside the United Kingdom",
+            "page": "https://www.gatescambridge.org/apply/eligibility/"
+          },
+          {
+            "criterion": "education",
+            "requirement": "Admission to a full-time PhD, MLitt or one-year postgraduate course at Cambridge; admission requirements are set by each course.",
+            "applicant": "Bachelor's degree (Licence) in Business Administration, obtained in 2024; degree grade not recorded.",
+            "assessment": "UNKNOWN",
+            "missing": "The chosen course's minimum grade and the Licence grade (not recorded).",
+            "quote": "one-year postgraduate course (full-time), with some exceptions – see below.",
+            "page": "https://www.gatescambridge.org/apply/eligibility/"
+          },
+          {
+            "criterion": "discipline",
+            "requirement": "Courses not considered include undergraduate degrees, MASt, part-time degrees other than the PhD, the MBA, EMBA, MFin and other professional courses.",
+            "applicant": "Interests in operations, business analysis, programme coordination and policy analysis; no course chosen.",
+            "assessment": "UNKNOWN",
+            "missing": "Which eligible Cambridge course the applicant would choose; business-school MBA-type courses are excluded.",
+            "quote": "professional development courses and non-standard degrees such as:",
+            "page": "https://www.gatescambridge.org/apply/eligibility/"
+          },
+          {
+            "criterion": "language",
+            "requirement": "English-test requirement is set per course (not on the scholarship pages).",
+            "applicant": "English among recorded languages; no IELTS or TOEFL score recorded.",
+            "assessment": "UNKNOWN",
+            "missing": "The chosen course's English requirement and a qualifying test score (none recorded).",
+            "quote": "In this section you are applying to a specific graduate course and a College place.",
+            "page": "https://www.gatescambridge.org/apply/how-to-apply/"
+          },
+          {
+            "criterion": "residence",
+            "requirement": "Automatic waiver of the Cambridge application fee needs a national of a listed country (DRC is listed) who has lived there since birth.",
+            "applicant": "Resident in the Democratic Republic of the Congo; residence since birth not recorded.",
+            "assessment": "UNKNOWN",
+            "missing": "Whether the applicant has lived in the DRC since birth; otherwise a waiver request with evidence is needed.",
+            "quote": "You do not need to pay an application fee if you are a national of an eligible country listed below and have lived there since birth.",
+            "page": "https://www.postgraduate.study.cam.ac.uk/apply/how/application-fee-waiver"
+          },
+          {
+            "criterion": "age",
+            "requirement": "No age limit stated on the eligibility page.",
+            "applicant": "Recorded only as under 30.",
+            "assessment": "NOT STATED"
+          },
+          {
+            "criterion": "experience",
+            "requirement": "No work experience requirement stated on the eligibility page.",
+            "applicant": "Under one year of internships.",
+            "assessment": "NOT STATED"
+          }
+        ],
+        "funding": [
+          {
+            "item": "tuition",
+            "arrangement": "Paid directly by organiser",
+            "amount": "",
+            "currency": "",
+            "conditions": "University Composition Fee at the appropriate rate; if a public-authority fee award is won, the Trust will not pay or may share the fee.",
+            "quote": "the University Composition Fee at the appropriate rate",
+            "page": "https://www.gatescambridge.org/programme/the-scholarship/"
+          },
+          {
+            "item": "daily_allowance",
+            "arrangement": "Covered through an allowance",
+            "amount": "23152",
+            "currency": "GBP",
+            "conditions": "Maintenance allowance for a single student, 12 months at the 2026-27 rate, pro rata for shorter courses; may be reduced if the scholar has a salary or another substantial scholarship.",
+            "quote": "a maintenance allowance for a single student",
+            "page": "https://www.gatescambridge.org/programme/the-scholarship/"
+          },
+          {
+            "item": "airfare",
+            "arrangement": "Paid directly by organiser",
+            "amount": "",
+            "currency": "",
+            "conditions": "Listed under the scholarship's 'Core components' ('A Gates Cambridge Scholarship covers the full cost of studying at Cambridge'): one economy single airfare at the start and one at the end of the course. Whether the Trust books the ticket or reimburses it is not stated.",
+            "quote": "one economy single airfare at both the beginning and end of the course",
+            "page": "https://www.gatescambridge.org/programme/the-scholarship/"
+          },
+          {
+            "item": "visa_fees",
+            "arrangement": "Paid directly by organiser",
+            "amount": "",
+            "currency": "",
+            "conditions": "Core component of the scholarship: inbound visa costs. Whether paid upfront or reimbursed is not stated.",
+            "quote": "inbound visa costs & the cost of the Immigration Health Surcharge",
+            "page": "https://www.gatescambridge.org/programme/the-scholarship/"
+          },
+          {
+            "item": "insurance",
+            "arrangement": "Paid directly by organiser",
+            "amount": "",
+            "currency": "",
+            "conditions": "Core component of the scholarship: the cost of the UK Immigration Health Surcharge (access to the NHS), not a private insurance policy. Whether paid upfront or reimbursed is not stated.",
+            "quote": "inbound visa costs & the cost of the Immigration Health Surcharge",
+            "page": "https://www.gatescambridge.org/programme/the-scholarship/"
+          },
+          {
+            "item": "other_support",
+            "arrangement": "Partially covered",
+            "amount": "750",
+            "currency": "GBP",
+            "conditions": "Discretionary academic development funding of up to GBP 750 to up to GBP 4,000 depending on course length (applied for; not guaranteed); bench fees and scientific equipment are not covered.",
+            "quote": "academic development funding – from up to £750 to up to £4,000, dependent on the length of your course, to attend conferences and courses.",
+            "page": "https://www.gatescambridge.org/programme/the-scholarship/"
+          },
+          {
+            "item": "participation_fee",
+            "arrangement": "Not covered",
+            "amount": "",
+            "currency": "",
+            "conditions": "Cambridge application fee of GBP 85 per application for non-doctoral courses (GBP 20 for doctoral courses); waived automatically for a listed-country national who has lived there since birth, otherwise by request.",
+            "quote": "All other postgraduate degree courses :",
+            "page": "https://www.postgraduate.study.cam.ac.uk/apply/how/application-fee"
+          }
+        ],
+        "out_of_pocket": "Possibly the Cambridge application fee of GBP 85 (non-doctoral course) unless the DRC fee waiver applies; accommodation beyond the maintenance allowance, meals and local transport are not stated as covered; amounts for those are Unknown.",
+        "cycles": [
+          {
+            "cycle": "2027-28 entry",
+            "state": "CONFIRMED CURRENT CYCLE",
+            "opens_on": "2026-09-11",
+            "deadline": "2026-12-08",
+            "quote": "Dependent on your course – usually either Tuesday 8th December 2026 or Wednesday 6th January 2027",
+            "page": "https://www.gatescambridge.org/apply/timeline/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "eu-delegation-drc-subsidised-internship",
+      "evidence": {
+        "criteria": [
+          {
+            "criterion": "nationality",
+            "requirement": "The call states no nationality rule; the internship is offered only in line with local law and the law of the intern's country of origin.",
+            "applicant": "Citizen of the Democratic Republic of the Congo.",
+            "assessment": "NOT STATED",
+            "quote": "Le stage ne peut être offert qu’en respect de la législation locale ainsi que la législation du pays d’origine.",
+            "page": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en"
+          },
+          {
+            "criterion": "residence",
+            "requirement": "Only candidates currently residing in the DRC or near Kinshasa are considered.",
+            "applicant": "Resident in the Democratic Republic of the Congo.",
+            "assessment": "MET",
+            "quote": "seuls les candidats résidant actuellement en République démocratique du Congo ou à proximité de Kinshasa seront pris en compte.",
+            "page": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en"
+          },
+          {
+            "criterion": "education",
+            "requirement": "A university degree, preferably in political science, international relations, humanities or information and communication sciences.",
+            "applicant": "Bachelor's degree (Licence) in Business Administration, obtained in 2024.",
+            "assessment": "MET",
+            "quote": "Diplôme universitaire de préférence dans les domaines suivants",
+            "page": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en"
+          },
+          {
+            "criterion": "discipline",
+            "requirement": "Preferred fields: political science, international relations, humanities, information and communication sciences (a preference on this call, not an exclusion).",
+            "applicant": "Business Administration.",
+            "assessment": "UNKNOWN",
+            "missing": "Whether the Delegation accepts a Business Administration degree; the call words the fields as a preference and Business Administration is not listed.",
+            "quote": "sciences politiques, relations internationales, sciences humaines ou sciences de l’information et de la communication",
+            "page": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en"
+          },
+          {
+            "criterion": "experience",
+            "requirement": "No more than one year of professional experience after the degree when the internship agreement is signed.",
+            "applicant": "Under one year in total of short internships and field assignments; no full-time employment.",
+            "assessment": "MET",
+            "quote": "Les candidats ne peuvent avoir plus d'un an d'expérience professionnelle après l'obtention de leur diplôme au moment de la signature de la convention de stage.",
+            "page": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en"
+          },
+          {
+            "criterion": "language",
+            "requirement": "Excellent French and good knowledge of English.",
+            "applicant": "French and English among recorded languages; proficiency level not recorded.",
+            "assessment": "UNKNOWN",
+            "missing": "The applicant's proficiency level in French (excellent) and English (good); no test score recorded.",
+            "quote": "Excellente maitrise du français et bonne connaissance de l’anglais ;",
+            "page": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en"
+          },
+          {
+            "criterion": "other",
+            "requirement": "The general eligibility criteria for a paid traineeship (Article 8 of Decision ADMIN(2017)28) also apply.",
+            "applicant": "Not assessed.",
+            "assessment": "UNKNOWN",
+            "missing": "The text of Article 8 of Decision ADMIN(2017)28, which the call refers to but this page does not reproduce.",
+            "quote": "Avant de postuler veuillez examiner le site dédié ainsi que les critères généraux d'éligibilité pour un stage subventionné (Article 8 de la Décision ADMIN(2017)28 – Stage rémunéré)",
+            "page": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en"
+          },
+          {
+            "criterion": "age",
+            "requirement": "No age limit stated on the call page.",
+            "applicant": "Recorded only as under 30.",
+            "assessment": "NOT STATED"
+          }
+        ],
+        "funding": [
+          {
+            "item": "daily_allowance",
+            "arrangement": "Covered through an allowance",
+            "amount": "",
+            "currency": "",
+            "conditions": "Monthly subsistence grant; the amount is not stated on the call page.",
+            "quote": "Chaque stagiaire sélectionné(e) recevra une subvention mensuelle destinée à couvrir ses frais de subsistance.",
+            "page": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en"
+          },
+          {
+            "item": "airfare",
+            "arrangement": "Not covered",
+            "amount": "",
+            "currency": "",
+            "conditions": "All travel costs are borne by the intern.",
+            "quote": "Tous les coûts liés aux voyages, à l'obtention du visa, aux assurances et au logement seront à la charge du (de la) stagiaire.",
+            "page": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en"
+          },
+          {
+            "item": "visa_fees",
+            "arrangement": "Not covered",
+            "amount": "",
+            "currency": "",
+            "conditions": "Visa costs are borne by the intern.",
+            "quote": "Tous les coûts liés aux voyages, à l'obtention du visa, aux assurances et au logement seront à la charge du (de la) stagiaire.",
+            "page": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en"
+          },
+          {
+            "item": "insurance",
+            "arrangement": "Not covered",
+            "amount": "",
+            "currency": "",
+            "conditions": "Insurance costs are borne by the intern.",
+            "quote": "Tous les coûts liés aux voyages, à l'obtention du visa, aux assurances et au logement seront à la charge du (de la) stagiaire.",
+            "page": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en"
+          },
+          {
+            "item": "accommodation",
+            "arrangement": "Not covered",
+            "amount": "",
+            "currency": "",
+            "conditions": "Housing costs are borne by the intern; the placement is in Kinshasa.",
+            "quote": "Tous les coûts liés aux voyages, à l'obtention du visa, aux assurances et au logement seront à la charge du (de la) stagiaire.",
+            "page": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en"
+          }
+        ],
+        "out_of_pocket": "Unknown. Travel, visa, insurance and housing costs are the intern's; no amounts are stated, and the monthly subsistence grant amount is not stated.",
+        "cycles": [
+          {
+            "cycle": "2026 call",
+            "state": "HISTORICAL CYCLE",
+            "opens_on": "2026-01-15",
+            "deadline": "2026-01-25",
+            "quote": "Délai pour l'envoi des candidatures : 25 janvier 2026.",
+            "page": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en"
+          },
+          {
+            "cycle": "next call",
+            "state": "NOT YET ANNOUNCED"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mundus-mapp-2027",
+      "evidence": {
+        "criteria": [
+          {
+            "criterion": "nationality",
+            "requirement": "Open to both European and third-country national students.",
+            "applicant": "Citizen of the Democratic Republic of the Congo.",
+            "assessment": "UNKNOWN",
+            "missing": "A sentence naming the DRC or all nationalities; the page says European and third-country nationals are welcome, which implies no nationality bar but gives no country list.",
+            "quote": "Mundus MAPP is open to both European and third country national students.",
+            "page": "https://www.mundusmapp.org/admissions-requirements/"
+          },
+          {
+            "criterion": "residence",
+            "requirement": "Residence at the time of application must differ from the countries of the chosen study track; proof of residence before enrolment.",
+            "applicant": "Resident in the Democratic Republic of the Congo.",
+            "assessment": "MET",
+            "quote": "You are eligible to apply if your residence (at the time of application/enrollment) is different from the countries involved in your study track.",
+            "page": "https://www.mundusmapp.org/admissions-requirements/"
+          },
+          {
+            "criterion": "education",
+            "requirement": "A Bachelor's degree of at least three years of study at a recognised institution.",
+            "applicant": "Bachelor's degree (Licence) in Business Administration, obtained in 2024; length of the programme not recorded.",
+            "assessment": "UNKNOWN",
+            "missing": "The length of the Licence programme (three years or more) and the institution's recognition.",
+            "quote": "candidates need to have a Bachelors degree comprising at least three years of studies at a recognized university or institute of higher education.",
+            "page": "https://www.mundusmapp.org/admissions-requirements/"
+          },
+          {
+            "criterion": "education",
+            "requirement": "At least class 2.1 / Upper Second and a GPA of at least 3.17 out of 4.0 or equivalent, given on a 4.0 scale.",
+            "applicant": "Degree grade not recorded.",
+            "assessment": "UNKNOWN",
+            "missing": "The Licence grade, converted to the 4.0 scale.",
+            "quote": "Applicants must have obtained at least class 2.1/Upper Second (if applicable), and a GPA of at least 3.17/4.0 or equivalent.",
+            "page": "https://www.mundusmapp.org/admissions-requirements/"
+          },
+          {
+            "criterion": "discipline",
+            "requirement": "Bachelor's degrees in Natural Sciences or Engineering are not eligible; social sciences or equivalent are preferred.",
+            "applicant": "Business Administration.",
+            "assessment": "MET",
+            "quote": "Candidates with a Bachelors degree in Natural Sciences or Engineering are not eligible to apply.",
+            "page": "https://www.mundusmapp.org/admissions-requirements/"
+          },
+          {
+            "criterion": "language_certificate",
+            "requirement": "An English test score submitted with the application (for example IELTS Academic 7 or TOEFL iBT 95), unless exempt; late scores are not accepted. The DRC is not on the exempt-country list.",
+            "applicant": "No IELTS, TOEFL or DELF score recorded; English is a recorded language.",
+            "assessment": "UNKNOWN",
+            "missing": "An English test score meeting the listed minimum (none recorded), or an English-taught degree from a listed country that qualifies for a waiver (not recorded).",
+            "quote": "Test scores must be submitted as part of the online application. Late submission of test scores is not permitted.",
+            "page": "https://www.mundusmapp.org/admissions-requirements/"
+          },
+          {
+            "criterion": "experience",
+            "requirement": "Work experience is not an eligibility requirement.",
+            "applicant": "Under one year of internships and field assignments.",
+            "assessment": "MET",
+            "quote": "Work experience is not an eligibility requirement but candidates with relevant work experience will be given preference.",
+            "page": "https://www.mundusmapp.org/admissions-requirements/"
+          },
+          {
+            "criterion": "age",
+            "requirement": "No age limit stated on the requirements page.",
+            "applicant": "Recorded only as under 30.",
+            "assessment": "NOT STATED"
+          }
+        ],
+        "funding": [
+          {
+            "item": "tuition",
+            "arrangement": "Paid directly by organiser",
+            "amount": "",
+            "currency": "",
+            "conditions": "Full tuition-fee waiver only for EMJM scholarship recipients, a limited number of top-ranked applicants; the separate institutional scholarship gives a 50% waiver without a stipend, one per study track.",
+            "quote": "EMJM scholarship recipients receive a full tuition-fee waiver.",
+            "page": "https://www.mundusmapp.org/financial-aid/"
+          },
+          {
+            "item": "daily_allowance",
+            "arrangement": "Covered through an allowance",
+            "amount": "1400",
+            "currency": "EUR",
+            "conditions": "Per month for 24 months, maximum EUR 33,600, for EMJM recipients only; the same sum has to cover travel, visa, installation and subsistence costs.",
+            "quote": "A limited number of EMJM scholarships are awarded to the highest-ranked applicants for the duration of the programme (24 months).",
+            "page": "https://www.mundusmapp.org/financial-aid/"
+          },
+          {
+            "item": "accommodation",
+            "arrangement": "Partially covered",
+            "amount": "",
+            "currency": "",
+            "conditions": "No separate housing payment; installation and subsistence come out of the monthly contribution.",
+            "quote": "This 1400 EUR monthly contribution assists students in covering travel, visa, installation and subsistence costs, and any other costs.",
+            "page": "https://www.mundusmapp.org/financial-aid/"
+          },
+          {
+            "item": "meals",
+            "arrangement": "Partially covered",
+            "amount": "",
+            "currency": "",
+            "conditions": "Subsistence is covered only through the monthly contribution.",
+            "quote": "This 1400 EUR monthly contribution assists students in covering travel, visa, installation and subsistence costs, and any other costs.",
+            "page": "https://www.mundusmapp.org/financial-aid/"
+          },
+          {
+            "item": "insurance",
+            "arrangement": "Paid directly by organiser",
+            "amount": "",
+            "currency": "",
+            "conditions": "Health insurance for all enrolled students for the duration of the studies, plus 2 weeks before and 2 months after.",
+            "quote": "Health insurance – in accordance with the EACEA minimum requirements for health insurance – for the duration of the studies (plus 2 weeks prior and 2 months after) is purchased by the Mundus MAPP Consortium for all enrolled students.",
+            "page": "https://www.mundusmapp.org/financial-aid/"
+          },
+          {
+            "item": "airfare",
+            "arrangement": "Not covered",
+            "amount": "",
+            "currency": "",
+            "conditions": "The page lists travel as not covered by the EMJM scholarship while also saying the monthly contribution assists with travel costs; travel between home country and the consortium countries and to the Year 2 university.",
+            "quote": "Travel and visa costs between students’ home countries and the consortium countries, and when moving to Year 2 university",
+            "page": "https://www.mundusmapp.org/financial-aid/"
+          },
+          {
+            "item": "visa_fees",
+            "arrangement": "Not covered",
+            "amount": "",
+            "currency": "",
+            "conditions": "Visa costs between the home country and the consortium countries are listed as not covered; the monthly contribution may be used for them.",
+            "quote": "Travel and visa costs between students’ home countries and the consortium countries, and when moving to Year 2 university",
+            "page": "https://www.mundusmapp.org/financial-aid/"
+          },
+          {
+            "item": "other_support",
+            "arrangement": "Not covered",
+            "amount": "",
+            "currency": "",
+            "conditions": "Study Visit (spring term, Year 1) and Winter School (winter term, Year 2) each cost about EUR 600 to 1000 depending on destination and are paid by students.",
+            "quote": "Study Visit, in the range of 600-1000 EUR (depending on the students’ choice of destination), taking place in the spring term of Year 1",
+            "page": "https://www.mundusmapp.org/financial-aid/"
+          }
+        ],
+        "out_of_pocket": "Study Visit about EUR 600-1000 and Winter School about EUR 600-1000 (each depending on destination); travel and visa costs between the home country and the consortium countries and to the Year 2 university (amounts not stated); everything above the EUR 1,400 monthly contribution if awarded. Without an EMJM award the tuition fee applies (amount not read).",
+        "cycles": [
+          {
+            "cycle": "2027-2029 cohort",
+            "state": "CONFIRMED CURRENT CYCLE",
+            "deadline": "2026-12-01",
+            "quote": "We are now open to applications for the 2027-2029 Mundus MAPP cohort.",
+            "page": "https://www.mundusmapp.org/admissions-calendar/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wageningen-africa-scholarship-programme-2027",
+      "evidence": {
+        "criteria": [
+          {
+            "criterion": "nationality",
+            "requirement": "A citizen of an African country; no country list is given for the ASP.",
+            "applicant": "Citizen of the Democratic Republic of the Congo.",
+            "assessment": "UNKNOWN",
+            "missing": "A sentence or list naming the DRC or all African countries; the ASP section says only 'a citizen of an African country'.",
+            "quote": "You are a citizen of an African country.",
+            "page": "https://www.wur.nl/en/education/master/study-expenses-masters/scholarships"
+          },
+          {
+            "criterion": "education",
+            "requirement": "A complete application to a Wageningen MSc submitted before 1 December 2026 and unconditional admission to that MSc programme.",
+            "applicant": "Bachelor's degree (Licence) in Business Administration, obtained in 2024; no MSc application recorded.",
+            "assessment": "UNKNOWN",
+            "missing": "Whether the applicant has applied and whether a Business Administration degree gives unconditional admission to a Wageningen MSc.",
+            "quote": "You are unconditionally admitted to this MSc programme.",
+            "page": "https://www.wur.nl/en/education/master/study-expenses-masters/scholarships"
+          },
+          {
+            "criterion": "education",
+            "requirement": "A First class honours degree and a GPA of 80% or higher in a bachelor's degree.",
+            "applicant": "Degree grade not recorded.",
+            "assessment": "UNKNOWN",
+            "missing": "The Licence grade (class and GPA percentage).",
+            "quote": "You are an excellent student with a First class honours degree and a GPA of 80% or higher in a bachelor's degree.",
+            "page": "https://www.wur.nl/en/education/master/study-expenses-masters/scholarships"
+          },
+          {
+            "criterion": "graduation",
+            "requirement": "Bachelor's degree completed before 1 December 2026 and the diploma uploaded with the MSc application.",
+            "applicant": "Bachelor's degree (Licence) obtained in 2024.",
+            "assessment": "MET",
+            "quote": "You must have completed your Bachelor's degree before 1 December 2026 and uploaded your Bachelor's diploma as part of your complete Master's application before this deadline.",
+            "page": "https://www.wur.nl/en/education/master/study-expenses-masters/scholarships"
+          },
+          {
+            "criterion": "language_certificate",
+            "requirement": "Official English language test results available before 1 December 2026 and uploaded with the MSc application.",
+            "applicant": "No IELTS, TOEFL or DELF score recorded; English is a recorded language.",
+            "assessment": "UNKNOWN",
+            "missing": "An official English test result (none recorded) or a qualifying exemption.",
+            "quote": "Your official English language test results must be available before 1 December 2026 so they can be uploaded as part of your Master's application.",
+            "page": "https://www.wur.nl/en/education/master/study-expenses-masters/scholarships"
+          },
+          {
+            "criterion": "other",
+            "requirement": "Preference is given to students who have not obtained a master's degree yet.",
+            "applicant": "Highest degree is a Bachelor's; no master's recorded.",
+            "assessment": "MET",
+            "quote": "Preference is given to students who have not obtained a master’s degree",
+            "page": "https://www.wur.nl/en/education/master/study-expenses-masters/scholarships"
+          },
+          {
+            "criterion": "age",
+            "requirement": "No age limit stated in the ASP section.",
+            "applicant": "Recorded only as under 30.",
+            "assessment": "NOT STATED"
+          },
+          {
+            "criterion": "experience",
+            "requirement": "No work experience requirement stated in the ASP section.",
+            "applicant": "Under one year of internships.",
+            "assessment": "NOT STATED"
+          }
+        ],
+        "funding": [
+          {
+            "item": "tuition",
+            "arrangement": "Paid directly by organiser",
+            "amount": "",
+            "currency": "",
+            "conditions": "Tuition fee coverage for 24 months, for selected recipients only; recipients are chosen by lottery after a final-stage selection.",
+            "quote": "Tuition fee coverage for the duration of the programme (24 months)",
+            "page": "https://www.wur.nl/en/education/master/study-expenses-masters/scholarships"
+          },
+          {
+            "item": "daily_allowance",
+            "arrangement": "Covered through an allowance",
+            "amount": "",
+            "currency": "",
+            "conditions": "Living allowance for 24 months; the amount is not stated.",
+            "quote": "Living allowance for the duration of the programme (24 months)",
+            "page": "https://www.wur.nl/en/education/master/study-expenses-masters/scholarships"
+          },
+          {
+            "item": "airfare",
+            "arrangement": "Paid directly by organiser",
+            "amount": "",
+            "currency": "",
+            "conditions": "Listed among what the Africa Scholarship Programme provides; how it is paid (ticket or reimbursement) is not stated.",
+            "quote": "Travel to and from The Netherlands",
+            "page": "https://www.wur.nl/en/education/master/study-expenses-masters/scholarships"
+          },
+          {
+            "item": "visa_fees",
+            "arrangement": "Paid directly by organiser",
+            "amount": "",
+            "currency": "",
+            "conditions": "Listed among what the Africa Scholarship Programme provides; how it is paid is not stated.",
+            "quote": "Visa costs and costs for health insurance",
+            "page": "https://www.wur.nl/en/education/master/study-expenses-masters/scholarships"
+          },
+          {
+            "item": "insurance",
+            "arrangement": "Paid directly by organiser",
+            "amount": "",
+            "currency": "",
+            "conditions": "Listed among what the Africa Scholarship Programme provides; how it is paid is not stated.",
+            "quote": "Visa costs and costs for health insurance",
+            "page": "https://www.wur.nl/en/education/master/study-expenses-masters/scholarships"
+          }
+        ],
+        "out_of_pocket": "Unknown. The English test fee and any MSc application costs fall on the applicant before the 7 April 2027 offer; accommodation, meals and local transport are not itemised and no amounts are stated.",
+        "cycles": [
+          {
+            "cycle": "MSc 2027-28",
+            "state": "CONFIRMED CURRENT CYCLE",
+            "deadline": "2026-12-01",
+            "quote": "Only the MSc applications that have been submitted before this deadline will be assessed by the WU scholarship selection committee.",
+            "page": "https://www.wur.nl/en/education/master/study-expenses-masters/scholarships"
+          }
+        ]
+      }
     }
   ],
   "lead_outcomes": [],
@@ -118,5 +987,5 @@
       "what": "HTTP 404 (page removed)"
     }
   ],
-  "notes": "Steps 2-3 re-read on 30 November 2026. Unchanged (deadline wording re-read, no patch): jim-leech (1 Dec), mundus-mapp (1 Dec), wageningen (1 Dec), mcw-global (3 Dec), obama (4 Dec), ned-hurford (7 Dec), gates-cambridge and mastercard-cambridge (8 Dec / 6 Jan by course), maastricht (10 Dec), auc-african-graduate (15 Dec), noha (15 Dec), french-african-foundation (16 Dec), internet-society (18 Dec), france-excellence-eiffel (6 Jan), wff-ypb (30 Nov 23:59 CET), yenching (30 Nov 09:00 Beijing; the 8 Jan 2027 date on the page is for Hong Kong, Macao and Taiwan candidates only). No new call: pan-african-university (au-pau.org still 'Applications closed on 15/12/2025'), turkiye-burslari (home page still shows the 2026 announcement), african-union-youth-volunteer-corps, eu-delegation-drc-subsidised-internship (latest call still 25 January 2026), orange-corners-rdc (FAQ: applications open December-January; no call posted). UN YPP 2026: careers.un.org refuses every reader; record left unchanged."
+  "notes": "Steps 2-3 re-read on 30 November 2026. Unchanged (deadline wording re-read, no patch): jim-leech (1 Dec), mundus-mapp (1 Dec), wageningen (1 Dec), mcw-global (3 Dec), obama (4 Dec), ned-hurford (7 Dec), gates-cambridge and mastercard-cambridge (8 Dec / 6 Jan by course), maastricht (10 Dec), auc-african-graduate (15 Dec), noha (15 Dec), french-african-foundation (16 Dec), internet-society (18 Dec), france-excellence-eiffel (6 Jan), wff-ypb (30 Nov 23:59 CET), yenching (30 Nov 09:00 Beijing; the 8 Jan 2027 date on the page is for Hong Kong, Macao and Taiwan candidates only). No new call: pan-african-university (au-pau.org still 'Applications closed on 15/12/2025'), turkiye-burslari (home page still shows the 2026 announcement), african-union-youth-volunteer-corps, eu-delegation-drc-subsidised-internship (latest call still 25 January 2026), orange-corners-rdc (FAQ: applications open December-January; no call posted). UN YPP 2026: careers.un.org refuses every reader; record left unchanged. Evidence-only patches added for maastricht-nl-high-potential-2027, france-excellence-eiffel-2027 (also sets source_url to a cited page: the stored one was not in sources[]), gates-cambridge-2027, eu-delegation-drc-subsidised-internship, mundus-mapp-2027 and wageningen-africa-scholarship-programme-2027 (evidence backlog items withheld from scouts B, C and E). Items the organiser lists as covered by the scholarship are recorded as 'Paid directly by organiser' (the convention of the stored evidence files), with the unstated payment mechanism in 'conditions'. The WFF Youth Policy Board block was not merged: its criteria quotes come from the Terms of Reference PDF, which the literal checker reads as raw bytes."
 }

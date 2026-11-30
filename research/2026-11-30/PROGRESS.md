@@ -17,6 +17,12 @@ Orchestrator log, kept so that a usage-limit stop can be resumed. Helpers live o
 - Judges J1 (orchestrator, A, E) and J2 (B, C, D) started on the full model; outputs `judge/verdicts-J1.json`,
   `judge/verdicts-J2.json`.
 
+- Checkpoint 1 pushed (scout files, orchestrator patches, registry: Chinese embassy Kinshasa proposed, AfDB set to manual).
+- Evidence helper finished: 6 evidence-only patches merged into `scouts/orchestrator.json` (maastricht, eiffel, gates,
+  eu-delegation, mundus-mapp, wageningen); WFF left out (quotes only on a PDF the checker cannot read). Funding lines for
+  items the organiser lists as covered were aligned with the stored convention ("Paid directly by organiser", mechanism in
+  `conditions`). Judge J3 started on these six (`judge/verdicts-J3.json`).
+
 ## Next
 - Merge J1 + J2 into `judge/verdicts.json`, `judge.py apply`, upsert `accepted.json` only, `apply-leads`, validate,
   tests, `refresh.py --no-network`, commit and push as checkpoint 1.
