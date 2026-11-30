@@ -1,0 +1,176 @@
+{
+ "channel": "C",
+ "records": [],
+ "lead_outcomes": [
+  {
+   "lead_id": "f4ff1d51bcf7",
+   "outcome": "EXCLUDED - CONFIRMED INELIGIBLE",
+   "page": "https://www.wbi.be/fr/actualites/offre-bourse-devenez-auxiliaire-conversation-langue-francaise-letranger",
+   "reason": "The organiser's page states: \"Ce programme s’adresse aux candidat.e.s de moins de 35 ans qui possèdent ou sont sur le point d'obtenir un diplôme de l'enseignement supérieur (minimum bachelier) de la Fédération Wallonie-Bruxelles, un intérêt pour l’enseignement et le partage de la culture belge francophone. Il y a lieu également de résider depuis au moins un an en Belgique francophone.\" The profile is a DRC resident with no Wallonie-Bruxelles diploma recorded."
+  },
+  {
+   "lead_id": "d2421b7c42ea",
+   "outcome": "EXCLUDED - CONFIRMED INELIGIBLE",
+   "page": "https://www.wbi.be/fr/actualites/offre-stage-bureau-du-conseil-leurope-tunis",
+   "reason": "The organiser's page requires: \"Diplômé.e de l'enseignement supérieur financé ou organisé et subventionné par la Fédération Wallonie-Bruxelles (en Belgique)\" and \"Avoir la nationalité d'un État membre du Conseil de l'Europe ;\". The profile's degree is not from the Fédération Wallonie-Bruxelles and the DRC is not recorded as a Council of Europe member state. Deadline was 10 December 2026."
+  },
+  {
+   "lead_id": "1bffef48691a",
+   "outcome": "EXCLUDED - CONFIRMED INELIGIBLE",
+   "page": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships-applications/",
+   "reason": "The CSC page states: \"Please note that only applicants from the eligible countries listed below can apply for Commonwealth Shared Scholarships.\" The list that follows (Bangladesh ... Zambia, 38 countries) does not include the Democratic Republic of the Congo. Also: \"Be a citizen of or have been granted refugee status by an eligible Commonwealth country.\" Closing date on the page is 8 December 2026 (16:00 GMT)."
+  },
+  {
+   "lead_id": "43430ccc7423",
+   "outcome": "EXCLUDED - CONFIRMED INELIGIBLE",
+   "page": "https://www.hertie-school.org/en/study/funding/full-scholarships/african-scholars-programme",
+   "reason": "The Hertie School page states: \"Are nationals of one of the following African countries: Benin, Botswana, Burundi, Cape Verde, Côte d'Ivoire, Djibouti, Equatorial Guinea, Eswatini, Ethiopia, Gambia, Guinea, Guinea Bissau, Kenya, Liberia, Namibia, Nigeria, Rwanda, Senegal, Sierra Leone, Somalia, Somaliland, South Sudan, Sudan, Uganda or Zambia.\" The DRC is not on the list. (The Hertie School has other full scholarships; not examined.)"
+  },
+  {
+   "lead_id": "aebadcabc2d7",
+   "outcome": "VERIFICATION REQUIRED",
+   "page": "https://opportunitydesk.org/2026/11/11/afdb-group-shou-scholarship-masters-degree-program-2027/",
+   "reason": "Official AfDB page (afdb.org) answers with a bot check (blocked). Reported by secondary sources: master's programmes at Shanghai Ocean University, nationals of an AfDB regional member country, bachelor's required, max age 30 on 1 Sep 2027, deadline 17 Nov 2026 (already passed). Not recorded."
+  },
+  {
+   "lead_id": "df737c1762c1",
+   "outcome": "VERIFICATION REQUIRED",
+   "page": "https://www.lesopportunites.com/opportunite/afrique/bourses/formation/bourse-detudes-bad-2027-en-chine-licence-entierement-financee-a-shanghai-ocean-university-pour-les-etudiants-africains/",
+   "reason": "Same AfDB/SHOU 2027 drive, undergraduate track (Chinese-taught, HSK 4 and CSCA, max age 25). Official afdb.org page blocked. Secondary sources give a 12 Nov 2026 deadline (passed) and the track is a bachelor's, which the profile already holds. Not recorded."
+  },
+  {
+   "lead_id": "4808dac5ccdf",
+   "outcome": "VERIFICATION REQUIRED",
+   "page": "https://www.lesopportunites.com/opportunite/afrique/bourses/formation/appel-a-candidatures-3-programmes-de-bourses-detudes-entierement-finances-de-la-banque-africaine-de-developpement-bad-au-titre-de-lannee-2027/",
+   "reason": "Aggregator for the same three AfDB/SHOU programmes (bachelor, master, master-doctorate); official afdb.org blocked; deadlines reported 12 and 17 Nov 2026 have passed. Same programme as aebadcabc2d7 and df737c1762c1; likely recurring each year."
+  },
+  {
+   "lead_id": "0ed1cb20bfd3",
+   "outcome": "VERIFICATION REQUIRED",
+   "page": "https://digispaceafrica.org/fellowship/",
+   "reason": "The organiser's site (digispaceafrica.org) describes the Research Fellowship but shows no 2027 call, deadline, funding or country list. Opportunity Desk reports a virtual fellowship; a search snippet gave 7 December 2026 as deadline (not seen on an organiser page). Funding unknown. Not recorded."
+  },
+  {
+   "lead_id": "2aa3ca1b2c34",
+   "outcome": "VERIFICATION REQUIRED",
+   "page": "https://macmillan.yale.edu/africa/visiting-african-scholars-fellowship",
+   "reason": "The Yale page exists but its body is empty to both readers (title only). Reported by secondary sources: for mid-career or senior scholars with a PhD at least 7 years ago holding a full-time African university post, which the profile does not meet. Not excluded because no organiser sentence could be quoted."
+  },
+  {
+   "lead_id": "8fe918dad649",
+   "outcome": "VERIFICATION REQUIRED",
+   "page": "https://macmillan.yale.edu/africa/visiting-african-scholars-fellowship",
+   "reason": "Duplicate of lead 2aa3ca1b2c34 (same Yale Visiting African Scholars Fellowship 2027-2028); official page body empty to both readers."
+  },
+  {
+   "lead_id": "b25de5a4f2dc",
+   "outcome": "OFFICIAL SOURCE FOUND",
+   "page": "https://www.law.georgetown.edu/wlppfp/lawa-fellowship-program/application-for-the-lawa-fellowship-program/",
+   "reason": "Georgetown Law page: \"The 2027-2028 LAWA Fellowship Application is available here, LAWA Application 2027-2028 and due by midnight on Friday, January 15, 2027.\" The programme trains women's human rights lawyers (LL.M.); FAQ: \"We currently accept applications from any country in Africa.\" and \"The Fellowship does not accept candidates directly from LL.B. studies\". Law degree and women's-rights experience are not in the profile (Business Administration, under a year of internships); not excluded on the title, no record written this week. Gender is not a bar on the aggregator text (\"regardless of gender identity\") but that sentence is not on the organiser page I read."
+  },
+  {
+   "lead_id": "246bfd9d6c3b",
+   "outcome": "VERIFICATION REQUIRED",
+   "page": "https://opportunitydesk.org/2026/11/05/crassh-visiting-fellowships-for-scholars-from-the-global-south-2027/",
+   "reason": "Official CRASSH page (403) and application system (401) not readable. Reported by secondary sources: \"Applicants should have been awarded a PhD at least five years before the date of application.\" The profile has no PhD. Not excluded because the organiser's own page could not be read."
+  }
+ ],
+ "blocked": [
+  {
+   "url": "https://www.afdb.org/en/about-us/careers/scholarships",
+   "what": "bot-check page (HTTP 403) in the browser reader"
+  },
+  {
+   "url": "https://auf.org/",
+   "what": "HTTP 403 in the browser reader (redirect to www.auf.org)"
+  },
+  {
+   "url": "https://erasmus-plus.ec.europa.eu/news",
+   "what": "HTTP 403 / 'page not found' shell in the browser reader"
+  },
+  {
+   "url": "https://www.crassh.cam.ac.uk/fellowships/visiting-fellowships-for-scholars-from-the-global-south/",
+   "what": "HTTP 403 to readpage.py"
+  },
+  {
+   "url": "https://app.casc.cam.ac.uk/fas_live/?cmp=14540",
+   "what": "HTTP 401 to readpage.py"
+  },
+  {
+   "url": "https://www.kas.de/fr/web/kongo/detail-du-contenu-statique/-/content/comment-devenir-boursier-adenauer-en-rdc",
+   "what": "HTTP 403 to readpage.py and browser (security block); WebFetch could read it"
+  },
+  {
+   "url": "https://edinburgh-global.ed.ac.uk/mastercard-foundation-scholars-program/apply-for-a-scholarship/application-timelines",
+   "what": "HTTP 403 to readpage.py and browser"
+  },
+  {
+   "url": "https://appspublic.agci.cl/becas/horizontal/docs/cv_367/CONVOCATORIA%20NELSON%20MANDELA%202027%20-%20FINAL%20OK.pdf",
+   "what": "readpage.py status 0 (PDF)"
+  }
+ ],
+ "source_proposals": [],
+ "search_log": [
+  {
+   "lang": "en",
+   "q": "summer school 2027 fully funded African students",
+   "result": "ATRIUM, UKUDLA (Hohenheim MSc only), CODESRIA (PhD, 2026); nothing eligible and verified"
+  },
+  {
+   "lang": "en",
+   "q": "postgraduate scholarship 2027 deadline Africa women OR youth",
+   "result": "Mastercard Foundation programmes (stored), Mandela Rhodes (stored); deadlines passed"
+  },
+  {
+   "lang": "en",
+   "q": "scholarship for students from Central Africa 2027",
+   "result": "aggregator lists only (Central African Republic tag); nothing usable"
+  },
+  {
+   "lang": "en",
+   "q": "PhD OR doctoral scholarship 2027 Africa funded application",
+   "result": "Manchester Africa Futures Doctoral (PhD, deadline 4 Dec 2026), UCT, CARTA; all PhD level, not pursued"
+  },
+  {
+   "lang": "fr",
+   "q": "bourse université 2027 étudiants internationaux RDC",
+   "result": "Eiffel (reserved), Excellentia-RDC (enrolled 3rd cycle), Chinese govt bursary for civil servants, IUCEA; none recorded"
+  },
+  {
+   "lang": "fr",
+   "q": "école d'été 2027 bourse jeunes africains",
+   "result": "Nairobi Summer School on Climate Justice (no funding stated), Yale YASP (secondary school); nothing recorded"
+  },
+  {
+   "lang": "pt",
+   "q": "bolsa de estudo 2027 mestrado totalmente financiada estudantes africanos",
+   "result": "PALOP/Camões calls already closed; CAPES Move África is sandwich stay; nothing recorded"
+  },
+  {
+   "lang": "es",
+   "q": "beca maestría 2027 totalmente financiada estudiantes africanos",
+   "result": "AECID Africa-Med Master (DRC listed but civil servants only), Gates Cambridge (reserved); none recorded"
+  },
+  {
+   "lang": "en",
+   "q": "Global Korea Scholarship 2027 graduate degree application",
+   "result": "GKS-G 2027 call not yet published on found pages; 2026 guidelines only"
+  },
+  {
+   "lang": "es",
+   "q": "Becas Nelson Mandela AGCI Chile 2027 convocatoria",
+   "result": "official 2027 call PDF exists; countries per search snippet exclude DRC"
+  },
+  {
+   "lang": "en",
+   "q": "PIONEER Erasmus Mundus Joint Master 2027",
+   "result": "no official 2027 call found"
+  },
+  {
+   "lang": "fr",
+   "q": "Konrad-Adenauer-Stiftung bourses RDC Kinshasa 2027",
+   "result": "only an old KAS FAQ page (2021 deadline), no current call"
+  }
+ ],
+ "notes": "No new records this week: every promising lead was either confirmed ineligible on the organiser's page (WBI x2, Commonwealth Shared, Hertie African Scholars) or could not be read on an official page (AfDB/SHOU, Yale, CRASSH). Digispace official site shows no 2027 call. LAWA (Georgetown, deadline 15 Jan 2027, any African country) needs a law degree and women's-rights experience per official wording ('train women's human rights lawyers', 'does not accept candidates directly from LL.B. studies'); the profile has neither; the orchestrator may want an UNDER REVIEW status. Open-in-browser: unesco.org/en/fellowships read OK in the browser reader (index only: Great Wall, Poland, Korea, Keizo Obuchi, Silk Roads, Nestle etc.; no dates or country lists on that page, subpages not found); chevening.org/scholarships read OK (generic page, no 2027/28 dates; stored record chevening-scholarships-2027 left untouched); daad.de redirected to the DAAD scholarship database (146 options, readable in the browser reader; stored DAAD records unchanged); auf.org and erasmus-plus news blocked. Watchlist: GKS-G 2027 call not yet found on an official page; PIONEER no official 2027 page found; Nelson Mandela AGCI 2027 official PDF exists (search snippet: Egypt, Ethiopia, Ghana, Kenya, Morocco, Mozambique, South Africa; DRC not listed; PDF unreadable to readpage.py so not quoted); KAS Kinshasa: the only page found (WebFetch only) is an old FAQ with a 2021 deadline, in-country study only (70 USD monthly), no current call; HBKU and Rotary not pursued (profile has no English test score, under 3 years experience). Reserved/stored facts: Mastercard Edinburgh stored record says last cycle closed 2026-10-26, but aggregators (smartyacad, opportunitiesforafricans) say 19 Nov 2026 for the 2027/28 intake; official page blocked to both readers, so no patch. AECID Africa-Med Master 2026-27 (exteriores.gob.es Maputo page) lists the DRC but is only for permanent public-sector staff (profile has no employment), study period Sep 2026-Jul 2027: not recorded."
+}

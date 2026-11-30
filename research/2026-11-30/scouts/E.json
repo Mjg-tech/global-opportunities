@@ -1,0 +1,311 @@
+{
+ "channel": "E",
+ "records": [
+  {
+   "id": "icann-fellowship",
+   "evidence": {
+    "criteria": [
+     {
+      "criterion": "nationality",
+      "requirement": "Open to candidates from all regions and sectors; no country list on the page",
+      "applicant": "Nationality: Democratic Republic of the Congo (profile).",
+      "assessment": "UNKNOWN",
+      "missing": "The page says 'all regions' but names no countries and does not say all nationalities; the DRC is not named or excluded",
+      "quote": "Candidates from all regions and sectors are welcome to apply to the ICANN Fellowship Program.",
+      "page": "https://www.icann.org/fellowshipprogram"
+     },
+     {
+      "criterion": "age",
+      "requirement": "At least 21 years of age at application submission",
+      "applicant": "Recorded only as under 30.",
+      "assessment": "UNKNOWN",
+      "missing": "exact age (the profile only records an age band under 30)",
+      "quote": "Be at least 21 years of age by the time of the application submission",
+      "page": "https://www.icann.org/fellowshipprogram"
+     },
+     {
+      "criterion": "other",
+      "requirement": "Interest in, or engagement with, ICANN's work on policy, the Domain Name System and Internet security",
+      "applicant": "Profile interests: operations and logistics, business analysis, programme coordination, policy analysis; no Internet governance activity recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "any interest in or engagement with ICANN's work (Internet governance, DNS)",
+      "quote": "Be interested in, or already engaged in, the various components of ‌ICANN‍'s work in policy building, the operation of the Domain Name System and the security and stability of the global Internet",
+      "page": "https://www.icann.org/fellowshipprogram"
+     },
+     {
+      "criterion": "other",
+      "requirement": "Complete the mandatory ICANN Learn course(s)",
+      "applicant": "No ICANN Learn course recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "whether the ICANN Learn course(s) have been completed",
+      "quote": "Complete mandatory ‌ICANN‍ Learn course(s); learn more here",
+      "page": "https://www.icann.org/fellowshipprogram"
+     },
+     {
+      "criterion": "other",
+      "requirement": "Policy Forum rounds (such as ICANN89) are for former fellows only; the ICANN90 round is the first open to new applicants",
+      "applicant": "No previous ICANN fellowship recorded in the profile.",
+      "assessment": "UNKNOWN",
+      "missing": "whether the applicant holds a previous ICANN fellowship (none is recorded); relevant only to the alumni-only ICANN89 round",
+      "quote": "* Only those who have successfully completed an ICANN Fellowship Program before (Fellowship Program Alumni) are eligible to apply for a Policy Forum fellowship. First time applicants are not eligible for the ICANN Policy Forum.",
+      "page": "https://www.icann.org/fellowshipprogram"
+     },
+     {
+      "criterion": "language",
+      "requirement": "No language requirement stated on the programme page",
+      "applicant": "French, English, Swahili, Lingala (profile).",
+      "assessment": "NOT STATED"
+     }
+    ],
+    "funding": [
+     {
+      "item": "airfare",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "lowest fare available economy airfare at the time of booking, on the fellow's approved dates; the FAQ adds that ICANN books and pays travel directly",
+      "quote": "ICANN org will cover the cost of the lowest fare available economy airfare at the time of booking",
+      "page": "https://www.icann.org/resources/pages/fellowship-terms-conditions"
+     },
+     {
+      "item": "accommodation",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "standard single-occupancy room booked by ICANN; hotel surcharges and incidentals are the fellow's",
+      "quote": "ICANN org will book and pay for a standard room (king or queen) on the fellow's behalf based on a single occupancy.",
+      "page": "https://www.icann.org/resources/pages/fellowship-terms-conditions"
+     },
+     {
+      "item": "daily_allowance",
+      "arrangement": "Covered through an allowance",
+      "amount": "500",
+      "currency": "USD",
+      "conditions": "maximum, for in-person ICANN meetings only (meals, airport transport, incidentals); none for virtual meetings",
+      "quote": "a stipend not to exceed USD 500.00 will be provided to offset reasonable individual expenses (such as meals, transport to/from the airport and incidentals).",
+      "page": "https://www.icann.org/resources/pages/fellowship-terms-conditions"
+     },
+     {
+      "item": "visa_fees",
+      "arrangement": "Reimbursed after purchase",
+      "amount": "200",
+      "currency": "USD",
+      "conditions": "reimbursement up to this amount, per the ICANN Community Travel Support Guidelines",
+      "quote": "ICANN org will reimburse costs incurred by fellows to obtain a visa up to USD 200.00",
+      "page": "https://www.icann.org/resources/pages/fellowship-terms-conditions"
+     },
+     {
+      "item": "insurance",
+      "arrangement": "Not covered",
+      "amount": "",
+      "currency": "",
+      "conditions": "the fellow must carry proof of health insurance",
+      "quote": "Insurance is NOT supplied by ICANN org.",
+      "page": "https://www.icann.org/resources/pages/fellowship-terms-conditions"
+     }
+    ],
+    "out_of_pocket": "Hotel surcharges and incidentals (the hotel may ask for a card or cash deposit), insurance, any additional travel charges ('Any additional charges related to travel are the responsibility of the fellow'), and visa costs above USD 200. No participation fee is mentioned on the pages read.",
+    "cycles": [
+     {
+      "cycle": "ICANN89 Policy Forum (alumni only)",
+      "state": "CONFIRMED CURRENT CYCLE",
+      "opens_on": "2026-11-05",
+      "deadline": "2026-12-05",
+      "quote": "The Fellowship application round for ICANN89 Policy Forum* is now open . The deadline for submission is 5 December 2026 at 23:59 UTC Time.",
+      "page": "https://www.icann.org/fellowshipprogram"
+     },
+     {
+      "cycle": "ICANN90 Annual General Meeting (first round open to new applicants)",
+      "state": "EXPECTED NEXT CYCLE",
+      "basis": "organiser states",
+      "opens_on": "",
+      "deadline": "",
+      "quote": "22 March 2027 at 23:59 UTC",
+      "page": "https://www.icann.org/fellowshipprogram"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "label": "ICANN Fellowship Program",
+     "url": "https://www.icann.org/fellowshipprogram",
+     "type": "Official"
+    },
+    {
+     "label": "ICANN Fellowship Terms and Conditions (last updated 23 July 2020; linked from the programme page)",
+     "url": "https://www.icann.org/resources/pages/fellowship-terms-conditions",
+     "type": "Official"
+    },
+    {
+     "label": "ICANN Fellowship FAQs",
+     "url": "https://www.icann.org/resources/pages/fellowship-faqs-2015-07-10-en",
+     "type": "Official"
+    }
+   ],
+   "eligibility_for_me": "INSUFFICIENT INFORMATION",
+   "eligibility_reason": "The programme page welcomes 'candidates from all regions and sectors' but gives no country list, so the DRC position is not settled by a sentence. The profile records only an age band under 30 (the minimum is 21), no interest in Internet governance and no ICANN Learn course, so the criteria cannot be assessed as met."
+  }
+ ],
+ "lead_outcomes": [
+  {
+   "lead_id": "2e10b5d1f15f",
+   "outcome": "UNDER REVIEW",
+   "reason": "Aggregator roundup read at https://oyaop.com/opportunity/scholarships-and-fellowships/20-fully-funded-scholarships-and-international-conferences-to-apply-for-in-december-2026/ : it gives no deadlines or organiser links; the 20 items are mostly PhD/master's scholarships (other channels) plus conferences without dates. Stored or reserved items inside it: ICANN Fellowship, Gates Cambridge. No channel E record promoted from it."
+  },
+  {
+   "lead_id": "16624a3cd069",
+   "outcome": "VERIFICATION REQUIRED",
+   "reason": "Organiser page (One Future Conference Inc., one-future.org per secondary sources) not found by search; the aggregator says 'Pay the application fee and submit your application' and a secondary listing gives a single USD 17.99 evaluation fee and USD 399/799 paid passes. Pay-to-apply with 'fully funded' only on aggregators: not published."
+  },
+  {
+   "lead_id": "292f584eb6ee",
+   "outcome": "RECURRING PROGRAMME",
+   "reason": "UN Volunteers: unv.org/become-volunteer says applicants must first create a profile in the UNV Global Talent Pool via the Unified Volunteering Platform and 'Some sponsored assignments may have additional eligibility criteria'. Per-assignment benefits not readable on unv.org (volunteer-abroad page 404 to the browser reader). No record written."
+  },
+  {
+   "lead_id": "b6fbd91a219a",
+   "outcome": "VERIFICATION REQUIRED",
+   "reason": "Better World Charity official page not found; the aggregator states 'every applicant is required to pay a US$17 application fee' and the deadline is 30 November 2026 (today). Fee-charging: not published."
+  },
+  {
+   "lead_id": "119f78638187",
+   "outcome": "OFFICIAL SOURCE FOUND",
+   "page": "https://www.icann.org/fellowshipprogram",
+   "reason": "Stored record icann-fellowship. The ICANN89 Policy Forum round is alumni only (deadline 5 December 2026 23:59 UTC); the first round open to new applicants is ICANN90 (22 March to 22 April 2027). Evidence patch written for icann-fellowship."
+  },
+  {
+   "lead_id": "ab2295c00cc7",
+   "outcome": "NOT CURRENTLY OPEN",
+   "page": "https://form.jotform.com/262244888124159",
+   "reason": "The organiser's application form says: 'The application for the Volunteer Service Award is now closed.' (aggregator deadline was 15 November 2026; aggregator also mentions a USD 250 refundable deposit)."
+  },
+  {
+   "lead_id": "71b7ed44b657",
+   "outcome": "VERIFICATION REQUIRED",
+   "reason": "World Agriculture Forum's own page not readable (worldagricultureforum.org returned status 0 to readpage). Aggregator: remote 3-month internship from 15 January 2027, deadline 15 December 2026, CV by email, no travel or pay stated. Not a travel opportunity; no record."
+  },
+  {
+   "lead_id": "3efa04693e60",
+   "outcome": "OFFICIAL SOURCE FOUND",
+   "page": "https://weforum.wd3.myworkdayjobs.com/en-US/Forum_Careers/details/Early-Careers-Programme--Spring-2027-Cohort---Geneva_R4381",
+   "reason": "Channel A/D candidate for the orchestrator: read in the browser reader, the Geneva posting says 'Applications will be accepted until Wednesday 2 December 2026', 'cumulated work experience of 1 to 2 years (inclusive of internships)' and 'Monthly gross compensation of CHF 4'500 (salary and medical allowance)'. Nationality/visa rule not read; a paid job, not a travel-funded event, so no channel E record."
+  },
+  {
+   "lead_id": "3e122a18e45a",
+   "outcome": "EXCLUDED - CONFIRMED INELIGIBLE",
+   "page": "https://www.salto-youth.net/rc/inclusion/inclusiontraining/volunteeringforall/",
+   "reason": "Official SALTO page: 'for inclusion organisations from Solidarity Corps programme countries (= European Union + Iceland, N-Macedonia, Turkey, Liechtenstein ) + from Eastern Partnership countries (= Armenia – Belarus – Georgia – Moldova - Ukraine + Norway)'. It is a training course for youth workers of organisations in those countries; the DRC is not listed."
+  },
+  {
+   "lead_id": "2d080ae48cc8",
+   "outcome": "EXCLUDED - CONFIRMED INELIGIBLE",
+   "page": "https://cscaustralia.org/csc-2027/candidate-information/",
+   "reason": "Official CSC 2027 candidate page: 'A resident and citizen of a Commonwealth nation or territory'. The Commonwealth member list at https://thecommonwealth.org/our-member-countries does not include the Democratic Republic of the Congo (the profile records DRC nationality and residence). Applications close 28 February 2027; 'No conference fee, accommodation or in-program travel costs - you and your organisation cover only travel to and from the Conference'."
+  },
+  {
+   "lead_id": "2efbda7c0630",
+   "outcome": "NOT CURRENTLY OPEN",
+   "page": "https://www.unicef.org.uk/jobs/sport-advisory-board-member/",
+   "reason": "Official page: 'Apply by: 9am, Monday 30 November 2026'; voluntary, unpaid, London-based advisory board for sport, brand and digital leaders (not a travel opportunity)."
+  },
+  {
+   "lead_id": "023321e14500",
+   "outcome": "UNDER REVIEW",
+   "reason": "NFYI page https://nfyi.org/what/congressional-leadership-academy/ says 'open to anyone between the ages of 18 and 30 who has experience in foster care' and 'All lodging, travel, and food expenses are covered', but gives the deadline as 'December 16th' while the aggregator says 30 November 2026; foster-care experience is not recorded in the profile and US residence is stated only by the aggregator. Not promoted."
+  }
+ ],
+ "blocked": [
+  {
+   "url": "https://www.undp.org/youth",
+   "what": "HTTP 403 'Access Denied' to the browser reader"
+  },
+  {
+   "url": "https://www.unaoc.org/what-we-do/",
+   "what": "HTTP 403 to the browser reader"
+  },
+  {
+   "url": "https://www.afreximbank.com/news-and-events/",
+   "what": "HTTP 403 to the browser reader"
+  },
+  {
+   "url": "https://www.globalshapers.org/hubs/kinshasa-hub",
+   "what": "404 to readpage, 403 to the browser reader; Kinshasa hub could not be read"
+  },
+  {
+   "url": "https://rm.coe.int/call-for-applications-2027-yd-en/48802ea170",
+   "what": "HTTP 403 to readpage, the browser reader and WebFetch (Council of Europe Congress Youth Delegates 2027 call)"
+  },
+  {
+   "url": "https://www.unv.org/volunteer-abroad",
+   "what": "page not found to the browser reader; assignment benefits unreadable"
+  },
+  {
+   "url": "https://opportunitiesforyouth.org/",
+   "what": "HTTP 403 to readpage; WebFetch read the posts (SALTO, CSC, WEF, UNICEF UK, NFYI)"
+  }
+ ],
+ "source_proposals": [],
+ "search_log": [
+  {
+   "lang": "en",
+   "q": "youth delegate programme 2027 sponsored travel apply",
+   "result": "Council of Europe Congress Youth Delegates 2027 (deadline 30 Nov 2026; official call blocked, 2025 call reportedly limited to Council of Europe member states); EU-UN youth delegates closed"
+  },
+  {
+   "lang": "en",
+   "q": "volunteer programme abroad 2027 Africa funded flights accommodation",
+   "result": "commercial volunteering (IVHQ, Raleigh) flights excluded; nothing fully funded and open"
+  },
+  {
+   "lang": "en",
+   "q": "international youth exchange 2027 Africa all expenses paid",
+   "result": "AFS Sir Cyril Taylor (stored, deadline passed), Rotary Youth Exchange (school age), Youth Ambassadors (15-18)"
+  },
+  {
+   "lang": "en",
+   "q": "leadership summit 2027 scholarship ticket Africa young people",
+   "result": "MCN Global Leadership Summit Lagos (priority deadline 31 Aug 2026 passed, travel not covered), One Young World Tokyo 2027 no open scholarship"
+  },
+  {
+   "lang": "fr",
+   "q": "échange international jeunes 2027 frais couverts Afrique",
+   "result": "ASA programme, Youth Global Forum Paris (reserved/stored, USD 16.99 fee), Erasmus+ youth exchanges (organisation-led)"
+  },
+  {
+   "lang": "fr",
+   "q": "conférence 2027 bourse de voyage jeunes africains",
+   "result": "Global Mental Health Africa, HWCC Bangkok travel fellowships, Sir Cyril Taylor: all deadlines passed"
+  },
+  {
+   "lang": "pt",
+   "q": "cúpula 2027 jovens líderes totalmente financiada África candidaturas",
+   "result": "Mandela Washington (deadline 13 Oct passed), French-African Foundation (reserved), New Leaders Lab"
+  },
+  {
+   "lang": "es",
+   "q": "cumbre 2027 jóvenes líderes financiada África convocatoria",
+   "result": "same set; AU-EU Youth Action Lab grants (organisations, not individual travel)"
+  },
+  {
+   "lang": "en",
+   "q": "youth forum 2027 travel grant participants from Africa organiser covers flights hotel no fee",
+   "result": "IRENA Youth Forum 2027 (deadline 30 Sept 2026 passed), Youth Global Forum fee USD 16.99"
+  },
+  {
+   "lang": "fr",
+   "q": "programme volontariat international jeunes RDC 2027 billet d'avion pris en charge candidature",
+   "result": "Volontaires Unis pour la Francophonie (30% cost share, 2026 call), AU-YVC (reserved), France Volontaires"
+  },
+  {
+   "lang": "pt",
+   "q": "programa de intercâmbio jovens africanos 2027 passagem e hospedagem custeadas inscrições abertas",
+   "result": "only Brazil-outbound programmes; nothing for DRC"
+  },
+  {
+   "lang": "en",
+   "q": "Global Shapers Kinshasa hub apply join 2026",
+   "result": "hub page lists Impact Officer and Vice-Curator roles per search snippet; page blocked; charter: ages 18-27 per secondary snippet (not verified)"
+  }
+ ],
+ "notes": "No new records: every channel E candidate was closed, fee-charging, blocked or not open to the DRC. One evidence-only patch for icann-fellowship (no last_verified change): nationality is UNKNOWN ('all regions' is not a country list), ICANN89 Policy Forum round is alumni-only (deadline 5 Dec 2026), ICANN90 round 22 March-22 April 2027 per the dates table. Quotes taken from readpage on the three ICANN pages (all status 200). The 'stipend payment timing' differs between T&C and FAQ (already noted in the record). Pages read only via WebFetch: opportunitiesforyouth.org posts (403 to readpage); WEF Workday posting read via the browser reader (readpage gives 0 lines), so no quotes from it are used as evidence. Possible follow-ups for the orchestrator: (1) WEF Early Careers (Geneva/NY/SF/Beijing, deadline 2 Dec 2026, paid roles, bachelor's with 1-2 years incl. internships; fits profile on its face, nationality/visa not read; channel A/D). (2) Council of Europe Congress Youth Delegates 2027 (deadline 30 Nov 2026, travel and subsistence covered per search summary, ages 18-30 on 31 Dec 2026); the official call is blocked and the 2025 call reportedly required residence and passport of a Council of Europe member state, so the DRC is probably ineligible: unconfirmed, no record. (3) IRENA Youth Forum 2027 (fully funded, no fee per aggregator, deadline 30 Sept 2026 passed): possible recurring record next cycle. Reserved items touched only in search results: youth-global-forum-2027-paris-cgdl (aggregator shows USD 16.99 application fee), french-african-foundation-young-leaders (deadline 16 Dec 2026, ages 28-40 per aggregator), afs-youth-assembly-sir-cyril-taylor-young-african-leaders-2027 is stored as DEADLINE PASSED. Scam signals: One Future Conference and New Generation Leaders Summit both charge application fees; WAF internship asks for CV by email only."
+}

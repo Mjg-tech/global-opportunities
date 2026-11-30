@@ -1,0 +1,122 @@
+{
+  "channel": "orchestrator",
+  "records": [
+    {
+      "id": "irex-community-solutions-program",
+      "open_now": false,
+      "deadline_text": "IREX application information page (read 30 November 2026): 'The application for the 2027 Community Solutions Program is now closed.' The application system (csp.irex.org) says: 'The application period for the 2026-2027 Community Solutions Program is now closed.' No closing date was shown on either page when they were read as open on 2 and 9 November 2026.",
+      "expected_next_cycle": "No 2028 call is announced on the IREX page read on 30 November 2026. The 2027 call was open in early November 2026 and closed by 30 November 2026; the eligible-country list is set each year by the U.S. Department of State.",
+      "potential_issues": [
+        "The DRC was dropped from the eligible-country list for 2027",
+        "Five-year experience requirement and age 27 to 39",
+        "No closing date was ever shown: the IREX page read 'now Open' on 2 and 9 November 2026 and 'now closed' on 30 November 2026, so the cycle ended between those readings"
+      ],
+      "action": "No action for 2027: the application is closed and the DRC was not on the 2027 country list. Check the country list again when IREX opens the 2028 cycle.",
+      "last_verified": "2026-11-30"
+    },
+    {
+      "id": "youth-global-forum-2027-paris-cgdl",
+      "application_deadline": "2026-11-30",
+      "deadline_text": "YGF 2027 page (read 30 November 2026): 'Final Deadline for funded applications' '30 NOVember 2026'. No time or time zone is given. When read on 9 November 2026 the CGDL home page gave 'Fully Funded Deadline 18 NOVember 2026' and the YGF 2027 page 'Deadline for funded applications 20 NOVember 2026'; the home page no longer shows a YGF deadline.",
+      "potential_issues": [
+        "A non-refundable USD 16.99 fee is charged before selection ('mandatory, non-refundable, and cannot be disputed under any circumstances')",
+        "Only 30 of 250 seats are fully funded and 40 partially funded (no airfare); the other 180 seats are sold for USD 399 to USD 999.99",
+        "Fully funded delegates are reimbursed for travel 'after the event' (4 to 8 weeks after a form), so the airfare must be paid first",
+        "The visa is 'solely the delegate's responsibility'; CGDL 'will only provide an invitation letter' (included in the funded packages, and also sold on its own as a 'Visa Invitation Only' package at USD 299.99 / 99.00)",
+        "The organiser runs a series of similar paid events (Berlin 2026, Madrid 2026, Istanbul 2025, Geneva 2025) and describes itself as a public policy institute; no independent confirmation was read",
+        "Aggregators call it 'Fully Funded'; the organiser's own wording is a competitive 'Fully Funded' category inside a paid-registration forum",
+        "The funded-application deadline keeps moving: 18 November 2026 (home page) and 20 November 2026 (event page) when read on 9 November, then a 'Final Deadline for funded applications' of 30 November 2026 on the event page read on 30 November"
+      ],
+      "last_verified": "2026-11-30"
+    },
+    {
+      "id": "sciences-po-emile-boutmy-masters-2027",
+      "deadline_text": "Émile Boutmy page (read 30 November 2026): 'Deadline for master programme : 18 October (1st committee, results before January 20) or 29 November (2nd committee, results before March 2).' The page gives no year (on 9 November 2026 it gave the 1st-committee results as 'before December 20'). The international graduate deadlines page lists '29 November 2026 , you will receive our decision before 11 February 2027' and says: 'If you are applying for a Boutmy or Mastercard scholarship for your two-year master's programme at Sciences Po, you must submit your application before the deadline of the scholarship, regardless of the selected programmes.' The general two-year master's closing date is 21 February 2027 (11.59pm, Paris time), too late for the scholarship.",
+      "open_now": false,
+      "action": "The 2027 Boutmy deadline (29 November 2026) has passed. If you applied, watch for the committee result before 2 March 2027; otherwise note the next cycle's first committee date (18 October) and check your Licence average against the 14/20 minimum for DRC degrees beforehand."
+    },
+    {
+      "id": "stipendium-hungaricum-2027",
+      "deadline_text": "No 2027/2028 call is published yet (30 November 2026). Home page: 'Application for the 2027/28 academic year' 'will open soon.' and 'Application is closed for the 2026/27 academic year.' News item of 26 November 2026: 'Applications for the 2027/2028 Stipendium Hungaricum Scholarship Programme will open soon. Stay tuned!' The Apply page still shows the 2026/2027 timeline (application deadline 2026-01-15).",
+      "expected_next_cycle": "The organiser states that the 2027/2028 application period 'will launch shortly' (news item, 26 November 2026); no opening or closing date is published. The previous call opened on 17 November 2025 and closed on 15 January 2026 (2 pm CET).",
+      "action": "Check stipendiumhungaricum.hu every few days: the 2027/2028 call is announced as opening soon. When it opens, read the call for the deadline and find out which DRC authority handles nominations.",
+      "sources": [
+        {
+          "label": "How to apply",
+          "url": "https://stipendiumhungaricum.hu/apply/",
+          "type": "Official"
+        },
+        {
+          "label": "Sending partners",
+          "url": "https://stipendiumhungaricum.hu/partners",
+          "type": "Official"
+        },
+        {
+          "label": "About the scholarship (amounts)",
+          "url": "https://stipendiumhungaricum.hu/about/",
+          "type": "Official"
+        },
+        {
+          "label": "Stipendium Hungaricum news",
+          "url": "https://stipendiumhungaricum.hu/news/",
+          "type": "Official"
+        },
+        {
+          "label": "Call for Applications 2026/27 - BA/MA (PDF, lists the eligible Sending Partners)",
+          "url": "https://stipendiumhungaricum.hu/wp-content/uploads/2025/10/BA_MA_OTM_Call_for_Applications_2026_27.pdf",
+          "type": "Official"
+        },
+        {
+          "label": "Stipendium Hungaricum news, 26 November 2026: 'Scholarship Applications Opening Soon'",
+          "url": "https://stipendiumhungaricum.hu/news/stipendium-hungaricum-scholarship-applications-opening-soon/",
+          "type": "Official"
+        },
+        {
+          "label": "Stipendium Hungaricum home page ('Application for the 2027/28 academic year will open soon')",
+          "url": "https://stipendiumhungaricum.hu/",
+          "type": "Official"
+        }
+      ],
+      "evidence": {
+        "cycles": [
+          {
+            "cycle": "2027/2028",
+            "state": "EXPECTED NEXT CYCLE",
+            "basis": "organiser states",
+            "quote": "Applications for the 2027/2028 Stipendium Hungaricum Scholarship Programme will open soon. Stay tuned!",
+            "page": "https://stipendiumhungaricum.hu/news/stipendium-hungaricum-scholarship-applications-opening-soon/"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raisina-young-fellows-2027-pcns",
+      "potential_issues": [
+        "The earlier version of this call (read on 26 October at an address that now returns 404) said the places were reserved for PCNS youth community members; the current page states no membership condition. Which rule applies is unconfirmed",
+        "Only two places, allocated by PCNS; ORF's own open call was not found",
+        "Minimum age 28",
+        "Deadline 2 November 2026, 5:00 pm Casablanca time",
+        "Visa for India and insurance not mentioned",
+        "The Google Form answers HTTP 401 (sign-in required) to a plain reader on 2 November 2026, so its questions and documents were not read",
+        "The PCNS call page returned HTTP 404 on 29 and 30 November 2026 (removed after the cycle closed); the cycle's facts can no longer be re-read on the organiser's site"
+      ],
+      "action": "Nothing to do now: the 2027 call closed on 2 November 2026 and the PCNS call page has been removed. Look for a 2028 call on policycenter.ma in October 2027."
+    }
+  ],
+  "lead_outcomes": [],
+  "blocked": [
+    {
+      "url": "https://careers.un.org/ypp?language=en",
+      "what": "HTTP 403 to the repo reader, WebFetch and the headless browser (UN YPP 2026 participating-country list)"
+    },
+    {
+      "url": "https://careers.un.org/jobSearchDescription/285586?language=en",
+      "what": "HTTP 403 to the headless browser (UN YPP 2026 posting 285586)"
+    },
+    {
+      "url": "https://www.policycenter.ma/events/call-applications-raisina-young-fellows-programme-2027",
+      "what": "HTTP 404 (page removed)"
+    }
+  ],
+  "notes": "Steps 2-3 re-read on 30 November 2026. Unchanged (deadline wording re-read, no patch): jim-leech (1 Dec), mundus-mapp (1 Dec), wageningen (1 Dec), mcw-global (3 Dec), obama (4 Dec), ned-hurford (7 Dec), gates-cambridge and mastercard-cambridge (8 Dec / 6 Jan by course), maastricht (10 Dec), auc-african-graduate (15 Dec), noha (15 Dec), french-african-foundation (16 Dec), internet-society (18 Dec), france-excellence-eiffel (6 Jan), wff-ypb (30 Nov 23:59 CET), yenching (30 Nov 09:00 Beijing; the 8 Jan 2027 date on the page is for Hong Kong, Macao and Taiwan candidates only). No new call: pan-african-university (au-pau.org still 'Applications closed on 15/12/2025'), turkiye-burslari (home page still shows the 2026 announcement), african-union-youth-volunteer-corps, eu-delegation-drc-subsidised-internship (latest call still 25 January 2026), orange-corners-rdc (FAQ: applications open December-January; no call posted). UN YPP 2026: careers.un.org refuses every reader; record left unchanged."
+}

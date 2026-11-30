@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-17",
+  "updated": "2026-11-30",
   "about": "Curated list of official places where opportunities are announced. Edited by research cycles and people. The daily job reads it and writes only data/source-state.json. status: active = scanned and its items become leads; proposed = trial scans only (no leads) until the numbers look right; manual = blocks automated readers, a person opens it each cycle; disabled = switched off. Every entry was opened and probed with scripts/sources.py on verified_on. Never add a source without probing it first.",
   "sources": [
     {
@@ -164,14 +164,14 @@
       "official_domain": "afdb.org",
       "official_opportunities_url": "https://www.afdb.org/en/news-and-events",
       "discovery_method": "html",
-      "status": "active",
+      "status": "manual",
       "priority": "medium",
       "source_type": "Official",
       "languages": ["en", "fr"],
       "focus": "Annual meetings, conferences, Young Professionals Program.",
       "harvest": {},
-      "verified_on": "2026-11-17",
-      "verification_note": "HTTP 200, robots allow, 4 of 39 links kept (African Economic Conference, Young Professionals Program)."
+      "verified_on": "2026-11-30",
+      "verification_note": "Re-probed 2026-11-30: HTTP 403 to the automated reader (no robots.txt); the daily scan had failed 12 times in a row since it was added, and the research cycle's browser reader also got 403. Set to manual. When registered on 2026-11-17: HTTP 200, robots allow, 4 of 39 links kept (African Economic Conference, Young Professionals Program)."
     },
     {
       "source_id": "sadc-latest-news",
@@ -495,6 +495,23 @@
       "harvest": {},
       "verified_on": "2026-11-17",
       "verification_note": "HTTP 403 to automated readers."
+    },
+    {
+      "source_id": "china-embassy-kinshasa",
+      "organization": "Embassy of the People's Republic of China in the Democratic Republic of the Congo",
+      "label": "Embassy home page (French)",
+      "channel": "B",
+      "official_domain": "cd.china-embassy.gov.cn",
+      "official_opportunities_url": "https://cd.china-embassy.gov.cn/fra/",
+      "discovery_method": "html",
+      "status": "proposed",
+      "priority": "low",
+      "source_type": "Official",
+      "languages": ["fr"],
+      "focus": "Chinese Government Scholarship, Mulan bursary and training announcements for DRC nationals.",
+      "harvest": {},
+      "verified_on": "2026-11-30",
+      "verification_note": "HTTP 200, robots allow, html, 17 items on 2026-11-30, 2 would become leads (a 'Bourse Mulan' news item and a cultural festival). No scholarship call was listed that day. Proposed by scout B; kept as a trial because Chinese Government Scholarship calls for the DRC are announced by embassies."
     }
   ],
   "rejected": [

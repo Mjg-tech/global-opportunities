@@ -1,0 +1,517 @@
+{
+ "channel": "B",
+ "records": [
+  {
+   "id": "mauritius-africa-scholarship-scheme-2027",
+   "sources": [
+    {
+     "label": "Ministry of Tertiary Education, Science and Research: MASS page (2027 documents)",
+     "url": "https://tertiaryeducation.govmu.org/te/index.php/mass/",
+     "type": "Official"
+    },
+    {
+     "label": "Mauritius-Africa Scholarship Scheme 2027: Call for Applications (October 2026, PDF)",
+     "url": "https://tertiaryeducation.govmu.org/te/wp-content/uploads/2026/10/Call-for-Application-2027.pdf",
+     "type": "Official"
+    },
+    {
+     "label": "Mauritius-Africa Scholarship Scheme 2027: Guidelines for Applicants (PDF)",
+     "url": "https://tertiaryeducation.govmu.org/te/wp-content/uploads/2026/10/Guidelines-MASS-2027.pdf",
+     "type": "Official"
+    },
+    {
+     "label": "List of Nominating Agencies for the Mauritius Africa Scholarship Scheme 2027 (PDF)",
+     "url": "https://tertiaryeducation.govmu.org/te/wp-content/uploads/2026/10/Nominating-Agencies-2027.pdf",
+     "type": "Official"
+    },
+    {
+     "label": "Opportunities for Africans listing (feed lead)",
+     "url": "https://www.opportunitiesforafricans.com/the-government-of-mauritius-africa-scholarships-scheme-2027/",
+     "type": "Aggregator"
+    }
+   ],
+   "evidence": {
+    "criteria": [
+     {
+      "criterion": "nationality",
+      "requirement": "Resident citizens of active African Union member states or African Commonwealth countries; endorsement by the nominating agency of the country.",
+      "applicant": "Citizen and resident of the Democratic Republic of the Congo.",
+      "assessment": "UNKNOWN",
+      "missing": "The call names no country list in a sentence. The 2027 list of nominating agencies has an entry for the DRC (Minister of Higher Education, Kinshasa/Gombe) but its table cells are split over several lines, so no single sentence naming the DRC could be quoted.",
+      "quote": "The Government of Mauritius invites applications from deserving students who are resident citizens of active member states of the",
+      "page": "https://tertiaryeducation.govmu.org/te/wp-content/uploads/2026/10/Call-for-Application-2027.pdf"
+     },
+     {
+      "criterion": "age",
+      "requirement": "Postgraduate applicants must not have reached their 40th birthday by 1 January 2028.",
+      "applicant": "Recorded only as under 30.",
+      "assessment": "MET",
+      "quote": "2. For MPhil, MPhil/PhD and PhD programmes, applicants should not have reached their 40th birthday by 01 January 2028.",
+      "page": "https://tertiaryeducation.govmu.org/te/wp-content/uploads/2026/10/Call-for-Application-2027.pdf"
+     },
+     {
+      "criterion": "education",
+      "requirement": "A recognised undergraduate degree with at least an upper second class (or CPA/GPA above 60%) for the MPhil, plus the host university's own entry requirements.",
+      "applicant": "Bachelor's degree (Licence) in Business Administration, obtained in 2024. Grade not recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "The grade or average of the Licence (upper second class or above 60%).",
+      "quote": "A recognised undergraduate degree with at least an upper second class",
+      "page": "https://tertiaryeducation.govmu.org/te/wp-content/uploads/2026/10/Guidelines-MASS-2027.pdf"
+     },
+     {
+      "criterion": "other",
+      "requirement": "A seat in a full-time on-campus programme at a public higher education institution in Mauritius, applied for by the end of January 2027, with a confirmed seat at final selection.",
+      "applicant": "Not enrolled; no seat recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "Whether the applicant has applied for a seat, and has a supervisor and research proposal.",
+      "quote": "Apply for a seat in a public HEI by end of January 2027.",
+      "page": "https://tertiaryeducation.govmu.org/te/wp-content/uploads/2026/10/Guidelines-MASS-2027.pdf"
+     },
+     {
+      "criterion": "passport",
+      "requirement": "A passport valid for the whole duration of the course.",
+      "applicant": "Passport not recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "Whether a passport is held and its validity.",
+      "quote": "Students must have a passport valid at least for the whole duration of the course enrolled.",
+      "page": "https://tertiaryeducation.govmu.org/te/wp-content/uploads/2026/10/Guidelines-MASS-2027.pdf"
+     }
+    ],
+    "funding": [
+     {
+      "item": "tuition",
+      "arrangement": "Partially covered",
+      "amount": "100000",
+      "currency": "MUR",
+      "conditions": "Up to MUR 100,000 a year for SADC countries or MUR 160,000 a year for non-SADC countries; the guidelines do not say here which grid row the DRC falls in. Anything above is paid by the awardee.",
+      "quote": "Fees and other studies-related costs over the amounts mentioned above shall be borne by the awardee.",
+      "page": "https://tertiaryeducation.govmu.org/te/wp-content/uploads/2026/10/Guidelines-MASS-2027.pdf"
+     },
+     {
+      "item": "daily_allowance",
+      "arrangement": "Partially covered",
+      "amount": "16500",
+      "currency": "MUR",
+      "conditions": "Monthly, as part support; students are expected to supplement it.",
+      "quote": "A monthly living allowance of MUR 16,500 will be paid to awardees as part support to meet their",
+      "page": "https://tertiaryeducation.govmu.org/te/wp-content/uploads/2026/10/Guidelines-MASS-2027.pdf"
+     },
+     {
+      "item": "airfare",
+      "arrangement": "Reimbursed after purchase",
+      "amount": "",
+      "currency": "",
+      "conditions": "Awardees buy the one-way ticket and claim a refund after arrival with original receipts; return airfare by the most economical route.",
+      "quote": "Awardees must make their own arrangements to pay for their one-way air tickets and then apply for",
+      "page": "https://tertiaryeducation.govmu.org/te/wp-content/uploads/2026/10/Guidelines-MASS-2027.pdf"
+     },
+     {
+      "item": "accommodation",
+      "arrangement": "Not covered",
+      "amount": "",
+      "currency": "",
+      "conditions": "Awardees arrange accommodation with the host institution; no accommodation payment is stated.",
+      "quote": "Awardees will have to make prior arrangements with the HEI in Mauritius regarding available",
+      "page": "https://tertiaryeducation.govmu.org/te/wp-content/uploads/2026/10/Guidelines-MASS-2027.pdf"
+     },
+     {
+      "item": "insurance",
+      "arrangement": "Not covered",
+      "amount": "",
+      "currency": "",
+      "conditions": "Free care in public hospitals; travel insurance is the awardee's own arrangement.",
+      "quote": "The awardees will have to make arrangements for travel insurance and may wish to subscribe to a medical insurance for",
+      "page": "https://tertiaryeducation.govmu.org/te/wp-content/uploads/2026/10/Guidelines-MASS-2027.pdf"
+     }
+    ],
+    "out_of_pocket": "Fees above the cap, the outward ticket until refunded, at least USD 1000 for the first three months, accommodation, insurance and any university application fee (amount not stated).",
+    "cycles": [
+     {
+      "cycle": "2027",
+      "state": "CONFIRMED CURRENT CYCLE",
+      "opens_on": "",
+      "deadline": "2027-01-31",
+      "quote": "Apply for a seat in a public HEI by end of January 2027.",
+      "page": "https://tertiaryeducation.govmu.org/te/wp-content/uploads/2026/10/Guidelines-MASS-2027.pdf"
+     }
+    ]
+   }
+  },
+  {
+   "id": "chinese-government-scholarship-2027-2028",
+   "title": "Chinese Government Scholarship 2027/2028 (CSC, study in China)",
+   "organization": "Government of the People's Republic of China (China Scholarship Council), applications through Chinese embassies",
+   "overview": "Chinese government scholarship for bachelor's, master's, doctoral and non-degree study at Chinese universities. Another Chinese embassy (Indonesia) states that the 2027/2028 round is open, with online application on campuschina.org and pre-admission from a university required. No notice from the Embassy of China in Kinshasa was found, so the DRC route (embassy quota or direct to a university), agency number and deadline are not confirmed.",
+   "category": [
+    "Scholarship"
+   ],
+   "subcategory": [
+    "Government scholarship",
+    "Study in China"
+   ],
+   "education_levels": [
+    "Master's",
+    "PhD"
+   ],
+   "country": "China",
+   "city": "Varies by Chinese university",
+   "region": "East Asia",
+   "continent": "Asia",
+   "location_type": "International travel",
+   "delivery_mode": "In-person",
+   "program_dates": "Academic year 2027/2028 (results reported for July to August 2027 on the Indonesian embassy's timeline).",
+   "application_deadline": "",
+   "deadline_text": "No DRC deadline found. Reported by another embassy (Indonesia, not the DRC): online application on campuschina.org 'before February 14, 2027'; that date applies to the Indonesian agency and may differ for the DRC.",
+   "deadline_timezone": "Unknown / Not specified",
+   "opens_on": "",
+   "open_now": false,
+   "rolling": false,
+   "recurring": true,
+   "expected_next_cycle": "",
+   "last_cycle_deadline": "",
+   "status": "DATE UNKNOWN",
+   "funding_type": "Funding Unclear",
+   "funding_details": [
+    "The Indonesian embassy notice describes its own country programme as 'Full scholarship' that 'Does not include international travel expenses'; no page read for the DRC states what is covered for DRC applicants."
+   ],
+   "coverage": {
+    "tuition": "Not specified",
+    "stipend": "Not specified",
+    "flight": "Not specified",
+    "accommodation": "Not specified",
+    "meals": "Not specified",
+    "visa": "Not specified",
+    "insurance": "Not specified",
+    "local_transport": "Not specified"
+   },
+   "travel_funded": false,
+   "flight_funded": false,
+   "accommodation_funded": false,
+   "meals_funded": false,
+   "visa_funded": false,
+   "insurance_funded": false,
+   "local_transport_funded": false,
+   "participation_fee": "Unknown / Not specified",
+   "stipend": "Unknown / Not specified",
+   "eligibility": [
+    "Citizen of a country other than the People’s Republic of China, in good health",
+    "Master's: bachelor’s degree holder under 35; doctoral: master’s holder under 40",
+    "HSK Level 4 for Chinese-taught master's or doctoral programmes; IELTS/TOEFL or similar for other languages, per university",
+    "Pre-admission document from the Chinese university applied to",
+    "Study plan or research proposal, two recommendation letters for graduate programmes, medical form, non-criminal record certificate"
+   ],
+   "nationality_requirements": [
+    "Any country other than the People’s Republic of China (read on the Indonesian embassy notice; DRC-specific route not confirmed)"
+   ],
+   "age_requirement": "Master's: under 35 when applying (Indonesian embassy notice)",
+   "education_requirement": "Bachelor's degree for master's programmes",
+   "experience_requirement": "Not stated",
+   "language_requirement": "HSK Level 4 for Chinese-taught master's/doctoral programmes; certificates such as IELTS or TOEFL for programmes in other languages, per university",
+   "other_requirements": [
+    "Pre-admission document from a Chinese university",
+    "Notarized diploma and transcripts",
+    "Passport valid at least 12 months from expected start"
+   ],
+   "documents_required": [
+    "Application form",
+    "Passport page",
+    "Notarized diploma and transcripts",
+    "Language certificate",
+    "Pre-admission document",
+    "Study plan",
+    "Two recommendation letters (graduate programmes)",
+    "Physical examination form",
+    "Non-criminal record certificate"
+   ],
+   "application_process": [
+    "Choose universities and programmes on campuschina.org and obtain a pre-admission document",
+    "Submit the online application in the system under the agency number of your route (the DRC agency number was not found)",
+    "Ask the Embassy of China in Kinshasa whether it runs an embassy quota (Type A) for DRC citizens and by which date"
+   ],
+   "official_application_url": "https://www.campuschina.org",
+   "official_information_url": "https://id.china-embassy.gov.cn/eng/whjy/lxxx/202610/t20261027_12047772.htm",
+   "source_url": "https://id.china-embassy.gov.cn/eng/whjy/lxxx/202610/t20261027_12047772.htm",
+   "source_type": "Official",
+   "source_confidence": "MEDIUM",
+   "verification": "NEEDS VERIFICATION",
+   "sources": [
+    {
+     "label": "Embassy of China in Indonesia: 2027/2028 Chinese Government Scholarship Application (general rules; Indonesian agency dates)",
+     "url": "https://id.china-embassy.gov.cn/eng/whjy/lxxx/202610/t20261027_12047772.htm",
+     "type": "Official"
+    },
+    {
+     "label": "Embassy of China in the DRC (French home page, no scholarship notice seen 2026-11-30)",
+     "url": "https://cd.china-embassy.gov.cn/fra/",
+     "type": "Official"
+    }
+   ],
+   "eligibility_for_me": "POSSIBLY ELIGIBLE",
+   "eligibility_reason": "The general rules allow a bachelor's holder under 35 to apply for a master's programme, which the profile meets. The language certificate (HSK 4 or IELTS/TOEFL), the pre-admission from a Chinese university and the DRC application route are not established.",
+   "potential_issues": [
+    "No notice from the Embassy of China in Kinshasa was found; the deadline and the DRC agency number are unknown",
+    "Rules and the February 2027 date were read on the Indonesian embassy page, not on a DRC page",
+    "campuschina.org answered HTTP 412 to automated readers and could not be read",
+    "A pre-admission document from a Chinese university is needed before applying",
+    "Funding for DRC applicants not stated on any page read"
+   ],
+   "benefits": [
+    "Government scholarship for study in China (coverage for DRC applicants to be confirmed)"
+   ],
+   "relevance": {
+    "academic": "High",
+    "career": "Medium",
+    "travel": "High",
+    "networking": "Medium",
+    "funding": "Medium",
+    "accessibility": "Low",
+    "profile_fit": "Medium"
+   },
+   "relevance_reason": "A large government scholarship that a DRC bachelor's holder could use for a master's, but the route, dates and language requirements for the DRC are not confirmed.",
+   "travel_value": "High",
+   "career_value": "Medium",
+   "academic_value": "High",
+   "networking_value": "Medium",
+   "visa": {
+    "required": "Yes",
+    "support": "Unknown / Not specified"
+   },
+   "upfront_cost_risk": "Unknown / Not specified",
+   "action": "Open campuschina.org in a browser and ask the Embassy of China in Kinshasa (Avenue des Aviateurs, Gombe) whether DRC citizens apply through an embassy quota and by which date; meanwhile look for a Chinese university programme that will issue a pre-admission letter.",
+   "last_verified": "2026-11-30",
+   "date_discovered": "2026-11-30",
+   "notes": "Scout B 2026-11-30: no DRC-specific CGS notice found; Kinshasa embassy home page (Chinese and French) lists no scholarship notice (latest item about the Mulan scholarship, a women-only award, 2026-11-20). Czech and other watchlist items in the cycle notes.",
+   "match_keywords": [
+    "chinese government scholarship",
+    "csc scholarship",
+    "china scholarship council",
+    "bourse du gouvernement chinois",
+    "campuschina"
+   ],
+   "evidence": {
+    "criteria": [
+     {
+      "criterion": "nationality",
+      "requirement": "Citizen of any country other than the PRC (general rule on the Indonesian embassy notice).",
+      "applicant": "Citizen of the Democratic Republic of the Congo.",
+      "assessment": "MET",
+      "quote": "be a citizen of a country other than the People’s Republic of China, and be in good health both mentally and physically;",
+      "page": "https://id.china-embassy.gov.cn/eng/whjy/lxxx/202610/t20261027_12047772.htm"
+     },
+     {
+      "criterion": "age",
+      "requirement": "Bachelor's degree holder under 35 when applying for master's programmes.",
+      "applicant": "Recorded only as under 30.",
+      "assessment": "MET",
+      "quote": "be a bachelor’s degree holder under the age of 35 when applying for master’s programs;",
+      "page": "https://id.china-embassy.gov.cn/eng/whjy/lxxx/202610/t20261027_12047772.htm"
+     },
+     {
+      "criterion": "education",
+      "requirement": "Bachelor's degree for master's programmes.",
+      "applicant": "Bachelor's degree (Licence) in Business Administration, obtained in 2024.",
+      "assessment": "MET",
+      "quote": "be a bachelor’s degree holder under the age of 35 when applying for master’s programs;",
+      "page": "https://id.china-embassy.gov.cn/eng/whjy/lxxx/202610/t20261027_12047772.htm"
+     },
+     {
+      "criterion": "language_certificate",
+      "requirement": "HSK Level 4 for Chinese-taught master's programmes; other certificates per university for other languages.",
+      "applicant": "No IELTS, TOEFL or DELF score recorded; no HSK recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "A language certificate (HSK 4, IELTS or TOEFL) and the language of the target programme.",
+      "quote": "have acquired the Chinese proficiency of HSK Level 4 when applying for Chinese-taught master’s or doctoral programs;",
+      "page": "https://id.china-embassy.gov.cn/eng/whjy/lxxx/202610/t20261027_12047772.htm"
+     },
+     {
+      "criterion": "other",
+      "requirement": "A pre-admission document from the Chinese university applied to.",
+      "applicant": "Not recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "Whether a Chinese university has issued a pre-admission notice or invitation letter.",
+      "quote": "All applicants must provide a pre-admission document issued by the universities applying.",
+      "page": "https://id.china-embassy.gov.cn/eng/whjy/lxxx/202610/t20261027_12047772.htm"
+     }
+    ],
+    "cycles": [
+     {
+      "cycle": "2027/2028",
+      "state": "CONFIRMED CURRENT CYCLE",
+      "opens_on": "",
+      "quote": "The 2027/2028 Chinese Government Scholarship is now open for application.",
+      "page": "https://id.china-embassy.gov.cn/eng/whjy/lxxx/202610/t20261027_12047772.htm"
+     }
+    ]
+   }
+  }
+ ],
+ "lead_outcomes": [
+  {
+   "lead_id": "f22d8bda4926",
+   "outcome": "UNDER REVIEW",
+   "reason": "Aggregator says the award is for 'one outstanding South African student a year'; the organiser's page (bursaries.firstrand.co.za, HTTP 503; bsg.ox.ac.uk scholarships page 404) could not be read, so no exclusion can be quoted. Likely not open to DRC citizens: verify on the organiser page."
+  },
+  {
+   "lead_id": "86b033db176d",
+   "outcome": "UNDER REVIEW",
+   "reason": "Private training firm in N'Djamena (Chad) selling a SAGE RH training course; no fee, dates or funding stated on the page read. Not a scholarship or funded programme; not promoted."
+  },
+  {
+   "lead_id": "6ac48db5bc43",
+   "outcome": "EXCLUDED - CONFIRMED INELIGIBLE",
+   "reason": "Organiser's page (Fulbright Teacher Exchanges, IREX) says the programme is for 'Secondary-level educators from participating countries and territories' and its participating-country list does not include the Democratic Republic of the Congo (list runs Albania ... Vietnam, with Cameroon, Ghana, Guinea-Bissau, Kenya, Mozambique, Namibia but no DRC); it also requires a full-time secondary educator (leave approval from the school director), which the profile does not record.",
+   "page": "https://www.fulbrightteacherexchanges.org/programs/tea"
+  },
+  {
+   "lead_id": "6b2245011f32",
+   "outcome": "EXCLUDED - CONFIRMED INELIGIBLE",
+   "reason": "Same programme as lead 6ac48db5bc43: 'Secondary-level educators from participating countries and territories'; the DRC is not in the participating-country list on the organiser's page.",
+   "page": "https://www.fulbrightteacherexchanges.org/programs/tea"
+  },
+  {
+   "lead_id": "05b4f59ac961",
+   "outcome": "OFFICIAL SOURCE FOUND",
+   "page": "https://www.fulbrightteacherexchanges.org/programs/tea",
+   "reason": "Aggregator roundup of Fulbright teacher exchanges; the organiser's TEA page is read (educators only, DRC not a participating country). Other teacher programmes were not opened."
+  },
+  {
+   "lead_id": "7eac4a79c03d",
+   "outcome": "UNDER REVIEW",
+   "reason": "Aggregator roundup of US government scholarships (not an opportunity of its own); the DRC-specific route is the Fulbright Foreign Student Program via the US Embassy in Kinshasa, whose 2027 call was not found this cycle."
+  },
+  {
+   "lead_id": "9e4760c7576d",
+   "outcome": "EXCLUDED - CONFIRMED INELIGIBLE",
+   "reason": "UKRI guidance: 'hold a doctorate or equivalent research experience' and 'resident in the UK when you apply, or will be resident in the UK for the duration of the project'; the profile holds a bachelor's degree and lives in the DRC. Being enrolled in or near completing a doctorate is not enough either.",
+   "page": "https://www.ukri.org/opportunity/sector-transition-ukri-policy-fellowships-2027/"
+  },
+  {
+   "lead_id": "24d6fb244595",
+   "outcome": "NOT CURRENTLY OPEN",
+   "page": "https://yali.state.gov/yali-entrepreneurs-seminar-series-2026/",
+   "reason": "The page says 'The YALI Entrepreneurs Seminar Series 2026 was a three-part live webinar series presented by the YALI Network'; a past webinar series with no application."
+  },
+  {
+   "lead_id": "3cefe146c14e",
+   "outcome": "UNDER REVIEW",
+   "reason": "Category index of YALI blog articles (mentorship stories), no application, deadline or programme; set aside as not an opportunity but not rejected because no quotable sentence states it."
+  },
+  {
+   "lead_id": "897230cb2bbc",
+   "outcome": "REJECTED - NOT A LEGITIMATE OPPORTUNITY",
+   "page": "https://yali.state.gov/leading-with-purpose-how-authentic-mentorship-drives-growth/",
+   "reason": "A personal blog article dated May 9, 2025, not a call for applications; the page ends 'The views and opinions expressed here do not necessarily reflect those of the YALI Network or the U.S. government.'"
+  }
+ ],
+ "blocked": [
+  {
+   "url": "https://bursaries.firstrand.co.za/Bursary/FirstRandFNBFundOxfordEducationScholarship",
+   "what": "HTTP 503 to WebFetch, status 0 to readpage.py"
+  },
+  {
+   "url": "https://www.mfa.gr/missionsabroad/fr/congo-fr/news/appel-manifestation-dinteret-pour-des-bourses-du-maedirectione3-pour-les-etudes-de-licence-et-de-cycle-superieur-dans-les-etablissements-denseignement-superieur-grec-pour-lannee-academique-2026-.html",
+   "what": "HTTP 403 to readpage.py and WebFetch (Greek MFA call; which Congo mission it belongs to is unknown)"
+  },
+  {
+   "url": "https://education-in-russia.com/",
+   "what": "Status 0 to readpage.py, HTTP 502 to browser and WebFetch (Russian government quota portal)"
+  },
+  {
+   "url": "https://www.campuschina.org",
+   "what": "HTTP 412 to readpage.py"
+  },
+  {
+   "url": "https://itecgoi.in/",
+   "what": "Status 0 to readpage.py (ITEC portal)"
+  },
+  {
+   "url": "https://iccr.gov.in/academics/scholarships/iccr-scholarship/iccr-scholarship-schemes",
+   "what": "Status 0 to readpage.py (ICCR)"
+  }
+ ],
+ "source_proposals": [
+  {
+   "url": "https://cd.china-embassy.gov.cn/fra/",
+   "organization": "Embassy of China in the DRC",
+   "why": "HTTP 200, readable; scholarship notices (CGS, Mulan) would appear here. Home page shows 5 news items, no scholarship call on 2026-11-30."
+  }
+ ],
+ "search_log": [
+  {
+   "lang": "en",
+   "q": "foreign ministry fellowship 2027 young diplomats Africa",
+   "result": "Luiss Young Italian-African Diplomatic Fellowship (serving diplomats only, 2024 doc); MWF closed 2026-10-13; nothing promoted"
+  },
+  {
+   "lang": "en",
+   "q": "exchange programme funded by government 2027 Africa youth",
+   "result": "MWF 2027 (already stored, closed); Youth Ambassadors Africa is for ages 15-18; nothing new"
+  },
+  {
+   "lang": "en",
+   "q": "government scholarship 2027 international students Africa applications open",
+   "result": "Australia Awards and KOICA closed; Czech government scholarship (DRC not on list); nothing open"
+  },
+  {
+   "lang": "en",
+   "q": "embassy scholarship programme 2027 Democratic Republic of the Congo",
+   "result": "Chevening DRC (stored, closed); Fulbright DRC page only for older years"
+  },
+  {
+   "lang": "fr",
+   "q": "bourse d'excellence 2027 étudiants étrangers master",
+   "result": "Eiffel 2027-2028 campaign (stored; institutions' deadlines in Nov 2026)"
+  },
+  {
+   "lang": "fr",
+   "q": "programme d'échange financé gouvernement 2027 jeunes africains",
+   "result": "KOICA Youth Leaders 2026-2027 (agency, unread), Fondation franco-africaine (stored); nothing promoted"
+  },
+  {
+   "lang": "pt",
+   "q": "bolsa governo 2027 estudantes africanos candidaturas abertas",
+   "result": "CAPES Move Africa announced (2,600 sandwich-type awards, no call found); Fundacao Portugal-Africa closed 2026-09-30"
+  },
+  {
+   "lang": "es",
+   "q": "beca gobierno 2027 estudiantes africanos convocatoria abierta",
+   "result": "AECID Africa-Med Master closed July 2026; Chile Nelson Mandela 2027 call (dates unread); nothing open"
+  },
+  {
+   "lang": "en",
+   "q": "Chinese Government Scholarship 2027 application Embassy of China Kinshasa",
+   "result": "Indonesian embassy 2027/2028 notice read; no Kinshasa notice; record written"
+  },
+  {
+   "lang": "fr",
+   "q": "Ambassade de Chine en RDC bourse du gouvernement chinois 2027/2028",
+   "result": "ENA-RDC relay of a Chinese scholarship for civil servants (secondary, not read); Mulan scholarship women only"
+  },
+  {
+   "lang": "en",
+   "q": "ITEC scholarship 2026-27 India Congo DRC",
+   "result": "itecgoi.in unreadable; no DRC-specific call found"
+  },
+  {
+   "lang": "en",
+   "q": "ICCR scholarship 2026-27 African students applications open",
+   "result": "2026-27 A2A window closed 15-22 April 2026; next round expected early 2027"
+  },
+  {
+   "lang": "en",
+   "q": "Russian government scholarship quota 2027/2028 education-in-russia.com",
+   "result": "Portal down (502); universities report quota applications open from autumn 2026 (secondary)"
+  },
+  {
+   "lang": "en",
+   "q": "GLODEP Erasmus Mundus 2027",
+   "result": "no GLODEP page found; other EMJM deadlines 4-14 Jan 2027 (aggregators)"
+  },
+  {
+   "lang": "en",
+   "q": "Czech Government Scholarship 2027/2028 DRC",
+   "result": "Official FAQ lists 13 countries without DRC; closed 2026-09-30"
+  }
+ ],
+ "notes": "Records: 1 patch (mauritius evidence only, last_verified untouched), 1 new (chinese-government-scholarship-2027-2028, NEEDS VERIFICATION). Mauritius quotes come from three PDFs that the quote checker reads as raw bytes: they were read by downloading the PDFs and extracting text with pdftotext, so the judge must declare via for them (WebFetch) or the evidence block is dropped; the MASS HTML page (readable) lists the 2027 documents but states no criteria. Nationality is left UNKNOWN because the DRC row of the nominating-agency table is split across lines (row 7 'Democratic Republique of Congo, Minister of Higher Education, Kinshasa/Gombe' on the PDF). EU Delegation DRC page (browser reader): latest items dated up to 16.07.2026 (HR statements, ETIAS notice); no call for applications, internship or grant seen; nothing to report on the reserved internship record. Watchlist: Chinese Government Scholarship done (record). ITEC and ICCR: official portals unreadable; ICCR India-Africa Maitri 2026-27 window closed 22 April 2026 per secondary pages (an Indian embassy page lists DRC with 2 slots, secondary, unread by the checker); no record because no official page could be read. GLODEP: no official page found. Russian quota: portal down (502), universities say applications for 2027/28 are open now through education-in-russia.com (secondary), unrecorded; try again next cycle (stored record open-doors-russian-scholarship-masters-2027 is a different route). Campus France, Fulbright Foreign Student (DRC), Canadian Francophonie, Wallonie-Bruxelles International, Enabel: no current 2027 DRC call found in searches. Other findings, not recorded: Czech government scholarships 2027/28 exclude the DRC (13-country list, closed 2026-09-30); Mexico, Chile, KOICA Youth Leaders, CAPES Move Africa (sandwich programmes for students already enrolled, no call found) left unverified; Greek MFA scholarship call for a Congo mission blocked (403), unclear whether Kinshasa or Brazzaville. Lead outcomes: 10 (2 PROMOTED none; 4 EXCLUDED as confirmed from readable organiser pages: Fulbright TEA x2, UKRI; exclusion for Fulbright rests on the page's participating-country list not naming the DRC plus the educator requirement). Blavatnik lead left UNDER REVIEW because the organiser page cannot be read; secondary sources say South African citizens only."
+}

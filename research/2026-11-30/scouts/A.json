@@ -1,0 +1,350 @@
+{
+ "channel": "A",
+ "records": [
+  {
+   "id": "aspire-leaders-program-2026-cohort-4",
+   "evidence": {
+    "criteria": [
+     {
+      "criterion": "nationality",
+      "requirement": "Open to university students and graduates 'around the world'; no country list is given on the page.",
+      "applicant": "Democratic Republic of the Congo (nationality and residence).",
+      "assessment": "UNKNOWN",
+      "missing": "whether any country is excluded; the page gives no country list or all-nationalities sentence",
+      "quote": "This program is open to limited-income or first-generation university students and graduates around the world.",
+      "page": "https://www.aspireleaders.org/program/aspire-leaders-program/"
+     },
+     {
+      "criterion": "age",
+      "requirement": "Aged 18 to 29.",
+      "applicant": "Recorded only as under 30.",
+      "assessment": "UNKNOWN",
+      "missing": "exact age (must be at least 18 and no more than 29)",
+      "quote": "18-29 years old",
+      "page": "https://www.aspireleaders.org/program/aspire-leaders-program/"
+     },
+     {
+      "criterion": "graduation",
+      "requirement": "Currently enrolled in, or graduated from, a university programme (undergraduate or postgraduate).",
+      "applicant": "Bachelor's degree (Licence) in Business Administration obtained in 2024.",
+      "assessment": "MET",
+      "quote": "Currently enrolled in or graduated from a university program — this can be an undergraduate OR postgraduate program",
+      "page": "https://www.aspireleaders.org/program/aspire-leaders-program/"
+     },
+     {
+      "criterion": "other",
+      "requirement": "Self-identified limited-income background or first generation in the family to attend university (at least one).",
+      "applicant": "Not recorded in the profile.",
+      "assessment": "UNKNOWN",
+      "missing": "whether the applicant is first-generation or from a limited-income background",
+      "quote": "Be first-generation to attend university in their family",
+      "page": "https://www.aspireleaders.org/program/aspire-leaders-program/"
+     }
+    ],
+    "funding": [
+     {
+      "item": "tuition",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "Online programme, no tuition.",
+      "quote": "No application fee. No tuition. No catch.",
+      "page": "https://www.aspireleaders.org/program/aspire-leaders-program/"
+     },
+     {
+      "item": "participation_fee",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "No application fee.",
+      "quote": "No application fee. No tuition. No catch.",
+      "page": "https://www.aspireleaders.org/program/aspire-leaders-program/"
+     },
+     {
+      "item": "other_support",
+      "arrangement": "Not covered",
+      "amount": "",
+      "currency": "",
+      "conditions": "Optional e-credential bundle costs USD 5 (stated on the page); the certificate of completion itself is free.",
+      "quote": "You can also add a verifiable e-credential bundle with unique URLs for $5",
+      "page": "https://www.aspireleaders.org/program/aspire-leaders-program/"
+     }
+    ],
+    "out_of_pocket": "Nothing required; an optional e-credential bundle costs USD 5. Internet access is needed (online, 3 to 5 hours per week).",
+    "cycles": [
+     {
+      "cycle": "2027 Cohort 1",
+      "state": "CONFIRMED CURRENT CYCLE",
+      "opens_on": "",
+      "deadline": "2027-01-10",
+      "quote": "APPLICATIONS FOR THE 2027 ASPIRE LEADERS PROGRAM CLOSE JANUARY 10, 2027!",
+      "page": "https://www.aspireleaders.org/program/aspire-leaders-program/"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "label": "Aspire Leaders Program",
+     "url": "https://www.aspireleaders.org/program/aspire-leaders-program/",
+     "type": "Official"
+    },
+    {
+     "label": "Aspire Institute home page (closed banner)",
+     "url": "https://www.aspireleaders.org/",
+     "type": "Official"
+    }
+   ]
+  },
+  {
+   "id": "ebuteli-fellowship",
+   "evidence": {
+    "criteria": [
+     {
+      "criterion": "nationality",
+      "requirement": "Must be a DRC national.",
+      "applicant": "Democratic Republic of the Congo (nationality).",
+      "assessment": "MET",
+      "quote": "Être ressortissant de la RDC ;",
+      "page": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises"
+     },
+     {
+      "criterion": "age",
+      "requirement": "Aged 18 to 30.",
+      "applicant": "Recorded only as under 30.",
+      "assessment": "UNKNOWN",
+      "missing": "exact age (must be between 18 and 30)",
+      "quote": "Être âgé de 18 à 30 ans ;",
+      "page": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises"
+     },
+     {
+      "criterion": "education",
+      "requirement": "At least a university degree in a field relevant to Ebuteli's research.",
+      "applicant": "Bachelor's degree (Licence) in Business Administration obtained in 2024.",
+      "assessment": "UNKNOWN",
+      "missing": "whether Business Administration counts as a field relevant to Ebuteli's research (politics, economic governance, armed violence)",
+      "quote": "Être titulaire d’au moins un diplôme universitaire dans un domaine d’étude concerné par le champ de recherche d’Ebuteli ;",
+      "page": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises"
+     },
+     {
+      "criterion": "language",
+      "requirement": "Speak fluently and write correct French.",
+      "applicant": "French is a recorded language; fluency level not recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "French proficiency level (no test score recorded)",
+      "quote": "Parler couramment et écrire correctement le français ;",
+      "page": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises"
+     },
+     {
+      "criterion": "other",
+      "requirement": "Submit an original research concept note and be available full time for the sixth edition planned for November 2026.",
+      "applicant": "Not recorded in the profile.",
+      "assessment": "UNKNOWN",
+      "missing": "a research concept note, and full-time availability",
+      "quote": "Soumettre une note conceptuelle d’un projet de recherche, distinct de tout travail réalisé dans le cadre de ses études ;",
+      "page": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises"
+     }
+    ],
+    "funding": [
+     {
+      "item": "daily_allowance",
+      "arrangement": "Covered through an allowance",
+      "amount": "",
+      "currency": "",
+      "conditions": "Amount not stated on the page; the allowance covers costs of taking part. Programme based mainly in Kinshasa.",
+      "quote": "Allocation financière : chaque fellow reçoit une allocation financière pour couvrir les frais liés à la participation au programme.",
+      "page": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises"
+     }
+    ],
+    "out_of_pocket": "Unknown. The page states no fee; travel, housing and meals are not itemised.",
+    "cycles": [
+     {
+      "cycle": "6th edition (2026)",
+      "state": "HISTORICAL CYCLE",
+      "opens_on": "",
+      "deadline": "2026-10-30",
+      "quote": "jusqu’au vendredi 30 octobre 2026 à 23h59’ (heure de Kinshasa)",
+      "page": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "label": "Ebuteli: Call for applications, sixth edition of Ebuteli Fellowship (dated 19 October 2026)",
+     "url": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises",
+     "type": "Official"
+    },
+    {
+     "label": "Ebuteli: fifth edition call (PDF; applications were due 15 January 2026)",
+     "url": "https://www.ebuteli.org/api/files/cbc3f08b-70c3-44aa-9af3-17ab0df7ae88",
+     "type": "Official"
+    }
+   ]
+  }
+ ],
+ "lead_outcomes": [
+  {
+   "lead_id": "0fe89502af90",
+   "outcome": "NOT CURRENTLY OPEN",
+   "page": "https://jeunesse.francophonie.org/opportunites-jeunesse/item/appel",
+   "reason": "Event already held: 'L’événement se tiendra du 25 au 27 novembre 2026 à Kigali, au Rwanda.' (today is 30 Nov 2026). Registration only, travel funding not stated."
+  },
+  {
+   "lead_id": "22deda61541e",
+   "outcome": "REJECTED - NOT A LEGITIMATE OPPORTUNITY",
+   "page": "https://www.sadc.int/grants-annexes",
+   "reason": "Index of grant-contract annex templates for organisations (e.g. 'Annex H Financial Identification Form'); no call for individuals and no application."
+  },
+  {
+   "lead_id": "46bbb2b8fd2c",
+   "outcome": "REJECTED - NOT A LEGITIMATE OPPORTUNITY",
+   "page": "https://www.sadc.int/latest-news/strengthening-national-regional-linkages-snrl-programme-steering-committee-reviews",
+   "reason": "News item about a steering committee meeting: 'The Steering Committee provides overall strategic direction and oversees the planning, coordination, monitoring and implementation of the SNRL Programme.' No call for applications."
+  },
+  {
+   "lead_id": "d8e102f5ef1b",
+   "outcome": "REJECTED - NOT A LEGITIMATE OPPORTUNITY",
+   "page": "https://www.sadc.int/pillars/women-economic-empowerment-programme",
+   "reason": "Read in full; policy page, not an application: 'SADC has developed a Women’s Economic Empowerment Framework as a step towards developing and implementing a regional women’s economic empowerment programme'. No call, deadline or application route. Not excluded on the gender term."
+  },
+  {
+   "lead_id": "111356569984",
+   "outcome": "VERIFICATION REQUIRED",
+   "page": "https://opportunitydesk.org/2026/11/11/africa-dyslexia-teacher-fellowship-program-2027/",
+   "reason": "Aggregator says teachers of English/literacy only and deadline 20 Nov 2026; the organiser's page (africadyslexia.org) showed no call, so not confirmed on an official page."
+  },
+  {
+   "lead_id": "e5e3d66279dc",
+   "outcome": "NOT CURRENTLY OPEN",
+   "page": "https://www.youthassembly.org/2026/10/16/young-african-leaders-scholarships/",
+   "reason": "AFS Youth Assembly / Sir Cyril Taylor programme: 'Application Deadline: November 19, 2026 23:59 UTC' has passed. Already stored as afs-youth-assembly-sir-cyril-taylor-young-african-leaders-2027."
+  },
+  {
+   "lead_id": "0b1844a06736",
+   "outcome": "EXCLUDED - CONFIRMED INELIGIBLE",
+   "page": "https://awfchuckwallprogram.submit.com/show/18",
+   "reason": "AWF's own application portal (DRC is on the country list) requires: 'Have at least two years of hands-on GIS experience in conservation, natural resource management or a related field.' and 'Be currently employed or attached to an organisation (NGO, government agency, research institution, private sector or community-based organisation) t hat will host your capstone project'. The profile records under one year of internships in logistics, public-sector research and campaign monitoring, no GIS experience and no employment."
+  },
+  {
+   "lead_id": "d13e2e68bf49",
+   "outcome": "VERIFICATION REQUIRED",
+   "page": "https://jias.joburg/fellowships",
+   "reason": "Official JIAS pages found show earlier fellowship years only; the 2027 call (deadline reported as 30 Nov 2026, today) is on aggregators only. Writing-project fellowship with low fit."
+  },
+  {
+   "lead_id": "04f80b135475",
+   "outcome": "UNDER REVIEW",
+   "page": "https://amgenscholars.com/university/tsinghua-university/",
+   "reason": "Official Amgen Scholars page shows 4 June to 5 August 2027, deadline 1 February 2027 and says applications are processed at the host institution, but the eligibility rules (undergraduate status) are not stated there; the application page was not read."
+  },
+  {
+   "lead_id": "3daf4d27b904",
+   "outcome": "EXCLUDED - CONFIRMED INELIGIBLE",
+   "page": "https://fellows.thrivecap.com/",
+   "reason": "Organiser's page: 'Current college student with US work authorization.' The profile records no current enrolment and no US work authorization."
+  },
+  {
+   "lead_id": "4dce148eeb23",
+   "outcome": "EXCLUDED - CONFIRMED INELIGIBLE",
+   "page": "https://www.s.u-tokyo.ac.jp/en/utrip/apply-now/index.html",
+   "reason": "Organiser's page (UTRIP 2027, deadline 25 Dec 2026): 'Be enrolled in and, after participating in UTRIP, be expected to return to, a Bachelor's degree program' and 'Be enrolled in a natural science or related field.' The profile records a 2024 Business Administration degree and no current enrolment."
+  },
+  {
+   "lead_id": "591588cbdcd0",
+   "outcome": "EXCLUDED - CONFIRMED INELIGIBLE",
+   "page": "https://www.anh-academy.org/workstreams/fellowships/round3",
+   "reason": "Organiser's page: 'Eligible candidates may come from any country or background, with an earned doctorate in any field related to agriculture, nutrition or health.' The profile holds a Bachelor's degree."
+  }
+ ],
+ "blocked": [
+  {
+   "url": "https://www.afreximbank.com/careers/vacancies/internship/internship-opportunities/",
+   "what": "HTTP 403 (Access Denied) to readpage.py and the headless browser; WebFetch returned 404. Evidence block for afreximbank-internship-programme not written."
+  },
+  {
+   "url": "https://www.unhcr.org/careers/internships",
+   "what": "HTTP 403 to readpage.py and the headless browser (watchlist: UNHCR internship programme). Secondary web-search snippets only; not recorded."
+  },
+  {
+   "url": "https://www.imf.org/en/About/Recruitment/fund-internship-program",
+   "what": "HTTP 403 to readpage.py, 404 in the headless browser (watchlist: IMF Fund Internship Program)."
+  },
+  {
+   "url": "https://www.aics.gov.it/news/aeya-aperte-le-candidature-per-la-prima-edizione-del-new-leaders-lab/?lang=en",
+   "what": "status 0 to readpage.py (no response)."
+  }
+ ],
+ "source_proposals": [],
+ "search_log": [
+  {
+   "lang": "en",
+   "q": "regional economic community youth programme call for applications Central Africa",
+   "result": "EU AEYA calls (closed); no ECCAS youth call"
+  },
+  {
+   "lang": "en",
+   "q": "UN agency internship OR fellowship 2027 Kinshasa OR Africa call",
+   "result": "FAO RAF internship (stored: fao-internship-programme-africa-2026-2027), UN-Habitat Kinshasa unpaid internships, OSAA fellowship (closed)"
+  },
+  {
+   "lang": "en",
+   "q": "international organisation youth delegate programme 2027 apply",
+   "result": "Council of Europe / EU-UN youth delegates: European-only, not applicable"
+  },
+  {
+   "lang": "en",
+   "q": "Democratic Republic of the Congo youth programme call for applications 2027",
+   "result": "AEYA New Leaders Lab (closed 19 July 2026), Spaces for Youth (closed); nothing open"
+  },
+  {
+   "lang": "fr",
+   "q": "Francophonie appel à candidatures jeunes 2027",
+   "result": "Jeux de la Francophonie 2027 calls (closed, artists/athletes), OIF CAP Innovation; nothing open and suited"
+  },
+  {
+   "lang": "fr",
+   "q": "programme jeunes professionnels 2027 Afrique candidature ouverte",
+   "result": "Fondation franco-africaine (reserved id), AFS (closed 19 Nov), ECOWAS immersion (ECOWAS nationals only, closed)"
+  },
+  {
+   "lang": "pt",
+   "q": "chamada de candidaturas 2027 jovens africanos programa organização internacional",
+   "result": "AFS (closed), UNITAR/Japan (closed), AU Youth Volunteer Corps (reserved id)"
+  },
+  {
+   "lang": "es",
+   "q": "convocatoria 2027 jóvenes africanos programa organismo internacional",
+   "result": "UNDP African Youth Co-Creators Council (closed 31 Jul 2026), AEYA; nothing open"
+  },
+  {
+   "lang": "en",
+   "q": "IMF Fund Internship Program 2027 eligibility",
+   "result": "Aggregators: economist track for PhD candidates, deadline reported 5 Dec 2026; imf.org unreadable"
+  },
+  {
+   "lang": "en",
+   "q": "UNHCR internship programme eligibility graduate stipend how to apply",
+   "result": "Search snippets only; official page 403"
+  },
+  {
+   "lang": "en",
+   "q": "African Development Bank internship programme 2027",
+   "result": "Session 1 closed 12 Oct 2026; Session 2 not announced"
+  },
+  {
+   "lang": "fr",
+   "q": "appel à candidatures stage OR volontariat OR fellowship jeunes congolais RDC décembre 2026",
+   "result": "Ebuteli (stored), Panzi ambassadors (closed), EU Delegation DRC internship (reserved)"
+  },
+  {
+   "lang": "en",
+   "q": "UN OSAA African Policy Innovation Fellowship call",
+   "result": "2025 call closed; for African civil servants; next cohort not announced"
+  },
+  {
+   "lang": "pt",
+   "q": "estágio OR bolsa jovens graduados africanos organização internacional candidaturas abertas dezembro 2026",
+   "result": "EU Delegation traineeships (Mozambique, Guinea-Bissau): other countries"
+  }
+ ],
+ "notes": "No new full record this cycle: nothing found that was both open and verifiable on an organiser's page and not already stored/reserved. Evidence-only patches: aspire-leaders-program-2026-cohort-4 and ebuteli-fellowship (last_verified left alone). Aspire nationality is UNKNOWN (page says 'around the world', no country list). Ebuteli: the 6th-edition deadline (30 Oct 2026) has passed; stored status UPCOMING and deadline_text agree, the orchestrator may check if status should be CLOSED. afreximbank-internship-programme: official page blocked (403), so no evidence block; stored record rests on secondary sources. Echoing Green (echoing-green-fellowship): official pages re-read, still Talent Platform request by 31 March 2027, fellowship dates 'announced in early 2027'; nothing changed, no patch. Deep Learning Indaba: homepage shows 'Indaba 2027' in South Africa announced, no application call and not relevant without an AI project; no record. IMF FIP and UNHCR internships: official pages unreadable; aggregators say IMF 2027 FIP economist track targets PhD candidates (deadline reportedly 5 Dec 2026), so not for this profile; UNHCR interns apply to advertised vacancy notices, 'recent graduate' window varies by page: verify in a browser. Reserved/other items seen: AEYA New Leaders Lab (DRC eligible, 18-30) closed 19 July 2026 per capacity4dev; might recur in 2027. AfDB internship Session 1 2027 closed 12 Oct 2026, Session 2 likely early 2027 (not announced). Spain 'Becas LEARN Africa 2026-2027' (embassy page) for channel B. Reserved ids seen in search: african-union-youth-volunteer-corps, french-african-foundation-young-leaders, eu-delegation-drc-subsidised-internship (no facts changed by me). Pages read only with WebFetch (not by readpage): the aggregator pages used for lead triage; all evidence quotes come from pages readpage.py read."
+}
