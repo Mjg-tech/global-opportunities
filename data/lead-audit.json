@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "entries": [
     {
       "id": "724c7aa70a44",
@@ -2710,6 +2710,69 @@
       "url": "https://jeunesse.francophonie.org/opportunites-jeunesse/item/bourses-de-recherche-doctorale-et-postdoctorale-eugen-ionescu-2026-2027",
       "reason": "not_opportunity",
       "detail": "postdoc"
+    },
+    {
+      "id": "eb29b142f8dc",
+      "date": "2026-12-01",
+      "source": "Opportunities for Youth",
+      "title": "YLabs Research Lead Ghana 2027: Paid 6-Month Research Consultancy for Experienced Ghana-Based Researchers in Youth Economic Empowerment",
+      "url": "https://opportunitiesforyouth.org/2026/12/01/ylabs-research-lead-ghana-2027/",
+      "reason": "not_opportunity",
+      "detail": "Consultan"
+    },
+    {
+      "id": "b367f436d8b3",
+      "date": "2026-12-01",
+      "source": "Opportunities for Youth",
+      "title": "CDC Prevention Effectiveness Fellowship 2027: Fully Funded 2-Year Postdoctoral Fellowship in the United States",
+      "url": "https://opportunitiesforyouth.org/2026/12/01/cdc-prevention-effectiveness-fellowship-2027-fully-funded-2-year-postdoctoral-fellowship-in-the-united-states/",
+      "reason": "not_opportunity",
+      "detail": "Postdoc"
+    },
+    {
+      "id": "b306ab107795",
+      "date": "2026-12-01",
+      "source": "Opportunities for Youth",
+      "title": "Vital Strategies Consulting Opportunities 2026–2027: Consultancy Roles and Requests for Proposals in Global Public Health, Road Safety, Tobacco Control and Strategic Communications",
+      "url": "https://opportunitiesforyouth.org/2026/12/01/vital-strategies-consulting-opportunities-2026-2027-consultancy-roles-and-requests-for-proposals-in-global-public-health-road-safety-tobacco-control-and-strategic-communications/",
+      "reason": "not_opportunity",
+      "detail": "Consultan"
+    },
+    {
+      "id": "0354f146412e",
+      "date": "2026-12-01",
+      "source": "Opportunities for Youth",
+      "title": "Air Force Science & Technology Fellowship Program (AF STEP) 2027: Earn a $95,000+ Annual Stipend Through Postdoctoral and Senior Research Opportunities in the United States",
+      "url": "https://opportunitiesforyouth.org/2026/12/01/air-force-science-technology-fellowship-program-af-step-2027-earn-a-95000-annual-stipend-through-postdoctoral-and-senior-research-opportunities-in-the-united-states/",
+      "reason": "not_opportunity",
+      "detail": "Postdoc"
+    },
+    {
+      "id": "3a29200cc3ba",
+      "date": "2026-12-01",
+      "source": "Opportunities for Youth",
+      "title": "develoPPP Ventures 2026: Apply for Up to €100,000 in Catalytic Funding to Scale Your Start-up in Africa",
+      "url": "https://opportunitiesforyouth.org/2026/12/01/developpp-ventures-2026-apply-for-up-to-e100000-in-catalytic-funding-to-scale-your-start-up-in-africa/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "76d08c4d948e",
+      "date": "2026-12-01",
+      "source": "Opportunities for Youth",
+      "title": "Canada Summer Jobs Program: Paid Summer Work Experience for Youth Aged 15–30 Across Canada",
+      "url": "https://opportunitiesforyouth.org/2026/12/01/canada-summer-jobs-program-paid-summer-work-experience-for-youth-aged-15-30-across-canada/",
+      "reason": "not_opportunity",
+      "detail": "Jobs"
+    },
+    {
+      "id": "49d120e463d7",
+      "date": "2026-12-01",
+      "source": "Opportunites du Monde",
+      "title": "ARD ONG International lance un avis de recrutement pour pourvoir quatre (4) Postes clés au Tchad",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/agro-alimentaire/r-ard-ong-international-lance-un-avis-de-recrutement-pour-pourvoir-quatre-4-postes-cles-au-tchad/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
     }
   ]
 }
