@@ -1,0 +1,127 @@
+{
+  "id": "icann-fellowship",
+  "checked_on": "2026-12-02",
+  "criteria": [
+    {
+      "criterion": "nationality",
+      "requirement": "Open to candidates from all regions and sectors; no country list on the page",
+      "applicant": "Nationality: Democratic Republic of the Congo (profile).",
+      "assessment": "UNKNOWN",
+      "missing": "The page says 'all regions' but names no countries and does not say all nationalities; the DRC is not named or excluded",
+      "quote": "Candidates from all regions and sectors are welcome to apply to the ICANN Fellowship Program.",
+      "page": "https://www.icann.org/fellowshipprogram"
+    },
+    {
+      "criterion": "age",
+      "requirement": "At least 21 years of age at application submission",
+      "applicant": "Recorded only as under 30.",
+      "assessment": "UNKNOWN",
+      "missing": "exact age (the profile only records an age band under 30)",
+      "quote": "Be at least 21 years of age by the time of the application submission",
+      "page": "https://www.icann.org/fellowshipprogram"
+    },
+    {
+      "criterion": "other",
+      "requirement": "Interest in, or engagement with, ICANN's work on policy, the Domain Name System and Internet security",
+      "applicant": "Profile interests: operations and logistics, business analysis, programme coordination, policy analysis; no Internet governance activity recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "any interest in or engagement with ICANN's work (Internet governance, DNS)",
+      "quote": "Be interested in, or already engaged in, the various components of ‌ICANN‍'s work in policy building, the operation of the Domain Name System and the security and stability of the global Internet",
+      "page": "https://www.icann.org/fellowshipprogram"
+    },
+    {
+      "criterion": "other",
+      "requirement": "Complete the mandatory ICANN Learn course(s)",
+      "applicant": "No ICANN Learn course recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "whether the ICANN Learn course(s) have been completed",
+      "quote": "Complete mandatory ‌ICANN‍ Learn course(s); learn more here",
+      "page": "https://www.icann.org/fellowshipprogram"
+    },
+    {
+      "criterion": "other",
+      "requirement": "Policy Forum rounds (such as ICANN89) are for former fellows only; the ICANN90 round is the first open to new applicants",
+      "applicant": "No previous ICANN fellowship recorded in the profile.",
+      "assessment": "UNKNOWN",
+      "missing": "whether the applicant holds a previous ICANN fellowship (none is recorded); relevant only to the alumni-only ICANN89 round",
+      "quote": "* Only those who have successfully completed an ICANN Fellowship Program before (Fellowship Program Alumni) are eligible to apply for a Policy Forum fellowship. First time applicants are not eligible for the ICANN Policy Forum.",
+      "page": "https://www.icann.org/fellowshipprogram"
+    },
+    {
+      "criterion": "language",
+      "requirement": "The online application form must be written in English.",
+      "applicant": "English is recorded; level and test score are not.",
+      "assessment": "UNKNOWN",
+      "missing": "English level",
+      "quote": "The online application form must be written in English only.",
+      "page": "https://www.icann.org/resources/pages/fellowship-faqs-2015-07-10-en"
+    }
+  ],
+  "funding": [
+    {
+      "item": "airfare",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "lowest fare available economy airfare at the time of booking, on the fellow's approved dates; the FAQ adds that ICANN books and pays travel directly",
+      "quote": "ICANN org will cover the cost of the lowest fare available economy airfare at the time of booking",
+      "page": "https://www.icann.org/resources/pages/fellowship-terms-conditions"
+    },
+    {
+      "item": "accommodation",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "standard single-occupancy room booked by ICANN; hotel surcharges and incidentals are the fellow's",
+      "quote": "ICANN org will book and pay for a standard room (king or queen) on the fellow's behalf based on a single occupancy.",
+      "page": "https://www.icann.org/resources/pages/fellowship-terms-conditions"
+    },
+    {
+      "item": "daily_allowance",
+      "arrangement": "Covered through an allowance",
+      "amount": "500",
+      "currency": "USD",
+      "conditions": "maximum, for in-person ICANN meetings only (meals, airport transport, incidentals); none for virtual meetings",
+      "quote": "a stipend not to exceed USD 500.00 will be provided to offset reasonable individual expenses (such as meals, transport to/from the airport and incidentals).",
+      "page": "https://www.icann.org/resources/pages/fellowship-terms-conditions"
+    },
+    {
+      "item": "visa_fees",
+      "arrangement": "Reimbursed after purchase",
+      "amount": "200",
+      "currency": "USD",
+      "conditions": "reimbursement up to this amount, per the ICANN Community Travel Support Guidelines",
+      "quote": "ICANN org will reimburse costs incurred by fellows to obtain a visa up to USD 200.00",
+      "page": "https://www.icann.org/resources/pages/fellowship-terms-conditions"
+    },
+    {
+      "item": "insurance",
+      "arrangement": "Not covered",
+      "amount": "",
+      "currency": "",
+      "conditions": "the fellow acquires and pays for insurance; FAQ exception: 'ICANN will reimburse travel insurance expenses only if it is required to apply for a visa', with proof",
+      "quote": "Insurance is NOT supplied by ICANN org.",
+      "page": "https://www.icann.org/resources/pages/fellowship-terms-conditions"
+    }
+  ],
+  "out_of_pocket": "Hotel surcharges and incidentals (the hotel may ask for a card or cash deposit), insurance, any additional travel charges ('Any additional charges related to travel are the responsibility of the fellow'), and visa costs above USD 200. No participation fee is mentioned on the pages read.",
+  "cycles": [
+    {
+      "cycle": "ICANN90 Annual General Meeting (first round open to new applicants)",
+      "state": "EXPECTED NEXT CYCLE",
+      "basis": "organiser states",
+      "opens_on": "",
+      "deadline": "",
+      "quote": "22 March 2027 at 23:59 UTC",
+      "page": "https://www.icann.org/fellowshipprogram"
+    },
+    {
+      "cycle": "ICANN89 Policy Forum (alumni only)",
+      "state": "CONFIRMED CURRENT CYCLE",
+      "opens_on": "2026-11-05",
+      "deadline": "2026-12-05",
+      "quote": "The Fellowship application round for ICANN89 Policy Forum* is now open . The deadline for submission is 5 December 2026 at 23:59 UTC Time.",
+      "page": "https://www.icann.org/fellowshipprogram"
+    }
+  ]
+}

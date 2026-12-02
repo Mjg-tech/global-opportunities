@@ -1,0 +1,55 @@
+{
+  "id": "abe-initiative-jica",
+  "checked_on": "2026-12-02",
+  "criteria": [
+    {
+      "criterion": "other",
+      "requirement": "Applicants first pass a selection procedure at the JICA office of their home country (the DRC call for the 2027 intake was not found).",
+      "applicant": "Citizen and resident of the Democratic Republic of the Congo.",
+      "assessment": "UNKNOWN",
+      "missing": "A JICA DRC call for the 2027 intake and its country-office eligibility rules (age, degree, experience).",
+      "quote": "NOTE: Before applying for this program, applicants must first pass a selection procedure at the JICA office of their home country.",
+      "page": "https://www.titech.ac.jp/english/international-student-exchange/prospective-students/graduate-programs/jica-a"
+    }
+  ],
+  "funding": [
+    {
+      "item": "tuition",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "Tokyo Tech page for the 2024 admission cycle; 2027 intake not confirmed",
+      "quote": "Financial support that covers tuition, airfare, stipend, etc. provided by JICA",
+      "page": "https://www.titech.ac.jp/english/international-student-exchange/prospective-students/graduate-programs/jica-a"
+    },
+    {
+      "item": "airfare",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "Tokyo Tech page for the 2024 admission cycle; 2027 intake not confirmed",
+      "quote": "Financial support that covers tuition, airfare, stipend, etc. provided by JICA",
+      "page": "https://www.titech.ac.jp/english/international-student-exchange/prospective-students/graduate-programs/jica-a"
+    },
+    {
+      "item": "daily_allowance",
+      "arrangement": "Covered through an allowance",
+      "amount": "146000",
+      "currency": "JPY",
+      "conditions": "Monthly, as a Research Student; subject to change; 2024 admission cycle",
+      "quote": "JICA students will be provided a monthly stipend of JPY 146,000 (as a Research Student).",
+      "page": "https://www.titech.ac.jp/english/international-student-exchange/prospective-students/graduate-programs/jica-a"
+    }
+  ],
+  "out_of_pocket": "Unknown. The Tokyo Tech page (2024 cycle) lists no applicant costs.",
+  "cycles": [
+    {
+      "cycle": "2024 admission (Tokyo Tech)",
+      "state": "HISTORICAL CYCLE",
+      "opens_on": "2024-03-01",
+      "deadline": "2024-04-01",
+      "quote": "March 1 – April 1, 2024",
+      "page": "https://www.titech.ac.jp/english/international-student-exchange/prospective-students/graduate-programs/jica-a"
+    }
+  ]
+}

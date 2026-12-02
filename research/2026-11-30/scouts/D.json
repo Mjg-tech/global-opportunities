@@ -281,7 +281,7 @@
     "flight": "Not specified",
     "accommodation": "Not specified",
     "meals": "Not specified",
-    "visa": "Not covered",
+    "visa": "Not specified",
     "insurance": "Not specified",
     "local_transport": "Not specified"
    },
@@ -334,8 +334,8 @@
      "type": "Aggregator"
     }
    ],
-   "eligibility_for_me": "POSSIBLY ELIGIBLE",
-   "eligibility_reason": "The official FAQ (2025 cycle) says the programme is open to applicants from all countries, and an aggregator lists business and entrepreneurship among the backgrounds sought. The 2027-2028 call itself was not read on the official page, so the criteria may differ.",
+   "eligibility_for_me": "INSUFFICIENT INFORMATION",
+   "eligibility_reason": "The nationality sentence ('open to applicants from all countries') comes from the 2025 cohort's FAQ, and the discipline list for 2027-2028 comes from an aggregator. The 2027-2028 call itself was not read on the official page.",
    "potential_issues": [
     "2027-2028 deadline and terms appear only on an aggregator; the official page shows the 2025 cohort",
     "Funding amount and tuition coverage for 2027-2028 not confirmed",
@@ -363,9 +363,9 @@
    "networking_value": "High",
    "visa": {
     "required": "Yes",
-    "support": "Selected applicants must secure their own visa (official FAQ, 2025 cycle)"
+    "support": "Selected applicants must apply for and secure their own visa (official FAQ, 2025 cycle); who pays is not stated"
    },
-   "upfront_cost_risk": "Unknown for 2027-2028; no application fee in the 2025 cycle.",
+   "upfront_cost_risk": "Unknown for 2027-2028; no application fee in the 2025 cycle. Who pays visa and relocation costs is not stated.",
    "action": "Open the UGHE page in a browser and look for the 2027-2028 call; if it is not there, email cegs@ughe.org to confirm the 13 December 2026 deadline before preparing an application.",
    "last_verified": "2026-11-30",
    "date_discovered": "2026-11-30",
@@ -380,9 +380,10 @@
       "criterion": "nationality",
       "requirement": "Open to applicants from all countries, with priority to East African member states (FAQ, 2025 cohort).",
       "applicant": "Citizen of the Democratic Republic of the Congo.",
-      "assessment": "MET",
+      "assessment": "UNKNOWN",
       "quote": "The program is open to applicants from all countries.",
-      "page": "https://ughe.org/east-africa-biodesign-fellowship/"
+      "page": "https://ughe.org/east-africa-biodesign-fellowship/",
+      "missing": "the nationality rule of the 2027-2028 call (the sentence quoted is from the 2025 cohort's FAQ)"
      },
      {
       "criterion": "discipline",
@@ -526,7 +527,7 @@
    "id": "wef-early-careers-programme-spring-2027-geneva",
    "title": "World Economic Forum Early Careers Programme, Spring 2027 cohort (Geneva)",
    "organization": "World Economic Forum",
-   "overview": "Paid six-month full-time onsite programme for bachelor's and master's graduates with 1 to 2 years of cumulated experience (internships included) in functional areas such as public engagement and events. Geneva posting; parallel postings exist for New York/San Francisco and Beijing.",
+   "overview": "Paid six-month full-time onsite programme in Geneva for early-career graduates. The positions are best suited to bachelor's and master's graduates with 1 to 2 years of cumulated experience (internships included). Areas: Stakeholder Management, Project and Community Management (including research and insights), Public Engagement, and Events and Experience.",
    "category": [
     "Internship",
     "Leadership"
@@ -568,7 +569,7 @@
     "accommodation": "Not specified",
     "meals": "Not specified",
     "visa": "Not specified",
-    "insurance": "Partially covered",
+    "insurance": "Not specified",
     "local_transport": "Not specified"
    },
    "travel_funded": false,
@@ -611,18 +612,23 @@
    "verification": "PARTIALLY VERIFIED",
    "sources": [
     {
-     "label": "World Economic Forum careers (Workday): Early Careers Programme, Spring 2027 Cohort - Geneva (read in a headless browser)",
+     "label": "World Economic Forum careers (Workday): Early Careers Programme, Spring 2027 Cohort - Geneva",
      "url": "https://weforum.wd3.myworkdayjobs.com/en-US/Forum_Careers/details/Early-Careers-Programme--Spring-2027-Cohort---Geneva_R4381",
+     "type": "Official"
+    },
+    {
+     "label": "The same posting as served by the Forum's Workday site (text read 2026-12-02)",
+     "url": "https://weforum.wd3.myworkdayjobs.com/wday/cxs/weforum/Forum_Careers/job/Geneva/Early-Careers-Programme--Spring-2027-Cohort---Geneva_R4381",
      "type": "Official"
     }
    ],
    "eligibility_for_me": "POSSIBLY ELIGIBLE",
    "eligibility_reason": "The posting suits bachelor's graduates with 1 to 2 years of cumulated experience including internships; the profile has a 2024 Bachelor's and under one year of internships. The posting states no nationality rule and does not address Swiss work authorisation, which the profile does not record.",
    "potential_issues": [
-    "Deadline is 2 December 2026, two days away",
+    "Deadline is 2 December 2026; no time of day or time zone seen in the posting text",
+    "The posting best suits 1 to 2 years of experience including internships; the profile records under one year",
     "Swiss work permit and visa sponsorship not addressed on the posting",
-    "No relocation or housing support mentioned",
-    "Page readable only through a browser reader"
+    "No relocation or housing support mentioned"
    ],
    "benefits": [
     "Paid CHF 4,500 monthly gross",
@@ -647,8 +653,8 @@
     "support": "Unknown / Not specified"
    },
    "upfront_cost_risk": "Relocation to Geneva and a Swiss work permit are not addressed on the posting.",
-   "action": "Open the Workday posting in a browser and apply with a resume before 2 December 2026 if a Swiss work permit is feasible; check the Geneva, New York/San Francisco and Beijing postings for the best fit.",
-   "last_verified": "2026-11-30",
+   "action": "Apply on the Workday posting with a resume by 2 December 2026 only if the experience gap and Swiss work authorisation are acceptable risks.",
+   "last_verified": "2026-12-02",
    "date_discovered": "2026-11-30",
    "notes": "Lead 3efa04693e60 (reported by scout E). Read in the headless browser only: readpage.py returns the Workday shell with no lines, so quotes cannot be checked by it; the judge may declare via browser.",
    "match_keywords": [
@@ -663,7 +669,7 @@
       "applicant": "Bachelor's degree (Licence) in Business Administration, obtained in 2024.",
       "assessment": "MET",
       "quote": "The positions we offer are best suited to bachelor’s and master’s program graduates, with a cumulated work experience of 1 to 2 years (inclusive of internships).",
-      "page": "https://weforum.wd3.myworkdayjobs.com/en-US/Forum_Careers/details/Early-Careers-Programme--Spring-2027-Cohort---Geneva_R4381"
+      "page": "https://weforum.wd3.myworkdayjobs.com/wday/cxs/weforum/Forum_Careers/job/Geneva/Early-Careers-Programme--Spring-2027-Cohort---Geneva_R4381"
      },
      {
       "criterion": "experience",
@@ -672,14 +678,14 @@
       "assessment": "UNKNOWN",
       "missing": "Whether under one year of experience is acceptable: the posting says positions are 'best suited' to 1 to 2 years and gives no hard minimum.",
       "quote": "The positions we offer are best suited to bachelor’s and master’s program graduates, with a cumulated work experience of 1 to 2 years (inclusive of internships).",
-      "page": "https://weforum.wd3.myworkdayjobs.com/en-US/Forum_Careers/details/Early-Careers-Programme--Spring-2027-Cohort---Geneva_R4381"
+      "page": "https://weforum.wd3.myworkdayjobs.com/wday/cxs/weforum/Forum_Careers/job/Geneva/Early-Careers-Programme--Spring-2027-Cohort---Geneva_R4381"
      },
      {
       "criterion": "nationality",
       "requirement": "No nationality rule stated; work authorisation not addressed.",
       "applicant": "Citizen and resident of the Democratic Republic of the Congo.",
       "assessment": "NOT STATED",
-      "page": "https://weforum.wd3.myworkdayjobs.com/en-US/Forum_Careers/details/Early-Careers-Programme--Spring-2027-Cohort---Geneva_R4381"
+      "page": "https://weforum.wd3.myworkdayjobs.com/wday/cxs/weforum/Forum_Careers/job/Geneva/Early-Careers-Programme--Spring-2027-Cohort---Geneva_R4381"
      }
     ],
     "funding": [
@@ -690,7 +696,7 @@
       "currency": "CHF",
       "conditions": "Monthly gross, salary and medical allowance, for a 6-month full-time contract",
       "quote": "Monthly gross compensation of CHF 4’500 (salary and medical allowance)",
-      "page": "https://weforum.wd3.myworkdayjobs.com/en-US/Forum_Careers/details/Early-Careers-Programme--Spring-2027-Cohort---Geneva_R4381"
+      "page": "https://weforum.wd3.myworkdayjobs.com/wday/cxs/weforum/Forum_Careers/job/Geneva/Early-Careers-Programme--Spring-2027-Cohort---Geneva_R4381"
      }
     ],
     "out_of_pocket": "Unknown. Relocation, housing, flights and visa costs are not addressed on the posting.",
@@ -700,8 +706,8 @@
       "state": "CONFIRMED CURRENT CYCLE",
       "opens_on": "",
       "deadline": "2026-12-02",
-      "quote": "Applications will be accepted until Wednesday 2 December 2026.",
-      "page": "https://weforum.wd3.myworkdayjobs.com/en-US/Forum_Careers/details/Early-Careers-Programme--Spring-2027-Cohort---Geneva_R4381"
+      "quote": "Applications will be accepted until Wednesday 2 December 2026",
+      "page": "https://weforum.wd3.myworkdayjobs.com/wday/cxs/weforum/Forum_Careers/job/Geneva/Early-Careers-Programme--Spring-2027-Cohort---Geneva_R4381"
      }
     ]
    }

@@ -1,0 +1,990 @@
+{
+ "records": [
+  {
+   "id": "irex-community-solutions-program",
+   "decision": "ACCEPT",
+   "reason": "Second look, re-read 2 Dec: both returned texts are fixed (overview now says closed; 'Fully funded travel' removed). Closure, Africa list without the DRC, ages 27-39, five years of experience and the 'most expenses' funding wording are on the IREX pages.",
+   "evidence": [
+    {
+     "url": "https://www.irex.org/program/community-solutions-program-application-information",
+     "quote": "The application for the 2027 Community Solutions Program is now closed."
+    },
+    {
+     "url": "https://csp.irex.org/",
+     "quote": "The application period for the 2026-2027 Community Solutions Program is now closed."
+    },
+    {
+     "url": "https://www.irex.org/program/community-solutions-program-application-information",
+     "quote": "Africa: Botswana, Cameroon, Ethiopia; Ghana; Guinea; Kenya; Liberia; Mozambique; Namibia; Rwanda; Uganda"
+    },
+    {
+     "url": "https://www.irex.org/program/community-solutions-program-application-information",
+     "quote": "You are between the ages of 27 and 39 at the time of application."
+    },
+    {
+     "url": "https://www.irex.org/program/community-solutions-program-application-information",
+     "quote": "You have at least five years of experience working on community issues and can demonstrate measurable benefits to local communities."
+    },
+    {
+     "url": "https://www.irex.org/program/community-solutions-program-application-information",
+     "quote": "The program covers the cost of most expenses associated with:"
+    },
+    {
+     "url": "https://www.irex.org/program/community-solutions-program-application-information",
+     "quote": "Round-trip travel from participants’ home city to the U.S."
+    },
+    {
+     "url": "https://www.irex.org/program/community-solutions-program-application-information",
+     "quote": "Monthly allowance to cover housing, meals, and other living expenses while in the U.S."
+    }
+   ]
+  },
+  {
+   "id": "youth-global-forum-2027-paris-cgdl",
+   "decision": "ACCEPT",
+   "reason": "Second look, re-read 2 Dec: open_now false and the dated deadline history now match the pages. changed:application_deadline (18 to 30 November) rests on the 30 November reading, which the record says is no longer displayed; it is a passed date on a LOW / NEEDS VERIFICATION warning. The Paris page still shows funded categories at USD 16.99 and 'Applications open!', but the fee, refund and warning wording are accurate.",
+   "evidence": [
+    {
+     "url": "https://thecgdl.org/",
+     "quote": "Funded seats are open for YDF 2027 in New York until March 15, 2027. Guaranteed seats are open for YGF 2027 in Paris."
+    },
+    {
+     "url": "https://thecgdl.org/ygf2027/",
+     "quote": "with 30 Fully Funded and 40 Partially Funded seats available."
+    },
+    {
+     "url": "https://thecgdl.org/ygf2027/",
+     "quote": "Age requirement: 16–46"
+    },
+    {
+     "url": "https://thecgdl.org/refund-policies/",
+     "quote": "The registration fee for Funded categories is mandatory, non-refundable, and cannot be disputed under any circumstances."
+    },
+    {
+     "url": "https://thecgdl.org/refund-policies/",
+     "quote": "Fully funded delegates will be reimbursed for travel expenses after the event."
+    },
+    {
+     "url": "https://thecgdl.org/refund-policies/",
+     "quote": "Securing a visa is solely the delegate’s responsibility."
+    }
+   ]
+  },
+  {
+   "id": "sciences-po-emile-boutmy-masters-2027",
+   "decision": "DOWNGRADE",
+   "reason": "not-re-read-today: re-read 2 Dec; 29 November master's deadline (matched to 29 November 2026 on the deadlines page), EUR 18,500 a year, eligibility and the 20 January / 2 March result dates are on the pages, and the 14/20 or 70% DRC row was seen in the published sheet's CSV view. fee-present: mandatory university application fee with possible exemption, a cost not a scam; amount not read. Only the action is lowered: it presented 18 October as the next cycle's date, which no page states.",
+   "evidence": [
+    {
+     "url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+     "quote": "Deadline for master programme : 18 October (1st committee, results before January 20) or 29 November (2nd committee, results before March 2)."
+    },
+    {
+     "url": "https://www.sciencespo.fr/admissions/en/graduate/international-admissions/deadlines/",
+     "quote": "29 November 2026 , you will receive our decision before 11 February 2027"
+    },
+    {
+     "url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+     "quote": "The Émile Boutmy scholarship entitles the recipient to a €18,500 exemption from tuition fees for each of the two years of the Master's programme."
+    },
+    {
+     "url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+     "quote": "from a non-European Union state , whose household does not file taxes within the European Union"
+    },
+    {
+     "url": "https://www.sciencespo.fr/students/en/fees-funding/tuition-fees/",
+     "quote": "Tuition fees are €20,640 per academic year."
+    },
+    {
+     "url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+     "quote": "It is mandatory to pay the application fees. However some applications can be exempted depending on their situations"
+    }
+   ],
+   "changes": {
+    "action": "The 2027 Boutmy deadline (29 November 2026) has passed. If you applied, watch for the committee result before 2 March 2027. Next cycle's dates are not announced (this cycle's committees closed on 18 October and 29 November); check them when published, and check your Licence average against the 14/20 minimum for DRC degrees beforehand."
+   }
+  },
+  {
+   "id": "stipendium-hungaricum-2027",
+   "decision": "DOWNGRADE",
+   "reason": "not-re-read-today: re-read 2 Dec; home and 26 November news still say the 2027/28 application will open soon, no dates; organiser-states cycle quote is right. Eligibility, nomination and age rules come from the 2026/27 call (PDF fetched with WebFetch, saved bytes converted with pdftotext; DRC named in the full-time sending-partner list and 'Applications will only be considered if the applicant is nominated'; no PDF quote is attached because the gate reader cannot parse the PDF), and no 2027/28 call or deadline exists to read, so VERIFIED is too generous.",
+   "evidence": [
+    {
+     "url": "https://stipendiumhungaricum.hu/news/stipendium-hungaricum-scholarship-applications-opening-soon/",
+     "quote": "Applications for the 2027/2028 Stipendium Hungaricum Scholarship Programme will open soon. Stay tuned!"
+    },
+    {
+     "url": "https://stipendiumhungaricum.hu/",
+     "quote": "Application is closed for the 2026/27 academic year."
+    },
+    {
+     "url": "https://stipendiumhungaricum.hu/about/",
+     "quote": "monthly amount of HUF 43,700 (cca EUR 110) contribution to the living expenses in Hungary"
+    },
+    {
+     "url": "https://stipendiumhungaricum.hu/about/",
+     "quote": "free dormitory place or a contribution of HUF 40,000/month (cca EUR 100) to accommodation costs"
+    },
+    {
+     "url": "https://stipendiumhungaricum.hu/apply/",
+     "quote": "Yes, only the nominated applicants can proceed with their applications."
+    },
+    {
+     "url": "https://stipendiumhungaricum.hu/apply/",
+     "quote": "the online application (registration) and the participation in the admission examinations is free of charge"
+    }
+   ],
+   "changes": {
+    "verification": "PARTIALLY VERIFIED",
+    "potential_issues": [
+     "The 2027/2028 call is not published: eligibility, nomination, age and funding details come from the 2026/27 call and general programme pages and may change"
+    ]
+   }
+  },
+  {
+   "id": "raisina-young-fellows-2027-pcns",
+   "decision": "DOWNGRADE",
+   "reason": "not-re-read-today: the organiser (PCNS) call page returns HTTP 404 on 2 Dec, so deadline, eligibility and funding can no longer be read on any official page; only the aggregator listing still shows the closed 2 November call. The closed status and 404 note are honest; verification and confidence are lowered.",
+   "evidence": [
+    {
+     "url": "https://opportunitydesk.org/2026/10/23/raisina-young-fellows-programme-2027/",
+     "quote": "Complete the application form by Monday, November 2, 2026."
+    },
+    {
+     "url": "https://opportunitydesk.org/2026/10/23/raisina-young-fellows-programme-2027/",
+     "quote": "Be between 28 and 35 years old"
+    }
+   ],
+   "changes": {
+    "verification": "NEEDS VERIFICATION",
+    "source_confidence": "MEDIUM"
+   }
+  },
+  {
+   "id": "france-excellence-eiffel-2027",
+   "decision": "ACCEPT",
+   "reason": "not-re-read-today: re-read 2 Dec; 2027 call open, institutions' deadline 6 January 2027, EUR 1,200 allowance, tuition limits, 50% airfare cap, insurance and institution-only submission all on the Campus France pages; the new source_url resolves. Evidence assessments are conservative (nationality UNKNOWN, age MET against 'up to 29').",
+   "evidence": [
+    {
+     "url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
+     "quote": "Call for application 2027 is open."
+    },
+    {
+     "url": "https://www.campusfrance.org/fr/le-programme-de-bourses-d-excellence-eiffel",
+     "quote": "Date limite de dépôt par les établissements des dossiers de candidatures auprès de Campus France : mercredi 6 janvier 2027 inclus"
+    },
+    {
+     "url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
+     "quote": "encourages applicants from foreign countries up to 29 years old at master’s level"
+    },
+    {
+     "url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
+     "quote": "Only applications submitted by French higher education institutions are accepted."
+    },
+    {
+     "url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-implementation",
+     "quote": "Master level: Eiffel scholarship recipients receive a monthly allowance of €1,200 (from January 2026)"
+    },
+    {
+     "url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-implementation",
+     "quote": "will be reimbursed in an amount not to exceed 50% of the maximum rate set by the Ministry for Europe and Foreign Affairs"
+    },
+    {
+     "url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-implementation",
+     "quote": "Except as set forth above, program costs are not covered by the France Excellence Eiffel program."
+    }
+   ]
+  },
+  {
+   "id": "maastricht-nl-high-potential-2027",
+   "decision": "ACCEPT",
+   "reason": "not-re-read-today: re-read 2 Dec; 10 December 2026 file deadline, scholarship window to 1 February 2027, nationality rule, age 35, GPA 7.5, stipend, insurance, visa 'At cost' and no airfare all confirmed. Evidence assessments are conservative (nationality and grade UNKNOWN); the visa payer is not stated, which the line's conditions disclose.",
+   "evidence": [
+    {
+     "url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+     "quote": "before 10 December 2026"
+    },
+    {
+     "url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+     "quote": "Applications are open from 1 October 2026 until 1 February 2027 23:59 CET."
+    },
+    {
+     "url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+     "quote": "offers 18 full scholarships, including tuition fee waiver and monthly stipend"
+    },
+    {
+     "url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+     "quote": "You hold a nationality in a country outside the EU/EEA, Switzerland or Surinam"
+    },
+    {
+     "url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+     "quote": "We only accept applications with a GPA of 7.5 out of 10 or higher."
+    },
+    {
+     "url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+     "quote": "You are not older than 35 years of age on 1 September 2027."
+    },
+    {
+     "url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+     "quote": "Please note that air tickets are not included and must be paid by the candidate."
+    }
+   ]
+  },
+  {
+   "id": "gates-cambridge-2027",
+   "decision": "ACCEPT",
+   "reason": "not-re-read-today: re-read 2 Dec; 8 December 2026 / 6 January 2027 by course, any non-UK citizen, GBP 23,152, airfares, visa and surcharge confirmed. fee-present: ordinary Cambridge application fee (GBP 85 non-doctoral) with waiver page listing Congo (DRC) for nationals living there since birth; no scam sign, and residence since birth is rightly UNKNOWN.",
+   "evidence": [
+    {
+     "url": "https://www.gatescambridge.org/apply/timeline/",
+     "quote": "Dependent on your course – usually either Tuesday 8th December 2026 or Wednesday 6th January 2027"
+    },
+    {
+     "url": "https://www.gatescambridge.org/apply/eligibility/",
+     "quote": "a citizen of any country outside the United Kingdom"
+    },
+    {
+     "url": "https://www.gatescambridge.org/programme/the-scholarship/",
+     "quote": "A Gates Cambridge Scholarship covers the full cost of studying at Cambridge."
+    },
+    {
+     "url": "https://www.gatescambridge.org/programme/the-scholarship/",
+     "quote": "one economy single airfare at both the beginning and end of the course"
+    },
+    {
+     "url": "https://www.postgraduate.study.cam.ac.uk/apply/how/application-fee",
+     "quote": "£85 per application"
+    },
+    {
+     "url": "https://www.postgraduate.study.cam.ac.uk/apply/how/application-fee-waiver",
+     "quote": "You do not need to pay an application fee if you are a national of an eligible country listed below and have lived there since birth."
+    },
+    {
+     "url": "https://www.postgraduate.study.cam.ac.uk/apply/how/application-fee-waiver",
+     "quote": "Congo (DRC) Djibouti"
+    }
+   ]
+  },
+  {
+   "id": "eu-delegation-drc-subsidised-internship",
+   "decision": "ACCEPT",
+   "reason": "not-re-read-today: re-read 2 Dec; the 2026 call page shows Expired with the 25 January 2026 deadline and the Kinshasa vacancies list shows no later internship call. Evidence assessments match the text (fields are a preference, discipline and language level UNKNOWN, Article 8 unread), so PARTIALLY VERIFIED / POSSIBLY ELIGIBLE is not generous.",
+   "evidence": [
+    {
+     "url": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en",
+     "quote": "Délai pour l'envoi des candidatures : 25 janvier 2026."
+    },
+    {
+     "url": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en",
+     "quote": "seuls les candidats résidant actuellement en République démocratique du Congo ou à proximité de Kinshasa seront pris en compte."
+    },
+    {
+     "url": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en",
+     "quote": "Les candidats ne peuvent avoir plus d'un an d'expérience professionnelle après l'obtention de leur diplôme au moment de la signature de la convention de stage."
+    },
+    {
+     "url": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en",
+     "quote": "Chaque stagiaire sélectionné(e) recevra une subvention mensuelle destinée à couvrir ses frais de subsistance."
+    },
+    {
+     "url": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en",
+     "quote": "Tous les coûts liés aux voyages, à l'obtention du visa, aux assurances et au logement seront à la charge du (de la) stagiaire."
+    }
+   ]
+  },
+  {
+   "id": "mundus-mapp-2027",
+   "decision": "DOWNGRADE",
+   "reason": "not-re-read-today: re-read 2 Dec; calendar, requirements and financial-aid facts match and evidence assessments are conservative, but the 1 December 2026 financial-aid deadline passed yesterday while the stored action still says to apply before it. The page's remaining non-EU date is 15 April 2027 for applicants not seeking financial aid.",
+   "evidence": [
+    {
+     "url": "https://www.mundusmapp.org/admissions-calendar/",
+     "quote": "Application deadline for applicants who wish to be considered for financial aid."
+    },
+    {
+     "url": "https://www.mundusmapp.org/admissions-calendar/",
+     "quote": "December 1, 2026, 23:59 Central European Time (CET)"
+    },
+    {
+     "url": "https://www.mundusmapp.org/admissions-calendar/",
+     "quote": "Application deadline for applicants who do not wish to be considered for financial aid, non-EU/EEA residents."
+    },
+    {
+     "url": "https://www.mundusmapp.org/admissions-requirements/",
+     "quote": "Mundus MAPP is open to both European and third country national students."
+    },
+    {
+     "url": "https://www.mundusmapp.org/financial-aid/",
+     "quote": "A limited number of EMJM scholarships are awarded to the highest-ranked applicants for the duration of the programme (24 months)."
+    }
+   ],
+   "changes": {
+    "action": "The financial-aid deadline for the 2027-2029 cohort (1 December 2026, 23:59 CET) has passed. If you did not apply, the remaining non-EU date (15 April 2027, 23:59 CET) is only for applicants not seeking financial aid; otherwise prepare the grade conversion and an English test for the next cohort's financial-aid deadline.",
+    "potential_issues": [
+     "The 1 December 2026 financial-aid deadline has passed: an application made now cannot be considered for financial aid in this cycle (the 15 April 2027 non-EU date is for applicants who do not wish to be considered for financial aid)"
+    ]
+   }
+  },
+  {
+   "id": "wageningen-africa-scholarship-programme-2027",
+   "decision": "DOWNGRADE",
+   "reason": "not-re-read-today: re-read 2 Dec; ASP criteria, components and 7 April 2027 offer match and evidence is conservative (nationality UNKNOWN on 'African country'). The 'Before 1 December 2026' deadline has passed while the stored action still says to submit by 30 November this week. fee-present: no participation fee is stated on the scholarship page and no scam sign; MSc application and English test costs are noted as upfront risk.",
+   "evidence": [
+    {
+     "url": "https://www.wur.nl/en/education/master/study-expenses-masters/scholarships",
+     "quote": "Before 1 December 2026. Only the MSc applications that have been submitted before this deadline will be assessed by the WU scholarship selection committee."
+    },
+    {
+     "url": "https://www.wur.nl/en/education/master/study-expenses-masters/scholarships",
+     "quote": "You are a citizen of an African country."
+    },
+    {
+     "url": "https://www.wur.nl/en/education/master/study-expenses-masters/scholarships",
+     "quote": "Living allowance for the duration of the programme (24 months)"
+    },
+    {
+     "url": "https://www.wur.nl/en/education/master/study-expenses-masters/scholarships",
+     "quote": "Visa costs and costs for health insurance"
+    }
+   ],
+   "changes": {
+    "action": "The Africa Scholarship Programme deadline for 2027-28 (MSc application submitted before 1 December 2026) has passed. If you submitted a complete application in time, watch your email around March-April 2027; offers are made on 7 April 2027. Otherwise, before any next cycle, check your Licence result against the First class / 80% rule, plan an English test early and confirm that your degree gives access to a Wageningen MSc.",
+    "potential_issues": [
+     "The 1 December 2026 MSc application deadline for this cycle has passed; a new application can no longer be considered for the 2027-28 Africa Scholarship Programme"
+    ]
+   }
+  },
+  {
+   "id": "aspire-leaders-program-2026-cohort-4",
+   "decision": "DOWNGRADE",
+   "reason": "Pages re-read 2026-12-02 (answers not-re-read-today for this evidence-only patch): deadline 10 Jan 2027, Cohort 1 2027 OPEN, fully-funded wording, no fee, eligibility and 'around the world' all confirmed; evidence assessments are supported. Only addition: the FAQ on the same page says 'recently graduated', which the record does not mention.",
+   "evidence": [
+    {
+     "url": "https://www.aspireleaders.org/program/aspire-leaders-program/",
+     "quote": "APPLICATIONS FOR THE 2027 ASPIRE LEADERS PROGRAM CLOSE JANUARY 10, 2027!"
+    },
+    {
+     "url": "https://www.aspireleaders.org/",
+     "quote": "Applications for the 2027 Aspire Leaders Program are OPEN!"
+    },
+    {
+     "url": "https://www.aspireleaders.org/program/aspire-leaders-program/",
+     "quote": "A fully-funded program for emerging leaders."
+    },
+    {
+     "url": "https://www.aspireleaders.org/program/aspire-leaders-program/",
+     "quote": "No application fee. No tuition. No catch."
+    },
+    {
+     "url": "https://www.aspireleaders.org/program/aspire-leaders-program/",
+     "quote": "This program is open to limited-income or first-generation university students and graduates around the world."
+    },
+    {
+     "url": "https://www.aspireleaders.org/program/aspire-leaders-program/",
+     "quote": "Currently enrolled in or graduated from a university program — this can be an undergraduate OR postgraduate program"
+    },
+    {
+     "url": "https://www.aspireleaders.org/program/aspire-leaders-program/",
+     "quote": "You must be 18–29 years old and currently enrolled in or recently graduated from a university"
+    },
+    {
+     "url": "https://www.aspireleaders.org/program/aspire-leaders-program/",
+     "quote": "You can also add a verifiable e-credential bundle with unique URLs for $5"
+    }
+   ],
+   "changes": {
+    "potential_issues": [
+     "The FAQ on the programme page words the rule as 'currently enrolled in or recently graduated from a university program' ('recently' is not defined); the criteria list says 'enrolled in or graduated from'"
+    ]
+   }
+  },
+  {
+   "id": "ebuteli-fellowship",
+   "decision": "DOWNGRADE",
+   "reason": "Call page re-read 2026-12-02 (answers not-re-read-today for this evidence-only patch): DRC nationality, age 18-30, degree, French, concept note, allowance without amount and the past 30 October 2026 deadline are all there; evidence assessments are supported. Only the stored action is stale (it asks to apply by a passed date), so it is replaced.",
+   "evidence": [
+    {
+     "url": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises",
+     "quote": "jusqu’au vendredi 30 octobre 2026 à 23h59’ (heure de Kinshasa)"
+    },
+    {
+     "url": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises",
+     "quote": "Être ressortissant de la RDC ;"
+    },
+    {
+     "url": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises",
+     "quote": "Être âgé de 18 à 30 ans ;"
+    },
+    {
+     "url": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises",
+     "quote": "Allocation financière : chaque fellow reçoit une allocation financière pour couvrir les frais liés à la participation au programme."
+    }
+   ],
+   "changes": {
+    "action": "The sixth edition closed on 30 October 2026. Watch the Ebuteli website for the next call (the sixth asked for a cover letter, a detailed CV, a copy of ID and a research concept note of two pages maximum) and draft the concept note in advance."
+   }
+  },
+  {
+   "id": "icann-fellowship",
+   "decision": "ACCEPT",
+   "reason": "Fix verified: the English application-form requirement is now recorded (language UNKNOWN, level not recorded) and the insurance line carries the FAQ visa exception. All three official pages re-read 2026-12-02 (answers not-re-read-today): ICANN90 round 22 March to 22 April 2027, eligibility list, travel funding amounts match; INSUFFICIENT INFORMATION is not too generous.",
+   "evidence": [
+    {
+     "url": "https://www.icann.org/fellowshipprogram",
+     "quote": "22 April 2027 at 23:59 UTC"
+    },
+    {
+     "url": "https://www.icann.org/fellowshipprogram",
+     "quote": "The Fellowship application round for ICANN89 Policy Forum* is now open . The deadline for submission is 5 December 2026 at 23:59 UTC Time."
+    },
+    {
+     "url": "https://www.icann.org/fellowshipprogram",
+     "quote": "First time applicants are not eligible for the ICANN Policy Forum."
+    },
+    {
+     "url": "https://www.icann.org/fellowshipprogram",
+     "quote": "Candidates from all regions and sectors are welcome to apply to the ICANN Fellowship Program."
+    },
+    {
+     "url": "https://www.icann.org/fellowshipprogram",
+     "quote": "Be at least 21 years of age by the time of the application submission"
+    },
+    {
+     "url": "https://www.icann.org/fellowshipprogram",
+     "quote": "Travel assistance to attend the meeting is also provided."
+    },
+    {
+     "url": "https://www.icann.org/resources/pages/fellowship-faqs-2015-07-10-en",
+     "quote": "The online application form must be written in English only."
+    },
+    {
+     "url": "https://www.icann.org/resources/pages/fellowship-terms-conditions",
+     "quote": "The online application form must be written in English."
+    },
+    {
+     "url": "https://www.icann.org/resources/pages/fellowship-terms-conditions",
+     "quote": "ICANN org will cover the cost of the lowest fare available economy airfare at the time of booking"
+    },
+    {
+     "url": "https://www.icann.org/resources/pages/fellowship-terms-conditions",
+     "quote": "ICANN org will book and pay for a standard room (king or queen) on the fellow's behalf based on a single occupancy."
+    },
+    {
+     "url": "https://www.icann.org/resources/pages/fellowship-terms-conditions",
+     "quote": "a stipend not to exceed USD 500.00 will be provided to offset reasonable individual expenses"
+    },
+    {
+     "url": "https://www.icann.org/resources/pages/fellowship-terms-conditions",
+     "quote": "ICANN org will reimburse costs incurred by fellows to obtain a visa up to USD 200.00"
+    },
+    {
+     "url": "https://www.icann.org/resources/pages/fellowship-terms-conditions",
+     "quote": "Insurance is NOT supplied by ICANN org."
+    },
+    {
+     "url": "https://www.icann.org/resources/pages/fellowship-faqs-2015-07-10-en",
+     "quote": "ICANN will reimburse travel insurance expenses only if it is required to apply for a visa"
+    }
+   ]
+  },
+  {
+   "id": "mauritius-africa-scholarship-scheme-2027",
+   "decision": "ACCEPT",
+   "reason": "Evidence-only patch, no tracked field changes. not-re-read-today: re-read today (MASS page by plain reader; the 3 PDFs via WebFetch download plus text extraction): 2027 call, seat by end of January 2027, 17/31 March 2027, under 40 on 01/01/2028, upper second or >60%, MUR 100,000/160,000 and 16,500, airfare refunded after arrival, DRC as agency no. 7 all still there. Note: the evidence block quotes are on compressed PDFs the gate reads as not_found, so the block will be dropped; the quotes below only prove the 2027 edition is posted.",
+   "evidence": [
+    {
+     "url": "https://tertiaryeducation.govmu.org/te/index.php/mass/",
+     "quote": "Mauritius Africa Scholarship Scheme Edition 2027"
+    },
+    {
+     "url": "https://tertiaryeducation.govmu.org/te/index.php/mass/",
+     "quote": "List of Nominating Agencies 2027"
+    },
+    {
+     "url": "https://tertiaryeducation.govmu.org/te/index.php/mass/",
+     "quote": "Call for Applications 2027"
+    }
+   ]
+  },
+  {
+   "id": "chinese-government-scholarship-2027-2028",
+   "decision": "DOWNGRADE",
+   "reason": "not-re-read-today: re-read today via WebFetch (plain reader HTTP 0): 2027/2028 open, non-PRC citizens, master's under 35, HSK 4, pre-admission, 14 Feb 2027 for the Indonesian agency only, travel not included; no DRC notice on the Kinshasa embassy home page. Only change: the action gives a Kinshasa street address that neither cited page shows.",
+   "changes": {
+    "action": "Open campuschina.org in a browser and ask the Embassy of China in Kinshasa whether DRC citizens apply through an embassy quota, under which agency number and by which date; meanwhile look for a Chinese university programme that will issue a pre-admission document."
+   },
+   "evidence": [
+    {
+     "url": "https://id.china-embassy.gov.cn/eng/whjy/lxxx/202610/t20261027_12047772.htm",
+     "quote": "The 2027/2028 Chinese Government Scholarship is now open for application.",
+     "via": "webfetch"
+    },
+    {
+     "url": "https://id.china-embassy.gov.cn/eng/whjy/lxxx/202610/t20261027_12047772.htm",
+     "quote": "be a citizen of a country other than the People’s Republic of China, and be in good health both mentally and physically;",
+     "via": "webfetch"
+    },
+    {
+     "url": "https://id.china-embassy.gov.cn/eng/whjy/lxxx/202610/t20261027_12047772.htm",
+     "quote": "be a bachelor’s degree holder under the age of 35 when applying for master’s programs;",
+     "via": "webfetch"
+    },
+    {
+     "url": "https://id.china-embassy.gov.cn/eng/whjy/lxxx/202610/t20261027_12047772.htm",
+     "quote": "have acquired the Chinese proficiency of HSK Level 4 when applying for Chinese-taught master’s or doctoral programs;",
+     "via": "webfetch"
+    },
+    {
+     "url": "https://id.china-embassy.gov.cn/eng/whjy/lxxx/202610/t20261027_12047772.htm",
+     "quote": "All applicants must provide a pre-admission document issued by the universities applying.",
+     "via": "webfetch"
+    },
+    {
+     "url": "https://id.china-embassy.gov.cn/eng/whjy/lxxx/202610/t20261027_12047772.htm",
+     "quote": "should be submitted in the system before February 14, 2027.",
+     "via": "webfetch"
+    }
+   ]
+  },
+  {
+   "id": "icma-scholarship-programme-2027",
+   "decision": "ACCEPT",
+   "reason": "not-re-read-today: organiser page re-read today; 15 January 2027 intake deadline, application open, course and exam fees covered, citizens of Africa (no list), age 19-30, no degree needed; no fee stated; POSSIBLY is right (exact age, English level unrecorded).",
+   "evidence": [
+    {
+     "url": "https://www.icmagroup.org/executive-education/2027-scholarship-programme/",
+     "quote": "ICMA 2027 SCHOLARSHIP PROGRAMME APPLICATION IS NOW OPEN"
+    },
+    {
+     "url": "https://www.icmagroup.org/executive-education/2027-scholarship-programme/",
+     "quote": "The deadline for submissions for the 2027 intake is 15 January 2027."
+    },
+    {
+     "url": "https://www.icmagroup.org/executive-education/2027-scholarship-programme/",
+     "quote": "The ICMA Scholarship Programme will fully cover the course and examination fees for the relevant Diploma."
+    },
+    {
+     "url": "https://www.icmagroup.org/executive-education/2027-scholarship-programme/",
+     "quote": "Candidates must be between 19 and 30 years old at time of application;"
+    },
+    {
+     "url": "https://www.icmagroup.org/executive-education/2027-scholarship-programme/",
+     "quote": "A good level of education (but not necessarily a university degree), interest in financial markets and proficiency in English are necessary application criteria."
+    },
+    {
+     "url": "https://www.icmagroup.org/executive-education/2027-scholarship-programme/",
+     "quote": "All scholarship courses are studied online over 12 months in a mix of self-study and virtual classroom formats"
+    }
+   ]
+  },
+  {
+   "id": "east-africa-biodesign-fellowship-2027-2028",
+   "decision": "ACCEPT",
+   "reason": "not-re-read-today: UGHE page and aggregator re-read today (2 Dec). Both corrections made: coverage.visa Not specified, nationality UNKNOWN as a 2025-cohort sentence, eligibility INSUFFICIENT INFORMATION. 13 December 2026 stays aggregator-only and is labelled so (NEEDS VERIFICATION); official page still shows the 2025 cohort; no fee in that cycle's FAQ.",
+   "evidence": [
+    {
+     "url": "https://ughe.org/east-africa-biodesign-fellowship/",
+     "quote": "Application for the 2025 EAB fellowship is now open !"
+    },
+    {
+     "url": "https://ughe.org/east-africa-biodesign-fellowship/",
+     "quote": "The deadline to apply is Friday, August 2, 2024, 23:59 CAT/ Saturday, August 3, 2024, 00:59 EAT."
+    },
+    {
+     "url": "https://ughe.org/east-africa-biodesign-fellowship/",
+     "quote": "The program is open to applicants from all countries. However, priority will be given to East African Countries Member States applicants."
+    },
+    {
+     "url": "https://ughe.org/east-africa-biodesign-fellowship/",
+     "quote": "The Fellowship provides a modest stipend during the 10-month program."
+    },
+    {
+     "url": "https://ughe.org/east-africa-biodesign-fellowship/",
+     "quote": "All selected applicants will be responsible for applying for and securing the necessary visa that will allow them to attend the in-person program in Rwanda or Kenya."
+    },
+    {
+     "url": "https://ughe.org/east-africa-biodesign-fellowship/",
+     "quote": "East African Biodesign does not charge an application fee."
+    },
+    {
+     "url": "https://ughe.org/east-africa-biodesign-fellowship/",
+     "quote": "You are required to provide three reference names."
+    },
+    {
+     "url": "https://www.opportunitiesforafricans.com/the-east-africa-biodesign-fellowship-2027-2028-health-innovation-fellowship/",
+     "quote": "Application Deadline: December 13, 2026"
+    },
+    {
+     "url": "https://www.opportunitiesforafricans.com/the-east-africa-biodesign-fellowship-2027-2028-health-innovation-fellowship/",
+     "quote": "Business and entrepreneurship"
+    },
+    {
+     "url": "https://www.opportunitiesforafricans.com/the-east-africa-biodesign-fellowship-2027-2028-health-innovation-fellowship/",
+     "quote": "applicants should consult the current 2027–2028 call and FAQ to confirm the precise financial arrangements for this cohort."
+    }
+   ]
+  },
+  {
+   "id": "abe-initiative-jica",
+   "decision": "ACCEPT",
+   "reason": "not-re-read-today: re-read today (JICA ABE page, three DRC pages and the secondary relay by plain reader, Tokyo Tech via WebFetch): still no 2027 DRC call; the patch only lowers eligibility to INSUFFICIENT INFORMATION and adds 2024-cycle funding lines that say they are 2024; record coverage stays Not specified.",
+   "evidence": [
+    {
+     "url": "https://www.jica.go.jp/english/countries/africa/internship.html",
+     "quote": "developed for countries whose official requests have been approved by the Government of Japan."
+    },
+    {
+     "url": "https://www.titech.ac.jp/english/international-student-exchange/prospective-students/graduate-programs/jica-a",
+     "quote": "Before applying for this program, applicants must first pass a selection procedure at the JICA office of their home country.",
+     "via": "webfetch"
+    },
+    {
+     "url": "https://www.titech.ac.jp/english/international-student-exchange/prospective-students/graduate-programs/jica-a",
+     "quote": "Financial support that covers tuition, airfare, stipend, etc. provided by JICA",
+     "via": "webfetch"
+    },
+    {
+     "url": "https://www.titech.ac.jp/english/international-student-exchange/prospective-students/graduate-programs/jica-a",
+     "quote": "JICA students will be provided a monthly stipend of JPY 146,000 (as a Research Student).",
+     "via": "webfetch"
+    },
+    {
+     "url": "https://www.titech.ac.jp/english/international-student-exchange/prospective-students/graduate-programs/jica-a",
+     "quote": "The information in this page is about 2024 admission.",
+     "via": "webfetch"
+    }
+   ]
+  },
+  {
+   "id": "wef-early-careers-programme-spring-2027-geneva",
+   "decision": "ACCEPT",
+   "reason": "Posting text re-read today at the added public address: deadline is today, 2 December 2026, CHF 4'500 gross, best suited to 1-2 years incl. internships; coverage.insurance, areas, parallel-posting claim and stale wording corrected. PARTIALLY VERIFIED and POSSIBLY ELIGIBLE are not too generous.",
+   "evidence": [
+    {
+     "url": "https://weforum.wd3.myworkdayjobs.com/wday/cxs/weforum/Forum_Careers/job/Geneva/Early-Careers-Programme--Spring-2027-Cohort---Geneva_R4381",
+     "quote": "Applications will be accepted until Wednesday 2 December 2026"
+    },
+    {
+     "url": "https://weforum.wd3.myworkdayjobs.com/wday/cxs/weforum/Forum_Careers/job/Geneva/Early-Careers-Programme--Spring-2027-Cohort---Geneva_R4381",
+     "quote": "The positions we offer are best suited to bachelor’s and master’s program graduates, with a cumulated work experience of 1 to 2 years (inclusive of internships)."
+    },
+    {
+     "url": "https://weforum.wd3.myworkdayjobs.com/wday/cxs/weforum/Forum_Careers/job/Geneva/Early-Careers-Programme--Spring-2027-Cohort---Geneva_R4381",
+     "quote": "Monthly gross compensation of CHF 4’500 (salary and medical allowance)"
+    },
+    {
+     "url": "https://weforum.wd3.myworkdayjobs.com/wday/cxs/weforum/Forum_Careers/job/Geneva/Early-Careers-Programme--Spring-2027-Cohort---Geneva_R4381",
+     "quote": "Full-time onsite employment contract of 6 months at a World Economic Forum office"
+    },
+    {
+     "url": "https://weforum.wd3.myworkdayjobs.com/wday/cxs/weforum/Forum_Careers/job/Geneva/Early-Careers-Programme--Spring-2027-Cohort---Geneva_R4381",
+     "quote": "Programme start dates between 15 February to 15 March 2027"
+    },
+    {
+     "url": "https://weforum.wd3.myworkdayjobs.com/wday/cxs/weforum/Forum_Careers/job/Geneva/Early-Careers-Programme--Spring-2027-Cohort---Geneva_R4381",
+     "quote": "Project and Community Management"
+    }
+   ]
+  }
+ ],
+ "lead_outcomes": [
+  {
+   "lead_id": "22deda61541e",
+   "decision": "CONFIRM",
+   "reason": "The page is an index of grant-contract annex templates; no call, deadline or application route for individuals.",
+   "evidence": [
+    {
+     "url": "https://www.sadc.int/grants-annexes",
+     "quote": "Grants Annexes Index Structure"
+    },
+    {
+     "url": "https://www.sadc.int/grants-annexes",
+     "quote": "Annex F – I Special Condition of Grant contract"
+    },
+    {
+     "url": "https://www.sadc.int/grants-annexes",
+     "quote": "Annex F – IX Transfer ownership of assets template"
+    }
+   ]
+  },
+  {
+   "lead_id": "46bbb2b8fd2c",
+   "decision": "CONFIRM",
+   "reason": "News report of a steering committee meeting; no call for applications.",
+   "evidence": [
+    {
+     "url": "https://www.sadc.int/latest-news/strengthening-national-regional-linkages-snrl-programme-steering-committee-reviews",
+     "quote": "met on 17 November 2026 to review implementation progress and provide strategic guidance"
+    }
+   ]
+  },
+  {
+   "lead_id": "d8e102f5ef1b",
+   "decision": "CONFIRM",
+   "reason": "Policy page about a framework and regional programme; no call, deadline or application route.",
+   "evidence": [
+    {
+     "url": "https://www.sadc.int/pillars/women-economic-empowerment-programme",
+     "quote": "SADC has developed a Women’s Economic Empowerment Framework as a step towards developing and implementing a regional women’s economic empowerment programme."
+    }
+   ]
+  },
+  {
+   "lead_id": "0b1844a06736",
+   "decision": "CONFIRM",
+   "reason": "AWF's application portal requires two years of hands-on GIS experience and current employment or attachment to a host organisation; the profile has under one year of internships, none in GIS, and no employment (DRC is on the country list, so nationality is not the ground).",
+   "evidence": [
+    {
+     "url": "https://awfchuckwallprogram.submit.com/show/18",
+     "quote": "Have at least two years of hands-on GIS experience in conservation, natural resource management or a related field."
+    },
+    {
+     "url": "https://awfchuckwallprogram.submit.com/show/18",
+     "quote": "Be currently employed or attached to an organisation (NGO, government agency, research institution, private sector or community-based organisation)"
+    }
+   ]
+  },
+  {
+   "lead_id": "3daf4d27b904",
+   "decision": "CONFIRM",
+   "reason": "Organiser requires a current college student with US work authorization; the profile is a 2024 graduate, not recorded as enrolled, a DRC national and resident with no US authorization recorded.",
+   "evidence": [
+    {
+     "url": "https://fellows.thrivecap.com/",
+     "quote": "Current college student with US work authorization."
+    }
+   ]
+  },
+  {
+   "lead_id": "591588cbdcd0",
+   "decision": "CONFIRM",
+   "reason": "The fellowship requires an earned doctorate; the profile holds a Bachelor's degree.",
+   "evidence": [
+    {
+     "url": "https://www.anh-academy.org/workstreams/fellowships/round3",
+     "quote": "Eligible candidates may come from any country or background, with an earned doctorate in any field related to agriculture, nutrition or health."
+    }
+   ]
+  },
+  {
+   "lead_id": "3e122a18e45a",
+   "decision": "CONFIRM",
+   "reason": "SALTO course is only for inclusion organisations from Solidarity Corps programme countries and Eastern Partnership countries plus Norway; the DRC is in neither (the Slovakia session is closed).",
+   "evidence": [
+    {
+     "url": "https://www.salto-youth.net/rc/inclusion/inclusiontraining/volunteeringforall/",
+     "quote": "for inclusion organisations from Solidarity Corps programme countries (= European Union + Iceland, N-Macedonia, Turkey, Liechtenstein ) + from Eastern Partnership countries (= Armenia – Belarus – Georgia – Moldova - Ukraine + Norway)"
+    }
+   ]
+  },
+  {
+   "lead_id": "2d080ae48cc8",
+   "decision": "CONFIRM",
+   "reason": "CSC 2027 'Who Can Apply' requires a resident and citizen of a Commonwealth nation; the Commonwealth's member list does not include the Democratic Republic of the Congo.",
+   "evidence": [
+    {
+     "url": "https://cscaustralia.org/csc-2027/candidate-information/",
+     "quote": "A resident and citizen of a Commonwealth nation or territory"
+    },
+    {
+     "url": "https://cscaustralia.org/csc-2027/candidate-information/",
+     "quote": "early-to-mid career leaders from across the Commonwealth’s 56 nations and territories"
+    }
+   ]
+  },
+  {
+   "lead_id": "f4ff1d51bcf7",
+   "decision": "CONFIRM",
+   "reason": "Requires a higher-education diploma of the Federation Wallonie-Bruxelles and at least one year of residence in French-speaking Belgium; the profile has neither.",
+   "evidence": [
+    {
+     "url": "https://www.wbi.be/fr/actualites/offre-bourse-devenez-auxiliaire-conversation-langue-francaise-letranger",
+     "quote": "un diplôme de l'enseignement supérieur (minimum bachelier) de la Fédération Wallonie-Bruxelles"
+    },
+    {
+     "url": "https://www.wbi.be/fr/actualites/offre-bourse-devenez-auxiliaire-conversation-langue-francaise-letranger",
+     "quote": "Il y a lieu également de résider depuis au moins un an en Belgique francophone."
+    }
+   ]
+  },
+  {
+   "lead_id": "d2421b7c42ea",
+   "decision": "CONFIRM",
+   "reason": "Requires a diploma from Federation Wallonie-Bruxelles higher education and nationality of a Council of Europe member state; the DRC national with a Licence not from that system meets neither.",
+   "evidence": [
+    {
+     "url": "https://www.wbi.be/fr/actualites/offre-stage-bureau-du-conseil-leurope-tunis",
+     "quote": "Diplômé.e de l'enseignement supérieur financé ou organisé et subventionné par la Fédération Wallonie-Bruxelles (en Belgique)"
+    },
+    {
+     "url": "https://www.wbi.be/fr/actualites/offre-stage-bureau-du-conseil-leurope-tunis",
+     "quote": "Avoir la nationalité d’un État membre du Conseil de l’Europe"
+    }
+   ]
+  },
+  {
+   "lead_id": "1bffef48691a",
+   "decision": "CONFIRM",
+   "reason": "Only applicants from the listed Commonwealth countries may apply and the list (read in full today) does not include the DRC; citizenship or refugee status and permanent residence in an eligible country are required.",
+   "evidence": [
+    {
+     "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships-applications/",
+     "quote": "Please note that only applicants from the eligible countries listed below can apply for Commonwealth Shared Scholarships."
+    },
+    {
+     "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships-applications/",
+     "quote": "Be a citizen of or have been granted refugee status by an eligible Commonwealth country."
+    },
+    {
+     "url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships-applications/",
+     "quote": "Be permanently resident in an eligible Commonwealth country."
+    }
+   ]
+  },
+  {
+   "lead_id": "43430ccc7423",
+   "decision": "CONFIRM",
+   "reason": "The African Scholars Programme is limited to nationals of a closed list of African countries that does not include the DRC.",
+   "evidence": [
+    {
+     "url": "https://www.hertie-school.org/en/study/funding/full-scholarships/african-scholars-programme",
+     "quote": "Are nationals of one of the following African countries: Benin, Botswana, Burundi, Cape Verde, Côte d'Ivoire, Djibouti, Equatorial Guinea, Eswatini, Ethiopia, Gambia, Guinea, Guinea Bissau, Kenya, Liberia, Namibia, Nigeria, Rwanda, Senegal, Sierra Leone, Somalia, Somaliland, South Sudan, Sudan, Uganda or Zambia."
+    }
+   ]
+  },
+  {
+   "lead_id": "4dce148eeb23",
+   "decision": "CONFIRM",
+   "reason": "UTRIP requires current enrolment in a Bachelor's programme in a natural science or related field; the profile records a completed Business Administration degree and no enrolment. Plain reader gets HTTP 0; read with WebFetch.",
+   "evidence": [
+    {
+     "url": "https://www.s.u-tokyo.ac.jp/en/utrip/apply-now/index.html",
+     "quote": "Be enrolled in a natural science or related field.",
+     "via": "webfetch"
+    },
+    {
+     "url": "https://www.s.u-tokyo.ac.jp/en/utrip/apply-now/index.html",
+     "quote": "Be enrolled in and, after participating in UTRIP, be expected to return to, a Bachelor's degree program",
+     "via": "webfetch"
+    }
+   ]
+  },
+  {
+   "lead_id": "6ac48db5bc43",
+   "decision": "CONFIRM",
+   "reason": "Organiser page read today: secondary-level educators from listed countries only; the list has no Democratic Republic of the Congo, and a school director's leave approval is required.",
+   "evidence": [
+    {
+     "url": "https://www.fulbrightteacherexchanges.org/programs/tea",
+     "quote": "Secondary-level educators from participating countries and territories"
+    },
+    {
+     "url": "https://www.fulbrightteacherexchanges.org/programs/tea",
+     "quote": "Cambodia, Cameroon, Chile, Colombia, Costa Rica, Croatia, Czechia, Ecuador, Egypt, El Salvador"
+    },
+    {
+     "url": "https://www.fulbrightteacherexchanges.org/programs/tea",
+     "quote": "Leave Approval Form completed by completed by the applicant's school director or principal"
+    }
+   ]
+  },
+  {
+   "lead_id": "6b2245011f32",
+   "decision": "CONFIRM",
+   "reason": "Organiser page read today: secondary-level educators from listed countries only; the list has no Democratic Republic of the Congo, and a school director's leave approval is required.",
+   "evidence": [
+    {
+     "url": "https://www.fulbrightteacherexchanges.org/programs/tea",
+     "quote": "Secondary-level educators from participating countries and territories"
+    },
+    {
+     "url": "https://www.fulbrightteacherexchanges.org/programs/tea",
+     "quote": "Cambodia, Cameroon, Chile, Colombia, Costa Rica, Croatia, Czechia, Ecuador, Egypt, El Salvador"
+    },
+    {
+     "url": "https://www.fulbrightteacherexchanges.org/programs/tea",
+     "quote": "Leave Approval Form completed by completed by the applicant's school director or principal"
+    }
+   ]
+  },
+  {
+   "lead_id": "9e4760c7576d",
+   "decision": "CONFIRM",
+   "reason": "UKRI page read today: all fellowship applicants must hold a doctorate or evidence post-doctoral-level research experience; the profile has a bachelor's and short internships.",
+   "evidence": [
+    {
+     "url": "https://www.ukri.org/opportunity/sector-transition-ukri-policy-fellowships-2027/",
+     "quote": "hold a doctorate or equivalent research experience (see below for further information)"
+    },
+    {
+     "url": "https://www.ukri.org/opportunity/sector-transition-ukri-policy-fellowships-2027/",
+     "quote": "Applicants who wish to make a case for equivalency will need to demonstrate that they have achieved a post-doctoral level of research expertise and experience while working in a professional research role"
+    },
+    {
+     "url": "https://www.ukri.org/opportunity/sector-transition-ukri-policy-fellowships-2027/",
+     "quote": "resident in the UK when you apply, or will be resident in the UK for the duration of the project"
+    }
+   ]
+  },
+  {
+   "lead_id": "897230cb2bbc",
+   "decision": "CONFIRM",
+   "reason": "The page is a first-person blog article on mentorship dated May 9, 2025, with an opinion disclaimer; no call, deadline or application.",
+   "evidence": [
+    {
+     "url": "https://yali.state.gov/leading-with-purpose-how-authentic-mentorship-drives-growth/",
+     "quote": "Leading With Purpose: How Authentic Mentorship Drives Growth"
+    },
+    {
+     "url": "https://yali.state.gov/leading-with-purpose-how-authentic-mentorship-drives-growth/",
+     "quote": "The views and opinions expressed here do not necessarily reflect those of the YALI Network or the U.S. government."
+    }
+   ]
+  },
+  {
+   "lead_id": "ba90b4f6986b",
+   "decision": "CONFIRM",
+   "reason": "Organiser page read today: requires at least 7 years' work experience and a Master's degree; 2027 round closed.",
+   "evidence": [
+    {
+     "url": "https://mo.ibrahim.foundation/fellowships",
+     "quote": "minimum 7 years' of relevant work experience"
+    },
+    {
+     "url": "https://mo.ibrahim.foundation/fellowships",
+     "quote": "Fellowships are open annually to young professionals, mid-career and new executives from Africa with relevant work experience and a master’s degree."
+    },
+    {
+     "url": "https://mo.ibrahim.foundation/fellowships",
+     "quote": "The application process for the 2027 Fellowships is now closed."
+    }
+   ]
+  },
+  {
+   "lead_id": "477955f2193b",
+   "decision": "CONFIRM",
+   "reason": "Organiser page read today: entrepreneurs running a green enterprise, based and operating in eight East African countries; the DRC is not among them and the profile has no business.",
+   "evidence": [
+    {
+     "url": "https://fellowship.acumenacademy.org/green-rise-east-africa-fellowship",
+     "quote": "The Green RISE East Africa Fellowship is open to entrepreneurs working in Kenya, Uganda, Tanzania, Rwanda, Ethiopia, Burundi, South Sudan, and Somalia who are running green businesses"
+    },
+    {
+     "url": "https://fellowship.acumenacademy.org/green-rise-east-africa-fellowship",
+     "quote": "You are based and operating in East Africa (Burundi, Ethiopia, Kenya, Rwanda, Somalia, South Sudan, Tanzania, Uganda)."
+    }
+   ]
+  },
+  {
+   "lead_id": "1d2ca2849d02",
+   "decision": "CONFIRM",
+   "reason": "Organiser page read today: 5 to 8 years of professional media experience required; the profile has under one year of internships, none in media.",
+   "evidence": [
+    {
+     "url": "https://www.pbs.org/about/producing-pbs/accelerator-fellowship",
+     "quote": "Have five (5) to eight (8) years of professional experience as a producer, journalist, editor, or media executive."
+    }
+   ]
+  }
+ ]
+}

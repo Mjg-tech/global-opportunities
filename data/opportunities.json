@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-11-24",
+  "updated": "2026-12-02",
   "opportunities": [
     {
       "id": "abe-initiative-jica",
@@ -122,8 +122,8 @@
           "type": "Official"
         }
       ],
-      "eligibility_for_me": "POSSIBLY ELIGIBLE",
-      "eligibility_reason": "The programme targets people working in the private sector, government or higher education; the profile records internships but no current employer, so the applicant category is unclear. The JICA pages read publish no country list (the programme serves countries whose requests Japan approved); the DRC is not named on them, although a secondary source relays a JICA RDC call for last year's intake.",
+      "eligibility_for_me": "INSUFFICIENT INFORMATION",
+      "eligibility_reason": "No JICA call for the DRC and the 2027 intake was found, so the home-country selection criteria (age, degree, experience) could not be read; the Tokyo Tech page (2024 cycle) only says applicants must first pass the JICA home-country office selection.",
       "potential_issues": [
         "No DRC call for the 2027 intake was found on 19 November 2026; other countries' calls for the same intake have closed (South Africa: 28 September 2026), so the DRC call may already be past",
         "Applicant category (private sector, official or educator) must be justified",
@@ -1455,7 +1455,8 @@
         "Applications for 2027 close on 10 January 2027; no time or time zone is given",
         "Reserved for first-generation or limited-income applicants (self-identified)",
         "Age limit 18 to 29; the date on which age is counted is not stated",
-        "Live sessions need a reliable internet connection"
+        "Live sessions need a reliable internet connection",
+        "The FAQ on the programme page words the rule as 'currently enrolled in or recently graduated from a university program' ('recently' is not defined); the criteria list says 'enrolled in or graduated from'"
       ],
       "benefits": [
         "Live masterclasses and peer cohort",
@@ -1941,6 +1942,159 @@
       "notes": "[auto 2026-10-21] Cycle closed. The details below describe the previous cycle and must be re-verified when the next call opens. 2 November 2026 (rerun): the DRC page reads 'Applications for 2027-2028 Chevening Scholarships are now closed.' The scholarships page says 'Chevening Scholarships are fully-funded' without itemising fees, stipend or flights, hence no component is marked Covered.",
       "match_keywords": [
         "chevening"
+      ]
+    },
+    {
+      "id": "chinese-government-scholarship-2027-2028",
+      "title": "Chinese Government Scholarship 2027/2028 (CSC, study in China)",
+      "organization": "Government of the People's Republic of China (China Scholarship Council), applications through Chinese embassies",
+      "overview": "Chinese government scholarship for bachelor's, master's, doctoral and non-degree study at Chinese universities. Another Chinese embassy (Indonesia) states that the 2027/2028 round is open, with online application on campuschina.org and pre-admission from a university required. No notice from the Embassy of China in Kinshasa was found, so the DRC route (embassy quota or direct to a university), agency number and deadline are not confirmed.",
+      "category": [
+        "Scholarship"
+      ],
+      "subcategory": [
+        "Government scholarship",
+        "Study in China"
+      ],
+      "education_levels": [
+        "Master's",
+        "PhD"
+      ],
+      "country": "China",
+      "city": "Varies by Chinese university",
+      "region": "East Asia",
+      "continent": "Asia",
+      "location_type": "International travel",
+      "delivery_mode": "In-person",
+      "program_dates": "Academic year 2027/2028 (results reported for July to August 2027 on the Indonesian embassy's timeline).",
+      "application_deadline": "",
+      "deadline_utc": "",
+      "deadline_text": "No DRC deadline found. Reported by another embassy (Indonesia, not the DRC): online application on campuschina.org 'before February 14, 2027'; that date applies to the Indonesian agency and may differ for the DRC.",
+      "deadline_timezone": "Unknown / Not specified",
+      "opens_on": "",
+      "open_now": false,
+      "rolling": false,
+      "recurring": true,
+      "expected_next_cycle": "",
+      "last_cycle_deadline": "",
+      "status": "DATE UNKNOWN",
+      "funding_type": "Funding Unclear",
+      "funding_details": [
+        "The Indonesian embassy notice describes its own country programme as 'Full scholarship' that 'Does not include international travel expenses'; no page read for the DRC states what is covered for DRC applicants."
+      ],
+      "coverage": {
+        "tuition": "Not specified",
+        "stipend": "Not specified",
+        "flight": "Not specified",
+        "accommodation": "Not specified",
+        "meals": "Not specified",
+        "visa": "Not specified",
+        "insurance": "Not specified",
+        "local_transport": "Not specified"
+      },
+      "travel_funded": false,
+      "flight_funded": false,
+      "accommodation_funded": false,
+      "meals_funded": false,
+      "visa_funded": false,
+      "insurance_funded": false,
+      "local_transport_funded": false,
+      "participation_fee": "Unknown / Not specified",
+      "stipend": "Unknown / Not specified",
+      "eligibility": [
+        "Citizen of a country other than the People’s Republic of China, in good health",
+        "Master's: bachelor’s degree holder under 35; doctoral: master’s holder under 40",
+        "HSK Level 4 for Chinese-taught master's or doctoral programmes; IELTS/TOEFL or similar for other languages, per university",
+        "Pre-admission document from the Chinese university applied to",
+        "Study plan or research proposal, two recommendation letters for graduate programmes, medical form, non-criminal record certificate"
+      ],
+      "nationality_requirements": [
+        "Any country other than the People’s Republic of China (read on the Indonesian embassy notice; DRC-specific route not confirmed)"
+      ],
+      "age_requirement": "Master's: under 35 when applying (Indonesian embassy notice)",
+      "education_requirement": "Bachelor's degree for master's programmes",
+      "experience_requirement": "Not stated",
+      "language_requirement": "HSK Level 4 for Chinese-taught master's/doctoral programmes; certificates such as IELTS or TOEFL for programmes in other languages, per university",
+      "other_requirements": [
+        "Pre-admission document from a Chinese university",
+        "Notarized diploma and transcripts",
+        "Passport valid at least 12 months from expected start"
+      ],
+      "documents_required": [
+        "Application form",
+        "Passport page",
+        "Notarized diploma and transcripts",
+        "Language certificate",
+        "Pre-admission document",
+        "Study plan",
+        "Two recommendation letters (graduate programmes)",
+        "Physical examination form",
+        "Non-criminal record certificate"
+      ],
+      "application_process": [
+        "Choose universities and programmes on campuschina.org and obtain a pre-admission document",
+        "Submit the online application in the system under the agency number of your route (the DRC agency number was not found)",
+        "Ask the Embassy of China in Kinshasa whether it runs an embassy quota (Type A) for DRC citizens and by which date"
+      ],
+      "official_application_url": "https://www.campuschina.org",
+      "official_information_url": "https://id.china-embassy.gov.cn/eng/whjy/lxxx/202610/t20261027_12047772.htm",
+      "source_url": "https://id.china-embassy.gov.cn/eng/whjy/lxxx/202610/t20261027_12047772.htm",
+      "source_type": "Official",
+      "source_confidence": "MEDIUM",
+      "verification": "NEEDS VERIFICATION",
+      "sources": [
+        {
+          "label": "Embassy of China in Indonesia: 2027/2028 Chinese Government Scholarship Application (general rules; Indonesian agency dates)",
+          "url": "https://id.china-embassy.gov.cn/eng/whjy/lxxx/202610/t20261027_12047772.htm",
+          "type": "Official"
+        },
+        {
+          "label": "Embassy of China in the DRC (French home page, no scholarship notice seen 2026-11-30)",
+          "url": "https://cd.china-embassy.gov.cn/fra/",
+          "type": "Official"
+        }
+      ],
+      "eligibility_for_me": "POSSIBLY ELIGIBLE",
+      "eligibility_reason": "The general rules allow a bachelor's holder under 35 to apply for a master's programme, which the profile meets. The language certificate (HSK 4 or IELTS/TOEFL), the pre-admission from a Chinese university and the DRC application route are not established.",
+      "potential_issues": [
+        "No notice from the Embassy of China in Kinshasa was found; the deadline and the DRC agency number are unknown",
+        "Rules and the February 2027 date were read on the Indonesian embassy page, not on a DRC page",
+        "campuschina.org answered HTTP 412 to automated readers and could not be read",
+        "A pre-admission document from a Chinese university is needed before applying",
+        "Funding for DRC applicants not stated on any page read"
+      ],
+      "benefits": [
+        "Government scholarship for study in China (coverage for DRC applicants to be confirmed)"
+      ],
+      "relevance": {
+        "academic": "High",
+        "career": "Medium",
+        "travel": "High",
+        "networking": "Medium",
+        "funding": "Medium",
+        "accessibility": "Low",
+        "profile_fit": "Medium"
+      },
+      "relevance_reason": "A large government scholarship that a DRC bachelor's holder could use for a master's, but the route, dates and language requirements for the DRC are not confirmed.",
+      "travel_value": "High",
+      "career_value": "Medium",
+      "academic_value": "High",
+      "networking_value": "Medium",
+      "visa": {
+        "required": "Yes",
+        "support": "Unknown / Not specified"
+      },
+      "upfront_cost_risk": "Unknown / Not specified",
+      "action": "Open campuschina.org in a browser and ask the Embassy of China in Kinshasa whether DRC citizens apply through an embassy quota, under which agency number and by which date; meanwhile look for a Chinese university programme that will issue a pre-admission document.",
+      "last_verified": "2026-11-30",
+      "date_discovered": "2026-11-30",
+      "notes": "Scout B 2026-11-30: no DRC-specific CGS notice found; Kinshasa embassy home page (Chinese and French) lists no scholarship notice (latest item about the Mulan scholarship, a women-only award, 2026-11-20). Czech and other watchlist items in the cycle notes.",
+      "match_keywords": [
+        "chinese government scholarship",
+        "csc scholarship",
+        "china scholarship council",
+        "bourse du gouvernement chinois",
+        "campuschina"
       ]
     },
     {
@@ -3041,6 +3195,145 @@
       ]
     },
     {
+      "id": "east-africa-biodesign-fellowship-2027-2028",
+      "title": "East Africa Biodesign Fellowship 2027-2028",
+      "organization": "University of Global Health Equity (UGHE), with the University of Rwanda, Kenyatta University and Stanford Biodesign",
+      "overview": "Ten-month full-time health-technology innovation fellowship in Rwanda or Kenya for multidisciplinary fellows (clinical, engineering, business). The official page still describes the 2025 cohort; the 2027-2028 call and its 13 December 2026 deadline are reported by an aggregator only.",
+      "category": [
+        "Fellowship",
+        "Entrepreneurship"
+      ],
+      "subcategory": [
+        "Health innovation",
+        "Biodesign"
+      ],
+      "education_levels": [
+        "Open to all"
+      ],
+      "country": "Rwanda",
+      "city": "Butaro / Nairobi",
+      "region": "East Africa",
+      "continent": "Africa",
+      "location_type": "International travel",
+      "delivery_mode": "In-person",
+      "program_dates": "10 months (2027-2028 cohort, dates not confirmed on the official page)",
+      "application_deadline": "2026-12-13",
+      "deadline_utc": "",
+      "deadline_text": "Reported by secondary sources: Application Deadline: December 13, 2026. The official page still shows the 2025 cycle (deadline 2 August 2024).",
+      "deadline_timezone": "Unknown / Not specified",
+      "opens_on": "",
+      "open_now": true,
+      "rolling": false,
+      "recurring": true,
+      "expected_next_cycle": "",
+      "last_cycle_deadline": "2024-08-02",
+      "status": "CLOSING SOON",
+      "funding_type": "Funding Unclear",
+      "funding_details": [
+        "Official FAQ (2025 cycle): The Fellowship provides a modest stipend during the 10-month program. Amount not stated.",
+        "Reported by secondary sources: tuition is covered by the programme; the aggregator itself says to confirm this in the 2027-2028 call."
+      ],
+      "coverage": {
+        "tuition": "Not specified",
+        "stipend": "Covered",
+        "flight": "Not specified",
+        "accommodation": "Not specified",
+        "meals": "Not specified",
+        "visa": "Not specified",
+        "insurance": "Not specified",
+        "local_transport": "Not specified"
+      },
+      "travel_funded": false,
+      "flight_funded": false,
+      "accommodation_funded": false,
+      "meals_funded": false,
+      "visa_funded": false,
+      "insurance_funded": false,
+      "local_transport_funded": false,
+      "participation_fee": "No application fee (official FAQ, 2025 cycle)",
+      "stipend": "A modest stipend (amount not stated; official FAQ, 2025 cycle)",
+      "eligibility": [
+        "The program is open to applicants from all countries; priority to East African member states (FAQ, 2025 cycle)",
+        "Reported by secondary sources: professional or academic backgrounds in medicine, engineering, health sciences, business and entrepreneurship",
+        "Three reference names required"
+      ],
+      "nationality_requirements": [
+        "Open to applicants from all countries; priority to East African Countries Member States applicants (FAQ for the 2025 cycle)"
+      ],
+      "age_requirement": "Unknown / Not specified",
+      "education_requirement": "Reported by secondary sources: relevant professional or academic background (medicine, engineering, health sciences, business and entrepreneurship)",
+      "experience_requirement": "Unknown / Not specified",
+      "language_requirement": "Unknown / Not specified",
+      "other_requirements": [
+        "Full-time commitment for 10 months",
+        "Selected fellows secure their own visa for Rwanda or Kenya"
+      ],
+      "documents_required": [
+        "Three reference names (no letters at application, 2025 cycle)"
+      ],
+      "application_process": [
+        "Open the UGHE East Africa Biodesign page and look for the 2027-2028 application link; applications are reported to close on 13 December 2026"
+      ],
+      "official_application_url": "",
+      "official_information_url": "https://ughe.org/east-africa-biodesign-fellowship/",
+      "source_url": "https://ughe.org/east-africa-biodesign-fellowship/",
+      "source_type": "Official",
+      "source_confidence": "MEDIUM",
+      "verification": "NEEDS VERIFICATION",
+      "sources": [
+        {
+          "label": "UGHE: East Africa Biodesign Fellowship (official; FAQ still describes the 2025 cohort)",
+          "url": "https://ughe.org/east-africa-biodesign-fellowship/",
+          "type": "Official"
+        },
+        {
+          "label": "Opportunities For Africans: 2027-2028 call summary (deadline source)",
+          "url": "https://www.opportunitiesforafricans.com/the-east-africa-biodesign-fellowship-2027-2028-health-innovation-fellowship/",
+          "type": "Aggregator"
+        }
+      ],
+      "eligibility_for_me": "INSUFFICIENT INFORMATION",
+      "eligibility_reason": "The nationality sentence ('open to applicants from all countries') comes from the 2025 cohort's FAQ, and the discipline list for 2027-2028 comes from an aggregator. The 2027-2028 call itself was not read on the official page.",
+      "potential_issues": [
+        "2027-2028 deadline and terms appear only on an aggregator; the official page shows the 2025 cohort",
+        "Funding amount and tuition coverage for 2027-2028 not confirmed",
+        "Health-technology focus: fit with a Business Administration profile is unproven",
+        "Requires full-time relocation to Rwanda or Kenya for 10 months"
+      ],
+      "benefits": [
+        "Stanford Biodesign-based training",
+        "Stipend",
+        "Health innovation network"
+      ],
+      "relevance": {
+        "academic": "Medium",
+        "career": "Medium",
+        "travel": "Medium",
+        "networking": "High",
+        "funding": "Medium",
+        "accessibility": "Medium",
+        "profile_fit": "Low"
+      },
+      "relevance_reason": "A health-technology innovation fellowship in East Africa that welcomes business backgrounds, but the profile has no health or engineering experience and the 2027-2028 terms are unconfirmed.",
+      "travel_value": "Medium",
+      "career_value": "Medium",
+      "academic_value": "Medium",
+      "networking_value": "High",
+      "visa": {
+        "required": "Yes",
+        "support": "Selected applicants must apply for and secure their own visa (official FAQ, 2025 cycle); who pays is not stated"
+      },
+      "upfront_cost_risk": "Unknown for 2027-2028; no application fee in the 2025 cycle. Who pays visa and relocation costs is not stated.",
+      "action": "Open the UGHE page in a browser and look for the 2027-2028 call; if it is not there, email cegs@ughe.org to confirm the 13 December 2026 deadline before preparing an application.",
+      "last_verified": "2026-11-30",
+      "date_discovered": "2026-11-30",
+      "notes": "Reported by secondary sources: deadline 13 December 2026.",
+      "match_keywords": [
+        "east africa biodesign",
+        "biodesign fellowship"
+      ]
+    },
+    {
       "id": "ebuteli-fellowship",
       "title": "Ebuteli Fellowship, sixth edition (Kinshasa research institute)",
       "organization": "Ebuteli, Congolese research institute on politics, governance and violence (Kinshasa)",
@@ -3187,7 +3480,7 @@
         "support": "Not applicable"
       },
       "upfront_cost_risk": "None identified: no fee is mentioned",
-      "action": "Write the cover letter and the two-page research concept note today, then email one PDF (cover letter, detailed CV, copy of ID, concept note) to fellowship@ebuteli.org before Friday 30 October 2026, 23:59 Kinshasa time, with the subject 'Candidature Fellowship 6e éd.'. Check first that you can start full-time in November 2026.",
+      "action": "The sixth edition closed on 30 October 2026. Watch the Ebuteli website for the next call (the sixth asked for a cover letter, a detailed CV, a copy of ID and a research concept note of two pages maximum) and draft the concept note in advance.",
       "last_verified": "2026-10-29",
       "date_discovered": "2026-10-29",
       "notes": "Found on 29 October 2026 on the Ebuteli home page; it is not in any feed. According to the call, the programme has trained 16 fellows since February 2023. The fifth edition (PDF) asked for applications by Thursday 15 January 2026 and the same four documents. [auto 2026-11-14] Cycle closed. The details below describe the previous cycle and must be re-verified when the next call opens.",
@@ -4545,7 +4838,7 @@
       ],
       "official_application_url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
       "official_information_url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
-      "source_url": "https://www.campusfrance.org/en/the-france-excellence-eiffel-scholarship-program",
+      "source_url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
       "source_type": "Official",
       "source_confidence": "HIGH",
       "verification": "VERIFIED",
@@ -4642,7 +4935,7 @@
       "recurring": true,
       "expected_next_cycle": "",
       "last_cycle_deadline": "",
-      "status": "OPEN",
+      "status": "CLOSING SOON",
       "funding_type": "Funding Unclear",
       "funding_details": [
         "Not stated on the page read."
@@ -5901,7 +6194,7 @@
       "age_requirement": "At least 21",
       "education_requirement": "Unknown / Not specified",
       "experience_requirement": "Unknown / Not specified",
-      "language_requirement": "Unknown / Not specified",
+      "language_requirement": "The online application form must be written in English.",
       "other_requirements": [
         "Selected fellows must hold a valid passport and any required destination and transit visas before ICANN books travel"
       ],
@@ -5934,8 +6227,8 @@
           "type": "Official"
         }
       ],
-      "eligibility_for_me": "POSSIBLY ELIGIBLE",
-      "eligibility_reason": "Candidates from all regions are welcome (no country list), so the DRC is not excluded. The conditions are being at least 21, being 'interested in, or already engaged in' ICANN's work on policy, the Domain Name System and Internet security, and completing the ICANN Learn course(s); the profile records no interest in or engagement with Internet governance, so that criterion is unconfirmed.",
+      "eligibility_for_me": "INSUFFICIENT INFORMATION",
+      "eligibility_reason": "The programme page welcomes 'candidates from all regions and sectors' but gives no country list, so the DRC position is not settled by a sentence. The profile records only an age band under 30 (the minimum is 21), no interest in Internet governance and no ICANN Learn course, so the criteria cannot be assessed as met.",
       "potential_issues": [
         "No round is open to first-time applicants until 22 March 2027 (ICANN90)",
         "Needs a demonstrated interest in domain names and Internet policy, and the mandatory ICANN Learn course(s) completed",
@@ -5973,6 +6266,154 @@
       "notes": "2 November 2026 (rerun): fellowship page re-read; the ICANN88 round is closed, the ICANN89 Policy Forum round (5 November to 5 December 2026) is for Fellowship alumni only. Label lowered from LIKELY to POSSIBLY ELIGIBLE because interest in ICANN's work is not recorded in the profile. 9 November 2026 (source_changed flag): the dates table now lists ICANN90 (Adelaide, 30 Oct-4 Nov 2027) with a round from 22 March to 22 April 2027, the first one open to new applicants; the ICANN89 round is open but for alumni only. Eligibility now also lists the mandatory ICANN Learn course(s) and a limit of two previous fellowships. 19 November 2026 (source_changed flag): fellowship page re-read; the dates table is unchanged (ICANN90 round 22 March to 22 April 2027, 23:59 UTC, selection announced 28 June 2027; ICANN89 alumni-only round closes 5 December 2026; ICANN88 selections announced 10 November 2026). The change detected is probably the new 'ICANN88 ... Successful Candidates Announced' line and the 2026 alumni-survey link. The eligibility section opens with 'Candidates from all regions and sectors are welcome to apply' (nationality line updated). The Terms & Conditions and the FAQ, both linked from the programme page, were read for the first time and itemise the travel support (economy airfare and a single hotel room paid by ICANN, stipend up to USD 500, visa reimbursed up to USD 200, no insurance); coverage, stipend and funding details updated from them. The two pages differ on when the stipend is paid.",
       "match_keywords": [
         "icann fellowship"
+      ]
+    },
+    {
+      "id": "icma-scholarship-programme-2027",
+      "title": "ICMA Scholarship Programme 2027 (finance diplomas, online)",
+      "organization": "International Capital Market Association (ICMA)",
+      "overview": "Annual scholarship for 15 people aged 19 to 30 from Africa, Asia Pacific and Latin America to study one online ICMA Diploma (debt capital markets, securities and derivatives, financial market operations or sustainable finance) over 12 months. ICMA covers the course and examination fees.",
+      "category": [
+        "Scholarship",
+        "Training"
+      ],
+      "subcategory": [
+        "Finance diploma",
+        "Online"
+      ],
+      "education_levels": [
+        "Open to all"
+      ],
+      "country": "Switzerland",
+      "city": "Zurich",
+      "region": "Online",
+      "continent": "Europe",
+      "location_type": "Remote",
+      "delivery_mode": "Online",
+      "program_dates": "12 months, online, after selection in the last two weeks of January 2027",
+      "application_deadline": "2027-01-15",
+      "deadline_utc": "",
+      "deadline_text": "The deadline for submissions for the 2027 intake is 15 January 2027.",
+      "deadline_timezone": "Unknown / Not specified",
+      "opens_on": "",
+      "open_now": true,
+      "rolling": false,
+      "recurring": true,
+      "expected_next_cycle": "",
+      "last_cycle_deadline": "",
+      "status": "OPEN",
+      "funding_type": "Partially Funded",
+      "funding_details": [
+        "The ICMA Scholarship Programme will fully cover the course and examination fees for the relevant Diploma.",
+        "No stipend, travel or living costs are mentioned: the programme is online.",
+        "ICMA will only cover exam fees once for each level."
+      ],
+      "coverage": {
+        "tuition": "Covered",
+        "stipend": "Not specified",
+        "flight": "Not applicable",
+        "accommodation": "Not applicable",
+        "meals": "Not applicable",
+        "visa": "Not applicable",
+        "insurance": "Not specified",
+        "local_transport": "Not applicable"
+      },
+      "travel_funded": false,
+      "flight_funded": false,
+      "accommodation_funded": false,
+      "meals_funded": false,
+      "visa_funded": false,
+      "insurance_funded": false,
+      "local_transport_funded": false,
+      "participation_fee": "None stated on the page",
+      "stipend": "Unknown / Not specified",
+      "eligibility": [
+        "Open to all citizens of Africa, Asia Pacific and Latin America",
+        "Candidates must be between 19 and 30 years old at time of application",
+        "Good level of education (not necessarily a university degree)",
+        "Interest in financial markets and proficiency in English"
+      ],
+      "nationality_requirements": [
+        "Open to all citizens of Africa, Asia Pacific and Latin America (regions only, no country list)"
+      ],
+      "age_requirement": "Between 19 and 30 years old at time of application",
+      "education_requirement": "Good level of education (not necessarily a university degree)",
+      "experience_requirement": "Not required: candidates may be in full-time education, working in finance already or looking to move into it",
+      "language_requirement": "Proficiency in English",
+      "other_requirements": [
+        "Selection considers academic merit, evidence of interest in financial markets and financial need, among others"
+      ],
+      "documents_required": [
+        "Application form stating the diploma chosen",
+        "500-word statement",
+        "Curriculum Vitae including nationality and country of residence",
+        "Identification such as passport or national identity card",
+        "Academic records",
+        "Two reference letters"
+      ],
+      "application_process": [
+        "Download the application form",
+        "Send ALL documents in a single email to scholarships@icmagroup.org by 15 January 2027",
+        "Selection in the last two weeks of January 2027; results by 5 February 2027"
+      ],
+      "official_application_url": "https://www.icmagroup.org/executive-education/2027-scholarship-programme/",
+      "official_information_url": "https://www.icmagroup.org/executive-education/2027-scholarship-programme/",
+      "source_url": "https://www.icmagroup.org/executive-education/2027-scholarship-programme/",
+      "source_type": "Official",
+      "source_confidence": "HIGH",
+      "verification": "VERIFIED",
+      "sources": [
+        {
+          "label": "ICMA: 2027 Scholarship Programme (official, read 2026-11-30)",
+          "url": "https://www.icmagroup.org/executive-education/2027-scholarship-programme/",
+          "type": "Official"
+        },
+        {
+          "label": "Opportunities For Africans summary (lead only)",
+          "url": "https://www.opportunitiesforafricans.com/the-international-capital-market-association-icma-scholarship-programme-2027/",
+          "type": "Aggregator"
+        }
+      ],
+      "eligibility_for_me": "POSSIBLY ELIGIBLE",
+      "eligibility_reason": "The page opens the scholarship to citizens of 'Africa' without a country list, so the DRC is not named. The age band is 19 to 30 and the profile records only 'under 30'. The education criterion (not necessarily a degree) is met; English proficiency is stated, with no test score recorded.",
+      "potential_issues": [
+        "Nationality criterion names the region Africa only, not the DRC",
+        "Exact age not recorded: the lower limit is 19 and the upper limit is 30",
+        "Selection weighs financial need, which the profile does not record",
+        "All documents must arrive in a single email, otherwise the submission is rejected",
+        "Covers the diploma and exam fees only, no stipend"
+      ],
+      "benefits": [
+        "Internationally recognised ICMA Diploma",
+        "Online study over 12 months, no relocation"
+      ],
+      "relevance": {
+        "academic": "Medium",
+        "career": "High",
+        "travel": "Low",
+        "networking": "Medium",
+        "funding": "Medium",
+        "accessibility": "High",
+        "profile_fit": "Medium"
+      },
+      "relevance_reason": "An online finance qualification that fits a Business Administration graduate with business-analysis interests and no work-experience bar. It brings no travel and no stipend.",
+      "travel_value": "Low",
+      "career_value": "High",
+      "academic_value": "Medium",
+      "networking_value": "Medium",
+      "visa": {
+        "required": "No",
+        "support": "Not applicable"
+      },
+      "upfront_cost_risk": "None stated: the page lists no application fee.",
+      "action": "Open the ICMA page, check the age band and prepare the single email with the form, 500-word statement, CV, ID, academic records and two reference letters before 15 January 2027.",
+      "last_verified": "2026-11-30",
+      "date_discovered": "2026-11-30",
+      "notes": "",
+      "match_keywords": [
+        "icma scholarship",
+        "icma scholarship programme 2027",
+        "international capital market association scholarship"
       ]
     },
     {
@@ -6125,7 +6566,7 @@
       "id": "irex-community-solutions-program",
       "title": "Community Solutions Program",
       "organization": "IREX, sponsored by the U.S. Department of State",
-      "overview": "Professional fellowship in the United States for community leaders aged 27 to 39, funded by the U.S. Department of State. The 2027 application is open, but the Democratic Republic of the Congo is no longer on the eligible-country list.",
+      "overview": "Professional fellowship in the United States for community leaders aged 27 to 39, funded by the U.S. Department of State. The 2027 application is closed, and the Democratic Republic of the Congo is no longer on the eligible-country list.",
       "category": [
         "Fellowship",
         "Exchange",
@@ -6147,15 +6588,15 @@
       "program_dates": "2027, subject to confirmation: orientation 2-5 August, practicum 9 August - 29 October, End-of-Program Workshop 1-4 November 2027",
       "application_deadline": "",
       "deadline_utc": "",
-      "deadline_text": "'The application for the 2027 Community Solutions Program is now Open' (IREX page, 2 November 2026). Neither the IREX page nor csp.irex.org showed a closing date when read.",
+      "deadline_text": "IREX application information page (read 30 November 2026): 'The application for the 2027 Community Solutions Program is now closed.' The application system (csp.irex.org) says: 'The application period for the 2026-2027 Community Solutions Program is now closed.' No closing date was shown on either page when they were read as open on 2 and 9 November 2026.",
       "deadline_timezone": "Unknown / Not specified",
       "opens_on": "",
-      "open_now": true,
+      "open_now": false,
       "rolling": false,
       "recurring": true,
-      "expected_next_cycle": "",
+      "expected_next_cycle": "No 2028 call is announced on the IREX page read on 30 November 2026. The 2027 call was open in early November 2026 and closed by 30 November 2026; the eligible-country list is set each year by the U.S. Department of State.",
       "last_cycle_deadline": "",
-      "status": "OPEN",
+      "status": "UPCOMING",
       "funding_type": "Substantially Funded",
       "funding_details": [
         "'The program covers the cost of most expenses': J-1 visa support; round-trip travel from the home city to the U.S.; a monthly allowance for housing, meals and other living costs; accident and sickness health coverage; accessibility accommodations"
@@ -6224,7 +6665,7 @@
       "potential_issues": [
         "The DRC was dropped from the eligible-country list for 2027",
         "Five-year experience requirement and age 27 to 39",
-        "No closing date visible on the IREX page or the application site"
+        "No closing date was ever shown: the IREX page read 'now Open' on 2 and 9 November 2026 and 'now closed' on 30 November 2026, so the cycle ended between those readings"
       ],
       "benefits": [
         "Four-month U.S. fellowship",
@@ -6239,7 +6680,7 @@
         "accessibility": "Low",
         "profile_fit": "Low"
       },
-      "relevance_reason": "Fully funded travel to the U.S., but the DRC is not an eligible country for 2027 and the experience requirement is far above the profile. Kept so the record is recognised in feeds.",
+      "relevance_reason": "Travel to the U.S. with the organiser covering most expenses, but the DRC is not an eligible country for 2027 and the experience requirement is far above the profile. Kept so the record is recognised in feeds.",
       "travel_value": "Very High",
       "career_value": "High",
       "academic_value": "Low",
@@ -6249,8 +6690,8 @@
         "support": "J-1 visa support is provided."
       },
       "upfront_cost_risk": "Unknown / Not specified",
-      "action": "No action for 2027 (DRC not eligible). Check the country list again when the 2028 cycle opens.",
-      "last_verified": "2026-11-09",
+      "action": "No action for 2027: the application is closed and the DRC was not on the 2027 country list. Check the country list again when IREX opens the 2028 cycle.",
+      "last_verified": "2026-12-02",
       "date_discovered": "2026-10-02",
       "notes": "2 November 2026: the 2027 cycle opened (seen again in Opportunity Desk, Opportunities for Africans and Opportunities Corners feeds). Compared with the 2025 page, the DRC, Malawi, Sierra Leone, Tanzania, Zambia and Zimbabwe are no longer in the Africa list; Ethiopia and Rwanda were added. Experience requirement rose from two to five years. Contact: apply.csp@irex.org. Funding label lowered from Fully Funded to Substantially Funded: the organiser's wording is 'covers the cost of most expenses', not 'fully funded'. 9 November 2026 (source_changed flag): IREX page re-read; the 2027 call text, the Africa list (DRC not listed), ages 27-39, five years of experience and the funding wording are unchanged. csp.irex.org shows only a sign-in page, with no closing date.",
       "match_keywords": [
@@ -6293,7 +6734,7 @@
       "recurring": true,
       "expected_next_cycle": "",
       "last_cycle_deadline": "",
-      "status": "CLOSING SOON",
+      "status": "DEADLINE PASSED",
       "funding_type": "Participation Funded",
       "funding_details": [
         "The page does not use the words 'fully funded'. It says the fellowship gives 'access to training, resources, financial support and a network of mentors'",
@@ -8913,7 +9354,7 @@
       "recurring": true,
       "expected_next_cycle": "",
       "last_cycle_deadline": "",
-      "status": "CLOSING SOON",
+      "status": "DEADLINE PASSED",
       "funding_type": "Substantially Funded",
       "funding_details": [
         "Official financial-aid page: 'A limited number of EMJM scholarships are awarded to the highest-ranked applicants for the duration of the programme (24 months)', calculated on 'a monthly unit cost of 1400 EUR/month', a maximum of EUR 33,600; the contribution 'assists students in covering travel, visa, installation and subsistence costs, and any other costs'. 'EMJM scholarship recipients receive a full tuition-fee waiver.'",
@@ -8999,7 +9440,8 @@
         "The scholarship does not cover travel and visa costs to the consortium countries, nor the Study Visit and Winter School (EUR 600-1000 each)",
         "Degree grade must reach the Upper Second / 3.17 threshold",
         "An English test score must be uploaded with the application by 1 December 2026 ('Late submission of test scores is not permitted'); none is recorded and DRC citizens are not on the exemption list",
-        "The consortium urges applicants from visa-sensitive countries to use the first deadline"
+        "The consortium urges applicants from visa-sensitive countries to use the first deadline",
+        "The 1 December 2026 financial-aid deadline has passed: an application made now cannot be considered for financial aid in this cycle (the 15 April 2027 non-EU date is for applicants who do not wish to be considered for financial aid)"
       ],
       "benefits": [
         "Joint master's in public policy",
@@ -9025,7 +9467,7 @@
         "support": "Unknown / Not specified"
       },
       "upfront_cost_risk": "Unknown / Not specified",
-      "action": "Convert your degree average to a 4.0 scale and check that you hold an English test result (IELTS Academic 7, TOEFL iBT 95, Duolingo 130 or equivalent) that you can upload with the application, since late scores are not accepted. If both hold, apply before 1 December 2026, 23:59 CET, indicate the scholarship in the form, and budget for travel, visa, the study visit and the winter school, which the scholarship does not pay.",
+      "action": "The financial-aid deadline for the 2027-2029 cohort (1 December 2026, 23:59 CET) has passed. If you did not apply, the remaining non-EU date (15 April 2027, 23:59 CET) is only for applicants not seeking financial aid; otherwise prepare the grade conversion and an English test for the next cohort's financial-aid deadline.",
       "last_verified": "2026-11-19",
       "date_discovered": "2026-10-02",
       "notes": "2 November 2026 (rerun): the financial-aid page was read; the earlier label Fully Funded was not supported (limited awards, EUR 1,400 a month, travel and visa costs not covered), so it is now Substantially Funded. 9 November 2026: admissions calendar and financial-aid pages re-read; 1 December 2026, 23:59 CET and the scholarship terms unchanged. 19 November 2026: admissions calendar, admissions requirements, how-to-apply and financial-aid pages re-read. Dates unchanged (1 December 2026, 23:59 CET for financial aid; first-round decisions including the EMJM scholarship on 14 April 2027) and scholarship terms unchanged (EUR 1,400 a month, maximum EUR 33,600, full tuition waiver, insurance bought by the consortium; travel, visa, study visit and winter school not covered). The requirements page, compared in full, states what the record lacked: an English test score uploaded with the application and no late submission (TOEFL iBT 95, IELTS Academic 7, PTE 76, Duolingo 130, Cambridge C1/C2), an exemption list of citizens that does not include the DRC, Natural Sciences and Engineering degrees not eligible, social-science degrees preferred, and work experience preferred but not required. No CEU application fee for Mundus MAPP applicants; no separate scholarship application.",
@@ -10926,7 +11368,7 @@
       "expected_next_cycle": "Recurring programme; previous cycle closed on 2026-11-02.",
       "last_cycle_deadline": "2026-11-02",
       "status": "UPCOMING",
-      "funding_type": "Fully Funded",
+      "funding_type": "Funding Unclear",
       "funding_details": [
         "PCNS 'has allocated two fully funded places'",
         "Selected participants receive: a comprehensive fellows' program; roundtrip economy airfare; accommodation, meals, and in-country transportation",
@@ -10978,8 +11420,8 @@
       "official_information_url": "https://www.policycenter.ma/events/call-applications-raisina-young-fellows-programme-2027",
       "source_url": "https://www.policycenter.ma/events/call-applications-raisina-young-fellows-programme-2027",
       "source_type": "Official",
-      "source_confidence": "HIGH",
-      "verification": "PARTIALLY VERIFIED",
+      "source_confidence": "MEDIUM",
+      "verification": "NEEDS VERIFICATION",
       "sources": [
         {
           "label": "PCNS: Call for Applications, Raisina Young Fellows Programme 2027",
@@ -11000,7 +11442,8 @@
         "Minimum age 28",
         "Deadline 2 November 2026, 5:00 pm Casablanca time",
         "Visa for India and insurance not mentioned",
-        "The Google Form answers HTTP 401 (sign-in required) to a plain reader on 2 November 2026, so its questions and documents were not read"
+        "The Google Form answers HTTP 401 (sign-in required) to a plain reader on 2 November 2026, so its questions and documents were not read",
+        "The PCNS call page returned HTTP 404 on 29 and 30 November 2026 (removed after the cycle closed); the cycle's facts can no longer be re-read on the organiser's site"
       ],
       "benefits": [
         "Round-trip economy airfare, accommodation, meals and in-country transport",
@@ -11026,7 +11469,7 @@
         "support": "Unknown / Not specified"
       },
       "upfront_cost_risk": "Low: airfare, accommodation, meals and local transport are covered",
-      "action": "Closes today, 2 November 2026, 5:00 pm Casablanca time (16:00 UTC). Apply only if you are 28 to 35 and can show leadership achievements in politics, diplomacy, business, media, civil society or academia. The call page re-read on 2 November states no PCNS-membership or nationality condition; the Google Form itself could not be opened to check its questions.",
+      "action": "Nothing to do now: the 2027 call closed on 2 November 2026 and the PCNS call page has been removed. Look for a 2028 call on policycenter.ma in October 2027.",
       "last_verified": "2026-11-02",
       "date_discovered": "2026-10-26",
       "notes": "Part of the strategic partnership between PCNS, ORF and the Italian Institute for International Political Studies (ISPI), through which each institution nominates people for the others' programmes. 29 October 2026: the former page (pcns-youth-community-call-applications-raisina-young-fellows-programme-2027) returns 404 and the call now sits at the address above; the application form link is unchanged. 2 November 2026 (rerun, 12:00 UTC): call page re-read; the text is the same as on 29 October (age 28-35, two fully funded places, New Delhi 11-20 March 2027, response by 23 November). [auto 2026-11-17] Cycle closed. The details below describe the previous cycle and must be re-verified when the next call opens.",
@@ -11834,10 +12277,10 @@
       "program_dates": "Two-year master's programmes starting in autumn 2027",
       "application_deadline": "2026-11-29",
       "deadline_utc": "",
-      "deadline_text": "Émile Boutmy page: 'Deadline for master programme: 18 October (1st committee, results before December 20) or 29 November (2nd committee, results before March 2)'; the page gives no year. The international graduate deadlines page lists '29 Nov 2026' as an application-completion date (decision by 11 Feb 2027) and says Boutmy/Mastercard applicants must submit a complete application before the scholarship deadline. The general two-year master's deadline is 21 February 2027, 11:59pm Paris time, but that is too late for the scholarship.",
+      "deadline_text": "Émile Boutmy page (read 30 November 2026): 'Deadline for master programme : 18 October (1st committee, results before January 20) or 29 November (2nd committee, results before March 2).' The page gives no year (on 9 November 2026 it gave the 1st-committee results as 'before December 20'). The international graduate deadlines page lists '29 November 2026 , you will receive our decision before 11 February 2027' and says: 'If you are applying for a Boutmy or Mastercard scholarship for your two-year master's programme at Sciences Po, you must submit your application before the deadline of the scholarship, regardless of the selected programmes.' The general two-year master's closing date is 21 February 2027 (11.59pm, Paris time), too late for the scholarship.",
       "deadline_timezone": "Not stated for the scholarship (Paris time is used for programme deadlines)",
       "opens_on": "",
-      "open_now": true,
+      "open_now": false,
       "rolling": false,
       "recurring": true,
       "expected_next_cycle": "",
@@ -11970,7 +12413,7 @@
         "support": "Unknown / Not specified"
       },
       "upfront_cost_risk": "Application fee, possible language test, then living costs in Paris and the remaining tuition",
-      "action": "Check that your Licence average reaches 14/20 (70%), Sciences Po's minimum for DRC degrees. If it does, pick a two-year master's taught in French or bilingually, get a university certificate that the Licence was taught entirely in French, and submit a complete application with the Boutmy request before 29 November 2026; apply in the same cycle to the Mastercard Foundation programme at Sciences Po.",
+      "action": "The 2027 Boutmy deadline (29 November 2026) has passed. If you applied, watch for the committee result before 2 March 2027. Next cycle's dates are not announced (this cycle's committees closed on 18 October and 29 November); check them when published, and check your Licence average against the 14/20 minimum for DRC degrees beforehand.",
       "last_verified": "2026-11-09",
       "date_discovered": "2026-10-19",
       "notes": "9 November 2026: Boutmy page and deadlines page re-read; amounts (EUR 18,500 a year for two years) and the 18 October / 29 November committees unchanged. The Sciences Po minimum-results table gives '14/20 or 70%' for DRC degrees.",
@@ -12159,13 +12602,13 @@
       "program_dates": "2027/2028 academic year for the next call",
       "application_deadline": "",
       "deadline_utc": "",
-      "deadline_text": "No 2027/2028 call on 21 November 2026. The home page says 'Application is closed for the 2026/27 academic year.' The Apply page still shows the 2026/2027 timeline (application deadline 2026-01-15), and the latest news item on the News page is dated 29 September 2026.",
+      "deadline_text": "No 2027/2028 call is published yet (30 November 2026). Home page: 'Application for the 2027/28 academic year' 'will open soon.' and 'Application is closed for the 2026/27 academic year.' News item of 26 November 2026: 'Applications for the 2027/2028 Stipendium Hungaricum Scholarship Programme will open soon. Stay tuned!' The Apply page still shows the 2026/2027 timeline (application deadline 2026-01-15).",
       "deadline_timezone": "Central European Time (CET)",
       "opens_on": "",
       "open_now": false,
       "rolling": false,
       "recurring": true,
-      "expected_next_cycle": "The previous call opened on 17 November 2025 and closed on 15 January 2026 (2 pm CET). If the pattern holds, the next call could open in mid-November 2026 with a mid-January 2027 deadline. Not announced as of 9 November 2026.",
+      "expected_next_cycle": "The organiser states that the 2027/2028 application period 'will launch shortly' (news item, 26 November 2026); no opening or closing date is published. The previous call opened on 17 November 2025 and closed on 15 January 2026 (2 pm CET).",
       "last_cycle_deadline": "2026-01-15",
       "status": "UPCOMING",
       "funding_type": "Substantially Funded",
@@ -12220,7 +12663,7 @@
       "source_url": "https://stipendiumhungaricum.hu/apply/",
       "source_type": "Official",
       "source_confidence": "HIGH",
-      "verification": "VERIFIED",
+      "verification": "PARTIALLY VERIFIED",
       "sources": [
         {
           "label": "How to apply",
@@ -12246,6 +12689,16 @@
           "label": "Call for Applications 2026/27 - BA/MA (PDF, lists the eligible Sending Partners)",
           "url": "https://stipendiumhungaricum.hu/wp-content/uploads/2025/10/BA_MA_OTM_Call_for_Applications_2026_27.pdf",
           "type": "Official"
+        },
+        {
+          "label": "Stipendium Hungaricum news, 26 November 2026: 'Scholarship Applications Opening Soon'",
+          "url": "https://stipendiumhungaricum.hu/news/stipendium-hungaricum-scholarship-applications-opening-soon/",
+          "type": "Official"
+        },
+        {
+          "label": "Stipendium Hungaricum home page ('Application for the 2027/28 academic year will open soon')",
+          "url": "https://stipendiumhungaricum.hu/",
+          "type": "Official"
         }
       ],
       "eligibility_for_me": "POSSIBLY ELIGIBLE",
@@ -12254,7 +12707,8 @@
         "The stipend is about EUR 110 per month, so living costs need other funds",
         "Travel is not mentioned as covered",
         "Nomination by the DRC sending partner: procedure not verified",
-        "The host institution sets the language criteria; no language test score is recorded"
+        "The host institution sets the language criteria; no language test score is recorded",
+        "The 2027/2028 call is not published: eligibility, nomination, age and funding details come from the 2026/27 call and general programme pages and may change"
       ],
       "benefits": [
         "Tuition-free degree",
@@ -12280,7 +12734,7 @@
         "support": "Unknown / Not specified"
       },
       "upfront_cost_risk": "Flight and first months of living costs are likely to be self-funded.",
-      "action": "Look at the official site from November 2026 for the 2027/2028 call, and find out which DRC authority handles nominations.",
+      "action": "Check stipendiumhungaricum.hu every few days: the 2027/2028 call is announced as opening soon. When it opens, read the call for the deadline and find out which DRC authority handles nominations.",
       "last_verified": "2026-11-21",
       "date_discovered": "2026-10-02",
       "notes": "2 November 2026: the Apply page still shows only the 2026/2027 round (deadline 15 January 2026, 2 pm CET) and says there is one application deadline each year. No 2027/2028 call yet; the previous call opened on 17 November 2025. 2 November 2026 (rerun, Apply page re-read): FAQ confirms nomination by the sending country is required and that the online application and admission exams are free of charge; no 2027/2028 call yet. Label lowered from LIKELY to POSSIBLY ELIGIBLE. 9 November 2026 (source_changed flag): Apply, News and home pages re-read; no 2027/2028 call. The Apply page now lists Operational Regulations effective 31 August 2026. 21 November 2026 (re-verification): the plain reader returned HTTP 0 for stipendiumhungaricum.hu, so the Apply, About, News and home pages and the 2026/27 Call for Applications PDF were read with WebFetch (for the PDF, WebFetch's saved bytes were converted with pdftotext). No 2027/2028 call is announced: the home page still says the application is closed for 2026/27, the Apply page still shows the 2026/27 timeline (2026-01-15) and the Operational Regulations effective 31 August 2026, and the News page's newest item is dated 29 September 2026 (the home page shows that same story as 11 November 2026). The country list on the Sending partners page is a JavaScript selector that no reader could show; the DRC is named in the Sending Partners list on page 7 of the 2026/27 call (full-time programmes) and page 8 (partial studies). Funding and fee wording unchanged; coverage.accommodation lowered from Covered to Partially covered because the call makes the dormitory depend on capacity and says the HUF 40,000 contribution would not cover full rent in bigger cities. Added from the call: minimum age 18 on 31 August of the application year, bachelor's certificate for master's applicants, host-institution language criteria, nomination wording.",
@@ -13623,7 +14077,7 @@
       "recurring": true,
       "expected_next_cycle": "",
       "last_cycle_deadline": "",
-      "status": "CLOSING SOON",
+      "status": "DEADLINE PASSED",
       "funding_type": "Substantially Funded",
       "funding_details": [
         "Components listed on the page: 'Travel to and from The Netherlands'; 'Living allowance for the duration of the programme (24 months)'; 'Tuition fee coverage for the duration of the programme (24 months)'; 'Visa costs and costs for health insurance'",
@@ -13699,7 +14153,8 @@
         "Grade rule: First class honours and a GPA of 80% or higher; the degree grade is not recorded",
         "Unconditional admission to a Wageningen MSc is required; whether a Business Administration degree gives access to a suitable MSc was not confirmed",
         "Recipients are drawn by lottery after a final-stage selection; the number of scholarships is not stated",
-        "The page does not say 'fully funded': accommodation, meals and local transport are not itemised, and the allowance amount is not stated"
+        "The page does not say 'fully funded': accommodation, meals and local transport are not itemised, and the allowance amount is not stated",
+        "The 1 December 2026 MSc application deadline for this cycle has passed; a new application can no longer be considered for the 2027-28 Africa Scholarship Programme"
       ],
       "benefits": [
         "Travel, living allowance, tuition, visa and health insurance for 24 months (as listed on the page)",
@@ -13724,7 +14179,7 @@
         "support": "Visa costs are covered by the scholarship"
       },
       "upfront_cost_risk": "English test fee and MSc application costs; the scholarship decision comes only on 7 April 2027",
-      "action": "This week: check your Licence result against the rule (First class honours, GPA 80% or higher), book an English test (official results must reach Wageningen before 1 December 2026), and ask Wageningen's study advisers whether your degree gives access to a suitable MSc. If all three hold, submit the complete MSc application by 30 November 2026.",
+      "action": "The Africa Scholarship Programme deadline for 2027-28 (MSc application submitted before 1 December 2026) has passed. If you submitted a complete application in time, watch your email around March-April 2027; offers are made on 7 April 2027. Otherwise, before any next cycle, check your Licence result against the First class / 80% rule, plan an English test early and confirm that your degree gives access to a Wageningen MSc.",
       "last_verified": "2026-11-19",
       "date_discovered": "2026-10-29",
       "notes": "The same WUR page lists three other schemes: the Wageningen Excellence Scholarship, the ABF scholarship (by invitation only, no direct application, results in May 2027) and the NL Scholarship (EUR 5,000, 8 awards). None gives a DRC applicant a direct application route. The page was read through a text-extraction tool; local scripts could not open wur.nl. 2 November 2026 (rerun): the old address returns HTTP 308 to the new page above. The text was re-read in full with plain curl and matches the earlier reading; the former note that local scripts could not open wur.nl no longer applies. 9 November 2026: scholarships page re-read; ASP criteria, 1 December 2026 deadline, lottery and 7 April 2027 offer date unchanged. 19 November 2026 (source_changed flag): scholarships page re-read with WebFetch (the local plain reader now fails on a certificate-chain error, HTTP 0). The ASP is listed under 'Scholarships based on invitation (academic year 2027-2028)'; its criteria, the 'Before 1 December 2026.' MSc application deadline, the 'Around March–April 2027' final-stage notice, the lottery and the 'On 7 April 2027' offer date are unchanged. Other dated lines on the page (Excellence programme, ABF, NL Scholarship, a Virtual Open Day on 21 January 2027) do not concern the ASP.",
@@ -13732,6 +14187,145 @@
         "wageningen university africa scholarship",
         "wageningen africa scholarship",
         "wur africa scholarship"
+      ]
+    },
+    {
+      "id": "wef-early-careers-programme-spring-2027-geneva",
+      "title": "World Economic Forum Early Careers Programme, Spring 2027 cohort (Geneva)",
+      "organization": "World Economic Forum",
+      "overview": "Paid six-month full-time onsite programme in Geneva for early-career graduates. The positions are best suited to bachelor's and master's graduates with 1 to 2 years of cumulated experience (internships included). Areas: Stakeholder Management, Project and Community Management (including research and insights), Public Engagement, and Events and Experience.",
+      "category": [
+        "Internship",
+        "Leadership"
+      ],
+      "subcategory": [
+        "Paid graduate programme"
+      ],
+      "education_levels": [
+        "Bachelor's",
+        "Master's"
+      ],
+      "country": "Switzerland",
+      "city": "Geneva",
+      "region": "Western Europe",
+      "continent": "Europe",
+      "location_type": "International travel",
+      "delivery_mode": "In-person",
+      "program_dates": "6 months, start between 15 February and 15 March 2027",
+      "application_deadline": "2026-12-02",
+      "deadline_utc": "",
+      "deadline_text": "Applications will be accepted until Wednesday 2 December 2026.",
+      "deadline_timezone": "Unknown / Not specified",
+      "opens_on": "",
+      "open_now": true,
+      "rolling": false,
+      "recurring": true,
+      "expected_next_cycle": "",
+      "last_cycle_deadline": "",
+      "status": "CLOSING SOON",
+      "funding_type": "Funding Unclear",
+      "funding_details": [
+        "Paid employment: Monthly gross compensation of CHF 4’500 (salary and medical allowance).",
+        "Relocation, housing, flights and visa support are not mentioned on the posting."
+      ],
+      "coverage": {
+        "tuition": "Not applicable",
+        "stipend": "Covered",
+        "flight": "Not specified",
+        "accommodation": "Not specified",
+        "meals": "Not specified",
+        "visa": "Not specified",
+        "insurance": "Not specified",
+        "local_transport": "Not specified"
+      },
+      "travel_funded": false,
+      "flight_funded": false,
+      "accommodation_funded": false,
+      "meals_funded": false,
+      "visa_funded": false,
+      "insurance_funded": false,
+      "local_transport_funded": false,
+      "participation_fee": "None stated on the page",
+      "stipend": "CHF 4,500 gross per month (salary and medical allowance)",
+      "eligibility": [
+        "Positions best suited to bachelor's and master's graduates",
+        "Cumulated work experience of 1 to 2 years, internships included"
+      ],
+      "nationality_requirements": [
+        "Not stated on the posting; work authorisation for Switzerland not addressed"
+      ],
+      "age_requirement": "Unknown / Not specified",
+      "education_requirement": "Bachelor's or master's programme graduates (best suited)",
+      "experience_requirement": "1 to 2 years of cumulated work experience, inclusive of internships",
+      "language_requirement": "Unknown / Not specified",
+      "other_requirements": [
+        "Full-time onsite 6-month contract",
+        "Offers contingent on reference checks and background verification"
+      ],
+      "documents_required": [
+        "Resume",
+        "Responses to application questions"
+      ],
+      "application_process": [
+        "Apply through the Workday Apply link with a resume and answers to the application questions",
+        "Initial screening, asynchronous video interview, interviews with hiring manager and team, personality questionnaire, Talent Acquisition interview"
+      ],
+      "official_application_url": "https://weforum.wd3.myworkdayjobs.com/en-US/Forum_Careers/details/Early-Careers-Programme--Spring-2027-Cohort---Geneva_R4381",
+      "official_information_url": "https://weforum.wd3.myworkdayjobs.com/en-US/Forum_Careers/details/Early-Careers-Programme--Spring-2027-Cohort---Geneva_R4381",
+      "source_url": "https://weforum.wd3.myworkdayjobs.com/en-US/Forum_Careers/details/Early-Careers-Programme--Spring-2027-Cohort---Geneva_R4381",
+      "source_type": "Official",
+      "source_confidence": "MEDIUM",
+      "verification": "PARTIALLY VERIFIED",
+      "sources": [
+        {
+          "label": "World Economic Forum careers (Workday): Early Careers Programme, Spring 2027 Cohort - Geneva",
+          "url": "https://weforum.wd3.myworkdayjobs.com/en-US/Forum_Careers/details/Early-Careers-Programme--Spring-2027-Cohort---Geneva_R4381",
+          "type": "Official"
+        },
+        {
+          "label": "The same posting as served by the Forum's Workday site (text read 2026-12-02)",
+          "url": "https://weforum.wd3.myworkdayjobs.com/wday/cxs/weforum/Forum_Careers/job/Geneva/Early-Careers-Programme--Spring-2027-Cohort---Geneva_R4381",
+          "type": "Official"
+        }
+      ],
+      "eligibility_for_me": "POSSIBLY ELIGIBLE",
+      "eligibility_reason": "The posting suits bachelor's graduates with 1 to 2 years of cumulated experience including internships; the profile has a 2024 Bachelor's and under one year of internships. The posting states no nationality rule and does not address Swiss work authorisation, which the profile does not record.",
+      "potential_issues": [
+        "Deadline is 2 December 2026; no time of day or time zone seen in the posting text",
+        "The posting best suits 1 to 2 years of experience including internships; the profile records under one year",
+        "Swiss work permit and visa sponsorship not addressed on the posting",
+        "No relocation or housing support mentioned"
+      ],
+      "benefits": [
+        "Paid CHF 4,500 monthly gross",
+        "Work inside the World Economic Forum in Geneva"
+      ],
+      "relevance": {
+        "academic": "Low",
+        "career": "High",
+        "travel": "High",
+        "networking": "Very High",
+        "funding": "High",
+        "accessibility": "Low",
+        "profile_fit": "Medium"
+      },
+      "relevance_reason": "A paid early-career placement at an international organisation that matches a recent graduate with short internships; the functional areas lean to communications and events rather than the applicant's operations and analysis interests, and relocation costs fall on the applicant.",
+      "travel_value": "High",
+      "career_value": "High",
+      "academic_value": "Low",
+      "networking_value": "Very High",
+      "visa": {
+        "required": "Yes",
+        "support": "Unknown / Not specified"
+      },
+      "upfront_cost_risk": "Relocation to Geneva and a Swiss work permit are not addressed on the posting.",
+      "action": "Apply on the Workday posting with a resume by 2 December 2026 only if the experience gap and Swiss work authorisation are acceptable risks.",
+      "last_verified": "2026-12-02",
+      "date_discovered": "2026-11-30",
+      "notes": "Lead 3efa04693e60 (reported by scout E). Read in the headless browser only: readpage.py returns the Workday shell with no lines, so quotes cannot be checked by it; the judge may declare via browser.",
+      "match_keywords": [
+        "early careers programme",
+        "world economic forum early careers"
       ]
     },
     {
@@ -14520,12 +15114,12 @@
       "location_type": "International travel",
       "delivery_mode": "In-person",
       "program_dates": "20-23 January 2027",
-      "application_deadline": "2026-11-18",
+      "application_deadline": "2026-11-30",
       "deadline_utc": "",
-      "deadline_text": "CGDL home page: 'Fully Funded Deadline 18 NOVember 2026'. YGF 2027 page: 'Deadline for funded applications 20 NOVember 2026'. The two official pages disagree; the earlier date is recorded.",
+      "deadline_text": "Read 2 December 2026: neither the YGF 2027 page nor the CGDL home page shows an open deadline for funded applications to Paris; the home page offers funded seats for New York (to 15 March 2027) and guaranteed seats for Paris. Earlier reading, 30 November 2026: 'Final Deadline for funded applications' '30 NOVember 2026' (wording no longer on the page). Earlier still, 9 November 2026: 18 and 20 November 2026.",
       "deadline_timezone": "Unknown / Not specified",
       "opens_on": "",
-      "open_now": true,
+      "open_now": false,
       "rolling": false,
       "recurring": true,
       "expected_next_cycle": "",
@@ -14596,7 +15190,7 @@
           "type": "Official"
         },
         {
-          "label": "CGDL home page (deadline 18 November 2026; list of previous events)",
+          "label": "CGDL home page (read 2 December 2026: funded seats for New York, guaranteed seats for Paris; list of previous events)",
           "url": "https://thecgdl.org/",
           "type": "Official"
         }
@@ -14608,9 +15202,10 @@
         "Only 30 of 250 seats are fully funded and 40 partially funded (no airfare); the other 180 seats are sold for USD 399 to USD 999.99",
         "Fully funded delegates are reimbursed for travel 'after the event' (4 to 8 weeks after a form), so the airfare must be paid first",
         "The visa is 'solely the delegate's responsibility'; CGDL 'will only provide an invitation letter' (included in the funded packages, and also sold on its own as a 'Visa Invitation Only' package at USD 299.99 / 99.00)",
-        "The home page and the event page give different funded deadlines (18 and 20 November 2026)",
         "The organiser runs a series of similar paid events (Berlin 2026, Madrid 2026, Istanbul 2025, Geneva 2025) and describes itself as a public policy institute; no independent confirmation was read",
-        "Aggregators call it 'Fully Funded'; the organiser's own wording is a competitive 'Fully Funded' category inside a paid-registration forum"
+        "Aggregators call it 'Fully Funded'; the organiser's own wording is a competitive 'Fully Funded' category inside a paid-registration forum",
+        "The funded-application deadline keeps moving: 18 November 2026 (home page) and 20 November 2026 (event page) when read on 9 November, then a 'Final Deadline for funded applications' of 30 November 2026 on the event page read on 30 November",
+        "The funded-application deadline shown for Paris has changed between readings (18/20 November, then 30 November) and is no longer displayed on 2 December 2026"
       ],
       "benefits": [
         "Four days of workshops and policy masterclasses (as described by the organiser)",
@@ -14636,7 +15231,7 @@
       },
       "upfront_cost_risk": "High: non-refundable application fee, then airfare paid upfront and reimbursed 4 to 8 weeks after the event",
       "action": "Do not pay the fee on the strength of the 'Fully Funded' label. Listed as a warning: 30 funded seats of 250, a non-refundable application fee, airfare reimbursed only after the event, and a visa you must obtain yourself.",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-12-02",
       "date_discovered": "2026-11-02",
       "notes": "Found through an aggregator search on 2 November 2026 (several sites repeat '30 Fully Funded and 40 Partially Funded seats'); the organiser's own pages were then read. Not recommended. 9 November 2026: event, home and refund pages re-read; deadlines (18 and 20 November 2026), the USD 16.99 non-refundable fee, seat numbers and the after-event travel reimbursement are unchanged. Correction: the funded packages list 'Visa Invitation Letter and Support'; the separately sold item is a 'Visa Invitation Only' package for people who want the letter before confirming a seat.",
       "match_keywords": [
@@ -14648,5 +15243,5 @@
       ]
     }
   ],
-  "status_computed_on": "2026-12-01"
+  "status_computed_on": "2026-12-02"
 }

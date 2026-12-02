@@ -1,0 +1,57 @@
+{
+  "id": "chinese-government-scholarship-2027-2028",
+  "checked_on": "2026-12-02",
+  "criteria": [
+    {
+      "criterion": "nationality",
+      "requirement": "Citizen of any country other than the PRC (general rule on the Indonesian embassy notice).",
+      "applicant": "Citizen of the Democratic Republic of the Congo.",
+      "assessment": "MET",
+      "quote": "be a citizen of a country other than the People’s Republic of China, and be in good health both mentally and physically;",
+      "page": "https://id.china-embassy.gov.cn/eng/whjy/lxxx/202610/t20261027_12047772.htm"
+    },
+    {
+      "criterion": "age",
+      "requirement": "Bachelor's degree holder under 35 when applying for master's programmes.",
+      "applicant": "Recorded only as under 30.",
+      "assessment": "MET",
+      "quote": "be a bachelor’s degree holder under the age of 35 when applying for master’s programs;",
+      "page": "https://id.china-embassy.gov.cn/eng/whjy/lxxx/202610/t20261027_12047772.htm"
+    },
+    {
+      "criterion": "education",
+      "requirement": "Bachelor's degree for master's programmes.",
+      "applicant": "Bachelor's degree (Licence) in Business Administration, obtained in 2024.",
+      "assessment": "MET",
+      "quote": "be a bachelor’s degree holder under the age of 35 when applying for master’s programs;",
+      "page": "https://id.china-embassy.gov.cn/eng/whjy/lxxx/202610/t20261027_12047772.htm"
+    },
+    {
+      "criterion": "language_certificate",
+      "requirement": "HSK Level 4 for Chinese-taught master's programmes; other certificates per university for other languages.",
+      "applicant": "No IELTS, TOEFL or DELF score recorded; no HSK recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "A language certificate (HSK 4, IELTS or TOEFL) and the language of the target programme.",
+      "quote": "have acquired the Chinese proficiency of HSK Level 4 when applying for Chinese-taught master’s or doctoral programs;",
+      "page": "https://id.china-embassy.gov.cn/eng/whjy/lxxx/202610/t20261027_12047772.htm"
+    },
+    {
+      "criterion": "other",
+      "requirement": "A pre-admission document from the Chinese university applied to.",
+      "applicant": "Not recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "Whether a Chinese university has issued a pre-admission notice or invitation letter.",
+      "quote": "All applicants must provide a pre-admission document issued by the universities applying.",
+      "page": "https://id.china-embassy.gov.cn/eng/whjy/lxxx/202610/t20261027_12047772.htm"
+    }
+  ],
+  "cycles": [
+    {
+      "cycle": "2027/2028",
+      "state": "CONFIRMED CURRENT CYCLE",
+      "opens_on": "",
+      "quote": "The 2027/2028 Chinese Government Scholarship is now open for application.",
+      "page": "https://id.china-embassy.gov.cn/eng/whjy/lxxx/202610/t20261027_12047772.htm"
+    }
+  ]
+}

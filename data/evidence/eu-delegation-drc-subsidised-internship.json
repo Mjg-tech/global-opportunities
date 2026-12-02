@@ -1,0 +1,133 @@
+{
+  "id": "eu-delegation-drc-subsidised-internship",
+  "checked_on": "2026-12-02",
+  "criteria": [
+    {
+      "criterion": "nationality",
+      "requirement": "The call states no nationality rule; the internship is offered only in line with local law and the law of the intern's country of origin.",
+      "applicant": "Citizen of the Democratic Republic of the Congo.",
+      "assessment": "NOT STATED",
+      "quote": "Le stage ne peut être offert qu’en respect de la législation locale ainsi que la législation du pays d’origine.",
+      "page": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en"
+    },
+    {
+      "criterion": "residence",
+      "requirement": "Only candidates currently residing in the DRC or near Kinshasa are considered.",
+      "applicant": "Resident in the Democratic Republic of the Congo.",
+      "assessment": "MET",
+      "quote": "seuls les candidats résidant actuellement en République démocratique du Congo ou à proximité de Kinshasa seront pris en compte.",
+      "page": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en"
+    },
+    {
+      "criterion": "education",
+      "requirement": "A university degree, preferably in political science, international relations, humanities or information and communication sciences.",
+      "applicant": "Bachelor's degree (Licence) in Business Administration, obtained in 2024.",
+      "assessment": "MET",
+      "quote": "Diplôme universitaire de préférence dans les domaines suivants",
+      "page": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en"
+    },
+    {
+      "criterion": "discipline",
+      "requirement": "Preferred fields: political science, international relations, humanities, information and communication sciences (a preference on this call, not an exclusion).",
+      "applicant": "Business Administration.",
+      "assessment": "UNKNOWN",
+      "missing": "Whether the Delegation accepts a Business Administration degree; the call words the fields as a preference and Business Administration is not listed.",
+      "quote": "sciences politiques, relations internationales, sciences humaines ou sciences de l’information et de la communication",
+      "page": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en"
+    },
+    {
+      "criterion": "experience",
+      "requirement": "No more than one year of professional experience after the degree when the internship agreement is signed.",
+      "applicant": "Under one year in total of short internships and field assignments; no full-time employment.",
+      "assessment": "MET",
+      "quote": "Les candidats ne peuvent avoir plus d'un an d'expérience professionnelle après l'obtention de leur diplôme au moment de la signature de la convention de stage.",
+      "page": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en"
+    },
+    {
+      "criterion": "language",
+      "requirement": "Excellent French and good knowledge of English.",
+      "applicant": "French and English among recorded languages; proficiency level not recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "The applicant's proficiency level in French (excellent) and English (good); no test score recorded.",
+      "quote": "Excellente maitrise du français et bonne connaissance de l’anglais ;",
+      "page": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en"
+    },
+    {
+      "criterion": "other",
+      "requirement": "The general eligibility criteria for a paid traineeship (Article 8 of Decision ADMIN(2017)28) also apply.",
+      "applicant": "Not assessed.",
+      "assessment": "UNKNOWN",
+      "missing": "The text of Article 8 of Decision ADMIN(2017)28, which the call refers to but this page does not reproduce.",
+      "quote": "Avant de postuler veuillez examiner le site dédié ainsi que les critères généraux d'éligibilité pour un stage subventionné (Article 8 de la Décision ADMIN(2017)28 – Stage rémunéré)",
+      "page": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en"
+    },
+    {
+      "criterion": "age",
+      "requirement": "No age limit stated on the call page.",
+      "applicant": "Recorded only as under 30.",
+      "assessment": "NOT STATED"
+    }
+  ],
+  "funding": [
+    {
+      "item": "daily_allowance",
+      "arrangement": "Covered through an allowance",
+      "amount": "",
+      "currency": "",
+      "conditions": "Monthly subsistence grant; the amount is not stated on the call page.",
+      "quote": "Chaque stagiaire sélectionné(e) recevra une subvention mensuelle destinée à couvrir ses frais de subsistance.",
+      "page": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en"
+    },
+    {
+      "item": "airfare",
+      "arrangement": "Not covered",
+      "amount": "",
+      "currency": "",
+      "conditions": "All travel costs are borne by the intern.",
+      "quote": "Tous les coûts liés aux voyages, à l'obtention du visa, aux assurances et au logement seront à la charge du (de la) stagiaire.",
+      "page": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en"
+    },
+    {
+      "item": "visa_fees",
+      "arrangement": "Not covered",
+      "amount": "",
+      "currency": "",
+      "conditions": "Visa costs are borne by the intern.",
+      "quote": "Tous les coûts liés aux voyages, à l'obtention du visa, aux assurances et au logement seront à la charge du (de la) stagiaire.",
+      "page": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en"
+    },
+    {
+      "item": "insurance",
+      "arrangement": "Not covered",
+      "amount": "",
+      "currency": "",
+      "conditions": "Insurance costs are borne by the intern.",
+      "quote": "Tous les coûts liés aux voyages, à l'obtention du visa, aux assurances et au logement seront à la charge du (de la) stagiaire.",
+      "page": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en"
+    },
+    {
+      "item": "accommodation",
+      "arrangement": "Not covered",
+      "amount": "",
+      "currency": "",
+      "conditions": "Housing costs are borne by the intern; the placement is in Kinshasa.",
+      "quote": "Tous les coûts liés aux voyages, à l'obtention du visa, aux assurances et au logement seront à la charge du (de la) stagiaire.",
+      "page": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en"
+    }
+  ],
+  "out_of_pocket": "Unknown. Travel, visa, insurance and housing costs are the intern's; no amounts are stated, and the monthly subsistence grant amount is not stated.",
+  "cycles": [
+    {
+      "cycle": "next call",
+      "state": "NOT YET ANNOUNCED"
+    },
+    {
+      "cycle": "2026 call",
+      "state": "HISTORICAL CYCLE",
+      "opens_on": "2026-01-15",
+      "deadline": "2026-01-25",
+      "quote": "Délai pour l'envoi des candidatures : 25 janvier 2026.",
+      "page": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en"
+    }
+  ]
+}

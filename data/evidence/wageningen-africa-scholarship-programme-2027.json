@@ -1,0 +1,127 @@
+{
+  "id": "wageningen-africa-scholarship-programme-2027",
+  "checked_on": "2026-12-02",
+  "criteria": [
+    {
+      "criterion": "nationality",
+      "requirement": "A citizen of an African country; no country list is given for the ASP.",
+      "applicant": "Citizen of the Democratic Republic of the Congo.",
+      "assessment": "UNKNOWN",
+      "missing": "A sentence or list naming the DRC or all African countries; the ASP section says only 'a citizen of an African country'.",
+      "quote": "You are a citizen of an African country.",
+      "page": "https://www.wur.nl/en/education/master/study-expenses-masters/scholarships"
+    },
+    {
+      "criterion": "education",
+      "requirement": "A complete application to a Wageningen MSc submitted before 1 December 2026 and unconditional admission to that MSc programme.",
+      "applicant": "Bachelor's degree (Licence) in Business Administration, obtained in 2024; no MSc application recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "Whether the applicant has applied and whether a Business Administration degree gives unconditional admission to a Wageningen MSc.",
+      "quote": "You are unconditionally admitted to this MSc programme.",
+      "page": "https://www.wur.nl/en/education/master/study-expenses-masters/scholarships"
+    },
+    {
+      "criterion": "education",
+      "requirement": "A First class honours degree and a GPA of 80% or higher in a bachelor's degree.",
+      "applicant": "Degree grade not recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "The Licence grade (class and GPA percentage).",
+      "quote": "You are an excellent student with a First class honours degree and a GPA of 80% or higher in a bachelor's degree.",
+      "page": "https://www.wur.nl/en/education/master/study-expenses-masters/scholarships"
+    },
+    {
+      "criterion": "graduation",
+      "requirement": "Bachelor's degree completed before 1 December 2026 and the diploma uploaded with the MSc application.",
+      "applicant": "Bachelor's degree (Licence) obtained in 2024.",
+      "assessment": "MET",
+      "quote": "You must have completed your Bachelor's degree before 1 December 2026 and uploaded your Bachelor's diploma as part of your complete Master's application before this deadline.",
+      "page": "https://www.wur.nl/en/education/master/study-expenses-masters/scholarships"
+    },
+    {
+      "criterion": "language_certificate",
+      "requirement": "Official English language test results available before 1 December 2026 and uploaded with the MSc application.",
+      "applicant": "No IELTS, TOEFL or DELF score recorded; English is a recorded language.",
+      "assessment": "UNKNOWN",
+      "missing": "An official English test result (none recorded) or a qualifying exemption.",
+      "quote": "Your official English language test results must be available before 1 December 2026 so they can be uploaded as part of your Master's application.",
+      "page": "https://www.wur.nl/en/education/master/study-expenses-masters/scholarships"
+    },
+    {
+      "criterion": "other",
+      "requirement": "Preference is given to students who have not obtained a master's degree yet.",
+      "applicant": "Highest degree is a Bachelor's; no master's recorded.",
+      "assessment": "MET",
+      "quote": "Preference is given to students who have not obtained a master’s degree",
+      "page": "https://www.wur.nl/en/education/master/study-expenses-masters/scholarships"
+    },
+    {
+      "criterion": "age",
+      "requirement": "No age limit stated in the ASP section.",
+      "applicant": "Recorded only as under 30.",
+      "assessment": "NOT STATED"
+    },
+    {
+      "criterion": "experience",
+      "requirement": "No work experience requirement stated in the ASP section.",
+      "applicant": "Under one year of internships.",
+      "assessment": "NOT STATED"
+    }
+  ],
+  "funding": [
+    {
+      "item": "tuition",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "Tuition fee coverage for 24 months, for selected recipients only; recipients are chosen by lottery after a final-stage selection.",
+      "quote": "Tuition fee coverage for the duration of the programme (24 months)",
+      "page": "https://www.wur.nl/en/education/master/study-expenses-masters/scholarships"
+    },
+    {
+      "item": "daily_allowance",
+      "arrangement": "Covered through an allowance",
+      "amount": "",
+      "currency": "",
+      "conditions": "Living allowance for 24 months; the amount is not stated.",
+      "quote": "Living allowance for the duration of the programme (24 months)",
+      "page": "https://www.wur.nl/en/education/master/study-expenses-masters/scholarships"
+    },
+    {
+      "item": "airfare",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "Listed among what the Africa Scholarship Programme provides; how it is paid (ticket or reimbursement) is not stated.",
+      "quote": "Travel to and from The Netherlands",
+      "page": "https://www.wur.nl/en/education/master/study-expenses-masters/scholarships"
+    },
+    {
+      "item": "visa_fees",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "Listed among what the Africa Scholarship Programme provides; how it is paid is not stated.",
+      "quote": "Visa costs and costs for health insurance",
+      "page": "https://www.wur.nl/en/education/master/study-expenses-masters/scholarships"
+    },
+    {
+      "item": "insurance",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "Listed among what the Africa Scholarship Programme provides; how it is paid is not stated.",
+      "quote": "Visa costs and costs for health insurance",
+      "page": "https://www.wur.nl/en/education/master/study-expenses-masters/scholarships"
+    }
+  ],
+  "out_of_pocket": "Unknown. The English test fee and any MSc application costs fall on the applicant before the 7 April 2027 offer; accommodation, meals and local transport are not itemised and no amounts are stated.",
+  "cycles": [
+    {
+      "cycle": "MSc 2027-28",
+      "state": "CONFIRMED CURRENT CYCLE",
+      "deadline": "2026-12-01",
+      "quote": "Only the MSc applications that have been submitted before this deadline will be assessed by the WU scholarship selection committee.",
+      "page": "https://www.wur.nl/en/education/master/study-expenses-masters/scholarships"
+    }
+  ]
+}

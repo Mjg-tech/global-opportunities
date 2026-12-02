@@ -1,0 +1,156 @@
+{
+  "id": "mundus-mapp-2027",
+  "checked_on": "2026-12-02",
+  "criteria": [
+    {
+      "criterion": "nationality",
+      "requirement": "Open to both European and third-country national students.",
+      "applicant": "Citizen of the Democratic Republic of the Congo.",
+      "assessment": "UNKNOWN",
+      "missing": "A sentence naming the DRC or all nationalities; the page says European and third-country nationals are welcome, which implies no nationality bar but gives no country list.",
+      "quote": "Mundus MAPP is open to both European and third country national students.",
+      "page": "https://www.mundusmapp.org/admissions-requirements/"
+    },
+    {
+      "criterion": "residence",
+      "requirement": "Residence at the time of application must differ from the countries of the chosen study track; proof of residence before enrolment.",
+      "applicant": "Resident in the Democratic Republic of the Congo.",
+      "assessment": "MET",
+      "quote": "You are eligible to apply if your residence (at the time of application/enrollment) is different from the countries involved in your study track.",
+      "page": "https://www.mundusmapp.org/admissions-requirements/"
+    },
+    {
+      "criterion": "education",
+      "requirement": "A Bachelor's degree of at least three years of study at a recognised institution.",
+      "applicant": "Bachelor's degree (Licence) in Business Administration, obtained in 2024; length of the programme not recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "The length of the Licence programme (three years or more) and the institution's recognition.",
+      "quote": "candidates need to have a Bachelors degree comprising at least three years of studies at a recognized university or institute of higher education.",
+      "page": "https://www.mundusmapp.org/admissions-requirements/"
+    },
+    {
+      "criterion": "education",
+      "requirement": "At least class 2.1 / Upper Second and a GPA of at least 3.17 out of 4.0 or equivalent, given on a 4.0 scale.",
+      "applicant": "Degree grade not recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "The Licence grade, converted to the 4.0 scale.",
+      "quote": "Applicants must have obtained at least class 2.1/Upper Second (if applicable), and a GPA of at least 3.17/4.0 or equivalent.",
+      "page": "https://www.mundusmapp.org/admissions-requirements/"
+    },
+    {
+      "criterion": "discipline",
+      "requirement": "Bachelor's degrees in Natural Sciences or Engineering are not eligible; social sciences or equivalent are preferred.",
+      "applicant": "Business Administration.",
+      "assessment": "MET",
+      "quote": "Candidates with a Bachelors degree in Natural Sciences or Engineering are not eligible to apply.",
+      "page": "https://www.mundusmapp.org/admissions-requirements/"
+    },
+    {
+      "criterion": "language_certificate",
+      "requirement": "An English test score submitted with the application (for example IELTS Academic 7 or TOEFL iBT 95), unless exempt; late scores are not accepted. The DRC is not on the exempt-country list.",
+      "applicant": "No IELTS, TOEFL or DELF score recorded; English is a recorded language.",
+      "assessment": "UNKNOWN",
+      "missing": "An English test score meeting the listed minimum (none recorded), or an English-taught degree from a listed country that qualifies for a waiver (not recorded).",
+      "quote": "Test scores must be submitted as part of the online application. Late submission of test scores is not permitted.",
+      "page": "https://www.mundusmapp.org/admissions-requirements/"
+    },
+    {
+      "criterion": "experience",
+      "requirement": "Work experience is not an eligibility requirement.",
+      "applicant": "Under one year of internships and field assignments.",
+      "assessment": "MET",
+      "quote": "Work experience is not an eligibility requirement but candidates with relevant work experience will be given preference.",
+      "page": "https://www.mundusmapp.org/admissions-requirements/"
+    },
+    {
+      "criterion": "age",
+      "requirement": "No age limit stated on the requirements page.",
+      "applicant": "Recorded only as under 30.",
+      "assessment": "NOT STATED"
+    }
+  ],
+  "funding": [
+    {
+      "item": "tuition",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "Full tuition-fee waiver only for EMJM scholarship recipients, a limited number of top-ranked applicants; the separate institutional scholarship gives a 50% waiver without a stipend, one per study track.",
+      "quote": "EMJM scholarship recipients receive a full tuition-fee waiver.",
+      "page": "https://www.mundusmapp.org/financial-aid/"
+    },
+    {
+      "item": "daily_allowance",
+      "arrangement": "Covered through an allowance",
+      "amount": "1400",
+      "currency": "EUR",
+      "conditions": "Per month for 24 months, maximum EUR 33,600, for EMJM recipients only; the same sum has to cover travel, visa, installation and subsistence costs.",
+      "quote": "A limited number of EMJM scholarships are awarded to the highest-ranked applicants for the duration of the programme (24 months).",
+      "page": "https://www.mundusmapp.org/financial-aid/"
+    },
+    {
+      "item": "accommodation",
+      "arrangement": "Partially covered",
+      "amount": "",
+      "currency": "",
+      "conditions": "No separate housing payment; installation and subsistence come out of the monthly contribution.",
+      "quote": "This 1400 EUR monthly contribution assists students in covering travel, visa, installation and subsistence costs, and any other costs.",
+      "page": "https://www.mundusmapp.org/financial-aid/"
+    },
+    {
+      "item": "meals",
+      "arrangement": "Partially covered",
+      "amount": "",
+      "currency": "",
+      "conditions": "Subsistence is covered only through the monthly contribution.",
+      "quote": "This 1400 EUR monthly contribution assists students in covering travel, visa, installation and subsistence costs, and any other costs.",
+      "page": "https://www.mundusmapp.org/financial-aid/"
+    },
+    {
+      "item": "insurance",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "Health insurance for all enrolled students for the duration of the studies, plus 2 weeks before and 2 months after.",
+      "quote": "Health insurance – in accordance with the EACEA minimum requirements for health insurance – for the duration of the studies (plus 2 weeks prior and 2 months after) is purchased by the Mundus MAPP Consortium for all enrolled students.",
+      "page": "https://www.mundusmapp.org/financial-aid/"
+    },
+    {
+      "item": "airfare",
+      "arrangement": "Not covered",
+      "amount": "",
+      "currency": "",
+      "conditions": "The page lists travel as not covered by the EMJM scholarship while also saying the monthly contribution assists with travel costs; travel between home country and the consortium countries and to the Year 2 university.",
+      "quote": "Travel and visa costs between students’ home countries and the consortium countries, and when moving to Year 2 university",
+      "page": "https://www.mundusmapp.org/financial-aid/"
+    },
+    {
+      "item": "visa_fees",
+      "arrangement": "Not covered",
+      "amount": "",
+      "currency": "",
+      "conditions": "Visa costs between the home country and the consortium countries are listed as not covered; the monthly contribution may be used for them.",
+      "quote": "Travel and visa costs between students’ home countries and the consortium countries, and when moving to Year 2 university",
+      "page": "https://www.mundusmapp.org/financial-aid/"
+    },
+    {
+      "item": "other_support",
+      "arrangement": "Not covered",
+      "amount": "",
+      "currency": "",
+      "conditions": "Study Visit (spring term, Year 1) and Winter School (winter term, Year 2) each cost about EUR 600 to 1000 depending on destination and are paid by students.",
+      "quote": "Study Visit, in the range of 600-1000 EUR (depending on the students’ choice of destination), taking place in the spring term of Year 1",
+      "page": "https://www.mundusmapp.org/financial-aid/"
+    }
+  ],
+  "out_of_pocket": "Study Visit about EUR 600-1000 and Winter School about EUR 600-1000 (each depending on destination); travel and visa costs between the home country and the consortium countries and to the Year 2 university (amounts not stated); everything above the EUR 1,400 monthly contribution if awarded. Without an EMJM award the tuition fee applies (amount not read).",
+  "cycles": [
+    {
+      "cycle": "2027-2029 cohort",
+      "state": "CONFIRMED CURRENT CYCLE",
+      "deadline": "2026-12-01",
+      "quote": "We are now open to applications for the 2027-2029 Mundus MAPP cohort.",
+      "page": "https://www.mundusmapp.org/admissions-calendar/"
+    }
+  ]
+}

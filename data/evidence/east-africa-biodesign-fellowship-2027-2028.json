@@ -1,0 +1,55 @@
+{
+  "id": "east-africa-biodesign-fellowship-2027-2028",
+  "checked_on": "2026-12-02",
+  "criteria": [
+    {
+      "criterion": "nationality",
+      "requirement": "Open to applicants from all countries, with priority to East African member states (FAQ, 2025 cohort).",
+      "applicant": "Citizen of the Democratic Republic of the Congo.",
+      "assessment": "UNKNOWN",
+      "quote": "The program is open to applicants from all countries.",
+      "page": "https://ughe.org/east-africa-biodesign-fellowship/",
+      "missing": "the nationality rule of the 2027-2028 call (the sentence quoted is from the 2025 cohort's FAQ)"
+    },
+    {
+      "criterion": "discipline",
+      "requirement": "Professional or academic background relevant to health technology, including business and entrepreneurship (aggregator, 2027-2028 call).",
+      "applicant": "Bachelor's degree (Licence) in Business Administration, obtained in 2024.",
+      "assessment": "UNKNOWN",
+      "missing": "The official 2027-2028 call wording on disciplines, and whether health-sector experience is expected.",
+      "quote": "Business and entrepreneurship",
+      "page": "https://www.opportunitiesforafricans.com/the-east-africa-biodesign-fellowship-2027-2028-health-innovation-fellowship/"
+    }
+  ],
+  "funding": [
+    {
+      "item": "daily_allowance",
+      "arrangement": "Covered through an allowance",
+      "amount": "",
+      "currency": "",
+      "conditions": "Amount not stated; FAQ for the 2025 cohort",
+      "quote": "The Fellowship provides a modest stipend during the 10-month program.",
+      "page": "https://ughe.org/east-africa-biodesign-fellowship/"
+    },
+    {
+      "item": "visa_fees",
+      "arrangement": "Unknown",
+      "amount": "",
+      "currency": "",
+      "conditions": "Fellows must obtain the visa; who pays is not stated",
+      "quote": "All selected applicants will be responsible for applying for and securing the necessary visa that will allow them to attend the in-person program in Rwanda or Kenya.",
+      "page": "https://ughe.org/east-africa-biodesign-fellowship/"
+    }
+  ],
+  "out_of_pocket": "Unknown. The official FAQ states no application fee; visa costs and relocation costs are not addressed.",
+  "cycles": [
+    {
+      "cycle": "2025 cohort",
+      "state": "HISTORICAL CYCLE",
+      "opens_on": "",
+      "deadline": "2024-08-02",
+      "quote": "The deadline to apply is Friday, August 2, 2024, 23:59 CAT/ Saturday, August 3, 2024, 00:59 EAT.",
+      "page": "https://ughe.org/east-africa-biodesign-fellowship/"
+    }
+  ]
+}

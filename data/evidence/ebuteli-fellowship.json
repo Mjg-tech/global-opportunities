@@ -1,0 +1,72 @@
+{
+  "id": "ebuteli-fellowship",
+  "checked_on": "2026-12-02",
+  "criteria": [
+    {
+      "criterion": "nationality",
+      "requirement": "Must be a DRC national.",
+      "applicant": "Democratic Republic of the Congo (nationality).",
+      "assessment": "MET",
+      "quote": "Être ressortissant de la RDC ;",
+      "page": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises"
+    },
+    {
+      "criterion": "age",
+      "requirement": "Aged 18 to 30.",
+      "applicant": "Recorded only as under 30.",
+      "assessment": "UNKNOWN",
+      "missing": "exact age (must be between 18 and 30)",
+      "quote": "Être âgé de 18 à 30 ans ;",
+      "page": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises"
+    },
+    {
+      "criterion": "education",
+      "requirement": "At least a university degree in a field relevant to Ebuteli's research.",
+      "applicant": "Bachelor's degree (Licence) in Business Administration obtained in 2024.",
+      "assessment": "UNKNOWN",
+      "missing": "whether Business Administration counts as a field relevant to Ebuteli's research (politics, economic governance, armed violence)",
+      "quote": "Être titulaire d’au moins un diplôme universitaire dans un domaine d’étude concerné par le champ de recherche d’Ebuteli ;",
+      "page": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises"
+    },
+    {
+      "criterion": "language",
+      "requirement": "Speak fluently and write correct French.",
+      "applicant": "French is a recorded language; fluency level not recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "French proficiency level (no test score recorded)",
+      "quote": "Parler couramment et écrire correctement le français ;",
+      "page": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises"
+    },
+    {
+      "criterion": "other",
+      "requirement": "Submit an original research concept note and be available full time for the sixth edition planned for November 2026.",
+      "applicant": "Not recorded in the profile.",
+      "assessment": "UNKNOWN",
+      "missing": "a research concept note, and full-time availability",
+      "quote": "Soumettre une note conceptuelle d’un projet de recherche, distinct de tout travail réalisé dans le cadre de ses études ;",
+      "page": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises"
+    }
+  ],
+  "funding": [
+    {
+      "item": "daily_allowance",
+      "arrangement": "Covered through an allowance",
+      "amount": "",
+      "currency": "",
+      "conditions": "Amount not stated on the page; the allowance covers costs of taking part. Programme based mainly in Kinshasa.",
+      "quote": "Allocation financière : chaque fellow reçoit une allocation financière pour couvrir les frais liés à la participation au programme.",
+      "page": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises"
+    }
+  ],
+  "out_of_pocket": "Unknown. The page states no fee; travel, housing and meals are not itemised.",
+  "cycles": [
+    {
+      "cycle": "6th edition (2026)",
+      "state": "HISTORICAL CYCLE",
+      "opens_on": "",
+      "deadline": "2026-10-30",
+      "quote": "jusqu’au vendredi 30 octobre 2026 à 23h59’ (heure de Kinshasa)",
+      "page": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises"
+    }
+  ]
+}

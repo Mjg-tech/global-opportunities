@@ -1,0 +1,123 @@
+{
+  "id": "france-excellence-eiffel-2027",
+  "checked_on": "2026-12-02",
+  "criteria": [
+    {
+      "criterion": "nationality",
+      "requirement": "Foreign (non-French) students; the page names no country list.",
+      "applicant": "Citizen of the Democratic Republic of the Congo.",
+      "assessment": "UNKNOWN",
+      "missing": "A sentence naming the DRC or all nationalities; the page says only 'foreign students' and states no country list.",
+      "quote": "enable French higher education institutions to attract top foreign students to enroll in their masters and PhD programs",
+      "page": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program"
+    },
+    {
+      "criterion": "other",
+      "requirement": "Only a French higher education institution may submit the application; students cannot apply directly.",
+      "applicant": "No French admission or nomination recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "Whether any French institution admits the applicant and chooses to nominate them.",
+      "quote": "Only applications submitted by French higher education institutions are accepted.",
+      "page": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program"
+    },
+    {
+      "criterion": "age",
+      "requirement": "The programme encourages applicants up to 29 at master's level and up to 35 at PhD level.",
+      "applicant": "Recorded only as under 30 (29 or younger).",
+      "assessment": "MET",
+      "quote": "encourages applicants from foreign countries up to 29 years old at master’s level, and applicants up to 35 years old at PhD level",
+      "page": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program"
+    },
+    {
+      "criterion": "education",
+      "requirement": "Enrolment in a master's or PhD programme at a French institution (a nominating institution admits the candidate).",
+      "applicant": "Bachelor's degree (Licence) in Business Administration, obtained in 2024; no French admission recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "Admission to a French master's programme and whether the institution nominates the applicant.",
+      "quote": "enable French higher education institutions to attract top foreign students to enroll in their masters and PhD programs",
+      "page": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program"
+    },
+    {
+      "criterion": "discipline",
+      "requirement": "Priority areas of study.",
+      "applicant": "Business Administration.",
+      "assessment": "UNKNOWN",
+      "missing": "The list of priority fields, which this page does not give.",
+      "quote": "It gives opportunity to the future foreign decision-makers of the private and public sectors, in priority areas of study",
+      "page": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program"
+    },
+    {
+      "criterion": "language",
+      "requirement": "No language requirement stated on the programme or implementation pages.",
+      "applicant": "French, English, Swahili and Lingala.",
+      "assessment": "NOT STATED"
+    }
+  ],
+  "funding": [
+    {
+      "item": "tuition",
+      "arrangement": "Partially covered",
+      "amount": "",
+      "currency": "",
+      "conditions": "Exemption applies to national diplomas (master, doctorate) or accredited engineering degrees in public institutions under the Ministry of Higher Education and Research; other programme costs are not covered.",
+      "quote": "Except as set forth above, program costs are not covered by the France Excellence Eiffel program.",
+      "page": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-implementation"
+    },
+    {
+      "item": "daily_allowance",
+      "arrangement": "Covered through an allowance",
+      "amount": "1200",
+      "currency": "EUR",
+      "conditions": "Monthly allowance at master's level (from January 2026); EUR 2,000 at doctoral level.",
+      "quote": "Master level: Eiffel scholarship recipients receive a monthly allowance of €1,200 (from January 2026)",
+      "page": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-implementation"
+    },
+    {
+      "item": "airfare",
+      "arrangement": "Reimbursed after purchase",
+      "amount": "",
+      "currency": "",
+      "conditions": "Least-expensive class; reimbursed on receipts up to 50% of the Ministry's maximum rate for the country; return flight depends on academic results.",
+      "quote": "the cost of airfare incurred by recipients will be reimbursed in an amount not to exceed 50% of the maximum rate set by the Ministry for Europe and Foreign Affairs",
+      "page": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-implementation"
+    },
+    {
+      "item": "local_transport",
+      "arrangement": "Reimbursed after purchase",
+      "amount": "",
+      "currency": "",
+      "conditions": "Domestic travel from the arrival airport to the academic location, based on second-class train or bus fares.",
+      "quote": "Reimbursement will be based on the cost of second class train or bus travel from the arrival airport to the academic location.",
+      "page": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-implementation"
+    },
+    {
+      "item": "insurance",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "Temporary plan until national scheme (Securite Sociale) coverage starts; supplemental scheme at no cost once proof of national coverage is submitted; accompanying family members excluded.",
+      "quote": "recipients will be enrolled in a supplemental health insurance scheme at no cost to the recipient (excluding accompanying family members)",
+      "page": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-implementation"
+    },
+    {
+      "item": "accommodation",
+      "arrangement": "Unknown",
+      "amount": "",
+      "currency": "",
+      "conditions": "Campus France offers a choice of CROUS dormitory or private housing; the page does not say who pays the rent.",
+      "quote": "Campus France offers recipients a choice of housing in student dormitories managed by CROUS (the national student housing agency) or in private homes",
+      "page": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-implementation"
+    }
+  ],
+  "out_of_pocket": "Unknown. Tuition for programmes outside national diplomas at public institutions, other programme costs, rent, airfare above 50% of the Ministry's cap and visa costs are not stated as covered; no amounts are given.",
+  "cycles": [
+    {
+      "cycle": "2027 session",
+      "state": "CONFIRMED CURRENT CYCLE",
+      "opens_on": "2026-10-02",
+      "deadline": "2027-01-06",
+      "quote": "Date limite de dépôt par les établissements des dossiers de candidatures auprès de Campus France : mercredi 6 janvier 2027 inclus",
+      "page": "https://www.campusfrance.org/fr/le-programme-de-bourses-d-excellence-eiffel"
+    }
+  ]
+}

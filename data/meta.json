@@ -1,36 +1,36 @@
 {
   "schema_version": 1,
-  "last_refresh": "2026-12-01T23:53:15Z",
+  "last_refresh": "2026-12-02T13:19:09Z",
   "counts": {
-    "total": 95,
+    "total": 99,
     "archived": 18,
     "by_status": {
-      "OPEN": 24,
+      "OPEN": 23,
       "CLOSING SOON": 11,
-      "UPCOMING": 43,
-      "DEADLINE PASSED": 8,
+      "UPCOMING": 44,
+      "DEADLINE PASSED": 11,
       "ROLLING": 3,
-      "DATE UNKNOWN": 6
+      "DATE UNKNOWN": 7
     },
     "by_funding": {
-      "Fully Funded": 26,
+      "Fully Funded": 25,
       "Substantially Funded": 24,
-      "Partially Funded": 13,
+      "Partially Funded": 14,
       "Travel Funded": 2,
       "Participation Funded": 11,
       "Self Funded": 1,
-      "Funding Unclear": 18
+      "Funding Unclear": 22
     },
     "by_eligibility": {
       "LIKELY ELIGIBLE": 1,
-      "POSSIBLY ELIGIBLE": 80,
+      "POSSIBLY ELIGIBLE": 81,
       "NOT ELIGIBLE": 7,
-      "INSUFFICIENT INFORMATION": 7
+      "INSUFFICIENT INFORMATION": 10
     },
     "by_verification": {
       "VERIFIED": 41,
-      "PARTIALLY VERIFIED": 48,
-      "NEEDS VERIFICATION": 6
+      "PARTIALLY VERIFIED": 49,
+      "NEEDS VERIFICATION": 9
     },
     "travel_funded": 41
   },
@@ -38,11 +38,12 @@
     "30": [
       "african-union-commission-internship-programme",
       "fao-internship-programme-africa-2026-2027",
-      "french-african-foundation-young-leaders",
       "internet-society-fellowship-2027"
     ],
     "14": [
       "auc-african-graduate-fellowship-2027",
+      "east-africa-biodesign-fellowship-2027-2028",
+      "french-african-foundation-young-leaders",
       "maastricht-nl-high-potential-2027",
       "noha-erasmus-mundus-humanitarian-action-2027"
     ],
@@ -52,13 +53,11 @@
       "ned-hurford-youth-fellows-2027"
     ],
     "3": [
-      "mcw-global-young-leaders-fellowship-2027",
       "obama-foundation-leaders"
     ],
     "1": [
-      "jim-leech-mastercard-foundation-fellowship-2027",
-      "mundus-mapp-2027",
-      "wageningen-africa-scholarship-programme-2027"
+      "mcw-global-young-leaders-fellowship-2027",
+      "wef-early-careers-programme-spring-2027-geneva"
     ]
   },
   "watch": {
@@ -408,7 +407,7 @@
     }
   },
   "upcoming": {
-    "generated": "2026-12-01",
+    "generated": "2026-12-02",
     "items": [
       {
         "id": "un-young-professionals-programme-2026",
@@ -427,7 +426,7 @@
         "window_text": "around December 2026 (closing)",
         "expected_deadline_month": "2026-12",
         "pattern": "one earlier cycle",
-        "days_until": 13,
+        "days_until": 12,
         "check_now": true
       },
       {
@@ -447,7 +446,7 @@
         "window_text": "around December 2026 (closing)",
         "expected_deadline_month": "2026-12",
         "pattern": "one earlier cycle",
-        "days_until": 14,
+        "days_until": 13,
         "check_now": true
       },
       {
@@ -463,28 +462,8 @@
         "url": "https://www.tonyelumelufoundation.org/tef-entrepreneurship-programme",
         "phase": "Opening announced",
         "window_text": "opens 2027-01-01",
-        "days_until": 31,
+        "days_until": 30,
         "check_now": false
-      },
-      {
-        "id": "stipendium-hungaricum-2027",
-        "title": "Stipendium Hungaricum scholarship (2027/2028)",
-        "organization": "Government of Hungary (Tempus Public Foundation)",
-        "state": "EXPECTED NEXT CYCLE",
-        "basis": "pattern",
-        "history": [
-          "2026-01-15"
-        ],
-        "eligibility_for_me": "POSSIBLY ELIGIBLE",
-        "funding_type": "Substantially Funded",
-        "organiser_text": "The previous call opened on 17 November 2025 and closed on 15 January 2026 (2 pm CET). If the pattern holds, the next call could open in mid-November 2026 with a mid-January 2027 deadline. Not announced as of 9 November 2026.",
-        "url": "https://stipendiumhungaricum.hu/apply/",
-        "phase": "Expected again (estimate)",
-        "window_text": "around January 2027 (closing)",
-        "expected_deadline_month": "2027-01",
-        "pattern": "one earlier cycle",
-        "days_until": 45,
-        "check_now": true
       },
       {
         "id": "eu-delegation-drc-subsidised-internship",
@@ -503,7 +482,7 @@
         "window_text": "around January 2027 (closing)",
         "expected_deadline_month": "2027-01",
         "pattern": "one earlier cycle",
-        "days_until": 55,
+        "days_until": 54,
         "check_now": true
       },
       {
@@ -523,7 +502,7 @@
         "window_text": "around February 2027 (closing)",
         "expected_deadline_month": "2027-02",
         "pattern": "one earlier cycle",
-        "days_until": 81,
+        "days_until": 80,
         "check_now": true
       },
       {
@@ -539,7 +518,7 @@
         "url": "https://clide.umk.pl/",
         "phase": "Opening announced",
         "window_text": "opens 2027-02-22",
-        "days_until": 83,
+        "days_until": 82,
         "check_now": false
       },
       {
@@ -555,7 +534,7 @@
         "url": "https://www.mandelarhodes.org/scholarship/apply/",
         "phase": "Opening announced",
         "window_text": "opens 2027-03-09",
-        "days_until": 98,
+        "days_until": 97,
         "check_now": false
       },
       {
@@ -565,13 +544,13 @@
         "state": "CONFIRMED CURRENT CYCLE",
         "basis": "page states it",
         "history": [],
-        "eligibility_for_me": "POSSIBLY ELIGIBLE",
+        "eligibility_for_me": "INSUFFICIENT INFORMATION",
         "funding_type": "Travel Funded",
         "organiser_text": "",
         "url": "https://www.icann.org/fellowshipprogram",
         "phase": "Opening announced",
         "window_text": "opens 2027-03-22",
-        "days_until": 111,
+        "days_until": 110,
         "check_now": false
       },
       {
@@ -590,6 +569,26 @@
         "phase": "Expected again (estimate)",
         "window_text": "around March 2027 (closing)",
         "expected_deadline_month": "2027-03",
+        "pattern": "one earlier cycle",
+        "days_until": 119,
+        "check_now": false
+      },
+      {
+        "id": "abe-initiative-jica",
+        "title": "ABE Initiative: Master's Degree and Internship Program of the African Business Education Initiative for Youth",
+        "organization": "Japan International Cooperation Agency (JICA)",
+        "state": "EXPECTED NEXT CYCLE",
+        "basis": "pattern",
+        "history": [
+          "2024-04-01"
+        ],
+        "eligibility_for_me": "INSUFFICIENT INFORMATION",
+        "funding_type": "Funding Unclear",
+        "organiser_text": "",
+        "url": "https://www.jica.go.jp/english/countries/africa/internship.html",
+        "phase": "Expected again (estimate)",
+        "window_text": "around April 2027 (closing)",
+        "expected_deadline_month": "2027-04",
         "pattern": "one earlier cycle",
         "days_until": 120,
         "check_now": false
@@ -611,7 +610,7 @@
         "window_text": "around April 2027 (closing)",
         "expected_deadline_month": "2027-04",
         "pattern": "one earlier cycle",
-        "days_until": 146,
+        "days_until": 145,
         "check_now": false
       },
       {
@@ -632,7 +631,7 @@
         "window_text": "around May 2027 (closing)",
         "expected_deadline_month": "2027-05",
         "pattern": "2 earlier cycles, same time of year",
-        "days_until": 160,
+        "days_until": 159,
         "check_now": false
       },
       {
@@ -652,7 +651,7 @@
         "window_text": "around May 2027 (closing)",
         "expected_deadline_month": "2027-05",
         "pattern": "one earlier cycle",
-        "days_until": 179,
+        "days_until": 178,
         "check_now": false
       },
       {
@@ -672,7 +671,7 @@
         "window_text": "around June 2027 (closing)",
         "expected_deadline_month": "2027-06",
         "pattern": "one earlier cycle",
-        "days_until": 202,
+        "days_until": 201,
         "check_now": false
       },
       {
@@ -693,7 +692,7 @@
         "window_text": "around June 2027 (closing)",
         "expected_deadline_month": "2027-06",
         "pattern": "2 earlier cycles, months vary by 2",
-        "days_until": 209,
+        "days_until": 208,
         "check_now": false
       },
       {
@@ -713,7 +712,7 @@
         "window_text": "around July 2027 (closing)",
         "expected_deadline_month": "2027-07",
         "pattern": "one earlier cycle",
-        "days_until": 242,
+        "days_until": 241,
         "check_now": false
       },
       {
@@ -733,7 +732,7 @@
         "window_text": "around August 2027 (closing)",
         "expected_deadline_month": "2027-08",
         "pattern": "one earlier cycle",
-        "days_until": 256,
+        "days_until": 255,
         "check_now": false
       },
       {
@@ -753,7 +752,7 @@
         "window_text": "around September 2027 (closing)",
         "expected_deadline_month": "2027-09",
         "pattern": "one earlier cycle",
-        "days_until": 280,
+        "days_until": 279,
         "check_now": false
       },
       {
@@ -773,7 +772,7 @@
         "window_text": "around September 2027 (closing)",
         "expected_deadline_month": "2027-09",
         "pattern": "one earlier cycle",
-        "days_until": 283,
+        "days_until": 282,
         "check_now": false
       },
       {
@@ -793,7 +792,7 @@
         "window_text": "around September 2027 (closing)",
         "expected_deadline_month": "2027-09",
         "pattern": "one earlier cycle",
-        "days_until": 302,
+        "days_until": 301,
         "check_now": false
       },
       {
@@ -813,7 +812,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "one earlier cycle",
-        "days_until": 308,
+        "days_until": 307,
         "check_now": false
       },
       {
@@ -833,7 +832,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "one earlier cycle",
-        "days_until": 309,
+        "days_until": 308,
         "check_now": false
       },
       {
@@ -854,7 +853,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "2 earlier cycles, same time of year",
-        "days_until": 314,
+        "days_until": 313,
         "check_now": false
       },
       {
@@ -874,7 +873,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "one earlier cycle",
-        "days_until": 316,
+        "days_until": 315,
         "check_now": false
       },
       {
@@ -894,7 +893,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "one earlier cycle",
-        "days_until": 322,
+        "days_until": 321,
         "check_now": false
       },
       {
@@ -914,7 +913,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "one earlier cycle",
-        "days_until": 328,
+        "days_until": 327,
         "check_now": false
       },
       {
@@ -934,7 +933,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "one earlier cycle",
-        "days_until": 329,
+        "days_until": 328,
         "check_now": false
       },
       {
@@ -954,7 +953,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "one earlier cycle",
-        "days_until": 333,
+        "days_until": 332,
         "check_now": false
       },
       {
@@ -974,7 +973,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "one earlier cycle",
-        "days_until": 334,
+        "days_until": 333,
         "check_now": false
       },
       {
@@ -994,7 +993,7 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 335,
+        "days_until": 334,
         "check_now": false
       },
       {
@@ -1007,14 +1006,14 @@
           "2026-11-02"
         ],
         "eligibility_for_me": "INSUFFICIENT INFORMATION",
-        "funding_type": "Fully Funded",
+        "funding_type": "Funding Unclear",
         "organiser_text": "Recurring programme; previous cycle closed on 2026-11-02.",
         "url": "https://www.policycenter.ma/events/call-applications-raisina-young-fellows-programme-2027",
         "phase": "Expected again (estimate)",
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 336,
+        "days_until": 335,
         "check_now": false
       },
       {
@@ -1034,7 +1033,7 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 339,
+        "days_until": 338,
         "check_now": false
       },
       {
@@ -1054,7 +1053,7 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 342,
+        "days_until": 341,
         "check_now": false
       },
       {
@@ -1074,7 +1073,7 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 342,
+        "days_until": 341,
         "check_now": false
       },
       {
@@ -1094,7 +1093,7 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 345,
+        "days_until": 344,
         "check_now": false
       },
       {
@@ -1114,7 +1113,7 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 349,
+        "days_until": 348,
         "check_now": false
       },
       {
@@ -1150,14 +1149,27 @@
         "window_text": "Organiser's yearly rule: applications open between December and January and the programme starts in mid-February; no 2027 call is announced on the pages read.",
         "days_until": null,
         "check_now": false
+      },
+      {
+        "id": "stipendium-hungaricum-2027",
+        "title": "Stipendium Hungaricum scholarship (2027/2028)",
+        "organization": "Government of Hungary (Tempus Public Foundation)",
+        "state": "EXPECTED NEXT CYCLE",
+        "basis": "organiser states",
+        "history": [
+          "2026-01-15"
+        ],
+        "eligibility_for_me": "POSSIBLY ELIGIBLE",
+        "funding_type": "Substantially Funded",
+        "organiser_text": "The organiser states that the 2027/2028 application period 'will launch shortly' (news item, 26 November 2026); no opening or closing date is published. The previous call opened on 17 November 2025 and closed on 15 January 2026 (2 pm CET).",
+        "url": "https://stipendiumhungaricum.hu/apply/",
+        "phase": "Expected again (organiser states a period)",
+        "window_text": "",
+        "days_until": null,
+        "check_now": false
       }
     ],
     "not_yet_announced": [
-      {
-        "id": "abe-initiative-jica",
-        "title": "ABE Initiative: Master's Degree and Internship Program of the African Business Education Initiative for Youth",
-        "organiser_text": ""
-      },
       {
         "id": "afs-youth-assembly-sir-cyril-taylor-young-african-leaders-2027",
         "title": "Sir Cyril Taylor Young African Leaders Program 2027 (AFS Youth Assembly, Geneva)",
@@ -1169,8 +1181,18 @@
         "organiser_text": ""
       },
       {
+        "id": "chinese-government-scholarship-2027-2028",
+        "title": "Chinese Government Scholarship 2027/2028 (CSC, study in China)",
+        "organiser_text": ""
+      },
+      {
         "id": "gtf-telemachus-mentoring-2027",
         "title": "Telemachus Mentoring Programme 2027 (Global Thinkers Forum)",
+        "organiser_text": ""
+      },
+      {
+        "id": "jim-leech-mastercard-foundation-fellowship-2027",
+        "title": "Jim Leech Mastercard Foundation Fellowship on Entrepreneurship",
         "organiser_text": ""
       },
       {
@@ -1181,6 +1203,11 @@
       {
         "id": "mastercard-foundation-scholars-sciences-po-2027",
         "title": "Mastercard Foundation Scholars Program at Sciences Po (two-year master's, 2027 entry)",
+        "organiser_text": ""
+      },
+      {
+        "id": "mundus-mapp-2027",
+        "title": "Mundus MAPP: Erasmus Mundus Master's in Public Policy (2027-2029)",
         "organiser_text": ""
       },
       {
@@ -1214,6 +1241,11 @@
         "organiser_text": ""
       },
       {
+        "id": "wageningen-africa-scholarship-programme-2027",
+        "title": "Wageningen University Africa Scholarship Programme (ASP), MSc 2027-28",
+        "organiser_text": ""
+      },
+      {
         "id": "wff-youth-policy-board-2027-2028",
         "title": "World Food Forum Youth Policy Board 2027-2028",
         "organiser_text": ""
@@ -1232,23 +1264,35 @@
     "left_out_not_eligible": 7
   },
   "evidence": {
-    "files": 36,
+    "files": 51,
     "ids": [
+      "abe-initiative-jica",
       "acep-next-generation-resource-governance-leaders-program",
       "african-union-commission-internship-programme",
       "african-union-youth-volunteer-corps",
       "afs-youth-assembly-sir-cyril-taylor-young-african-leaders-2027",
+      "aspire-leaders-program-2026-cohort-4",
       "auf-ifav-incubateur-francophone-africain-virtuel",
+      "chinese-government-scholarship-2027-2028",
       "e-just-ticad9-fall-2027",
       "eac-youth-fellowship-ms-tcdc",
+      "east-africa-biodesign-fellowship-2027-2028",
+      "ebuteli-fellowship",
       "echoing-green-fellowship",
+      "eu-delegation-drc-subsidised-internship",
       "european-forum-alpbach-scholarships",
       "fao-internship-programme-africa-2026-2027",
+      "france-excellence-eiffel-2027",
+      "gates-cambridge-2027",
       "gtf-telemachus-mentoring-2027",
+      "icann-fellowship",
+      "icma-scholarship-programme-2027",
       "internet-society-fellowship-2027",
       "jim-leech-mastercard-foundation-fellowship-2027",
+      "maastricht-nl-high-potential-2027",
       "mckinsey-forward-fall-2026",
       "mcw-global-young-leaders-fellowship-2027",
+      "mundus-mapp-2027",
       "ned-hurford-youth-fellows-2027",
       "obama-foundation-leaders",
       "objectif-2030-ifdd-free-moocs",
@@ -1261,18 +1305,21 @@
       "romania-mfa-scholarships-non-eu-2027",
       "sadc-secretariat-work-integrated-learning-programme",
       "si-scholarship-global-professionals",
+      "stipendium-hungaricum-2027",
       "tony-elumelu-entrepreneurship-programme-2027",
       "turkiye-burslari-2027",
       "un-young-professionals-programme-2026",
       "unicef-internship-programme",
       "universite-senghor-master-developpement-alexandrie",
       "vlir-uos-icp-connect-2027",
+      "wageningen-africa-scholarship-programme-2027",
+      "wef-early-careers-programme-spring-2027-geneva",
       "weidenfeld-hoffmann-scholarships-oxford-2027",
       "yali-network-online-courses",
       "yenching-academy-2027"
     ],
-    "records_with_criteria": 35,
-    "records_with_funding_detail": 34,
-    "live_records": 95
+    "records_with_criteria": 49,
+    "records_with_funding_detail": 47,
+    "live_records": 99
   }
 }

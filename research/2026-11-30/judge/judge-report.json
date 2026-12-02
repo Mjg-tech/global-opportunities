@@ -1,0 +1,219 @@
+{
+  "date": "2026-12-02",
+  "accepted": [
+    "irex-community-solutions-program",
+    "youth-global-forum-2027-paris-cgdl",
+    "maastricht-nl-high-potential-2027",
+    "france-excellence-eiffel-2027",
+    "gates-cambridge-2027",
+    "eu-delegation-drc-subsidised-internship",
+    "mauritius-africa-scholarship-scheme-2027",
+    "icma-scholarship-programme-2027",
+    "east-africa-biodesign-fellowship-2027-2028",
+    "abe-initiative-jica",
+    "wef-early-careers-programme-spring-2027-geneva",
+    "icann-fellowship"
+  ],
+  "downgraded": [
+    "sciences-po-emile-boutmy-masters-2027",
+    "stipendium-hungaricum-2027",
+    "raisina-young-fellows-2027-pcns",
+    "mundus-mapp-2027",
+    "wageningen-africa-scholarship-programme-2027",
+    "aspire-leaders-program-2026-cohort-4",
+    "ebuteli-fellowship",
+    "chinese-government-scholarship-2027-2028"
+  ],
+  "returned": [],
+  "rejected": [],
+  "unreviewed": [],
+  "blocked": [],
+  "quote_failed": [],
+  "refused_changes": [],
+  "evidence_dropped": [
+    {
+      "id": "mauritius-africa-scholarship-scheme-2027",
+      "why": "criteria[0]: the quote is not on https://tertiaryeducation.govmu.org/te/wp-content/uploads/2026/10/Call-for-Application-2027.pdf"
+    }
+  ],
+  "findings": {
+    "irex-community-solutions-program": [],
+    "youth-global-forum-2027-paris-cgdl": [
+      {
+        "severity": "note",
+        "rule": "deadline-passed",
+        "message": "the deadline has passed; the daily job will archive the record"
+      },
+      {
+        "severity": "review",
+        "rule": "changed:application_deadline",
+        "message": "application_deadline: 2026-11-18 -> 2026-11-30"
+      }
+    ],
+    "sciences-po-emile-boutmy-masters-2027": [
+      {
+        "severity": "note",
+        "rule": "deadline-passed",
+        "message": "the deadline has passed; the daily job will archive the record"
+      },
+      {
+        "severity": "review",
+        "rule": "not-re-read-today",
+        "message": "last_verified is 2026-11-09: was this page read in this cycle?"
+      },
+      {
+        "severity": "review",
+        "rule": "fee-present",
+        "message": "participation_fee \"Application fee is mandatory ('It is mandatory to pay the ap\": check the scam rules and the cost risk"
+      }
+    ],
+    "stipendium-hungaricum-2027": [
+      {
+        "severity": "review",
+        "rule": "not-re-read-today",
+        "message": "last_verified is 2026-11-21: was this page read in this cycle?"
+      }
+    ],
+    "raisina-young-fellows-2027-pcns": [
+      {
+        "severity": "review",
+        "rule": "not-re-read-today",
+        "message": "last_verified is 2026-11-02: was this page read in this cycle?"
+      },
+      {
+        "severity": "review",
+        "rule": "changed:funding_type",
+        "message": "funding_type: Fully Funded -> Funding Unclear"
+      }
+    ],
+    "maastricht-nl-high-potential-2027": [
+      {
+        "severity": "review",
+        "rule": "not-re-read-today",
+        "message": "last_verified is 2026-11-09: was this page read in this cycle?"
+      }
+    ],
+    "france-excellence-eiffel-2027": [
+      {
+        "severity": "review",
+        "rule": "not-re-read-today",
+        "message": "last_verified is 2026-10-29: was this page read in this cycle?"
+      }
+    ],
+    "gates-cambridge-2027": [
+      {
+        "severity": "review",
+        "rule": "not-re-read-today",
+        "message": "last_verified is 2026-11-19: was this page read in this cycle?"
+      },
+      {
+        "severity": "review",
+        "rule": "fee-present",
+        "message": "participation_fee 'Cambridge charges GBP 85 per non-doctoral application; the f': check the scam rules and the cost risk"
+      }
+    ],
+    "eu-delegation-drc-subsidised-internship": [
+      {
+        "severity": "review",
+        "rule": "not-re-read-today",
+        "message": "last_verified is 2026-11-19: was this page read in this cycle?"
+      }
+    ],
+    "mundus-mapp-2027": [
+      {
+        "severity": "note",
+        "rule": "deadline-passed",
+        "message": "the deadline has passed; the daily job will archive the record"
+      },
+      {
+        "severity": "review",
+        "rule": "not-re-read-today",
+        "message": "last_verified is 2026-11-19: was this page read in this cycle?"
+      }
+    ],
+    "wageningen-africa-scholarship-programme-2027": [
+      {
+        "severity": "note",
+        "rule": "deadline-passed",
+        "message": "the deadline has passed; the daily job will archive the record"
+      },
+      {
+        "severity": "review",
+        "rule": "not-re-read-today",
+        "message": "last_verified is 2026-11-19: was this page read in this cycle?"
+      },
+      {
+        "severity": "review",
+        "rule": "fee-present",
+        "message": "participation_fee 'Not stated on the scholarship page': check the scam rules and the cost risk"
+      }
+    ],
+    "aspire-leaders-program-2026-cohort-4": [
+      {
+        "severity": "review",
+        "rule": "not-re-read-today",
+        "message": "last_verified is 2026-11-19: was this page read in this cycle?"
+      }
+    ],
+    "ebuteli-fellowship": [
+      {
+        "severity": "review",
+        "rule": "not-re-read-today",
+        "message": "last_verified is 2026-10-29: was this page read in this cycle?"
+      }
+    ],
+    "mauritius-africa-scholarship-scheme-2027": [
+      {
+        "severity": "review",
+        "rule": "not-re-read-today",
+        "message": "last_verified is 2026-11-19: was this page read in this cycle?"
+      }
+    ],
+    "chinese-government-scholarship-2027-2028": [
+      {
+        "severity": "review",
+        "rule": "not-re-read-today",
+        "message": "last_verified is 2026-11-30: was this page read in this cycle?"
+      }
+    ],
+    "icma-scholarship-programme-2027": [
+      {
+        "severity": "review",
+        "rule": "not-re-read-today",
+        "message": "last_verified is 2026-11-30: was this page read in this cycle?"
+      }
+    ],
+    "east-africa-biodesign-fellowship-2027-2028": [
+      {
+        "severity": "review",
+        "rule": "not-re-read-today",
+        "message": "last_verified is 2026-11-30: was this page read in this cycle?"
+      }
+    ],
+    "abe-initiative-jica": [
+      {
+        "severity": "review",
+        "rule": "not-re-read-today",
+        "message": "last_verified is 2026-11-19: was this page read in this cycle?"
+      },
+      {
+        "severity": "note",
+        "rule": "lowered:eligibility_for_me",
+        "message": "eligibility_for_me: POSSIBLY ELIGIBLE -> INSUFFICIENT INFORMATION"
+      }
+    ],
+    "wef-early-careers-programme-spring-2027-geneva": [],
+    "icann-fellowship": [
+      {
+        "severity": "review",
+        "rule": "not-re-read-today",
+        "message": "last_verified is 2026-11-19: was this page read in this cycle?"
+      },
+      {
+        "severity": "note",
+        "rule": "lowered:eligibility_for_me",
+        "message": "eligibility_for_me: POSSIBLY ELIGIBLE -> INSUFFICIENT INFORMATION"
+      }
+    ]
+  }
+}

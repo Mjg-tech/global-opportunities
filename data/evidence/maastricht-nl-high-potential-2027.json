@@ -1,0 +1,185 @@
+{
+  "id": "maastricht-nl-high-potential-2027",
+  "checked_on": "2026-12-02",
+  "criteria": [
+    {
+      "criterion": "nationality",
+      "requirement": "A nationality outside the EU/EEA, Switzerland or Surinam, and able to obtain a Dutch entry visa and residence permit.",
+      "applicant": "Citizen of the Democratic Republic of the Congo.",
+      "assessment": "UNKNOWN",
+      "missing": "The page excludes EU/EEA, Switzerland and Surinam but names no country list and not the DRC; the visa and residence permit requirements are not recorded as met.",
+      "quote": "You hold a nationality in a country outside the EU/EEA, Switzerland or Surinam and meet the requirements for obtaining an entry visa and residence permit for the Netherlands.",
+      "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+    },
+    {
+      "criterion": "age",
+      "requirement": "Not older than 35 on 1 September 2027.",
+      "applicant": "Recorded only as under 30.",
+      "assessment": "MET",
+      "quote": "You are not older than 35 years of age on 1 September 2027.",
+      "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+    },
+    {
+      "criterion": "education",
+      "requirement": "Admission to a participating full-time master's programme for 2027-2028, file complete before 10 December 2026.",
+      "applicant": "Bachelor's degree (Licence) in Business Administration, obtained in 2024; no application recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "Whether the applicant has applied to, or been admitted to, a participating master's programme and meets its specific admission requirements.",
+      "quote": "You have applied for admission to a participating full-time master's programme at Maastricht University for the 2027-2028 academic year",
+      "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+    },
+    {
+      "criterion": "education",
+      "requirement": "Latest grade transcript showing a GPA of 7.5 out of 10 or higher (75% or 3 out of 4).",
+      "applicant": "Degree grade not recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "The Licence grade, converted to the percentage or GPA scale.",
+      "quote": "We only accept applications with a GPA of 7.5 out of 10 or higher.",
+      "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+    },
+    {
+      "criterion": "other",
+      "requirement": "Never in a degree-seeking higher education programme in the Netherlands; preference for candidates without a Master's degree.",
+      "applicant": "No Dutch degree programme recorded; highest degree is a Bachelor's.",
+      "assessment": "UNKNOWN",
+      "missing": "Whether the applicant has ever taken part in a degree-seeking programme in the Netherlands (the profile does not say).",
+      "quote": "You have never participated in a degree-seeking higher education programme in the Netherlands.",
+      "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+    },
+    {
+      "criterion": "language",
+      "requirement": "English requirements are those of the chosen master's programme (not stated on the scholarship page).",
+      "applicant": "French, English, Swahili and Lingala; no test score recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "The chosen programme's English requirement and whether the applicant has a qualifying test score (none recorded).",
+      "quote": "You meet the specific admission requirements of the UM master's programme to which you have applied.",
+      "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+    },
+    {
+      "criterion": "enrolment",
+      "requirement": "Applicant need not be a current student; the transcript is that of the home university.",
+      "applicant": "Not recorded as enrolled.",
+      "assessment": "NOT STATED"
+    }
+  ],
+  "funding": [
+    {
+      "item": "tuition",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "Tuition fee waiver for the scholarship duration; awarded to about 2% of applicants.",
+      "quote": "offers 18 full scholarships, including tuition fee waiver and monthly stipend",
+      "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+    },
+    {
+      "item": "daily_allowance",
+      "arrangement": "Covered through an allowance",
+      "amount": "1550",
+      "currency": "EUR",
+      "conditions": "Per month; EUR 20,150 for 13 months or EUR 38,750 for 25 months, paid by the UM International Services Desk; amounts subject to change for 2028-2029.",
+      "quote": "Paid to students by the UM International Services Desk",
+      "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+    },
+    {
+      "item": "accommodation",
+      "arrangement": "Partially covered",
+      "amount": "960",
+      "currency": "EUR",
+      "conditions": "A UM room is mandatory and allocated to 16 July 2028; the housing share of the stipend is EUR 960 per month; the cleaning fee (about EUR 75) is paid upfront by the student; in a two-year programme the student finds housing for the second year.",
+      "quote": "Cleaning fee (approx. € 75) is not included in the Scholarship and has to be paid to Maastricht Housing upfront.",
+      "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+    },
+    {
+      "item": "meals",
+      "arrangement": "Covered through an allowance",
+      "amount": "160",
+      "currency": "EUR",
+      "conditions": "Groceries and personal hygiene share of the monthly stipend; no separate meals payment.",
+      "quote": "Groceries and personal hygiene: € 160",
+      "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+    },
+    {
+      "item": "insurance",
+      "arrangement": "Paid directly by organiser",
+      "amount": "700",
+      "currency": "EUR",
+      "conditions": "Health and liability insurance; amount subject to change for 2028-2029.",
+      "quote": "Arranged for and paid by the UM International Services Desk",
+      "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+    },
+    {
+      "item": "visa_fees",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "Listed in the table 'Amount of the UM NL-High Potential scholarship programme' as 'At cost' (the actual cost); who pays it to whom is not stated.",
+      "quote": "Visa application costs",
+      "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+    },
+    {
+      "item": "airfare",
+      "arrangement": "Not covered",
+      "amount": "",
+      "currency": "",
+      "conditions": "Air tickets are paid by the candidate.",
+      "quote": "Please note that air tickets are not included and must be paid by the candidate.",
+      "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+    },
+    {
+      "item": "local_transport",
+      "arrangement": "Covered through an allowance",
+      "amount": "100",
+      "currency": "EUR",
+      "conditions": "Travel share of the monthly stipend; no separate payment.",
+      "quote": "Travel: € 100",
+      "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+    },
+    {
+      "item": "study_materials",
+      "arrangement": "Covered through an allowance",
+      "amount": "90",
+      "currency": "EUR",
+      "conditions": "Books and study materials share of the monthly stipend.",
+      "quote": "Books and study materials: € 90",
+      "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+    },
+    {
+      "item": "training",
+      "arrangement": "Partially covered",
+      "amount": "",
+      "currency": "",
+      "conditions": "Pre-Academic Training (ISAP) is listed 'At cost for first block only'.",
+      "quote": "At cost for first block only",
+      "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+    },
+    {
+      "item": "participation_fee",
+      "arrangement": "Not covered",
+      "amount": "",
+      "currency": "",
+      "conditions": "Any handling fee a programme requires is not covered by UM; whether the chosen programme has one is not known.",
+      "quote": "the UM International Services Desk does not cover handling fees",
+      "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+    }
+  ],
+  "out_of_pocket": "Return flight (amount not stated on the page); cleaning fee of about EUR 75 upfront; any programme handling fee (amount not stated); housing in year two of a two-year programme. Unknown beyond these.",
+  "cycles": [
+    {
+      "cycle": "2027-2028",
+      "state": "CONFIRMED CURRENT CYCLE",
+      "opens_on": "2026-10-01",
+      "deadline": "2026-12-10",
+      "quote": "before 10 December 2026",
+      "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+    },
+    {
+      "cycle": "2027-2028 scholarship form",
+      "state": "CONFIRMED CURRENT CYCLE",
+      "opens_on": "2026-10-01",
+      "deadline": "2027-02-01",
+      "quote": "Applications are open from 1 October 2026 until 1 February 2027 23:59 CET.",
+      "page": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high"
+    }
+  ]
+}

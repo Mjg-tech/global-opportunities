@@ -1,0 +1,89 @@
+{
+  "id": "icma-scholarship-programme-2027",
+  "checked_on": "2026-12-02",
+  "criteria": [
+    {
+      "criterion": "nationality",
+      "requirement": "Open to all citizens of Africa, Asia Pacific and Latin America (no country list).",
+      "applicant": "Citizen of the Democratic Republic of the Congo.",
+      "assessment": "UNKNOWN",
+      "missing": "A sentence or list naming the DRC: the page names only the region Africa.",
+      "quote": "Open to all citizens of:",
+      "page": "https://www.icmagroup.org/executive-education/2027-scholarship-programme/"
+    },
+    {
+      "criterion": "age",
+      "requirement": "Between 19 and 30 years old at time of application.",
+      "applicant": "Recorded only as under 30.",
+      "assessment": "UNKNOWN",
+      "missing": "Exact age: the lower limit is 19 and the profile records only the band under 30.",
+      "quote": "Candidates must be between 19 and 30 years old at time of application;",
+      "page": "https://www.icmagroup.org/executive-education/2027-scholarship-programme/"
+    },
+    {
+      "criterion": "education",
+      "requirement": "A good level of education, not necessarily a university degree.",
+      "applicant": "Bachelor's degree (Licence) in Business Administration, obtained in 2024.",
+      "assessment": "MET",
+      "quote": "Good level of education (not necessarily a university degree).",
+      "page": "https://www.icmagroup.org/executive-education/2027-scholarship-programme/"
+    },
+    {
+      "criterion": "language",
+      "requirement": "Proficiency in English.",
+      "applicant": "English is among the recorded languages; no test score recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "English level: the page asks for proficiency and the profile records no language test.",
+      "quote": "A good level of education (but not necessarily a university degree), interest in financial markets and proficiency in English are necessary application criteria.",
+      "page": "https://www.icmagroup.org/executive-education/2027-scholarship-programme/"
+    },
+    {
+      "criterion": "other",
+      "requirement": "Selection weighs financial need among other factors; the programme targets people unable to pay for the qualification.",
+      "applicant": "Financial circumstances are not recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "The applicant's financial circumstances.",
+      "quote": "Selection is based on a number of factors, including academic merit, evidence of interest in financial markets, financial need, among others.",
+      "page": "https://www.icmagroup.org/executive-education/2027-scholarship-programme/"
+    },
+    {
+      "criterion": "experience",
+      "requirement": "No work experience required.",
+      "applicant": "Under one year of internships.",
+      "assessment": "MET",
+      "quote": "Candidates may be in full-time education, working in finance already or looking to move into it.",
+      "page": "https://www.icmagroup.org/executive-education/2027-scholarship-programme/"
+    }
+  ],
+  "funding": [
+    {
+      "item": "tuition",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "Course and examination fees of one ICMA Diploma; the page says ICMA covers them and does not describe the payment mechanics",
+      "quote": "The ICMA Scholarship Programme will fully cover the course and examination fees for the relevant Diploma.",
+      "page": "https://www.icmagroup.org/executive-education/2027-scholarship-programme/"
+    },
+    {
+      "item": "other_support",
+      "arrangement": "Partially covered",
+      "amount": "",
+      "currency": "",
+      "conditions": "Examination fees are covered once per level only",
+      "quote": "ICMA will only cover exam fees once for each level.",
+      "page": "https://www.icmagroup.org/executive-education/2027-scholarship-programme/"
+    }
+  ],
+  "out_of_pocket": "Unknown. No fee is stated on the page; internet access and any retake fees are not addressed.",
+  "cycles": [
+    {
+      "cycle": "2027 intake",
+      "state": "CONFIRMED CURRENT CYCLE",
+      "opens_on": "",
+      "deadline": "2027-01-15",
+      "quote": "The deadline for submissions for the 2027 intake is 15 January 2027.",
+      "page": "https://www.icmagroup.org/executive-education/2027-scholarship-programme/"
+    }
+  ]
+}

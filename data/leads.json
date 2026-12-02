@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "leads": [
     {
       "id": "fdd9afdcc7e3",
@@ -28,12 +28,15 @@
       "published": "",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-30",
-      "status": "NEW",
+      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
       "score": 80,
       "flags": [
         "recurring:seen-before"
       ],
-      "seen_before": "bdfafeccecab"
+      "seen_before": "bdfafeccecab",
+      "exclusion_reason": "The organiser's page lists as eligibility criteria: \"minimum 7 years' of relevant work experience\" and \"Master’s degree\" (and \"The application process for the 2027 Fellowships is now closed.\"). The profile holds a Bachelor's (2024) and under one year of internships. No stored record exists for this programme.",
+      "exclusion_page": "https://mo.ibrahim.foundation/fellowships",
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "f4ff1d51bcf7",
@@ -45,9 +48,12 @@
       "published": "",
       "first_seen": "2026-11-21",
       "last_seen": "2026-11-30",
-      "status": "NEW",
+      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
       "score": 80,
-      "flags": []
+      "flags": [],
+      "exclusion_reason": "The organiser's page states: \"Ce programme s’adresse aux candidat.e.s de moins de 35 ans qui possèdent ou sont sur le point d'obtenir un diplôme de l'enseignement supérieur (minimum bachelier) de la Fédération Wallonie-Bruxelles, un intérêt pour l’enseignement et le partage de la culture belge francophone. Il y a lieu également de résider depuis au moins un an en Belgique francophone.\" The profile is a DRC resident with no Wallonie-Bruxelles diploma recorded.",
+      "exclusion_page": "https://www.wbi.be/fr/actualites/offre-bourse-devenez-auxiliaire-conversation-langue-francaise-letranger",
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "4ba8baf8b5bd",
@@ -91,11 +97,11 @@
       "published": "",
       "first_seen": "2026-11-18",
       "last_seen": "2026-12-01",
-      "status": "OFFICIAL SOURCE FOUND",
+      "status": "NOT CURRENTLY OPEN",
       "score": 78,
       "flags": [],
-      "reviewed_on": "2026-11-24",
-      "official_page": "https://summit.youthconnektafrica.org/"
+      "reviewed_on": "2026-12-02",
+      "official_page": "https://jeunesse.francophonie.org/opportunites-jeunesse/item/appel"
     },
     {
       "id": "d8e102f5ef1b",
@@ -107,11 +113,14 @@
       "published": "",
       "first_seen": "2026-11-25",
       "last_seen": "2026-11-25",
-      "status": "NEW",
+      "status": "REJECTED - NOT A LEGITIMATE OPPORTUNITY",
       "score": 73,
       "flags": [
         "check:gender-term:Women"
-      ]
+      ],
+      "exclusion_reason": "Read in full; policy page, not an application: 'SADC has developed a Women’s Economic Empowerment Framework as a step towards developing and implementing a regional women’s economic empowerment programme'. No call, deadline or application route. Not excluded on the gender term.",
+      "exclusion_page": "https://www.sadc.int/pillars/women-economic-empowerment-programme",
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "46bbb2b8fd2c",
@@ -123,9 +132,12 @@
       "published": "",
       "first_seen": "2026-11-25",
       "last_seen": "2026-11-25",
-      "status": "NEW",
+      "status": "REJECTED - NOT A LEGITIMATE OPPORTUNITY",
       "score": 73,
-      "flags": []
+      "flags": [],
+      "exclusion_reason": "News item about a steering committee meeting: 'The Steering Committee provides overall strategic direction and oversees the planning, coordination, monitoring and implementation of the SNRL Programme.' No call for applications.",
+      "exclusion_page": "https://www.sadc.int/latest-news/strengthening-national-regional-linkages-snrl-programme-steering-committee-reviews",
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "22deda61541e",
@@ -137,9 +149,12 @@
       "published": "",
       "first_seen": "2026-11-25",
       "last_seen": "2026-11-25",
-      "status": "NEW",
+      "status": "REJECTED - NOT A LEGITIMATE OPPORTUNITY",
       "score": 73,
-      "flags": []
+      "flags": [],
+      "exclusion_reason": "Index of grant-contract annex templates for organisations (e.g. 'Annex H Financial Identification Form'); no call for individuals and no application.",
+      "exclusion_page": "https://www.sadc.int/grants-annexes",
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "d2421b7c42ea",
@@ -151,9 +166,12 @@
       "published": "",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-30",
-      "status": "NEW",
+      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
       "score": 73,
-      "flags": []
+      "flags": [],
+      "exclusion_reason": "The organiser's page requires: \"Diplômé.e de l'enseignement supérieur financé ou organisé et subventionné par la Fédération Wallonie-Bruxelles (en Belgique)\" and \"Avoir la nationalité d'un État membre du Conseil de l'Europe ;\". The profile's degree is not from the Fédération Wallonie-Bruxelles and the DRC is not recorded as a Council of Europe member state. Deadline was 10 December 2026.",
+      "exclusion_page": "https://www.wbi.be/fr/actualites/offre-stage-bureau-du-conseil-leurope-tunis",
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "55d71c33d423",
@@ -184,11 +202,13 @@
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
       "last_seen": "2026-11-26",
-      "status": "NEW",
+      "status": "OFFICIAL SOURCE FOUND",
       "score": 65,
       "flags": [
         "check:gender-term:Women"
-      ]
+      ],
+      "reviewed_on": "2026-12-02",
+      "official_page": "https://www.law.georgetown.edu/wlppfp/lawa-fellowship-program/application-for-the-lawa-fellowship-program/"
     },
     {
       "id": "8fe918dad649",
@@ -200,9 +220,11 @@
       "published": "2026-11-24",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-30",
-      "status": "NEW",
+      "status": "VERIFICATION REQUIRED",
       "score": 65,
-      "flags": []
+      "flags": [],
+      "reviewed_on": "2026-12-02",
+      "official_page": "https://macmillan.yale.edu/africa/visiting-african-scholars-fellowship"
     },
     {
       "id": "477955f2193b",
@@ -214,9 +236,12 @@
       "published": "2026-11-24",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-25",
-      "status": "NEW",
+      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
       "score": 65,
-      "flags": []
+      "flags": [],
+      "exclusion_reason": "The organiser's page says: \"The Green RISE East Africa Fellowship is open to entrepreneurs working in Kenya, Uganda, Tanzania, Rwanda, Ethiopia, Burundi, South Sudan, and Somalia who are running green businesses\" - the DRC is not on the list, and the fellowship needs a running enterprise.",
+      "exclusion_page": "https://fellowship.acumenacademy.org/green-rise-east-africa-fellowship",
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "2aa3ca1b2c34",
@@ -228,9 +253,11 @@
       "published": "2026-11-23",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-24",
-      "status": "NEW",
+      "status": "VERIFICATION REQUIRED",
       "score": 65,
-      "flags": []
+      "flags": [],
+      "reviewed_on": "2026-12-02",
+      "official_page": "https://macmillan.yale.edu/africa/visiting-african-scholars-fellowship"
     },
     {
       "id": "14002c1a1bbc",
@@ -241,12 +268,13 @@
       "language": "en",
       "published": "2026-11-17",
       "first_seen": "2026-11-18",
-      "status": "OFFICIAL SOURCE FOUND",
+      "status": "PUBLISHED",
       "score": 65,
       "flags": [],
       "last_seen": "2026-11-18",
-      "reviewed_on": "2026-11-24",
-      "official_page": "https://eabiodesign.org/apply"
+      "reviewed_on": "2026-12-02",
+      "official_page": "https://eabiodesign.org/apply",
+      "record_id": "east-africa-biodesign-fellowship-2027-2028"
     },
     {
       "id": "0ed1cb20bfd3",
@@ -261,7 +289,8 @@
       "score": 65,
       "flags": [],
       "last_seen": "2026-11-16",
-      "reviewed_on": "2026-11-24"
+      "reviewed_on": "2026-12-02",
+      "official_page": "https://digispaceafrica.org/fellowship/"
     },
     {
       "id": "e5e3d66279dc",
@@ -272,11 +301,11 @@
       "language": "fr",
       "published": "2026-11-13",
       "first_seen": "2026-11-14",
-      "status": "OFFICIAL SOURCE FOUND",
+      "status": "NOT CURRENTLY OPEN",
       "score": 65,
       "flags": [],
       "last_seen": "2026-11-14",
-      "reviewed_on": "2026-11-24",
+      "reviewed_on": "2026-12-02",
       "official_page": "https://www.youthassembly.org/2026/10/16/young-african-leaders-scholarships/"
     },
     {
@@ -292,7 +321,8 @@
       "score": 65,
       "flags": [],
       "last_seen": "2026-11-12",
-      "reviewed_on": "2026-11-24"
+      "reviewed_on": "2026-12-02",
+      "official_page": "https://opportunitydesk.org/2026/11/11/africa-dyslexia-teacher-fellowship-program-2027/"
     },
     {
       "id": "aebadcabc2d7",
@@ -303,12 +333,12 @@
       "language": "en",
       "published": "2026-11-11",
       "first_seen": "2026-11-11",
-      "status": "OFFICIAL SOURCE FOUND",
+      "status": "VERIFICATION REQUIRED",
       "score": 65,
       "flags": [],
       "last_seen": "2026-11-11",
-      "reviewed_on": "2026-11-24",
-      "official_page": "https://ieo.shou.edu.cn/2026/0828/c18223a354919/page.htm"
+      "reviewed_on": "2026-12-02",
+      "official_page": "https://opportunitydesk.org/2026/11/11/afdb-group-shou-scholarship-masters-degree-program-2027/"
     },
     {
       "id": "b2a262bf6627",
@@ -421,9 +451,10 @@
       "published": "2026-11-29",
       "first_seen": "2026-11-29",
       "last_seen": "2026-12-01",
-      "status": "NEW",
+      "status": "VERIFICATION REQUIRED",
       "score": 60,
-      "flags": []
+      "flags": [],
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "9dae5ac01ca9",
@@ -449,9 +480,11 @@
       "published": "2026-11-27",
       "first_seen": "2026-11-28",
       "last_seen": "2026-11-29",
-      "status": "NEW",
+      "status": "PUBLISHED",
       "score": 60,
-      "flags": []
+      "flags": [],
+      "record_id": "icma-scholarship-programme-2027",
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "62a87465ee8f",
@@ -510,9 +543,10 @@
       "published": "2026-11-27",
       "first_seen": "2026-11-27",
       "last_seen": "2026-12-01",
-      "status": "NEW",
+      "status": "UNDER REVIEW",
       "score": 60,
-      "flags": []
+      "flags": [],
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "704cf317c9c4",
@@ -630,9 +664,12 @@
       "published": "2026-11-24",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-24",
-      "status": "NEW",
+      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
       "score": 60,
-      "flags": []
+      "flags": [],
+      "exclusion_reason": "UKRI guidance: 'hold a doctorate or equivalent research experience' and 'resident in the UK when you apply, or will be resident in the UK for the duration of the project'; the profile holds a bachelor's degree and lives in the DRC. Being enrolled in or near completing a doctorate is not enough either.",
+      "exclusion_page": "https://www.ukri.org/opportunity/sector-transition-ukri-policy-fellowships-2027/",
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "7d34d2f27034",
@@ -658,9 +695,12 @@
       "published": "2026-11-24",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-29",
-      "status": "NEW",
+      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
       "score": 60,
-      "flags": []
+      "flags": [],
+      "exclusion_reason": "Same programme as lead 6ac48db5bc43: 'Secondary-level educators from participating countries and territories'; the DRC is not in the participating-country list on the organiser's page.",
+      "exclusion_page": "https://www.fulbrightteacherexchanges.org/programs/tea",
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "37f1e19e7d56",
@@ -717,9 +757,10 @@
       "published": "2026-11-23",
       "first_seen": "2026-11-23",
       "last_seen": "2026-11-23",
-      "status": "NEW",
+      "status": "VERIFICATION REQUIRED",
       "score": 60,
-      "flags": []
+      "flags": [],
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "7eac4a79c03d",
@@ -731,9 +772,10 @@
       "published": "2026-11-23",
       "first_seen": "2026-11-23",
       "last_seen": "2026-11-28",
-      "status": "NEW",
+      "status": "UNDER REVIEW",
       "score": 60,
-      "flags": []
+      "flags": [],
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "6ac48db5bc43",
@@ -745,9 +787,12 @@
       "published": "2026-11-23",
       "first_seen": "2026-11-23",
       "last_seen": "2026-11-24",
-      "status": "NEW",
+      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
       "score": 60,
-      "flags": []
+      "flags": [],
+      "exclusion_reason": "Organiser's page (Fulbright Teacher Exchanges, IREX) says the programme is for 'Secondary-level educators from participating countries and territories' and its participating-country list does not include the Democratic Republic of the Congo (list runs Albania ... Vietnam, with Cameroon, Ghana, Guinea-Bissau, Kenya, Mozambique, Namibia but no DRC); it also requires a full-time secondary educator (leave approval from the school director), which the profile does not record.",
+      "exclusion_page": "https://www.fulbrightteacherexchanges.org/programs/tea",
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "7e32edd9d8f3",
@@ -906,13 +951,14 @@
       "published": "2026-11-18",
       "first_seen": "2026-11-19",
       "last_seen": "2026-11-21",
-      "status": "NEW",
+      "status": "VERIFICATION REQUIRED",
       "score": 60,
       "flags": [],
       "also_seen_in": [
         "Opportunity Desk",
         "OYA Opportunities"
-      ]
+      ],
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "4a52733f2ed1",
@@ -955,9 +1001,12 @@
       "published": "2026-11-19",
       "first_seen": "2026-11-19",
       "last_seen": "2026-11-19",
-      "status": "NEW",
+      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
       "score": 60,
-      "flags": []
+      "flags": [],
+      "exclusion_reason": "The organiser's page says: \"Have five (5) to eight (8) years of professional experience as a producer, journalist, editor, or media executive.\" The profile records under one year of internships and no media career.",
+      "exclusion_page": "https://www.pbs.org/about/producing-pbs/accelerator-fellowship",
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "c7605c5a05dc",
@@ -1350,10 +1399,13 @@
       "language": "en",
       "published": "2026-11-11",
       "first_seen": "2026-11-12",
-      "status": "NEW",
+      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
       "score": 60,
       "flags": [],
-      "last_seen": "2026-11-12"
+      "last_seen": "2026-11-12",
+      "exclusion_reason": "Organiser's page: 'Eligible candidates may come from any country or background, with an earned doctorate in any field related to agriculture, nutrition or health.' The profile holds a Bachelor's degree.",
+      "exclusion_page": "https://www.anh-academy.org/workstreams/fellowships/round3",
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "4dce148eeb23",
@@ -1364,13 +1416,16 @@
       "language": "en",
       "published": "2026-11-12",
       "first_seen": "2026-11-12",
-      "status": "NEW",
+      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
       "also_seen_in": [
         "OYA Opportunities"
       ],
       "score": 60,
       "flags": [],
-      "last_seen": "2026-11-18"
+      "last_seen": "2026-11-18",
+      "exclusion_reason": "Organiser's page (UTRIP 2027, deadline 25 Dec 2026): 'Be enrolled in and, after participating in UTRIP, be expected to return to, a Bachelor's degree program' and 'Be enrolled in a natural science or related field.' The profile records a 2024 Business Administration degree and no current enrolment.",
+      "exclusion_page": "https://www.s.u-tokyo.ac.jp/en/utrip/apply-now/index.html",
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "3daf4d27b904",
@@ -1381,10 +1436,13 @@
       "language": "en",
       "published": "2026-11-12",
       "first_seen": "2026-11-12",
-      "status": "NEW",
+      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
       "score": 60,
       "flags": [],
-      "last_seen": "2026-11-12"
+      "last_seen": "2026-11-12",
+      "exclusion_reason": "Organiser's page: 'Current college student with US work authorization.' The profile records no current enrolment and no US work authorization.",
+      "exclusion_page": "https://fellows.thrivecap.com/",
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "0e74124ae507",
@@ -1437,10 +1495,13 @@
       "language": "fr",
       "published": "2026-11-10",
       "first_seen": "2026-11-11",
-      "status": "NEW",
+      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
       "score": 60,
       "flags": [],
-      "last_seen": "2026-11-11"
+      "last_seen": "2026-11-11",
+      "exclusion_reason": "The Hertie School page states: \"Are nationals of one of the following African countries: Benin, Botswana, Burundi, Cape Verde, Côte d'Ivoire, Djibouti, Equatorial Guinea, Eswatini, Ethiopia, Gambia, Guinea, Guinea Bissau, Kenya, Liberia, Namibia, Nigeria, Rwanda, Senegal, Sierra Leone, Somalia, Somaliland, South Sudan, Sudan, Uganda or Zambia.\" The DRC is not on the list. (The Hertie School has other full scholarships; not examined.)",
+      "exclusion_page": "https://www.hertie-school.org/en/study/funding/full-scholarships/african-scholars-programme",
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "1bffef48691a",
@@ -1451,13 +1512,16 @@
       "language": "en",
       "published": "2026-11-11",
       "first_seen": "2026-11-11",
-      "status": "NEW",
+      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
       "also_seen_in": [
         "Opportunities for Africans"
       ],
       "score": 60,
       "flags": [],
-      "last_seen": "2026-11-11"
+      "last_seen": "2026-11-11",
+      "exclusion_reason": "The CSC page states: \"Please note that only applicants from the eligible countries listed below can apply for Commonwealth Shared Scholarships.\" The list that follows (Bangladesh ... Zambia, 38 countries) does not include the Democratic Republic of the Congo. Also: \"Be a citizen of or have been granted refugee status by an eligible Commonwealth country.\" Closing date on the page is 8 December 2026 (16:00 GMT).",
+      "exclusion_page": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships-applications/",
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "04f80b135475",
@@ -1468,10 +1532,12 @@
       "language": "en",
       "published": "2026-11-11",
       "first_seen": "2026-11-11",
-      "status": "NEW",
+      "status": "UNDER REVIEW",
       "score": 60,
       "flags": [],
-      "last_seen": "2026-11-11"
+      "last_seen": "2026-11-11",
+      "reviewed_on": "2026-12-02",
+      "official_page": "https://amgenscholars.com/university/tsinghua-university/"
     },
     {
       "id": "d13e2e68bf49",
@@ -1482,10 +1548,12 @@
       "language": "en",
       "published": "2026-11-09",
       "first_seen": "2026-11-10",
-      "status": "NEW",
+      "status": "VERIFICATION REQUIRED",
       "score": 60,
       "flags": [],
-      "last_seen": "2026-11-10"
+      "last_seen": "2026-11-10",
+      "reviewed_on": "2026-12-02",
+      "official_page": "https://jias.joburg/fellowships"
     },
     {
       "id": "0b1844a06736",
@@ -1496,13 +1564,16 @@
       "language": "en",
       "published": "2026-11-09",
       "first_seen": "2026-11-10",
-      "status": "NEW",
+      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
       "also_seen_in": [
         "Opportunity Desk"
       ],
       "score": 60,
       "flags": [],
-      "last_seen": "2026-11-10"
+      "last_seen": "2026-11-10",
+      "exclusion_reason": "AWF's own application portal (DRC is on the country list) requires: 'Have at least two years of hands-on GIS experience in conservation, natural resource management or a related field.' and 'Be currently employed or attached to an organisation (NGO, government agency, research institution, private sector or community-based organisation) t hat will host your capstone project'. The profile records under one year of internships in logistics, public-sector research and campaign monitoring, no GIS experience and no employment.",
+      "exclusion_page": "https://awfchuckwallprogram.submit.com/show/18",
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "df737c1762c1",
@@ -1517,7 +1588,8 @@
       "score": 60,
       "flags": [],
       "last_seen": "2026-11-09",
-      "reviewed_on": "2026-11-24"
+      "reviewed_on": "2026-12-02",
+      "official_page": "https://www.lesopportunites.com/opportunite/afrique/bourses/formation/bourse-detudes-bad-2027-en-chine-licence-entierement-financee-a-shanghai-ocean-university-pour-les-etudiants-africains/"
     },
     {
       "id": "57b75accd1b8",
@@ -1544,10 +1616,12 @@
       "language": "fr",
       "published": "2026-11-06",
       "first_seen": "2026-11-06",
-      "status": "NEW",
+      "status": "VERIFICATION REQUIRED",
       "score": 60,
       "flags": [],
-      "last_seen": "2026-11-06"
+      "last_seen": "2026-11-06",
+      "reviewed_on": "2026-12-02",
+      "official_page": "https://www.lesopportunites.com/opportunite/afrique/bourses/formation/appel-a-candidatures-3-programmes-de-bourses-detudes-entierement-finances-de-la-banque-africaine-de-developpement-bad-au-titre-de-lannee-2027/"
     },
     {
       "id": "246bfd9d6c3b",
@@ -1558,10 +1632,12 @@
       "language": "en",
       "published": "2026-11-05",
       "first_seen": "2026-11-05",
-      "status": "NEW",
+      "status": "VERIFICATION REQUIRED",
       "score": 60,
       "flags": [],
-      "last_seen": "2026-11-05"
+      "last_seen": "2026-11-05",
+      "reviewed_on": "2026-12-02",
+      "official_page": "https://opportunitydesk.org/2026/11/05/crassh-visiting-fellowships-for-scholars-from-the-global-south-2027/"
     },
     {
       "id": "1610795403ac",
@@ -1670,9 +1746,10 @@
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
       "last_seen": "2026-11-27",
-      "status": "NEW",
+      "status": "RECURRING PROGRAMME",
       "score": 58,
-      "flags": []
+      "flags": [],
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "9391ad6dc3f1",
@@ -1684,9 +1761,10 @@
       "published": "2026-11-25",
       "first_seen": "2026-11-25",
       "last_seen": "2026-11-25",
-      "status": "NEW",
+      "status": "VERIFICATION REQUIRED",
       "score": 58,
-      "flags": []
+      "flags": [],
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "0d3c86346d93",
@@ -1729,12 +1807,13 @@
       "published": "2026-11-24",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-25",
-      "status": "NEW",
+      "status": "VERIFICATION REQUIRED",
       "score": 58,
       "flags": [],
       "also_seen_in": [
         "Opportunities for Africans"
-      ]
+      ],
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "ff768a4717c6",
@@ -1774,9 +1853,10 @@
       "published": "2026-11-21",
       "first_seen": "2026-11-22",
       "last_seen": "2026-11-23",
-      "status": "NEW",
+      "status": "VERIFICATION REQUIRED",
       "score": 58,
-      "flags": []
+      "flags": [],
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "1e5dcd364d85",
@@ -1788,9 +1868,10 @@
       "published": "2026-11-20",
       "first_seen": "2026-11-21",
       "last_seen": "2026-11-22",
-      "status": "NEW",
+      "status": "VERIFICATION REQUIRED",
       "score": 58,
-      "flags": []
+      "flags": [],
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "a145bf9fe1bb",
@@ -1816,10 +1897,10 @@
       "published": "2026-11-18",
       "first_seen": "2026-11-18",
       "last_seen": "2026-11-18",
-      "status": "VERIFICATION REQUIRED",
+      "status": "RECURRING PROGRAMME",
       "score": 58,
       "flags": [],
-      "reviewed_on": "2026-11-24"
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "d0c6f7686795",
@@ -1979,13 +2060,15 @@
       "language": "en",
       "published": "2026-11-09",
       "first_seen": "2026-11-09",
-      "status": "NEW",
+      "status": "OFFICIAL SOURCE FOUND",
       "also_seen_in": [
         "Opportunities for Africans"
       ],
       "score": 55,
       "flags": [],
-      "last_seen": "2026-11-09"
+      "last_seen": "2026-11-09",
+      "reviewed_on": "2026-12-02",
+      "official_page": "https://www.icann.org/fellowshipprogram"
     },
     {
       "id": "bb7b6da30843",
@@ -2116,7 +2199,8 @@
       "score": 55,
       "flags": [],
       "last_seen": "2026-11-05",
-      "review_note": "excluded - confirmed ineligible proposed but not confirmed by the judge"
+      "review_note": "excluded - confirmed ineligible proposed but not confirmed by the judge",
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "b6fbd91a219a",
@@ -2127,10 +2211,11 @@
       "language": "en",
       "published": "2026-11-04",
       "first_seen": "2026-11-05",
-      "status": "NEW",
+      "status": "VERIFICATION REQUIRED",
       "score": 55,
       "flags": [],
-      "last_seen": "2026-11-05"
+      "last_seen": "2026-11-05",
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "98673b21e8e7",
@@ -3284,9 +3369,10 @@
       "published": "2026-11-27",
       "first_seen": "2026-11-27",
       "last_seen": "2026-11-29",
-      "status": "NEW",
+      "status": "UNDER REVIEW",
       "score": 53,
-      "flags": []
+      "flags": [],
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "78bf9e59f546",
@@ -3417,9 +3503,11 @@
       "published": "2026-11-24",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-24",
-      "status": "NEW",
+      "status": "NOT CURRENTLY OPEN",
       "score": 53,
-      "flags": []
+      "flags": [],
+      "reviewed_on": "2026-12-02",
+      "official_page": "https://www.unicef.org.uk/jobs/sport-advisory-board-member/"
     },
     {
       "id": "2d080ae48cc8",
@@ -3431,13 +3519,16 @@
       "published": "2026-11-24",
       "first_seen": "2026-11-24",
       "last_seen": "2026-11-30",
-      "status": "NEW",
+      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
       "score": 53,
       "flags": [],
       "also_seen_in": [
         "Opportunity Desk",
         "OYA Opportunities"
-      ]
+      ],
+      "exclusion_reason": "Official CSC 2027 candidate page: 'A resident and citizen of a Commonwealth nation or territory'. The Commonwealth member list at https://thecommonwealth.org/our-member-countries does not include the Democratic Republic of the Congo (the profile records DRC nationality and residence). Applications close 28 February 2027; 'No conference fee, accommodation or in-program travel costs - you and your organisation cover only travel to and from the Conference'.",
+      "exclusion_page": "https://cscaustralia.org/csc-2027/candidate-information/",
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "00266bca3b48",
@@ -3463,9 +3554,12 @@
       "published": "2026-11-23",
       "first_seen": "2026-11-23",
       "last_seen": "2026-11-23",
-      "status": "NEW",
+      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
       "score": 53,
-      "flags": []
+      "flags": [],
+      "exclusion_reason": "Official SALTO page: 'for inclusion organisations from Solidarity Corps programme countries (= European Union + Iceland, N-Macedonia, Turkey, Liechtenstein ) + from Eastern Partnership countries (= Armenia – Belarus – Georgia – Moldova - Ukraine + Norway)'. It is a training course for youth workers of organisations in those countries; the DRC is not listed.",
+      "exclusion_page": "https://www.salto-youth.net/rc/inclusion/inclusiontraining/volunteeringforall/",
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "05b4f59ac961",
@@ -3477,9 +3571,11 @@
       "published": "2026-11-23",
       "first_seen": "2026-11-23",
       "last_seen": "2026-11-23",
-      "status": "NEW",
+      "status": "OFFICIAL SOURCE FOUND",
       "score": 53,
-      "flags": []
+      "flags": [],
+      "reviewed_on": "2026-12-02",
+      "official_page": "https://www.fulbrightteacherexchanges.org/programs/tea"
     },
     {
       "id": "b923fbd6eb7e",
@@ -3553,9 +3649,11 @@
       "published": "2026-11-20",
       "first_seen": "2026-11-20",
       "last_seen": "2026-11-21",
-      "status": "NEW",
+      "status": "OFFICIAL SOURCE FOUND",
       "score": 53,
-      "flags": []
+      "flags": [],
+      "reviewed_on": "2026-12-02",
+      "official_page": "https://weforum.wd3.myworkdayjobs.com/en-US/Forum_Careers/details/Early-Careers-Programme--Spring-2027-Cohort---Geneva_R4381"
     },
     {
       "id": "36e6b091b696",
@@ -3625,12 +3723,13 @@
       "published": "2026-11-19",
       "first_seen": "2026-11-19",
       "last_seen": "2026-11-23",
-      "status": "NEW",
+      "status": "VERIFICATION REQUIRED",
       "score": 53,
       "flags": [],
       "also_seen_in": [
         "OYA Opportunities"
-      ]
+      ],
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "4fb76b259a82",
@@ -3855,10 +3954,12 @@
       "language": "en",
       "published": "2026-11-12",
       "first_seen": "2026-11-12",
-      "status": "NEW",
+      "status": "NOT CURRENTLY OPEN",
       "score": 53,
       "flags": [],
-      "last_seen": "2026-11-12"
+      "last_seen": "2026-11-12",
+      "reviewed_on": "2026-12-02",
+      "official_page": "https://form.jotform.com/262244888124159"
     },
     {
       "id": "da8417104bb1",
@@ -5430,9 +5531,12 @@
       "published": "",
       "first_seen": "2026-11-18",
       "last_seen": "2026-11-30",
-      "status": "NEW",
+      "status": "REJECTED - NOT A LEGITIMATE OPPORTUNITY",
       "score": 40,
-      "flags": []
+      "flags": [],
+      "exclusion_reason": "A personal blog article dated May 9, 2025, not a call for applications; the page ends 'The views and opinions expressed here do not necessarily reflect those of the YALI Network or the U.S. government.'",
+      "exclusion_page": "https://yali.state.gov/leading-with-purpose-how-authentic-mentorship-drives-growth/",
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "8309798534d3",
@@ -5570,12 +5674,13 @@
       "published": "",
       "first_seen": "2026-11-18",
       "last_seen": "2026-11-30",
-      "status": "NEW",
+      "status": "UNDER REVIEW",
       "score": 40,
       "flags": [],
       "also_seen_in": [
         "Opportunities for Youth"
-      ]
+      ],
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "3a7dbcb0ff40",
@@ -5601,9 +5706,11 @@
       "published": "",
       "first_seen": "2026-11-18",
       "last_seen": "2026-11-30",
-      "status": "NEW",
+      "status": "NOT CURRENTLY OPEN",
       "score": 40,
-      "flags": []
+      "flags": [],
+      "reviewed_on": "2026-12-02",
+      "official_page": "https://yali.state.gov/yali-entrepreneurs-seminar-series-2026/"
     },
     {
       "id": "1c64fd44fce3",
@@ -5881,7 +5988,8 @@
       "score": 40,
       "flags": [],
       "last_seen": "2026-10-29",
-      "review_note": "excluded - confirmed ineligible proposed but not confirmed by the judge"
+      "review_note": "excluded - confirmed ineligible proposed but not confirmed by the judge",
+      "reviewed_on": "2026-12-02"
     },
     {
       "id": "487a179cb01f",

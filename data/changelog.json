@@ -2,6 +2,1342 @@
   "schema_version": 1,
   "entries": [
     {
+      "date": "2026-12-02",
+      "id": "irex-community-solutions-program",
+      "title": "Community Solutions Program",
+      "field": "deadline_text",
+      "old": "'The application for the 2027 Community Solutions Program is now Open' (IREX page, 2 November 2026). Neither the IREX page nor csp.irex.org showed a closing date when read.",
+      "new": "IREX application information page (read 30 November 2026): 'The application for the 2027 Community Solutions Program is now closed.' The application system (csp.irex.org) says: 'The application period for the 2026-2027 Community Solutions Program is now closed.' No closing date was shown on either page when they were read as open on 2 and 9 November 2026."
+    },
+    {
+      "date": "2026-12-02",
+      "id": "youth-global-forum-2027-paris-cgdl",
+      "title": "Youth Global Forum 2027, Paris (Center for Global Dialogue and Leadership)",
+      "field": "application_deadline",
+      "old": "2026-11-18",
+      "new": "2026-11-30"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "youth-global-forum-2027-paris-cgdl",
+      "title": "Youth Global Forum 2027, Paris (Center for Global Dialogue and Leadership)",
+      "field": "deadline_text",
+      "old": "CGDL home page: 'Fully Funded Deadline 18 NOVember 2026'. YGF 2027 page: 'Deadline for funded applications 20 NOVember 2026'. The two official pages disagree; the earlier date is recorded.",
+      "new": "Read 2 December 2026: neither the YGF 2027 page nor the CGDL home page shows an open deadline for funded applications to Paris; the home page offers funded seats for New York (to 15 March 2027) and guaranteed seats for Paris. Earlier reading, 30 November 2026: 'Final Deadline for funded applications' '30 NOVember 2026' (wording no longer on the page). Earlier still, 9 November 2026: 18 and 20 November 2026."
+    },
+    {
+      "date": "2026-12-02",
+      "id": "sciences-po-emile-boutmy-masters-2027",
+      "title": "Sciences Po Émile Boutmy Scholarship for two-year master's programmes (2027 entry)",
+      "field": "deadline_text",
+      "old": "Émile Boutmy page: 'Deadline for master programme: 18 October (1st committee, results before December 20) or 29 November (2nd committee, results before March 2)'; the page gives no year. The international graduate deadlines page lists '29 Nov 2026' as an application-completion date (decision by 11 Feb 2027) and says Boutmy/Mastercard applicants must submit a complete application before the scholarship deadline. The general two-year master's deadline is 21 February 2027, 11:59pm Paris time, but that is too late for the scholarship.",
+      "new": "Émile Boutmy page (read 30 November 2026): 'Deadline for master programme : 18 October (1st committee, results before January 20) or 29 November (2nd committee, results before March 2).' The page gives no year (on 9 November 2026 it gave the 1st-committee results as 'before December 20'). The international graduate deadlines page lists '29 November 2026 , you will receive our decision before 11 February 2027' and says: 'If you are applying for a Boutmy or Mastercard scholarship for your two-year master's programme at Sciences Po, you must submit your application before the deadline of the scholarship, regardless of the selected programmes.' The general two-year master's closing date is 21 February 2027 (11.59pm, Paris time), too late for the scholarship."
+    },
+    {
+      "date": "2026-12-02",
+      "id": "stipendium-hungaricum-2027",
+      "title": "Stipendium Hungaricum scholarship (2027/2028)",
+      "field": "deadline_text",
+      "old": "No 2027/2028 call on 21 November 2026. The home page says 'Application is closed for the 2026/27 academic year.' The Apply page still shows the 2026/2027 timeline (application deadline 2026-01-15), and the latest news item on the News page is dated 29 September 2026.",
+      "new": "No 2027/2028 call is published yet (30 November 2026). Home page: 'Application for the 2027/28 academic year' 'will open soon.' and 'Application is closed for the 2026/27 academic year.' News item of 26 November 2026: 'Applications for the 2027/2028 Stipendium Hungaricum Scholarship Programme will open soon. Stay tuned!' The Apply page still shows the 2026/2027 timeline (application deadline 2026-01-15)."
+    },
+    {
+      "date": "2026-12-02",
+      "id": "stipendium-hungaricum-2027",
+      "title": "Stipendium Hungaricum scholarship (2027/2028)",
+      "field": "verification",
+      "old": "VERIFIED",
+      "new": "PARTIALLY VERIFIED"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "stipendium-hungaricum-2027",
+      "title": "Stipendium Hungaricum scholarship (2027/2028)",
+      "field": "evidence:cycle:2027/2028",
+      "old": null,
+      "new": "EXPECTED NEXT CYCLE"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "raisina-young-fellows-2027-pcns",
+      "title": "Raisina Young Fellows Programme 2027 (PCNS places)",
+      "field": "funding_type",
+      "old": "Fully Funded",
+      "new": "Funding Unclear"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "raisina-young-fellows-2027-pcns",
+      "title": "Raisina Young Fellows Programme 2027 (PCNS places)",
+      "field": "verification",
+      "old": "PARTIALLY VERIFIED",
+      "new": "NEEDS VERIFICATION"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "maastricht-nl-high-potential-2027",
+      "title": "Maastricht University NL-High Potential Scholarship (2027-2028)",
+      "field": "evidence:nationality",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "maastricht-nl-high-potential-2027",
+      "title": "Maastricht University NL-High Potential Scholarship (2027-2028)",
+      "field": "evidence:age",
+      "old": null,
+      "new": "MET"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "maastricht-nl-high-potential-2027",
+      "title": "Maastricht University NL-High Potential Scholarship (2027-2028)",
+      "field": "evidence:education",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "maastricht-nl-high-potential-2027",
+      "title": "Maastricht University NL-High Potential Scholarship (2027-2028)",
+      "field": "evidence:education",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "maastricht-nl-high-potential-2027",
+      "title": "Maastricht University NL-High Potential Scholarship (2027-2028)",
+      "field": "evidence:other",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "maastricht-nl-high-potential-2027",
+      "title": "Maastricht University NL-High Potential Scholarship (2027-2028)",
+      "field": "evidence:language",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "maastricht-nl-high-potential-2027",
+      "title": "Maastricht University NL-High Potential Scholarship (2027-2028)",
+      "field": "evidence:enrolment",
+      "old": null,
+      "new": "NOT STATED"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "maastricht-nl-high-potential-2027",
+      "title": "Maastricht University NL-High Potential Scholarship (2027-2028)",
+      "field": "evidence:funding:tuition",
+      "old": null,
+      "new": "Paid directly by organiser"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "maastricht-nl-high-potential-2027",
+      "title": "Maastricht University NL-High Potential Scholarship (2027-2028)",
+      "field": "evidence:funding:daily_allowance",
+      "old": null,
+      "new": "Covered through an allowance"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "maastricht-nl-high-potential-2027",
+      "title": "Maastricht University NL-High Potential Scholarship (2027-2028)",
+      "field": "evidence:funding:accommodation",
+      "old": null,
+      "new": "Partially covered"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "maastricht-nl-high-potential-2027",
+      "title": "Maastricht University NL-High Potential Scholarship (2027-2028)",
+      "field": "evidence:funding:meals",
+      "old": null,
+      "new": "Covered through an allowance"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "maastricht-nl-high-potential-2027",
+      "title": "Maastricht University NL-High Potential Scholarship (2027-2028)",
+      "field": "evidence:funding:insurance",
+      "old": null,
+      "new": "Paid directly by organiser"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "maastricht-nl-high-potential-2027",
+      "title": "Maastricht University NL-High Potential Scholarship (2027-2028)",
+      "field": "evidence:funding:visa_fees",
+      "old": null,
+      "new": "Paid directly by organiser"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "maastricht-nl-high-potential-2027",
+      "title": "Maastricht University NL-High Potential Scholarship (2027-2028)",
+      "field": "evidence:funding:airfare",
+      "old": null,
+      "new": "Not covered"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "maastricht-nl-high-potential-2027",
+      "title": "Maastricht University NL-High Potential Scholarship (2027-2028)",
+      "field": "evidence:funding:local_transport",
+      "old": null,
+      "new": "Covered through an allowance"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "maastricht-nl-high-potential-2027",
+      "title": "Maastricht University NL-High Potential Scholarship (2027-2028)",
+      "field": "evidence:funding:study_materials",
+      "old": null,
+      "new": "Covered through an allowance"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "maastricht-nl-high-potential-2027",
+      "title": "Maastricht University NL-High Potential Scholarship (2027-2028)",
+      "field": "evidence:funding:training",
+      "old": null,
+      "new": "Partially covered"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "maastricht-nl-high-potential-2027",
+      "title": "Maastricht University NL-High Potential Scholarship (2027-2028)",
+      "field": "evidence:funding:participation_fee",
+      "old": null,
+      "new": "Not covered"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "maastricht-nl-high-potential-2027",
+      "title": "Maastricht University NL-High Potential Scholarship (2027-2028)",
+      "field": "evidence:cycle:2027-2028",
+      "old": null,
+      "new": "CONFIRMED CURRENT CYCLE"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "maastricht-nl-high-potential-2027",
+      "title": "Maastricht University NL-High Potential Scholarship (2027-2028)",
+      "field": "evidence:cycle:2027-2028 scholarship form",
+      "old": null,
+      "new": "CONFIRMED CURRENT CYCLE"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "france-excellence-eiffel-2027",
+      "title": "France Excellence Eiffel scholarship programme",
+      "field": "evidence:nationality",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "france-excellence-eiffel-2027",
+      "title": "France Excellence Eiffel scholarship programme",
+      "field": "evidence:other",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "france-excellence-eiffel-2027",
+      "title": "France Excellence Eiffel scholarship programme",
+      "field": "evidence:age",
+      "old": null,
+      "new": "MET"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "france-excellence-eiffel-2027",
+      "title": "France Excellence Eiffel scholarship programme",
+      "field": "evidence:education",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "france-excellence-eiffel-2027",
+      "title": "France Excellence Eiffel scholarship programme",
+      "field": "evidence:discipline",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "france-excellence-eiffel-2027",
+      "title": "France Excellence Eiffel scholarship programme",
+      "field": "evidence:language",
+      "old": null,
+      "new": "NOT STATED"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "france-excellence-eiffel-2027",
+      "title": "France Excellence Eiffel scholarship programme",
+      "field": "evidence:funding:tuition",
+      "old": null,
+      "new": "Partially covered"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "france-excellence-eiffel-2027",
+      "title": "France Excellence Eiffel scholarship programme",
+      "field": "evidence:funding:daily_allowance",
+      "old": null,
+      "new": "Covered through an allowance"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "france-excellence-eiffel-2027",
+      "title": "France Excellence Eiffel scholarship programme",
+      "field": "evidence:funding:airfare",
+      "old": null,
+      "new": "Reimbursed after purchase"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "france-excellence-eiffel-2027",
+      "title": "France Excellence Eiffel scholarship programme",
+      "field": "evidence:funding:local_transport",
+      "old": null,
+      "new": "Reimbursed after purchase"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "france-excellence-eiffel-2027",
+      "title": "France Excellence Eiffel scholarship programme",
+      "field": "evidence:funding:insurance",
+      "old": null,
+      "new": "Paid directly by organiser"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "france-excellence-eiffel-2027",
+      "title": "France Excellence Eiffel scholarship programme",
+      "field": "evidence:funding:accommodation",
+      "old": null,
+      "new": "Unknown"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "france-excellence-eiffel-2027",
+      "title": "France Excellence Eiffel scholarship programme",
+      "field": "evidence:cycle:2027 session",
+      "old": null,
+      "new": "CONFIRMED CURRENT CYCLE"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "gates-cambridge-2027",
+      "title": "Gates Cambridge Scholarship (2027-28 entry)",
+      "field": "evidence:nationality",
+      "old": null,
+      "new": "MET"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "gates-cambridge-2027",
+      "title": "Gates Cambridge Scholarship (2027-28 entry)",
+      "field": "evidence:education",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "gates-cambridge-2027",
+      "title": "Gates Cambridge Scholarship (2027-28 entry)",
+      "field": "evidence:discipline",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "gates-cambridge-2027",
+      "title": "Gates Cambridge Scholarship (2027-28 entry)",
+      "field": "evidence:language",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "gates-cambridge-2027",
+      "title": "Gates Cambridge Scholarship (2027-28 entry)",
+      "field": "evidence:residence",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "gates-cambridge-2027",
+      "title": "Gates Cambridge Scholarship (2027-28 entry)",
+      "field": "evidence:age",
+      "old": null,
+      "new": "NOT STATED"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "gates-cambridge-2027",
+      "title": "Gates Cambridge Scholarship (2027-28 entry)",
+      "field": "evidence:experience",
+      "old": null,
+      "new": "NOT STATED"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "gates-cambridge-2027",
+      "title": "Gates Cambridge Scholarship (2027-28 entry)",
+      "field": "evidence:funding:tuition",
+      "old": null,
+      "new": "Paid directly by organiser"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "gates-cambridge-2027",
+      "title": "Gates Cambridge Scholarship (2027-28 entry)",
+      "field": "evidence:funding:daily_allowance",
+      "old": null,
+      "new": "Covered through an allowance"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "gates-cambridge-2027",
+      "title": "Gates Cambridge Scholarship (2027-28 entry)",
+      "field": "evidence:funding:airfare",
+      "old": null,
+      "new": "Paid directly by organiser"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "gates-cambridge-2027",
+      "title": "Gates Cambridge Scholarship (2027-28 entry)",
+      "field": "evidence:funding:visa_fees",
+      "old": null,
+      "new": "Paid directly by organiser"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "gates-cambridge-2027",
+      "title": "Gates Cambridge Scholarship (2027-28 entry)",
+      "field": "evidence:funding:insurance",
+      "old": null,
+      "new": "Paid directly by organiser"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "gates-cambridge-2027",
+      "title": "Gates Cambridge Scholarship (2027-28 entry)",
+      "field": "evidence:funding:other_support",
+      "old": null,
+      "new": "Partially covered"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "gates-cambridge-2027",
+      "title": "Gates Cambridge Scholarship (2027-28 entry)",
+      "field": "evidence:funding:participation_fee",
+      "old": null,
+      "new": "Not covered"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "gates-cambridge-2027",
+      "title": "Gates Cambridge Scholarship (2027-28 entry)",
+      "field": "evidence:cycle:2027-28 entry",
+      "old": null,
+      "new": "CONFIRMED CURRENT CYCLE"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "eu-delegation-drc-subsidised-internship",
+      "title": "EU Delegation to the DRC: subsidised internship for young graduates (Political, Press and Information section)",
+      "field": "evidence:nationality",
+      "old": null,
+      "new": "NOT STATED"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "eu-delegation-drc-subsidised-internship",
+      "title": "EU Delegation to the DRC: subsidised internship for young graduates (Political, Press and Information section)",
+      "field": "evidence:residence",
+      "old": null,
+      "new": "MET"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "eu-delegation-drc-subsidised-internship",
+      "title": "EU Delegation to the DRC: subsidised internship for young graduates (Political, Press and Information section)",
+      "field": "evidence:education",
+      "old": null,
+      "new": "MET"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "eu-delegation-drc-subsidised-internship",
+      "title": "EU Delegation to the DRC: subsidised internship for young graduates (Political, Press and Information section)",
+      "field": "evidence:discipline",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "eu-delegation-drc-subsidised-internship",
+      "title": "EU Delegation to the DRC: subsidised internship for young graduates (Political, Press and Information section)",
+      "field": "evidence:experience",
+      "old": null,
+      "new": "MET"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "eu-delegation-drc-subsidised-internship",
+      "title": "EU Delegation to the DRC: subsidised internship for young graduates (Political, Press and Information section)",
+      "field": "evidence:language",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "eu-delegation-drc-subsidised-internship",
+      "title": "EU Delegation to the DRC: subsidised internship for young graduates (Political, Press and Information section)",
+      "field": "evidence:other",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "eu-delegation-drc-subsidised-internship",
+      "title": "EU Delegation to the DRC: subsidised internship for young graduates (Political, Press and Information section)",
+      "field": "evidence:age",
+      "old": null,
+      "new": "NOT STATED"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "eu-delegation-drc-subsidised-internship",
+      "title": "EU Delegation to the DRC: subsidised internship for young graduates (Political, Press and Information section)",
+      "field": "evidence:funding:daily_allowance",
+      "old": null,
+      "new": "Covered through an allowance"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "eu-delegation-drc-subsidised-internship",
+      "title": "EU Delegation to the DRC: subsidised internship for young graduates (Political, Press and Information section)",
+      "field": "evidence:funding:airfare",
+      "old": null,
+      "new": "Not covered"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "eu-delegation-drc-subsidised-internship",
+      "title": "EU Delegation to the DRC: subsidised internship for young graduates (Political, Press and Information section)",
+      "field": "evidence:funding:visa_fees",
+      "old": null,
+      "new": "Not covered"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "eu-delegation-drc-subsidised-internship",
+      "title": "EU Delegation to the DRC: subsidised internship for young graduates (Political, Press and Information section)",
+      "field": "evidence:funding:insurance",
+      "old": null,
+      "new": "Not covered"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "eu-delegation-drc-subsidised-internship",
+      "title": "EU Delegation to the DRC: subsidised internship for young graduates (Political, Press and Information section)",
+      "field": "evidence:funding:accommodation",
+      "old": null,
+      "new": "Not covered"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "eu-delegation-drc-subsidised-internship",
+      "title": "EU Delegation to the DRC: subsidised internship for young graduates (Political, Press and Information section)",
+      "field": "evidence:cycle:next call",
+      "old": null,
+      "new": "NOT YET ANNOUNCED"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "eu-delegation-drc-subsidised-internship",
+      "title": "EU Delegation to the DRC: subsidised internship for young graduates (Political, Press and Information section)",
+      "field": "evidence:cycle:2026 call",
+      "old": null,
+      "new": "HISTORICAL CYCLE"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "mundus-mapp-2027",
+      "title": "Mundus MAPP: Erasmus Mundus Master's in Public Policy (2027-2029)",
+      "field": "evidence:nationality",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "mundus-mapp-2027",
+      "title": "Mundus MAPP: Erasmus Mundus Master's in Public Policy (2027-2029)",
+      "field": "evidence:residence",
+      "old": null,
+      "new": "MET"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "mundus-mapp-2027",
+      "title": "Mundus MAPP: Erasmus Mundus Master's in Public Policy (2027-2029)",
+      "field": "evidence:education",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "mundus-mapp-2027",
+      "title": "Mundus MAPP: Erasmus Mundus Master's in Public Policy (2027-2029)",
+      "field": "evidence:education",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "mundus-mapp-2027",
+      "title": "Mundus MAPP: Erasmus Mundus Master's in Public Policy (2027-2029)",
+      "field": "evidence:discipline",
+      "old": null,
+      "new": "MET"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "mundus-mapp-2027",
+      "title": "Mundus MAPP: Erasmus Mundus Master's in Public Policy (2027-2029)",
+      "field": "evidence:language_certificate",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "mundus-mapp-2027",
+      "title": "Mundus MAPP: Erasmus Mundus Master's in Public Policy (2027-2029)",
+      "field": "evidence:experience",
+      "old": null,
+      "new": "MET"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "mundus-mapp-2027",
+      "title": "Mundus MAPP: Erasmus Mundus Master's in Public Policy (2027-2029)",
+      "field": "evidence:age",
+      "old": null,
+      "new": "NOT STATED"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "mundus-mapp-2027",
+      "title": "Mundus MAPP: Erasmus Mundus Master's in Public Policy (2027-2029)",
+      "field": "evidence:funding:tuition",
+      "old": null,
+      "new": "Paid directly by organiser"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "mundus-mapp-2027",
+      "title": "Mundus MAPP: Erasmus Mundus Master's in Public Policy (2027-2029)",
+      "field": "evidence:funding:daily_allowance",
+      "old": null,
+      "new": "Covered through an allowance"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "mundus-mapp-2027",
+      "title": "Mundus MAPP: Erasmus Mundus Master's in Public Policy (2027-2029)",
+      "field": "evidence:funding:accommodation",
+      "old": null,
+      "new": "Partially covered"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "mundus-mapp-2027",
+      "title": "Mundus MAPP: Erasmus Mundus Master's in Public Policy (2027-2029)",
+      "field": "evidence:funding:meals",
+      "old": null,
+      "new": "Partially covered"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "mundus-mapp-2027",
+      "title": "Mundus MAPP: Erasmus Mundus Master's in Public Policy (2027-2029)",
+      "field": "evidence:funding:insurance",
+      "old": null,
+      "new": "Paid directly by organiser"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "mundus-mapp-2027",
+      "title": "Mundus MAPP: Erasmus Mundus Master's in Public Policy (2027-2029)",
+      "field": "evidence:funding:airfare",
+      "old": null,
+      "new": "Not covered"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "mundus-mapp-2027",
+      "title": "Mundus MAPP: Erasmus Mundus Master's in Public Policy (2027-2029)",
+      "field": "evidence:funding:visa_fees",
+      "old": null,
+      "new": "Not covered"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "mundus-mapp-2027",
+      "title": "Mundus MAPP: Erasmus Mundus Master's in Public Policy (2027-2029)",
+      "field": "evidence:funding:other_support",
+      "old": null,
+      "new": "Not covered"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "mundus-mapp-2027",
+      "title": "Mundus MAPP: Erasmus Mundus Master's in Public Policy (2027-2029)",
+      "field": "evidence:cycle:2027-2029 cohort",
+      "old": null,
+      "new": "CONFIRMED CURRENT CYCLE"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "wageningen-africa-scholarship-programme-2027",
+      "title": "Wageningen University Africa Scholarship Programme (ASP), MSc 2027-28",
+      "field": "evidence:nationality",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "wageningen-africa-scholarship-programme-2027",
+      "title": "Wageningen University Africa Scholarship Programme (ASP), MSc 2027-28",
+      "field": "evidence:education",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "wageningen-africa-scholarship-programme-2027",
+      "title": "Wageningen University Africa Scholarship Programme (ASP), MSc 2027-28",
+      "field": "evidence:education",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "wageningen-africa-scholarship-programme-2027",
+      "title": "Wageningen University Africa Scholarship Programme (ASP), MSc 2027-28",
+      "field": "evidence:graduation",
+      "old": null,
+      "new": "MET"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "wageningen-africa-scholarship-programme-2027",
+      "title": "Wageningen University Africa Scholarship Programme (ASP), MSc 2027-28",
+      "field": "evidence:language_certificate",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "wageningen-africa-scholarship-programme-2027",
+      "title": "Wageningen University Africa Scholarship Programme (ASP), MSc 2027-28",
+      "field": "evidence:other",
+      "old": null,
+      "new": "MET"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "wageningen-africa-scholarship-programme-2027",
+      "title": "Wageningen University Africa Scholarship Programme (ASP), MSc 2027-28",
+      "field": "evidence:age",
+      "old": null,
+      "new": "NOT STATED"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "wageningen-africa-scholarship-programme-2027",
+      "title": "Wageningen University Africa Scholarship Programme (ASP), MSc 2027-28",
+      "field": "evidence:experience",
+      "old": null,
+      "new": "NOT STATED"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "wageningen-africa-scholarship-programme-2027",
+      "title": "Wageningen University Africa Scholarship Programme (ASP), MSc 2027-28",
+      "field": "evidence:funding:tuition",
+      "old": null,
+      "new": "Paid directly by organiser"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "wageningen-africa-scholarship-programme-2027",
+      "title": "Wageningen University Africa Scholarship Programme (ASP), MSc 2027-28",
+      "field": "evidence:funding:daily_allowance",
+      "old": null,
+      "new": "Covered through an allowance"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "wageningen-africa-scholarship-programme-2027",
+      "title": "Wageningen University Africa Scholarship Programme (ASP), MSc 2027-28",
+      "field": "evidence:funding:airfare",
+      "old": null,
+      "new": "Paid directly by organiser"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "wageningen-africa-scholarship-programme-2027",
+      "title": "Wageningen University Africa Scholarship Programme (ASP), MSc 2027-28",
+      "field": "evidence:funding:visa_fees",
+      "old": null,
+      "new": "Paid directly by organiser"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "wageningen-africa-scholarship-programme-2027",
+      "title": "Wageningen University Africa Scholarship Programme (ASP), MSc 2027-28",
+      "field": "evidence:funding:insurance",
+      "old": null,
+      "new": "Paid directly by organiser"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "wageningen-africa-scholarship-programme-2027",
+      "title": "Wageningen University Africa Scholarship Programme (ASP), MSc 2027-28",
+      "field": "evidence:cycle:MSc 2027-28",
+      "old": null,
+      "new": "CONFIRMED CURRENT CYCLE"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "aspire-leaders-program-2026-cohort-4",
+      "title": "Aspire Leaders Program (2027 Cohort 1)",
+      "field": "evidence:nationality",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "aspire-leaders-program-2026-cohort-4",
+      "title": "Aspire Leaders Program (2027 Cohort 1)",
+      "field": "evidence:age",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "aspire-leaders-program-2026-cohort-4",
+      "title": "Aspire Leaders Program (2027 Cohort 1)",
+      "field": "evidence:graduation",
+      "old": null,
+      "new": "MET"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "aspire-leaders-program-2026-cohort-4",
+      "title": "Aspire Leaders Program (2027 Cohort 1)",
+      "field": "evidence:other",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "aspire-leaders-program-2026-cohort-4",
+      "title": "Aspire Leaders Program (2027 Cohort 1)",
+      "field": "evidence:funding:tuition",
+      "old": null,
+      "new": "Paid directly by organiser"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "aspire-leaders-program-2026-cohort-4",
+      "title": "Aspire Leaders Program (2027 Cohort 1)",
+      "field": "evidence:funding:participation_fee",
+      "old": null,
+      "new": "Paid directly by organiser"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "aspire-leaders-program-2026-cohort-4",
+      "title": "Aspire Leaders Program (2027 Cohort 1)",
+      "field": "evidence:funding:other_support",
+      "old": null,
+      "new": "Not covered"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "aspire-leaders-program-2026-cohort-4",
+      "title": "Aspire Leaders Program (2027 Cohort 1)",
+      "field": "evidence:cycle:2027 Cohort 1",
+      "old": null,
+      "new": "CONFIRMED CURRENT CYCLE"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "ebuteli-fellowship",
+      "title": "Ebuteli Fellowship, sixth edition (Kinshasa research institute)",
+      "field": "evidence:nationality",
+      "old": null,
+      "new": "MET"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "ebuteli-fellowship",
+      "title": "Ebuteli Fellowship, sixth edition (Kinshasa research institute)",
+      "field": "evidence:age",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "ebuteli-fellowship",
+      "title": "Ebuteli Fellowship, sixth edition (Kinshasa research institute)",
+      "field": "evidence:education",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "ebuteli-fellowship",
+      "title": "Ebuteli Fellowship, sixth edition (Kinshasa research institute)",
+      "field": "evidence:language",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "ebuteli-fellowship",
+      "title": "Ebuteli Fellowship, sixth edition (Kinshasa research institute)",
+      "field": "evidence:other",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "ebuteli-fellowship",
+      "title": "Ebuteli Fellowship, sixth edition (Kinshasa research institute)",
+      "field": "evidence:funding:daily_allowance",
+      "old": null,
+      "new": "Covered through an allowance"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "ebuteli-fellowship",
+      "title": "Ebuteli Fellowship, sixth edition (Kinshasa research institute)",
+      "field": "evidence:cycle:6th edition (2026)",
+      "old": null,
+      "new": "HISTORICAL CYCLE"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "chinese-government-scholarship-2027-2028",
+      "title": "Chinese Government Scholarship 2027/2028 (CSC, study in China)",
+      "field": "(new record)",
+      "old": null,
+      "new": "added"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "chinese-government-scholarship-2027-2028",
+      "title": "Chinese Government Scholarship 2027/2028 (CSC, study in China)",
+      "field": "evidence:nationality",
+      "old": null,
+      "new": "MET"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "chinese-government-scholarship-2027-2028",
+      "title": "Chinese Government Scholarship 2027/2028 (CSC, study in China)",
+      "field": "evidence:age",
+      "old": null,
+      "new": "MET"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "chinese-government-scholarship-2027-2028",
+      "title": "Chinese Government Scholarship 2027/2028 (CSC, study in China)",
+      "field": "evidence:education",
+      "old": null,
+      "new": "MET"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "chinese-government-scholarship-2027-2028",
+      "title": "Chinese Government Scholarship 2027/2028 (CSC, study in China)",
+      "field": "evidence:language_certificate",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "chinese-government-scholarship-2027-2028",
+      "title": "Chinese Government Scholarship 2027/2028 (CSC, study in China)",
+      "field": "evidence:other",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "chinese-government-scholarship-2027-2028",
+      "title": "Chinese Government Scholarship 2027/2028 (CSC, study in China)",
+      "field": "evidence:cycle:2027/2028",
+      "old": null,
+      "new": "CONFIRMED CURRENT CYCLE"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "icma-scholarship-programme-2027",
+      "title": "ICMA Scholarship Programme 2027 (finance diplomas, online)",
+      "field": "(new record)",
+      "old": null,
+      "new": "added"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "icma-scholarship-programme-2027",
+      "title": "ICMA Scholarship Programme 2027 (finance diplomas, online)",
+      "field": "evidence:nationality",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "icma-scholarship-programme-2027",
+      "title": "ICMA Scholarship Programme 2027 (finance diplomas, online)",
+      "field": "evidence:age",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "icma-scholarship-programme-2027",
+      "title": "ICMA Scholarship Programme 2027 (finance diplomas, online)",
+      "field": "evidence:education",
+      "old": null,
+      "new": "MET"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "icma-scholarship-programme-2027",
+      "title": "ICMA Scholarship Programme 2027 (finance diplomas, online)",
+      "field": "evidence:language",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "icma-scholarship-programme-2027",
+      "title": "ICMA Scholarship Programme 2027 (finance diplomas, online)",
+      "field": "evidence:other",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "icma-scholarship-programme-2027",
+      "title": "ICMA Scholarship Programme 2027 (finance diplomas, online)",
+      "field": "evidence:experience",
+      "old": null,
+      "new": "MET"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "icma-scholarship-programme-2027",
+      "title": "ICMA Scholarship Programme 2027 (finance diplomas, online)",
+      "field": "evidence:funding:tuition",
+      "old": null,
+      "new": "Paid directly by organiser"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "icma-scholarship-programme-2027",
+      "title": "ICMA Scholarship Programme 2027 (finance diplomas, online)",
+      "field": "evidence:funding:other_support",
+      "old": null,
+      "new": "Partially covered"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "icma-scholarship-programme-2027",
+      "title": "ICMA Scholarship Programme 2027 (finance diplomas, online)",
+      "field": "evidence:cycle:2027 intake",
+      "old": null,
+      "new": "CONFIRMED CURRENT CYCLE"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "east-africa-biodesign-fellowship-2027-2028",
+      "title": "East Africa Biodesign Fellowship 2027-2028",
+      "field": "(new record)",
+      "old": null,
+      "new": "added"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "east-africa-biodesign-fellowship-2027-2028",
+      "title": "East Africa Biodesign Fellowship 2027-2028",
+      "field": "evidence:nationality",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "east-africa-biodesign-fellowship-2027-2028",
+      "title": "East Africa Biodesign Fellowship 2027-2028",
+      "field": "evidence:discipline",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "east-africa-biodesign-fellowship-2027-2028",
+      "title": "East Africa Biodesign Fellowship 2027-2028",
+      "field": "evidence:funding:daily_allowance",
+      "old": null,
+      "new": "Covered through an allowance"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "east-africa-biodesign-fellowship-2027-2028",
+      "title": "East Africa Biodesign Fellowship 2027-2028",
+      "field": "evidence:funding:visa_fees",
+      "old": null,
+      "new": "Unknown"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "east-africa-biodesign-fellowship-2027-2028",
+      "title": "East Africa Biodesign Fellowship 2027-2028",
+      "field": "evidence:cycle:2025 cohort",
+      "old": null,
+      "new": "HISTORICAL CYCLE"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "abe-initiative-jica",
+      "title": "ABE Initiative: Master's Degree and Internship Program of the African Business Education Initiative for Youth",
+      "field": "eligibility_for_me",
+      "old": "POSSIBLY ELIGIBLE",
+      "new": "INSUFFICIENT INFORMATION"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "abe-initiative-jica",
+      "title": "ABE Initiative: Master's Degree and Internship Program of the African Business Education Initiative for Youth",
+      "field": "evidence:other",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "abe-initiative-jica",
+      "title": "ABE Initiative: Master's Degree and Internship Program of the African Business Education Initiative for Youth",
+      "field": "evidence:funding:tuition",
+      "old": null,
+      "new": "Paid directly by organiser"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "abe-initiative-jica",
+      "title": "ABE Initiative: Master's Degree and Internship Program of the African Business Education Initiative for Youth",
+      "field": "evidence:funding:airfare",
+      "old": null,
+      "new": "Paid directly by organiser"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "abe-initiative-jica",
+      "title": "ABE Initiative: Master's Degree and Internship Program of the African Business Education Initiative for Youth",
+      "field": "evidence:funding:daily_allowance",
+      "old": null,
+      "new": "Covered through an allowance"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "abe-initiative-jica",
+      "title": "ABE Initiative: Master's Degree and Internship Program of the African Business Education Initiative for Youth",
+      "field": "evidence:cycle:2024 admission (Tokyo Tech)",
+      "old": null,
+      "new": "HISTORICAL CYCLE"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "wef-early-careers-programme-spring-2027-geneva",
+      "title": "World Economic Forum Early Careers Programme, Spring 2027 cohort (Geneva)",
+      "field": "(new record)",
+      "old": null,
+      "new": "added"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "wef-early-careers-programme-spring-2027-geneva",
+      "title": "World Economic Forum Early Careers Programme, Spring 2027 cohort (Geneva)",
+      "field": "evidence:education",
+      "old": null,
+      "new": "MET"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "wef-early-careers-programme-spring-2027-geneva",
+      "title": "World Economic Forum Early Careers Programme, Spring 2027 cohort (Geneva)",
+      "field": "evidence:experience",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "wef-early-careers-programme-spring-2027-geneva",
+      "title": "World Economic Forum Early Careers Programme, Spring 2027 cohort (Geneva)",
+      "field": "evidence:nationality",
+      "old": null,
+      "new": "NOT STATED"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "wef-early-careers-programme-spring-2027-geneva",
+      "title": "World Economic Forum Early Careers Programme, Spring 2027 cohort (Geneva)",
+      "field": "evidence:funding:daily_allowance",
+      "old": null,
+      "new": "Covered through an allowance"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "wef-early-careers-programme-spring-2027-geneva",
+      "title": "World Economic Forum Early Careers Programme, Spring 2027 cohort (Geneva)",
+      "field": "evidence:cycle:Spring 2027 cohort",
+      "old": null,
+      "new": "CONFIRMED CURRENT CYCLE"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "icann-fellowship",
+      "title": "ICANN Fellowship Program",
+      "field": "eligibility_for_me",
+      "old": "POSSIBLY ELIGIBLE",
+      "new": "INSUFFICIENT INFORMATION"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "icann-fellowship",
+      "title": "ICANN Fellowship Program",
+      "field": "evidence:nationality",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "icann-fellowship",
+      "title": "ICANN Fellowship Program",
+      "field": "evidence:age",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "icann-fellowship",
+      "title": "ICANN Fellowship Program",
+      "field": "evidence:other",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "icann-fellowship",
+      "title": "ICANN Fellowship Program",
+      "field": "evidence:other",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "icann-fellowship",
+      "title": "ICANN Fellowship Program",
+      "field": "evidence:other",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "icann-fellowship",
+      "title": "ICANN Fellowship Program",
+      "field": "evidence:language",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "icann-fellowship",
+      "title": "ICANN Fellowship Program",
+      "field": "evidence:funding:airfare",
+      "old": null,
+      "new": "Paid directly by organiser"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "icann-fellowship",
+      "title": "ICANN Fellowship Program",
+      "field": "evidence:funding:accommodation",
+      "old": null,
+      "new": "Paid directly by organiser"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "icann-fellowship",
+      "title": "ICANN Fellowship Program",
+      "field": "evidence:funding:daily_allowance",
+      "old": null,
+      "new": "Covered through an allowance"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "icann-fellowship",
+      "title": "ICANN Fellowship Program",
+      "field": "evidence:funding:visa_fees",
+      "old": null,
+      "new": "Reimbursed after purchase"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "icann-fellowship",
+      "title": "ICANN Fellowship Program",
+      "field": "evidence:funding:insurance",
+      "old": null,
+      "new": "Not covered"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "icann-fellowship",
+      "title": "ICANN Fellowship Program",
+      "field": "evidence:cycle:ICANN90 Annual General Meeting (first round open to new applicants)",
+      "old": null,
+      "new": "EXPECTED NEXT CYCLE"
+    },
+    {
+      "date": "2026-12-02",
+      "id": "icann-fellowship",
+      "title": "ICANN Fellowship Program",
+      "field": "evidence:cycle:ICANN89 Policy Forum (alumni only)",
+      "old": null,
+      "new": "CONFIRMED CURRENT CYCLE"
+    },
+    {
       "date": "2026-11-30",
       "id": "kectil-program-2027",
       "title": "The Kectil Program 2027",
@@ -2892,1587 +4228,6 @@
       "field": "evidence:age",
       "old": null,
       "new": "NOT STATED"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "internet-society-fellowship-2027",
-      "title": "Internet Society Fellowship Program 2027",
-      "field": "evidence:funding:other_support",
-      "old": null,
-      "new": "Covered through an allowance"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "internet-society-fellowship-2027",
-      "title": "Internet Society Fellowship Program 2027",
-      "field": "evidence:funding:airfare",
-      "old": null,
-      "new": "Unknown"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "internet-society-fellowship-2027",
-      "title": "Internet Society Fellowship Program 2027",
-      "field": "evidence:cycle:2027",
-      "old": null,
-      "new": "CONFIRMED CURRENT CYCLE"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "fao-internship-programme-africa-2026-2027",
-      "title": "FAO Internship Programme for Africa (RAF), Call for Expression of Interest 2601980",
-      "field": "program_dates",
-      "old": "Assignments of 3 to 11 months according to the aggregator; the duration field was not readable on the official page.",
-      "new": "Assignments of 3 to 11 months (vacancy duration field: 'From 3 months to 11 months'; FAO Internship Programme page). The FAQ says interns are preferably assigned to FAO offices or project locations in their own country or country of residence."
-    },
-    {
-      "date": "2026-11-24",
-      "id": "fao-internship-programme-africa-2026-2027",
-      "title": "FAO Internship Programme for Africa (RAF), Call for Expression of Interest 2601980",
-      "field": "coverage",
-      "old": {
-        "tuition": "Not applicable",
-        "stipend": "Covered",
-        "flight": "Not specified",
-        "accommodation": "Not specified",
-        "meals": "Not specified",
-        "visa": "Not specified",
-        "insurance": "Not specified",
-        "local_transport": "Not specified"
-      },
-      "new": {
-        "tuition": "Not applicable",
-        "stipend": "Covered",
-        "flight": "Not specified",
-        "accommodation": "Not covered",
-        "meals": "Not specified",
-        "visa": "Not specified",
-        "insurance": "Partially covered",
-        "local_transport": "Not specified"
-      }
-    },
-    {
-      "date": "2026-11-24",
-      "id": "fao-internship-programme-africa-2026-2027",
-      "title": "FAO Internship Programme for Africa (RAF), Call for Expression of Interest 2601980",
-      "field": "eligibility",
-      "old": [
-        "Enrolled in an undergraduate or graduate degree programme at a bona fide institution at the time of application, or a recent graduate (qualifications must be from a WHED-listed institution)",
-        "Specialise in a field relevant to the mission and work of FAO",
-        "Working knowledge of at least one FAO language (Arabic, Chinese, English, French, Russian or Spanish); a second is an asset",
-        "National of an FAO Member",
-        "Aged between 21 and 30",
-        "Able to adapt to an international multicultural environment, good communication skills",
-        "Not previously an FAO intern; no mother, father, sister or brother employed by FAO",
-        "Appropriate residence or immigration status in the proposed country of assignment before joining"
-      ],
-      "new": [
-        "Enrolled in an undergraduate or graduate degree programme at a bona fide institution at the time of application, or a recent graduate (qualifications must be from a WHED-listed institution)",
-        "Specialise in a field relevant to the mission and work of FAO",
-        "Working knowledge of at least one FAO language (Arabic, Chinese, English, French, Russian or Spanish); a second is an asset",
-        "National of an FAO Member",
-        "Aged between 21 and 30 at the start of the internship (it must start before the 31st birthday)",
-        "Able to adapt to an international multicultural environment, good communication skills",
-        "Not previously an FAO intern; no mother, father, sister or brother employed by FAO",
-        "Appropriate residence or immigration status in the proposed country of assignment before joining"
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "id": "fao-internship-programme-africa-2026-2027",
-      "title": "FAO Internship Programme for Africa (RAF), Call for Expression of Interest 2601980",
-      "field": "age_requirement",
-      "old": "21 to 30",
-      "new": "21 to 30 at the start of the internship (it must start before the 31st birthday)"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "fao-internship-programme-africa-2026-2027",
-      "title": "FAO Internship Programme for Africa (RAF), Call for Expression of Interest 2601980",
-      "field": "verification",
-      "old": "VERIFIED",
-      "new": "PARTIALLY VERIFIED"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "fao-internship-programme-africa-2026-2027",
-      "title": "FAO Internship Programme for Africa (RAF), Call for Expression of Interest 2601980",
-      "field": "evidence:nationality",
-      "old": null,
-      "new": "MET"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "fao-internship-programme-africa-2026-2027",
-      "title": "FAO Internship Programme for Africa (RAF), Call for Expression of Interest 2601980",
-      "field": "evidence:nationality",
-      "old": null,
-      "new": "MET"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "fao-internship-programme-africa-2026-2027",
-      "title": "FAO Internship Programme for Africa (RAF), Call for Expression of Interest 2601980",
-      "field": "evidence:age",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "fao-internship-programme-africa-2026-2027",
-      "title": "FAO Internship Programme for Africa (RAF), Call for Expression of Interest 2601980",
-      "field": "evidence:education",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "fao-internship-programme-africa-2026-2027",
-      "title": "FAO Internship Programme for Africa (RAF), Call for Expression of Interest 2601980",
-      "field": "evidence:discipline",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "fao-internship-programme-africa-2026-2027",
-      "title": "FAO Internship Programme for Africa (RAF), Call for Expression of Interest 2601980",
-      "field": "evidence:language",
-      "old": null,
-      "new": "MET"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "fao-internship-programme-africa-2026-2027",
-      "title": "FAO Internship Programme for Africa (RAF), Call for Expression of Interest 2601980",
-      "field": "evidence:residence",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "fao-internship-programme-africa-2026-2027",
-      "title": "FAO Internship Programme for Africa (RAF), Call for Expression of Interest 2601980",
-      "field": "evidence:funding:daily_allowance",
-      "old": null,
-      "new": "Covered through an allowance"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "fao-internship-programme-africa-2026-2027",
-      "title": "FAO Internship Programme for Africa (RAF), Call for Expression of Interest 2601980",
-      "field": "evidence:funding:accommodation",
-      "old": null,
-      "new": "Not covered"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "fao-internship-programme-africa-2026-2027",
-      "title": "FAO Internship Programme for Africa (RAF), Call for Expression of Interest 2601980",
-      "field": "evidence:funding:insurance",
-      "old": null,
-      "new": "Partially covered"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "rlc-east-africa",
-      "title": "Regional Leadership Center East Africa (formerly YALI RLC East Africa)",
-      "field": "deadline_text",
-      "old": "Cohort dates and deadlines are shown in the application portal, not on the public page read.",
-      "new": "Admissions page (read 19 November 2026), section 'Upcoming Cohorts' headed '2025 Program Schedule': 'New cohort dates will be announced soon. Stay tuned!' No open cohort or deadline is shown. The FAQ adds that applications not submitted by the indicated deadline for the cohort are not considered."
-    },
-    {
-      "date": "2026-11-24",
-      "id": "rlc-east-africa",
-      "title": "Regional Leadership Center East Africa (formerly YALI RLC East Africa)",
-      "field": "program_dates",
-      "old": "Cohort-based; dates not on the page read",
-      "new": "4-week residential programme at Kenyatta University, Nairobi (blended and fully online cohorts are also offered); the next cohort's dates are not announced"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "rlc-east-africa",
-      "title": "Regional Leadership Center East Africa (formerly YALI RLC East Africa)",
-      "field": "participation_fee",
-      "old": "Unknown / Not specified",
-      "new": "None: FAQ 'There is no fee to apply to the Regional Leadership Center East Africa program.'; admissions page 'No application fees, no program fees, no hidden costs.'"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "rlc-east-africa",
-      "title": "Regional Leadership Center East Africa (formerly YALI RLC East Africa)",
-      "field": "eligibility",
-      "old": [
-        "18 to 35 years of age at the time of application",
-        "Citizen and resident of one of 14 countries, including the Democratic Republic of the Congo",
-        "Not a U.S. citizen or permanent resident",
-        "Eligible to receive any necessary visa to Kenya",
-        "Merit-based open competition with interviews for semi-finalists"
-      ],
-      "new": [
-        "18 to 35 years (inclusive) for the duration of the 4-week programme (FAQ); the homepage says 18 to 35 at the time of application submission",
-        "Citizen and resident of one of 14 countries, including the Democratic Republic of the Congo",
-        "Not living outside the 14 coverage countries",
-        "Not a U.S. citizen or permanent resident",
-        "Eligible to receive any necessary visa to Kenya",
-        "Proficient in reading, writing and speaking English (the admissions page accepts an intermediate level for francophone applicants)",
-        "Merit-based open competition: panel review, interview of semi-finalists, final selection"
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "id": "rlc-east-africa",
-      "title": "Regional Leadership Center East Africa (formerly YALI RLC East Africa)",
-      "field": "nationality_requirements",
-      "old": [
-        "Burundi, Central African Republic, Republic of the Congo, Democratic Republic of the Congo, Djibouti, Eritrea, Ethiopia, Kenya, Rwanda, Somalia, South Sudan, Sudan, Tanzania, Uganda"
-      ],
-      "new": [
-        "Citizens and residents of Burundi, Central African Republic, Republic of the Congo, Democratic Republic of the Congo, Djibouti, Eritrea, Ethiopia, Kenya, Rwanda, Somalia, South Sudan, Sudan, Tanzania or Uganda (FAQ and homepage)"
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "id": "rlc-east-africa",
-      "title": "Regional Leadership Center East Africa (formerly YALI RLC East Africa)",
-      "field": "age_requirement",
-      "old": "18 to 35 at the time of application",
-      "new": "18 to 35 (inclusive) for the duration of the 4-week programme (FAQ)"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "rlc-east-africa",
-      "title": "Regional Leadership Center East Africa (formerly YALI RLC East Africa)",
-      "field": "eligibility_for_me",
-      "old": "LIKELY ELIGIBLE",
-      "new": "POSSIBLY ELIGIBLE"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "rlc-east-africa",
-      "title": "Regional Leadership Center East Africa (formerly YALI RLC East Africa)",
-      "field": "evidence:nationality",
-      "old": null,
-      "new": "MET"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "rlc-east-africa",
-      "title": "Regional Leadership Center East Africa (formerly YALI RLC East Africa)",
-      "field": "evidence:residence",
-      "old": null,
-      "new": "MET"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "rlc-east-africa",
-      "title": "Regional Leadership Center East Africa (formerly YALI RLC East Africa)",
-      "field": "evidence:age",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "rlc-east-africa",
-      "title": "Regional Leadership Center East Africa (formerly YALI RLC East Africa)",
-      "field": "evidence:other",
-      "old": null,
-      "new": "MET"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "rlc-east-africa",
-      "title": "Regional Leadership Center East Africa (formerly YALI RLC East Africa)",
-      "field": "evidence:passport",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "rlc-east-africa",
-      "title": "Regional Leadership Center East Africa (formerly YALI RLC East Africa)",
-      "field": "evidence:language",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "rlc-east-africa",
-      "title": "Regional Leadership Center East Africa (formerly YALI RLC East Africa)",
-      "field": "evidence:funding:tuition",
-      "old": null,
-      "new": "Unknown"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "rlc-east-africa",
-      "title": "Regional Leadership Center East Africa (formerly YALI RLC East Africa)",
-      "field": "evidence:funding:airfare",
-      "old": null,
-      "new": "Unknown"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "rlc-east-africa",
-      "title": "Regional Leadership Center East Africa (formerly YALI RLC East Africa)",
-      "field": "evidence:funding:airport_transfers",
-      "old": null,
-      "new": "Unknown"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "rlc-east-africa",
-      "title": "Regional Leadership Center East Africa (formerly YALI RLC East Africa)",
-      "field": "evidence:funding:visa_fees",
-      "old": null,
-      "new": "Unknown"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "rlc-east-africa",
-      "title": "Regional Leadership Center East Africa (formerly YALI RLC East Africa)",
-      "field": "evidence:funding:insurance",
-      "old": null,
-      "new": "Unknown"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "rlc-east-africa",
-      "title": "Regional Leadership Center East Africa (formerly YALI RLC East Africa)",
-      "field": "evidence:funding:accommodation",
-      "old": null,
-      "new": "Unknown"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "rlc-east-africa",
-      "title": "Regional Leadership Center East Africa (formerly YALI RLC East Africa)",
-      "field": "evidence:funding:meals",
-      "old": null,
-      "new": "Unknown"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "rlc-east-africa",
-      "title": "Regional Leadership Center East Africa (formerly YALI RLC East Africa)",
-      "field": "evidence:funding:daily_allowance",
-      "old": null,
-      "new": "Unknown"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "rlc-east-africa",
-      "title": "Regional Leadership Center East Africa (formerly YALI RLC East Africa)",
-      "field": "evidence:funding:other_support",
-      "old": null,
-      "new": "Not covered"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "rlc-east-africa",
-      "title": "Regional Leadership Center East Africa (formerly YALI RLC East Africa)",
-      "field": "evidence:cycle:next cohort",
-      "old": null,
-      "new": "NOT YET ANNOUNCED"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "yali-network-online-courses",
-      "title": "YALI Network Online Courses (free, self-paced, with certificates)",
-      "field": "(new record)",
-      "old": null,
-      "new": "added"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "yali-network-online-courses",
-      "title": "YALI Network Online Courses (free, self-paced, with certificates)",
-      "field": "evidence:nationality",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "yali-network-online-courses",
-      "title": "YALI Network Online Courses (free, self-paced, with certificates)",
-      "field": "evidence:language",
-      "old": null,
-      "new": "MET"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "yali-network-online-courses",
-      "title": "YALI Network Online Courses (free, self-paced, with certificates)",
-      "field": "evidence:funding:tuition",
-      "old": null,
-      "new": "Paid directly by organiser"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "yali-network-online-courses",
-      "title": "YALI Network Online Courses (free, self-paced, with certificates)",
-      "field": "evidence:funding:other_support",
-      "old": null,
-      "new": "Paid directly by organiser"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "yenching-academy-2027",
-      "title": "Yenching Academy of Peking University (2027 entry)",
-      "field": "coverage",
-      "old": {
-        "tuition": "Covered",
-        "stipend": "Covered",
-        "flight": "Covered",
-        "accommodation": "Covered",
-        "meals": "Not specified",
-        "visa": "Not specified",
-        "insurance": "Not specified",
-        "local_transport": "Not specified"
-      },
-      "new": {
-        "tuition": "Covered",
-        "stipend": "Covered",
-        "flight": "Covered",
-        "accommodation": "Covered",
-        "meals": "Not specified",
-        "visa": "Not specified",
-        "insurance": "Covered",
-        "local_transport": "Not specified"
-      }
-    },
-    {
-      "date": "2026-11-24",
-      "id": "yenching-academy-2027",
-      "title": "Yenching Academy of Peking University (2027 entry)",
-      "field": "eligibility",
-      "old": [
-        "A bachelor's degree in any field, or a bachelor's diploma expected by August of the enrolment year",
-        "English: IELTS Academic 7.0 overall; TOEFL iBT overall 5 (scores of 100 or above obtained between 1 September 2025 and 21 January 2026 also accepted); Cambridge English Scale (Advanced) 185; unless English is the native language or the degree was taught in English",
-        "Test taken after 1 September 2025, with scores sent directly by the test organisation",
-        "Recommendation letters only from full or associate professors in the intended field",
-        "Students and alumni of partner universities apply through their home university",
-        "Non-Chinese citizen with a valid passport"
-      ],
-      "new": [
-        "International candidates: non-Chinese citizens with a valid passport (no other nationality restriction is stated)",
-        "A bachelor's degree in any field, or a bachelor's diploma expected by August of the enrolment year; no concurrent enrolment in another degree programme",
-        "An outstanding academic record, strong interest in interdisciplinary study of China, and a record of extracurricular achievement, community engagement, social responsibility and leadership potential",
-        "English: IELTS Academic 7.0, TOEFL iBT overall 5 (scores of 100 or above obtained between 1 September 2025 and 21 January 2026 also accepted) or Cambridge English Scale (Advanced) 185, taken after 1 September 2025 and sent directly by the test body; not required for native English speakers or graduates of an English-taught degree",
-        "Two academic recommendation letters from full or associate professors in the intended field of study",
-        "Students and alumni of partner universities must first go through their home university's internal pre-selection"
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "id": "yenching-academy-2027",
-      "title": "Yenching Academy of Peking University (2027 entry)",
-      "field": "nationality_requirements",
-      "old": [
-        "International applicants; no nationality list on the page read"
-      ],
-      "new": [
-        "International candidates must be non-Chinese citizens with a valid passport; no other nationality restriction is stated, so DRC citizens are not excluded"
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "id": "yenching-academy-2027",
-      "title": "Yenching Academy of Peking University (2027 entry)",
-      "field": "age_requirement",
-      "old": "Not specified on the page read",
-      "new": "No strict age cut-off (FAQ). Excluding Zhuoyue Scholarship recipients, no person over the age of 29 has been admitted; the average entry age is 23"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "yenching-academy-2027",
-      "title": "Yenching Academy of Peking University (2027 entry)",
-      "field": "evidence:nationality",
-      "old": null,
-      "new": "MET"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "yenching-academy-2027",
-      "title": "Yenching Academy of Peking University (2027 entry)",
-      "field": "evidence:passport",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "yenching-academy-2027",
-      "title": "Yenching Academy of Peking University (2027 entry)",
-      "field": "evidence:education",
-      "old": null,
-      "new": "MET"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "yenching-academy-2027",
-      "title": "Yenching Academy of Peking University (2027 entry)",
-      "field": "evidence:education",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "yenching-academy-2027",
-      "title": "Yenching Academy of Peking University (2027 entry)",
-      "field": "evidence:enrolment",
-      "old": null,
-      "new": "MET"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "yenching-academy-2027",
-      "title": "Yenching Academy of Peking University (2027 entry)",
-      "field": "evidence:age",
-      "old": null,
-      "new": "MET"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "yenching-academy-2027",
-      "title": "Yenching Academy of Peking University (2027 entry)",
-      "field": "evidence:language_certificate",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "yenching-academy-2027",
-      "title": "Yenching Academy of Peking University (2027 entry)",
-      "field": "evidence:other",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "yenching-academy-2027",
-      "title": "Yenching Academy of Peking University (2027 entry)",
-      "field": "evidence:funding:tuition",
-      "old": null,
-      "new": "Paid directly by organiser"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "yenching-academy-2027",
-      "title": "Yenching Academy of Peking University (2027 entry)",
-      "field": "evidence:funding:accommodation",
-      "old": null,
-      "new": "Paid directly by organiser"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "yenching-academy-2027",
-      "title": "Yenching Academy of Peking University (2027 entry)",
-      "field": "evidence:funding:airfare",
-      "old": null,
-      "new": "Covered through an allowance"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "yenching-academy-2027",
-      "title": "Yenching Academy of Peking University (2027 entry)",
-      "field": "evidence:funding:insurance",
-      "old": null,
-      "new": "Paid directly by organiser"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "yenching-academy-2027",
-      "title": "Yenching Academy of Peking University (2027 entry)",
-      "field": "evidence:funding:daily_allowance",
-      "old": null,
-      "new": "Covered through an allowance"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "yenching-academy-2027",
-      "title": "Yenching Academy of Peking University (2027 entry)",
-      "field": "evidence:funding:other_support",
-      "old": null,
-      "new": "Paid directly by organiser"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "yenching-academy-2027",
-      "title": "Yenching Academy of Peking University (2027 entry)",
-      "field": "evidence:cycle:2027 cohort",
-      "old": null,
-      "new": "CONFIRMED CURRENT CYCLE"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "jim-leech-mastercard-foundation-fellowship-2027",
-      "title": "Jim Leech Mastercard Foundation Fellowship on Entrepreneurship",
-      "field": "evidence:nationality",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "jim-leech-mastercard-foundation-fellowship-2027",
-      "title": "Jim Leech Mastercard Foundation Fellowship on Entrepreneurship",
-      "field": "evidence:education",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "jim-leech-mastercard-foundation-fellowship-2027",
-      "title": "Jim Leech Mastercard Foundation Fellowship on Entrepreneurship",
-      "field": "evidence:business",
-      "old": null,
-      "new": "MET"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "jim-leech-mastercard-foundation-fellowship-2027",
-      "title": "Jim Leech Mastercard Foundation Fellowship on Entrepreneurship",
-      "field": "evidence:language",
-      "old": null,
-      "new": "MET"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "jim-leech-mastercard-foundation-fellowship-2027",
-      "title": "Jim Leech Mastercard Foundation Fellowship on Entrepreneurship",
-      "field": "evidence:other",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "jim-leech-mastercard-foundation-fellowship-2027",
-      "title": "Jim Leech Mastercard Foundation Fellowship on Entrepreneurship",
-      "field": "evidence:age",
-      "old": null,
-      "new": "NOT STATED"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "jim-leech-mastercard-foundation-fellowship-2027",
-      "title": "Jim Leech Mastercard Foundation Fellowship on Entrepreneurship",
-      "field": "evidence:funding:tuition",
-      "old": null,
-      "new": "Paid directly by organiser"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "jim-leech-mastercard-foundation-fellowship-2027",
-      "title": "Jim Leech Mastercard Foundation Fellowship on Entrepreneurship",
-      "field": "evidence:funding:daily_allowance",
-      "old": null,
-      "new": "Partially covered"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "jim-leech-mastercard-foundation-fellowship-2027",
-      "title": "Jim Leech Mastercard Foundation Fellowship on Entrepreneurship",
-      "field": "evidence:cycle:2027 cohort",
-      "old": null,
-      "new": "CONFIRMED CURRENT CYCLE"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "tony-elumelu-entrepreneurship-programme-2027",
-      "title": "Tony Elumelu Foundation Entrepreneurship Programme 2027",
-      "field": "deadline_text",
-      "old": "Every year, the application portal opens on the 1st of January till midnight on the 1st of March, on www.TEFConnect.com.",
-      "new": "Official programme page (yearly rule, no 2027-specific announcement): 'Every year, the application portal for our flagship TEF Entrepreneurship Programme opens on the 1st of January till midnight on the 1st of March at Midnight, on our digital platform, www.TEFConnect.com.'"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "tony-elumelu-entrepreneurship-programme-2027",
-      "title": "Tony Elumelu Foundation Entrepreneurship Programme 2027",
-      "field": "verification",
-      "old": "VERIFIED",
-      "new": "PARTIALLY VERIFIED"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "tony-elumelu-entrepreneurship-programme-2027",
-      "title": "Tony Elumelu Foundation Entrepreneurship Programme 2027",
-      "field": "evidence:nationality",
-      "old": null,
-      "new": "MET"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "tony-elumelu-entrepreneurship-programme-2027",
-      "title": "Tony Elumelu Foundation Entrepreneurship Programme 2027",
-      "field": "evidence:residence",
-      "old": null,
-      "new": "MET"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "tony-elumelu-entrepreneurship-programme-2027",
-      "title": "Tony Elumelu Foundation Entrepreneurship Programme 2027",
-      "field": "evidence:age",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "tony-elumelu-entrepreneurship-programme-2027",
-      "title": "Tony Elumelu Foundation Entrepreneurship Programme 2027",
-      "field": "evidence:business",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "tony-elumelu-entrepreneurship-programme-2027",
-      "title": "Tony Elumelu Foundation Entrepreneurship Programme 2027",
-      "field": "evidence:other",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "tony-elumelu-entrepreneurship-programme-2027",
-      "title": "Tony Elumelu Foundation Entrepreneurship Programme 2027",
-      "field": "evidence:education",
-      "old": null,
-      "new": "NOT STATED"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "tony-elumelu-entrepreneurship-programme-2027",
-      "title": "Tony Elumelu Foundation Entrepreneurship Programme 2027",
-      "field": "evidence:funding:training",
-      "old": null,
-      "new": "Paid directly by organiser"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "tony-elumelu-entrepreneurship-programme-2027",
-      "title": "Tony Elumelu Foundation Entrepreneurship Programme 2027",
-      "field": "evidence:funding:other_support",
-      "old": null,
-      "new": "Paid directly by organiser"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "tony-elumelu-entrepreneurship-programme-2027",
-      "title": "Tony Elumelu Foundation Entrepreneurship Programme 2027",
-      "field": "evidence:cycle:2027",
-      "old": null,
-      "new": "EXPECTED NEXT CYCLE"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "afs-youth-assembly-sir-cyril-taylor-young-african-leaders-2027",
-      "title": "Sir Cyril Taylor Young African Leaders Program 2027 (AFS Youth Assembly, Geneva)",
-      "field": "evidence:nationality",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "afs-youth-assembly-sir-cyril-taylor-young-african-leaders-2027",
-      "title": "Sir Cyril Taylor Young African Leaders Program 2027 (AFS Youth Assembly, Geneva)",
-      "field": "evidence:age",
-      "old": null,
-      "new": "MET"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "afs-youth-assembly-sir-cyril-taylor-young-african-leaders-2027",
-      "title": "Sir Cyril Taylor Young African Leaders Program 2027 (AFS Youth Assembly, Geneva)",
-      "field": "evidence:passport",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "afs-youth-assembly-sir-cyril-taylor-young-african-leaders-2027",
-      "title": "Sir Cyril Taylor Young African Leaders Program 2027 (AFS Youth Assembly, Geneva)",
-      "field": "evidence:language",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "afs-youth-assembly-sir-cyril-taylor-young-african-leaders-2027",
-      "title": "Sir Cyril Taylor Young African Leaders Program 2027 (AFS Youth Assembly, Geneva)",
-      "field": "evidence:experience",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "afs-youth-assembly-sir-cyril-taylor-young-african-leaders-2027",
-      "title": "Sir Cyril Taylor Young African Leaders Program 2027 (AFS Youth Assembly, Geneva)",
-      "field": "evidence:other",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "afs-youth-assembly-sir-cyril-taylor-young-african-leaders-2027",
-      "title": "Sir Cyril Taylor Young African Leaders Program 2027 (AFS Youth Assembly, Geneva)",
-      "field": "evidence:other",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "afs-youth-assembly-sir-cyril-taylor-young-african-leaders-2027",
-      "title": "Sir Cyril Taylor Young African Leaders Program 2027 (AFS Youth Assembly, Geneva)",
-      "field": "evidence:education",
-      "old": null,
-      "new": "NOT STATED"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "afs-youth-assembly-sir-cyril-taylor-young-african-leaders-2027",
-      "title": "Sir Cyril Taylor Young African Leaders Program 2027 (AFS Youth Assembly, Geneva)",
-      "field": "evidence:funding:tuition",
-      "old": null,
-      "new": "Paid directly by organiser"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "afs-youth-assembly-sir-cyril-taylor-young-african-leaders-2027",
-      "title": "Sir Cyril Taylor Young African Leaders Program 2027 (AFS Youth Assembly, Geneva)",
-      "field": "evidence:funding:airfare",
-      "old": null,
-      "new": "Paid directly by organiser"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "afs-youth-assembly-sir-cyril-taylor-young-african-leaders-2027",
-      "title": "Sir Cyril Taylor Young African Leaders Program 2027 (AFS Youth Assembly, Geneva)",
-      "field": "evidence:funding:accommodation",
-      "old": null,
-      "new": "Paid directly by organiser"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "afs-youth-assembly-sir-cyril-taylor-young-african-leaders-2027",
-      "title": "Sir Cyril Taylor Young African Leaders Program 2027 (AFS Youth Assembly, Geneva)",
-      "field": "evidence:funding:other_support",
-      "old": null,
-      "new": "Paid directly by organiser"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "afs-youth-assembly-sir-cyril-taylor-young-african-leaders-2027",
-      "title": "Sir Cyril Taylor Young African Leaders Program 2027 (AFS Youth Assembly, Geneva)",
-      "field": "evidence:funding:meals",
-      "old": null,
-      "new": "Unknown"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "afs-youth-assembly-sir-cyril-taylor-young-african-leaders-2027",
-      "title": "Sir Cyril Taylor Young African Leaders Program 2027 (AFS Youth Assembly, Geneva)",
-      "field": "evidence:funding:visa_fees",
-      "old": null,
-      "new": "Unknown"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "afs-youth-assembly-sir-cyril-taylor-young-african-leaders-2027",
-      "title": "Sir Cyril Taylor Young African Leaders Program 2027 (AFS Youth Assembly, Geneva)",
-      "field": "evidence:funding:insurance",
-      "old": null,
-      "new": "Unknown"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "afs-youth-assembly-sir-cyril-taylor-young-african-leaders-2027",
-      "title": "Sir Cyril Taylor Young African Leaders Program 2027 (AFS Youth Assembly, Geneva)",
-      "field": "evidence:cycle:2025 (first edition)",
-      "old": null,
-      "new": "HISTORICAL CYCLE"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "afs-youth-assembly-sir-cyril-taylor-young-african-leaders-2027",
-      "title": "Sir Cyril Taylor Young African Leaders Program 2027 (AFS Youth Assembly, Geneva)",
-      "field": "evidence:cycle:second edition",
-      "old": null,
-      "new": "HISTORICAL CYCLE"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "afs-youth-assembly-sir-cyril-taylor-young-african-leaders-2027",
-      "title": "Sir Cyril Taylor Young African Leaders Program 2027 (AFS Youth Assembly, Geneva)",
-      "field": "evidence:cycle:2027 (third edition)",
-      "old": null,
-      "new": "CONFIRMED CURRENT CYCLE"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "gtf-telemachus-mentoring-2027",
-      "title": "Telemachus Mentoring Programme 2027 (Global Thinkers Forum)",
-      "field": "coverage",
-      "old": {
-        "tuition": "Not specified",
-        "stipend": "Not specified",
-        "flight": "Not specified",
-        "accommodation": "Not specified",
-        "meals": "Not specified",
-        "visa": "Not specified",
-        "insurance": "Not specified",
-        "local_transport": "Not specified"
-      },
-      "new": {
-        "tuition": "Not applicable",
-        "stipend": "Not specified",
-        "flight": "Not applicable",
-        "accommodation": "Not applicable",
-        "meals": "Not applicable",
-        "visa": "Not applicable",
-        "insurance": "Not applicable",
-        "local_transport": "Not applicable"
-      }
-    },
-    {
-      "date": "2026-11-24",
-      "id": "gtf-telemachus-mentoring-2027",
-      "title": "Telemachus Mentoring Programme 2027 (Global Thinkers Forum)",
-      "field": "evidence:nationality",
-      "old": null,
-      "new": "MET"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "gtf-telemachus-mentoring-2027",
-      "title": "Telemachus Mentoring Programme 2027 (Global Thinkers Forum)",
-      "field": "evidence:age",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "gtf-telemachus-mentoring-2027",
-      "title": "Telemachus Mentoring Programme 2027 (Global Thinkers Forum)",
-      "field": "evidence:education",
-      "old": null,
-      "new": "MET"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "gtf-telemachus-mentoring-2027",
-      "title": "Telemachus Mentoring Programme 2027 (Global Thinkers Forum)",
-      "field": "evidence:language",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "gtf-telemachus-mentoring-2027",
-      "title": "Telemachus Mentoring Programme 2027 (Global Thinkers Forum)",
-      "field": "evidence:cycle:2026",
-      "old": null,
-      "new": "HISTORICAL CYCLE"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "gtf-telemachus-mentoring-2027",
-      "title": "Telemachus Mentoring Programme 2027 (Global Thinkers Forum)",
-      "field": "evidence:cycle:2027",
-      "old": null,
-      "new": "CONFIRMED CURRENT CYCLE"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "ned-hurford-youth-fellows-2027",
-      "title": "Hurford Youth Fellows Program 2027 (National Endowment for Democracy, Washington DC)",
-      "field": "application_deadline",
-      "old": "2026-11-30",
-      "new": "2026-12-07"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "ned-hurford-youth-fellows-2027",
-      "title": "Hurford Youth Fellows Program 2027 (National Endowment for Democracy, Washington DC)",
-      "field": "deadline_text",
-      "old": "'Deadlines: Applications: November 30, 2026. Recommendation Letters: December 4, 2026.' No time of day or time zone is given.",
-      "new": "'Deadlines: Applications: December 7, 2026. Recommendation Letters: December 11, 2026.' No time of day or time zone is given. When the page was read on 9 November 2026 it gave 30 November and 4 December 2026; the page does not mention an extension."
-    },
-    {
-      "date": "2026-11-24",
-      "id": "ned-hurford-youth-fellows-2027",
-      "title": "Hurford Youth Fellows Program 2027 (National Endowment for Democracy, Washington DC)",
-      "field": "evidence:nationality",
-      "old": null,
-      "new": "MET"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "ned-hurford-youth-fellows-2027",
-      "title": "Hurford Youth Fellows Program 2027 (National Endowment for Democracy, Washington DC)",
-      "field": "evidence:age",
-      "old": null,
-      "new": "MET"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "ned-hurford-youth-fellows-2027",
-      "title": "Hurford Youth Fellows Program 2027 (National Endowment for Democracy, Washington DC)",
-      "field": "evidence:experience",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "ned-hurford-youth-fellows-2027",
-      "title": "Hurford Youth Fellows Program 2027 (National Endowment for Democracy, Washington DC)",
-      "field": "evidence:other",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "ned-hurford-youth-fellows-2027",
-      "title": "Hurford Youth Fellows Program 2027 (National Endowment for Democracy, Washington DC)",
-      "field": "evidence:education",
-      "old": null,
-      "new": "NOT STATED"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "ned-hurford-youth-fellows-2027",
-      "title": "Hurford Youth Fellows Program 2027 (National Endowment for Democracy, Washington DC)",
-      "field": "evidence:language",
-      "old": null,
-      "new": "NOT STATED"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "ned-hurford-youth-fellows-2027",
-      "title": "Hurford Youth Fellows Program 2027 (National Endowment for Democracy, Washington DC)",
-      "field": "evidence:funding:daily_allowance",
-      "old": null,
-      "new": "Covered through an allowance"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "ned-hurford-youth-fellows-2027",
-      "title": "Hurford Youth Fellows Program 2027 (National Endowment for Democracy, Washington DC)",
-      "field": "evidence:funding:airfare",
-      "old": null,
-      "new": "Paid directly by organiser"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "ned-hurford-youth-fellows-2027",
-      "title": "Hurford Youth Fellows Program 2027 (National Endowment for Democracy, Washington DC)",
-      "field": "evidence:funding:insurance",
-      "old": null,
-      "new": "Paid directly by organiser"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "ned-hurford-youth-fellows-2027",
-      "title": "Hurford Youth Fellows Program 2027 (National Endowment for Democracy, Washington DC)",
-      "field": "evidence:funding:accommodation",
-      "old": null,
-      "new": "Covered through an allowance"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "ned-hurford-youth-fellows-2027",
-      "title": "Hurford Youth Fellows Program 2027 (National Endowment for Democracy, Washington DC)",
-      "field": "evidence:funding:meals",
-      "old": null,
-      "new": "Covered through an allowance"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "ned-hurford-youth-fellows-2027",
-      "title": "Hurford Youth Fellows Program 2027 (National Endowment for Democracy, Washington DC)",
-      "field": "evidence:funding:local_transport",
-      "old": null,
-      "new": "Covered through an allowance"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "ned-hurford-youth-fellows-2027",
-      "title": "Hurford Youth Fellows Program 2027 (National Endowment for Democracy, Washington DC)",
-      "field": "evidence:funding:visa_fees",
-      "old": null,
-      "new": "Unknown"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "ned-hurford-youth-fellows-2027",
-      "title": "Hurford Youth Fellows Program 2027 (National Endowment for Democracy, Washington DC)",
-      "field": "evidence:cycle:2027",
-      "old": null,
-      "new": "CONFIRMED CURRENT CYCLE"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "aspire-leaders-program-2026-cohort-4",
-      "title": "Aspire Leaders Program (2027 Cohort 1)",
-      "field": "application_deadline",
-      "old": "",
-      "new": "2027-01-10"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "aspire-leaders-program-2026-cohort-4",
-      "title": "Aspire Leaders Program (2027 Cohort 1)",
-      "field": "deadline_text",
-      "old": "Last cycle closed on 2026-10-16. Next cycle not announced yet.",
-      "new": "Programme page: 'APPLICATIONS FOR THE 2027 ASPIRE LEADERS PROGRAM CLOSE JANUARY 10, 2027!' Home page: 'Applications for the 2027 Aspire Leaders Program are OPEN! Register your profile and fill out our application HERE before the January 10, 2027 deadline.' No time or time zone is stated. Cohort 4 — 2026 (October 21 – November 30) is marked 'Closed'."
-    },
-    {
-      "date": "2026-11-24",
-      "id": "aspire-leaders-program-2026-cohort-4",
-      "title": "Aspire Leaders Program (2027 Cohort 1)",
-      "field": "program_dates",
-      "old": "21 October to 30 November 2026",
-      "new": "2027 Cohort 1: 21 January to 4 March 2027 (programme page: 'Cohort 1 — 2027', 'January 21 – March 4', marked 'OPEN!')"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "aspire-leaders-program-2026-cohort-4",
-      "title": "Aspire Leaders Program (2027 Cohort 1)",
-      "field": "verification",
-      "old": "PARTIALLY VERIFIED",
-      "new": "VERIFIED"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "eu-delegation-drc-subsidised-internship",
-      "title": "EU Delegation to the DRC: subsidised internship for young graduates (Political, Press and Information section)",
-      "field": "program_dates",
-      "old": "Up to six months. Provisional starts in the calls read: May 2023, November 2024, and March and October 2026.",
-      "new": "Up to six months. Provisional starts in the calls read: April 2022, November 2022, May 2023, April 2024, November 2024, May 2025, and March and October 2026."
-    },
-    {
-      "date": "2026-11-24",
-      "id": "eu-delegation-drc-subsidised-internship",
-      "title": "EU Delegation to the DRC: subsidised internship for young graduates (Political, Press and Information section)",
-      "field": "eligibility",
-      "old": [
-        "Currently resident in the DRC in or near Kinshasa (the call considers only such candidates, given local health and security conditions)",
-        "University degree, preferably in political science, international relations, humanities, or information and communication sciences",
-        "No more than one year of professional experience after obtaining the degree, at the time the internship agreement is signed",
-        "Assets: experience in event organisation; experience producing digital content and using photo and video software",
-        "The call asks applicants to read the general eligibility criteria for a subsidised internship (Article 8 of Decision ADMIN(2017)28)"
-      ],
-      "new": [
-        "Currently residing in the DRC or near Kinshasa: 'seuls les candidats résidant actuellement en République démocratique du Congo ou à proximité de Kinshasa seront pris en compte' (given local health and security conditions)",
-        "University degree, preferably in political science, international relations, humanities, or information and communication sciences (the 2025 call required a degree 'validé' in these fields)",
-        "No more than one year of professional experience after obtaining the degree, at the time the internship agreement is signed",
-        "Excellent French and good knowledge of English",
-        "Command of modern communication tools (especially social media) and of IT tools; excellent writing skills; basic knowledge of the EU and its action in the DRC",
-        "Experience producing digital content and using photo and video software; experience in event organisation is an asset",
-        "The call asks applicants to read the general eligibility criteria for a subsidised internship (Article 8 of Decision ADMIN(2017)28)"
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "id": "eu-delegation-drc-subsidised-internship",
-      "title": "EU Delegation to the DRC: subsidised internship for young graduates (Political, Press and Information section)",
-      "field": "nationality_requirements",
-      "old": [
-        "No nationality restriction is stated on the call; applicants must reside in the DRC in or near Kinshasa"
-      ],
-      "new": [
-        "No nationality restriction is stated on the call; only candidates currently residing in the DRC or near Kinshasa are considered"
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "id": "french-african-foundation-young-leaders",
-      "title": "French-African Foundation Young Leaders programme",
-      "field": "application_deadline",
-      "old": "",
-      "new": "2026-12-16"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "french-african-foundation-young-leaders",
-      "title": "French-African Foundation Young Leaders programme",
-      "field": "deadline_utc",
-      "old": "",
-      "new": "2026-12-16T15:00:00Z"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "french-african-foundation-young-leaders",
-      "title": "French-African Foundation Young Leaders programme",
-      "field": "deadline_text",
-      "old": "The Young Leaders page shows 'EDITION 2025 - Candidatures clôturées !' (applications closed). No dates for the next call.",
-      "new": "Young Leaders page: 'Édition 2027 du programme Young Leaders' / 'Candidatez avant le 16 décembre 2026 à 15H GMT' (English version: '2027 edition of the Young Leaders program' / 'Apply before December 16, 2026 at 3:00 PM GMT')."
-    },
-    {
-      "date": "2026-11-24",
-      "id": "french-african-foundation-young-leaders",
-      "title": "French-African Foundation Young Leaders programme",
-      "field": "program_dates",
-      "old": "Two weeks: one in France and one in an African country (dates of the next edition not stated)",
-      "new": "Two weeks: one in France and one in an African country (dates and host country of the 2027 edition not stated)"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "french-african-foundation-young-leaders",
-      "title": "French-African Foundation Young Leaders programme",
-      "field": "eligibility",
-      "old": [
-        "Âge : avoir entre 28 et 40 ans (aged 28 to 40)",
-        "Langue : être bilingue en anglais ; la maîtrise du français est un atout (bilingual in English; French is an asset)",
-        "Expérience professionnelle : au moins 5 années d'expérience professionnelle avec des compétences en leadership et un impact démontrables (at least five years of professional experience with demonstrable leadership and impact)",
-        "Vision : a clear wish to build bridges between African countries and France",
-        "Nationality of a country of the African continent, or French nationality",
-        "Selection by an independent jury on excellence, commitment and potential"
-      ],
-      "new": [
-        "Âge : avoir entre 28 et 40 ans (aged 28 to 40)",
-        "Langue : parler couramment anglais (fluent in English)",
-        "Expérience professionnelle : justifier d'au moins 5 années d'expérience professionnelle avec des compétences en leadership et un impact démontrables (at least five years of professional experience with demonstrable leadership skills and impact)",
-        "Vision : a clear wish to build bridges between African countries and France",
-        "Nationality of a country of the African continent, or French nationality",
-        "Selection by an independent high-level jury, renewed each year, on excellence, commitment and potential"
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "id": "french-african-foundation-young-leaders",
-      "title": "French-African Foundation Young Leaders programme",
-      "field": "official_application_url",
-      "old": "",
-      "new": "https://french-african.org/young-leaders/"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "icann-fellowship",
-      "title": "ICANN Fellowship Program",
-      "field": "coverage",
-      "old": {
-        "tuition": "Not specified",
-        "stipend": "Not specified",
-        "flight": "Covered",
-        "accommodation": "Not specified",
-        "meals": "Not specified",
-        "visa": "Not specified",
-        "insurance": "Not specified",
-        "local_transport": "Not specified"
-      },
-      "new": {
-        "tuition": "Not applicable",
-        "stipend": "Covered",
-        "flight": "Covered",
-        "accommodation": "Covered",
-        "meals": "Partially covered",
-        "visa": "Partially covered",
-        "insurance": "Not covered",
-        "local_transport": "Partially covered"
-      }
-    },
-    {
-      "date": "2026-11-24",
-      "id": "icann-fellowship",
-      "title": "ICANN Fellowship Program",
-      "field": "participation_fee",
-      "old": "Unknown / Not specified",
-      "new": "None mentioned on the programme page, the Terms & Conditions or the FAQ"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "icann-fellowship",
-      "title": "ICANN Fellowship Program",
-      "field": "eligibility",
-      "old": [
-        "At least 21 years of age by the time of the application submission",
-        "Interested in, or already engaged in, ICANN's work on policy, the Domain Name System and the security and stability of the global Internet",
-        "Complete the mandatory ICANN Learn course(s)",
-        "Not involved in or associated with other ICANN-supported travel programmes at the time of selection",
-        "No more than two previous fellowships (second- and third-time fellows must prove involvement in an ICANN community)",
-        "Policy Forum rounds (such as ICANN89) are for Fellowship alumni only"
-      ],
-      "new": [
-        "Candidates from all regions and sectors are welcome to apply",
-        "At least 21 years of age by the time of the application submission",
-        "Interested in, or already engaged in, ICANN's work on policy, the Domain Name System and the security and stability of the global Internet",
-        "Complete the mandatory ICANN Learn course(s)",
-        "Not involved in or associated with other ICANN-supported travel programmes at the time of selection",
-        "No more than two previous fellowships (second- and third-time fellows must prove involvement in an ICANN community)",
-        "Policy Forum rounds (such as ICANN89) are for Fellowship alumni only"
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "id": "icann-fellowship",
-      "title": "ICANN Fellowship Program",
-      "field": "nationality_requirements",
-      "old": [
-        "No nationality restriction stated on the page read"
-      ],
-      "new": [
-        "Open to all regions: 'Candidates from all regions and sectors are welcome to apply' (no country list; the DRC is not excluded)"
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mastercard-foundation-scholars-uct-2027",
-      "title": "Mastercard Foundation Scholars Program at the University of Cape Town (2027 postgraduate intake)",
-      "field": "deadline_text",
-      "old": "Last cycle closed on 2026-10-31. Next cycle not announced yet.",
-      "new": "'Mastercard Foundation Scholars Program 2027 Applications are now closed.' (UCT programme home page, read 19 November 2026). The 2027 intake deadlines were 30 September 2026 for bachelor's applicants and 31 October 2026 for postgraduate diploma, honours and master's applicants. No 2028 intake dates are published."
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mastercard-foundation-scholars-uct-2027",
-      "title": "Mastercard Foundation Scholars Program at the University of Cape Town (2027 postgraduate intake)",
-      "field": "eligibility",
-      "old": [
-        "Citizen of an African country, including South Africa",
-        "Limited in ability to access education owing to significant financial barriers",
-        "Academically talented with a demonstrated commitment to learning",
-        "Applying for a first bachelor's, a Health Sciences postgraduate diploma, an honours degree or a coursework master's at UCT (full-time)",
-        "Only applicants who receive a UCT admission offer are eligible"
-      ],
-      "new": [
-        "Citizen of an African country, including South Africa",
-        "Applying for a first bachelor's degree or an eligible taught postgraduate programme at UCT: a Faculty of Health Sciences postgraduate diploma, or an honours degree or coursework master's offered by any of UCT's six faculties",
-        "Demonstrate academic talent and a commitment to excellence",
-        "Face significant social and economic barriers to accessing higher education",
-        "Demonstrate potential for transformative and ethical leadership",
-        "Be committed to serving their communities and contributing to positive change",
-        "Only applicants who receive an offer of admission to UCT are eligible"
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mastercard-foundation-scholars-uct-2027",
-      "title": "Mastercard Foundation Scholars Program at the University of Cape Town (2027 postgraduate intake)",
-      "field": "nationality_requirements",
-      "old": [
-        "Citizens of any African country (DRC included)"
-      ],
-      "new": [
-        "A citizen of an African country, including South Africa (the page gives no country list and does not name the DRC)"
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "id": "pan-african-university-scholarships",
-      "title": "Pan African University scholarships (master's and PhD)",
-      "field": "deadline_text",
-      "old": "No 2027-2028 call published on 9 November 2026: au-pau.org/submission still states 'Applications closed on 15/12/2025', the au.int calls list still shows the 2026-2027 call as the latest PAU item, and pau-au.africa shows no new call. The previous call said 'The Call will be launched on November 15th, 2025 and will close on December 15th, 2025.'",
-      "new": "No 2027-2028 call published on 19 November 2026: au-pau.org/submission still states 'Applications closed on 15/12/2025', the au.int announcements list still shows the 2026-2027 call (dated 15 November 2025) as the latest PAU item, and pau-au.africa shows no new call. The previous call said 'The Call will be launched on November 15th, 2025 and will close on December 15th, 2025.'"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "turkiye-burslari-2027",
-      "title": "Turkiye Scholarships (Turkiye Burslari) 2027",
-      "field": "deadline_text",
-      "old": "Official application calendar (2 November 2026): 'General Application Period: January 10 – February 20' (no year given); evaluation March to April; interviews April to June; results early August. The official 2026 announcement gave 10 January to 20 February 2026. No 2027 announcement is published yet.",
-      "new": "Official application calendar (re-read 19 November 2026): 'General Application Period: January 10 – February 20' (no year given); evaluation March to April; interviews April to June; results early August. The official 2026 announcement gave 10 January to 20 February 2026. No 2027 announcement is published yet."
-    },
-    {
-      "date": "2026-11-24",
-      "id": "turkiye-burslari-2027",
-      "title": "Turkiye Scholarships (Turkiye Burslari) 2027",
-      "field": "participation_fee",
-      "old": "None: the online application is free according to the earlier reading; no fee appears on the official pages read",
-      "new": "None: 'Applications are received online through the online application system, free of charge.' (official home page)"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "auc-african-graduate-fellowship-2027",
-      "title": "American University in Cairo African Graduate Fellowship (Fall 2027)",
-      "field": "deadline_text",
-      "old": "Graduate admission (graduate admissions page, 2 November 2026): Spring 2027, October 1, 2026 (passed); Fall 2027, December 15, 2026 (Regular admission) and April 1, 2027 (Late admission). Fellowship applications, Fall 2027: Cycle 1 from 22 December to 17 January; Cycle 2 from 6 April to 6 May.",
-      "new": "Graduate admission (graduate admissions page, re-read 19 November 2026): Spring 2027, October 1, 2026 (passed); Fall 2027, December 15, 2026 (Regular admission) and April 1, 2027 (Late admission). Fellowship applications, Fall 2027: Cycle 1 from 22 December to 17 January; Cycle 2 from 6 April to 6 May."
-    },
-    {
-      "date": "2026-11-24",
-      "id": "auc-african-graduate-fellowship-2027",
-      "title": "American University in Cairo African Graduate Fellowship (Fall 2027)",
-      "field": "eligibility",
-      "old": [
-        "Non-Egyptian African national (dual nationals with a non-African nationality are not eligible)",
-        "Admitted to an AUC graduate programme and meeting graduate admission requirements",
-        "TOEFL iBT or Academic IELTS score required for this fellowship even where other applicants are exempt (minimums: TOEFL 79 total and 21 writing; IELTS 6.5 total and 7 writing; some programmes higher)",
-        "Financial need",
-        "Continuing fellows must maintain a 3.2 GPA and full-time status"
-      ],
-      "new": [
-        "Non-Egyptian African national (dual nationals with a non-African nationality are not eligible)",
-        "Open to all disciplines of graduate studies",
-        "Admitted to an AUC graduate programme and meeting graduate admission requirements",
-        "TOEFL iBT or Academic IELTS score required for this fellowship even where other applicants are exempt (minimums: TOEFL 79 total and 21 writing; IELTS 6.5 total and 7 writing; some programmes higher)",
-        "Financial need",
-        "Continuing fellows must maintain a 3.2 GPA and full-time status"
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "id": "auc-african-graduate-fellowship-2027",
-      "title": "American University in Cairo African Graduate Fellowship (Fall 2027)",
-      "field": "nationality_requirements",
-      "old": [
-        "Non-Egyptian African nationals (DRC included)"
-      ],
-      "new": [
-        "Non-Egyptian African nationals; African nationals with a dual non-African nationality are not eligible (no country list; the DRC is not named)"
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mastercard-foundation-scholars-cambridge-2027",
-      "title": "Mastercard Foundation Scholars Program at the University of Cambridge (2027/28 master's)",
-      "field": "deadline_text",
-      "old": "Funding deadline depends on the course: 'December deadline: Tuesday 8 December 2026'; 'January deadline: Wednesday 6 January 2027'. 'Your complete application, including references, must be submitted by 23:59 GMT on that deadline.' Check the chosen course page. Offer letters 'late March or early April'.",
-      "new": "Funding deadline depends on the course. Cambridge postgraduate funding page: 'For 2027/28 entry, the main University funding deadlines are:' Tuesday 8 December 2026 and Wednesday 6 January 2027; 'To be considered for funding, you must submit your complete application, including references, by 23:59 GMT on the relevant deadline.' Check the chosen course page. Programme pages: offer letters are sent 'in late March or early April' (how to apply); 'Scholarship offer letters are sent in April.' (FAQ)."
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mundus-mapp-2027",
-      "title": "Mundus MAPP: Erasmus Mundus Master's in Public Policy (2027-2029)",
-      "field": "eligibility",
-      "old": [
-        "Bachelor's degree of at least three years from a recognised university",
-        "At least class 2.1 / Upper Second and a GPA of at least 3.17 out of 4.0, or equivalent",
-        "Country of residence must differ from the countries of the chosen study track",
-        "Open to European and third-country nationals"
-      ],
-      "new": [
-        "Bachelor's degree of at least three years from a recognised university",
-        "At least class 2.1 / Upper Second (if applicable) and a GPA of at least 3.17 out of 4.0, or equivalent; the GPA must be given on a 4.0 scale",
-        "Bachelor's degrees in Natural Sciences or Engineering are not eligible; social-science degrees or equivalent are normally given preference",
-        "Country of residence must differ from the countries of the chosen study track",
-        "Open to European and third-country nationals",
-        "English test score submitted with the online application unless exempt: 'Late submission of test scores is not permitted.'",
-        "High motivation and interest in European and international public policy, assessed through a statement of purpose"
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "id": "noha-erasmus-mundus-humanitarian-action-2027",
-      "title": "NOHA Erasmus Mundus Joint Master in International Humanitarian Action (2027-2029)",
-      "field": "nationality_requirements",
-      "old": [],
-      "new": [
-        "No nationality restriction stated; Erasmus Mundus scholarships are split between Programme Countries (4), Partner Countries (8) and Targeted Regions 1, 3, 5, 7, 8, 9, 10 and 11 (4); the DRC is listed in Region 9 Sub-Saharan Africa of the Erasmus+ Programme Guide"
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "id": "abe-initiative-jica",
-      "title": "ABE Initiative: Master's Degree and Internship Program of the African Business Education Initiative for Youth",
-      "field": "deadline_text",
-      "old": "Set by each JICA country office. No 2027-intake call for the DRC was found on 2 or 29 October 2026: neither the JICA English ABE page (latest item dated 10 February 2025) nor the Tokyo Tech ABE page (2024 admission cycle; information from AY2025 on must be obtained from JICA) gives 2027 dates. South Africa's call for the 2027 intake closed on 28 September 2026. A secondary source relays last year's JICA RDC call (13th batch), reported to have closed on 15 October 2025.",
-      "new": "Set by each JICA country office. No 2027-intake call for the DRC was found on 2 October, 29 October or 19 November 2026: the JICA English ABE page (the stored address now redirects to the Africa Plaza ABE page, whose latest item is still dated 10 February 2025) gives no 2027 dates, and the JICA DRC office pages in English and French list no ABE call. South Africa's call for the 2027 intake ('Closing: 28 September 2026') has closed. A secondary source relays last year's JICA RDC call (13th batch), reported to have closed on 15 October 2025."
-    },
-    {
-      "date": "2026-11-24",
-      "id": "abe-initiative-jica",
-      "title": "ABE Initiative: Master's Degree and Internship Program of the African Business Education Initiative for Youth",
-      "field": "nationality_requirements",
-      "old": [
-        "African countries; apply through the JICA office of your country"
-      ],
-      "new": [
-        "Countries whose official requests have been approved by the Government of Japan (JICA page); apply through the JICA office of your country. No country list is published on the JICA pages read, so the DRC is not named there; a secondary source relays a JICA RDC call for last year's intake."
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "id": "eric-bleumink-fellowship-groningen-2027",
-      "title": "Eric Bleumink Fellowship, University of Groningen (master's starting September 2027)",
-      "field": "deadline_text",
-      "old": "'It is not possible to actively apply for an Eric Bleumink Fellowship Scholarship.' Only applicants with a provisional or unconditional admission offer 'before February' are considered, and the master application 'should be completed by the applicant before 1st of December' (no year stated on the page; for September 2027 entry this would be 1 December 2026, but no page states that year, so no date is recorded). The general FEB master's application deadline for September 2027 is 1 May 2027.",
-      "new": "Fellowship page (last modified 9 November 2026): 'It is not possible to actively apply for an Eric Bleumink Fellowship Scholarship.' 'Only applications submitted before 1 December in both Studielink and the Progress Portal will be considered for nomination.' Candidates need 'a provisional or unconditional admission offer for a Master's programme before 1 February'. Around the first week of January the Admissions Office selects at most two nominees per faculty, who send an EBF motivation letter within one week; nomination files go to the EBF committee before 1 February and nominees hear the outcome before 1 March. The page prints no year for these dates; for a September 2027 start the next 1 December is 1 December 2026, but no page states that year, so no date is recorded. FEB master's deadline for a September 2027 start: 'you need to apply before 1 May 2027'."
-    },
-    {
-      "date": "2026-11-24",
-      "id": "eric-bleumink-fellowship-groningen-2027",
-      "title": "Eric Bleumink Fellowship, University of Groningen (master's starting September 2027)",
-      "field": "program_dates",
-      "old": "One- or two-year master's programmes starting in September (2027 for this cycle)",
-      "new": "Master's programme of 12-24 months starting on 1 September (September 2027 for this cycle)"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "eric-bleumink-fellowship-groningen-2027",
-      "title": "Eric Bleumink Fellowship, University of Groningen (master's starting September 2027)",
-      "field": "participation_fee",
-      "old": "University of Groningen application fee for applicants with a non-Dutch qualification (amount not stated on the pages read; secondary search snippets mention EUR 100)",
-      "new": "University of Groningen application fee for applicants with a non-Dutch qualification (amount not stated on the pages read); 'no application fee waiver is available for EBF scholarships candidates'"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "eric-bleumink-fellowship-groningen-2027",
-      "title": "Eric Bleumink Fellowship, University of Groningen (master's starting September 2027)",
-      "field": "eligibility",
-      "old": [
-        "Nationality of a country in Appendix 1 (includes 'Congo (Dem Rep.)')",
-        "Provisional or unconditional admission to a University of Groningen master's programme before February",
-        "Excellent academic performance and excellent bachelor's grades, preferably confirmed by recommendation letters",
-        "Excellent English proficiency per the programme's admission requirements",
-        "Available for the whole programme; in good health for Dutch health insurance",
-        "No other means of financing the study"
-      ],
-      "new": [
-        "Nationality of a country on the 'Countries of Origin' list (includes 'Congo (Dem Rep.)')",
-        "Excellent academic performance, with excellent grades obtained during the undergraduate programme",
-        "Excellent English language proficiency, meeting the language requirements of the master's programme",
-        "Provisional or unconditional admission offer for a University of Groningen master's programme before 1 February; programmes whose admission depends on a selection procedure after 1 February are not eligible",
-        "Master's application submitted before 1 December in both Studielink and the Progress Portal",
-        "Available for the whole period of the programme; in good health so that Dutch health insurance can be arranged"
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mastercard-foundation-scholars-uc-berkeley-2027",
-      "title": "Mastercard Foundation Scholars Program at UC Berkeley (master's, 2027-2028 admissions cycle)",
-      "field": "deadline_text",
-      "old": "Scholars Program page: 'September through early January: ... must first apply to the University of California, Berkeley through the regular admissions process. Admission application deadlines vary from September to early January with most in December.' Only first-round applicants (before January) are considered. 'November 15': applicants from African countries who have completed the basic demographic information and named at least two recommenders in the graduate application are invited to apply for application-fee waivers (decisions before 1 December); the page prints no year. February: supplemental application for nominated candidates; March: online interviews; late March or early April: final decisions. The Graduate Division says 'The application for the 2027-2028 admissions cycle is open.'",
-      "new": "Scholars Program page: 'September through early January: ... must first apply to the University of California, Berkeley through the regular admissions process. Admission application deadlines vary from September to early January with most in December.' Only first-round applicants (before January) are considered. 'November 15': applicants from African countries who completed the basic demographic information and named at least two recommenders in the graduate application were invited to apply for application-fee waivers (decisions before December 1); the page prints no year, and with the open 2027-2028 cycle this step fell on 15 November 2026 and has passed. February: supplemental application for nominated candidates; March: online interviews; late March or early April: final decisions. The Graduate Division says 'The application for the 2027-2028 admissions cycle is open.' Its programme list (read 19 November 2026 with WebFetch) gives: Public Policy MPP December 1, 2026; Public Health MPH - Health Policy and Management (2-year) December 1, 2026; Industrial Engineering and Operations Research MS December 15, 2026; Global Studies MA and Information Management and Systems MIMS January 6, 2027; Development Practice MDP February 23, 2027."
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mastercard-foundation-scholars-uc-berkeley-2027",
-      "title": "Mastercard Foundation Scholars Program at UC Berkeley (master's, 2027-2028 admissions cycle)",
-      "field": "participation_fee",
-      "old": "UC Berkeley graduate application fee (amount not read); a limited number of fee waivers for African applicants who complete their basic details and name two recommenders by 15 November",
-      "new": "UC Berkeley graduate application fee (amount not read); the Scholars Program's fee-waiver invitation step for African applicants (basic details and two recommenders by 'November 15') has passed"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mauritius-africa-scholarship-scheme-2027",
-      "title": "Mauritius-Africa Scholarship Scheme 2027 (MPhil and PhD in Mauritius)",
-      "field": "application_deadline",
-      "old": "",
-      "new": "2027-01-31"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mauritius-africa-scholarship-scheme-2027",
-      "title": "Mauritius-Africa Scholarship Scheme 2027 (MPhil and PhD in Mauritius)",
-      "field": "deadline_text",
-      "old": "Two stages (guidelines, section 9.3): '1. Apply for a seat in a public HEI by end of January 2027. The HEI will provide the applicant a receipt of having applied for a seat.' 2. Submit the 2027 application form through the nominating agency of your country, by a deadline that agency communicates. The agency endorses at most 15 candidates and sends the files to the Ministry: 'Soft copies of all documents 17 March 2027; Hard copies of all documents 31 March 2027.' The call is dated October 2026.",
-      "new": "Two stages (guidelines, section 9.3): '1. Apply for a seat in a public HEI by end of January 2027. The HEI will provide the applicant a receipt of having applied for a seat.' (recorded as 31 January 2027, the last day of that month). 2. Submit the 2027 application form through the nominating agency of your country, by 'a deadline to be communicated by the Nominating Agency' (it may fall earlier). The agency endorses at most 15 candidates and sends the files to the Ministry: 'Soft copies of all documents 17 March 2027; Hard copies of all documents 31 March 2027.' The call is dated October 2026."
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mauritius-africa-scholarship-scheme-2027",
-      "title": "Mauritius-Africa Scholarship Scheme 2027 (MPhil and PhD in Mauritius)",
-      "field": "participation_fee",
-      "old": "No scholarship application fee stated; university application fees are not covered in the documents read",
-      "new": "No scholarship application fee stated. The chosen Mauritian public university may charge an application fee: the guidelines let applicants submit 'a receipt of payment of the application fee from their chosen Mauritian public HEI' with the scholarship application, and 'The application fee shall be refunded to successful applicants.' Amount not stated."
-    },
-    {
-      "date": "2026-11-24",
-      "id": "erasmus-mundus-joint-masters-2027",
-      "title": "Erasmus Mundus Joint Masters scholarships (2027 intake)",
-      "field": "eligibility_for_me",
-      "old": "LIKELY ELIGIBLE",
-      "new": "POSSIBLY ELIGIBLE"
     }
   ]
 }

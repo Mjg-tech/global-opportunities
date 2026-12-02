@@ -52,9 +52,12 @@
      },
      {
       "criterion": "language",
-      "requirement": "No language requirement stated on the programme page",
-      "applicant": "French, English, Swahili, Lingala (profile).",
-      "assessment": "NOT STATED"
+      "requirement": "The online application form must be written in English.",
+      "applicant": "English is recorded; level and test score are not.",
+      "assessment": "UNKNOWN",
+      "missing": "English level",
+      "quote": "The online application form must be written in English only.",
+      "page": "https://www.icann.org/resources/pages/fellowship-faqs-2015-07-10-en"
      }
     ],
     "funding": [
@@ -99,7 +102,7 @@
       "arrangement": "Not covered",
       "amount": "",
       "currency": "",
-      "conditions": "the fellow must carry proof of health insurance",
+      "conditions": "the fellow acquires and pays for insurance; FAQ exception: 'ICANN will reimburse travel insurance expenses only if it is required to apply for a visa', with proof",
       "quote": "Insurance is NOT supplied by ICANN org.",
       "page": "https://www.icann.org/resources/pages/fellowship-terms-conditions"
      }
@@ -143,7 +146,8 @@
     }
    ],
    "eligibility_for_me": "INSUFFICIENT INFORMATION",
-   "eligibility_reason": "The programme page welcomes 'candidates from all regions and sectors' but gives no country list, so the DRC position is not settled by a sentence. The profile records only an age band under 30 (the minimum is 21), no interest in Internet governance and no ICANN Learn course, so the criteria cannot be assessed as met."
+   "eligibility_reason": "The programme page welcomes 'candidates from all regions and sectors' but gives no country list, so the DRC position is not settled by a sentence. The profile records only an age band under 30 (the minimum is 21), no interest in Internet governance and no ICANN Learn course, so the criteria cannot be assessed as met.",
+   "language_requirement": "The online application form must be written in English."
   }
  ],
  "lead_outcomes": [

@@ -1,0 +1,81 @@
+{
+  "id": "aspire-leaders-program-2026-cohort-4",
+  "checked_on": "2026-12-02",
+  "criteria": [
+    {
+      "criterion": "nationality",
+      "requirement": "Open to university students and graduates 'around the world'; no country list is given on the page.",
+      "applicant": "Democratic Republic of the Congo (nationality and residence).",
+      "assessment": "UNKNOWN",
+      "missing": "whether any country is excluded; the page gives no country list or all-nationalities sentence",
+      "quote": "This program is open to limited-income or first-generation university students and graduates around the world.",
+      "page": "https://www.aspireleaders.org/program/aspire-leaders-program/"
+    },
+    {
+      "criterion": "age",
+      "requirement": "Aged 18 to 29.",
+      "applicant": "Recorded only as under 30.",
+      "assessment": "UNKNOWN",
+      "missing": "exact age (must be at least 18 and no more than 29)",
+      "quote": "18-29 years old",
+      "page": "https://www.aspireleaders.org/program/aspire-leaders-program/"
+    },
+    {
+      "criterion": "graduation",
+      "requirement": "Currently enrolled in, or graduated from, a university programme (undergraduate or postgraduate).",
+      "applicant": "Bachelor's degree (Licence) in Business Administration obtained in 2024.",
+      "assessment": "MET",
+      "quote": "Currently enrolled in or graduated from a university program — this can be an undergraduate OR postgraduate program",
+      "page": "https://www.aspireleaders.org/program/aspire-leaders-program/"
+    },
+    {
+      "criterion": "other",
+      "requirement": "Self-identified limited-income background or first generation in the family to attend university (at least one).",
+      "applicant": "Not recorded in the profile.",
+      "assessment": "UNKNOWN",
+      "missing": "whether the applicant is first-generation or from a limited-income background",
+      "quote": "Be first-generation to attend university in their family",
+      "page": "https://www.aspireleaders.org/program/aspire-leaders-program/"
+    }
+  ],
+  "funding": [
+    {
+      "item": "tuition",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "Online programme, no tuition.",
+      "quote": "No application fee. No tuition. No catch.",
+      "page": "https://www.aspireleaders.org/program/aspire-leaders-program/"
+    },
+    {
+      "item": "participation_fee",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "No application fee.",
+      "quote": "No application fee. No tuition. No catch.",
+      "page": "https://www.aspireleaders.org/program/aspire-leaders-program/"
+    },
+    {
+      "item": "other_support",
+      "arrangement": "Not covered",
+      "amount": "",
+      "currency": "",
+      "conditions": "Optional e-credential bundle costs USD 5 (stated on the page); the certificate of completion itself is free.",
+      "quote": "You can also add a verifiable e-credential bundle with unique URLs for $5",
+      "page": "https://www.aspireleaders.org/program/aspire-leaders-program/"
+    }
+  ],
+  "out_of_pocket": "Nothing required; an optional e-credential bundle costs USD 5. Internet access is needed (online, 3 to 5 hours per week).",
+  "cycles": [
+    {
+      "cycle": "2027 Cohort 1",
+      "state": "CONFIRMED CURRENT CYCLE",
+      "opens_on": "",
+      "deadline": "2027-01-10",
+      "quote": "APPLICATIONS FOR THE 2027 ASPIRE LEADERS PROGRAM CLOSE JANUARY 10, 2027!",
+      "page": "https://www.aspireleaders.org/program/aspire-leaders-program/"
+    }
+  ]
+}

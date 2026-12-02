@@ -1,0 +1,138 @@
+{
+  "id": "gates-cambridge-2027",
+  "checked_on": "2026-12-02",
+  "criteria": [
+    {
+      "criterion": "nationality",
+      "requirement": "A citizen of any country outside the United Kingdom.",
+      "applicant": "Citizen of the Democratic Republic of the Congo.",
+      "assessment": "MET",
+      "quote": "a citizen of any country outside the United Kingdom",
+      "page": "https://www.gatescambridge.org/apply/eligibility/"
+    },
+    {
+      "criterion": "education",
+      "requirement": "Admission to a full-time PhD, MLitt or one-year postgraduate course at Cambridge; admission requirements are set by each course.",
+      "applicant": "Bachelor's degree (Licence) in Business Administration, obtained in 2024; degree grade not recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "The chosen course's minimum grade and the Licence grade (not recorded).",
+      "quote": "one-year postgraduate course (full-time), with some exceptions – see below.",
+      "page": "https://www.gatescambridge.org/apply/eligibility/"
+    },
+    {
+      "criterion": "discipline",
+      "requirement": "Courses not considered include undergraduate degrees, MASt, part-time degrees other than the PhD, the MBA, EMBA, MFin and other professional courses.",
+      "applicant": "Interests in operations, business analysis, programme coordination and policy analysis; no course chosen.",
+      "assessment": "UNKNOWN",
+      "missing": "Which eligible Cambridge course the applicant would choose; business-school MBA-type courses are excluded.",
+      "quote": "professional development courses and non-standard degrees such as:",
+      "page": "https://www.gatescambridge.org/apply/eligibility/"
+    },
+    {
+      "criterion": "language",
+      "requirement": "English-test requirement is set per course (not on the scholarship pages).",
+      "applicant": "English among recorded languages; no IELTS or TOEFL score recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "The chosen course's English requirement and a qualifying test score (none recorded).",
+      "quote": "In this section you are applying to a specific graduate course and a College place.",
+      "page": "https://www.gatescambridge.org/apply/how-to-apply/"
+    },
+    {
+      "criterion": "residence",
+      "requirement": "Automatic waiver of the Cambridge application fee needs a national of a listed country (DRC is listed) who has lived there since birth.",
+      "applicant": "Resident in the Democratic Republic of the Congo; residence since birth not recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "Whether the applicant has lived in the DRC since birth; otherwise a waiver request with evidence is needed.",
+      "quote": "You do not need to pay an application fee if you are a national of an eligible country listed below and have lived there since birth.",
+      "page": "https://www.postgraduate.study.cam.ac.uk/apply/how/application-fee-waiver"
+    },
+    {
+      "criterion": "age",
+      "requirement": "No age limit stated on the eligibility page.",
+      "applicant": "Recorded only as under 30.",
+      "assessment": "NOT STATED"
+    },
+    {
+      "criterion": "experience",
+      "requirement": "No work experience requirement stated on the eligibility page.",
+      "applicant": "Under one year of internships.",
+      "assessment": "NOT STATED"
+    }
+  ],
+  "funding": [
+    {
+      "item": "tuition",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "University Composition Fee at the appropriate rate; if a public-authority fee award is won, the Trust will not pay or may share the fee.",
+      "quote": "the University Composition Fee at the appropriate rate",
+      "page": "https://www.gatescambridge.org/programme/the-scholarship/"
+    },
+    {
+      "item": "daily_allowance",
+      "arrangement": "Covered through an allowance",
+      "amount": "23152",
+      "currency": "GBP",
+      "conditions": "Maintenance allowance for a single student, 12 months at the 2026-27 rate, pro rata for shorter courses; may be reduced if the scholar has a salary or another substantial scholarship.",
+      "quote": "a maintenance allowance for a single student",
+      "page": "https://www.gatescambridge.org/programme/the-scholarship/"
+    },
+    {
+      "item": "airfare",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "Listed under the scholarship's 'Core components' ('A Gates Cambridge Scholarship covers the full cost of studying at Cambridge'): one economy single airfare at the start and one at the end of the course. Whether the Trust books the ticket or reimburses it is not stated.",
+      "quote": "one economy single airfare at both the beginning and end of the course",
+      "page": "https://www.gatescambridge.org/programme/the-scholarship/"
+    },
+    {
+      "item": "visa_fees",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "Core component of the scholarship: inbound visa costs. Whether paid upfront or reimbursed is not stated.",
+      "quote": "inbound visa costs & the cost of the Immigration Health Surcharge",
+      "page": "https://www.gatescambridge.org/programme/the-scholarship/"
+    },
+    {
+      "item": "insurance",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "Core component of the scholarship: the cost of the UK Immigration Health Surcharge (access to the NHS), not a private insurance policy. Whether paid upfront or reimbursed is not stated.",
+      "quote": "inbound visa costs & the cost of the Immigration Health Surcharge",
+      "page": "https://www.gatescambridge.org/programme/the-scholarship/"
+    },
+    {
+      "item": "other_support",
+      "arrangement": "Partially covered",
+      "amount": "750",
+      "currency": "GBP",
+      "conditions": "Discretionary academic development funding of up to GBP 750 to up to GBP 4,000 depending on course length (applied for; not guaranteed); bench fees and scientific equipment are not covered.",
+      "quote": "academic development funding – from up to £750 to up to £4,000, dependent on the length of your course, to attend conferences and courses.",
+      "page": "https://www.gatescambridge.org/programme/the-scholarship/"
+    },
+    {
+      "item": "participation_fee",
+      "arrangement": "Not covered",
+      "amount": "",
+      "currency": "",
+      "conditions": "Cambridge application fee of GBP 85 per application for non-doctoral courses (GBP 20 for doctoral courses); waived automatically for a listed-country national who has lived there since birth, otherwise by request.",
+      "quote": "All other postgraduate degree courses :",
+      "page": "https://www.postgraduate.study.cam.ac.uk/apply/how/application-fee"
+    }
+  ],
+  "out_of_pocket": "Possibly the Cambridge application fee of GBP 85 (non-doctoral course) unless the DRC fee waiver applies; accommodation beyond the maintenance allowance, meals and local transport are not stated as covered; amounts for those are Unknown.",
+  "cycles": [
+    {
+      "cycle": "2027-28 entry",
+      "state": "CONFIRMED CURRENT CYCLE",
+      "opens_on": "2026-09-11",
+      "deadline": "2026-12-08",
+      "quote": "Dependent on your course – usually either Tuesday 8th December 2026 or Wednesday 6th January 2027",
+      "page": "https://www.gatescambridge.org/apply/timeline/"
+    }
+  ]
+}

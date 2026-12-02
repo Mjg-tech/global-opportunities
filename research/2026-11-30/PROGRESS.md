@@ -31,3 +31,7 @@ Orchestrator log, kept so that a usage-limit stop can be resumed. Helpers live o
 ## Known gate limitation
 `judge.py` scores a page that answers 200 with no readable text (JS-only pages such as Workday) or a PDF as `not_found`,
 and a `via` declaration does not rescue `not_found`. Records that rest only on such pages are held back.
+
+## Finished 2026-12-02
+
+Judge redone from the saved scout files, applied and validated. See reports/2026-11-30-research.md.
