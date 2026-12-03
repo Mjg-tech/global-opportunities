@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "leads": [
     {
       "id": "fdd9afdcc7e3",
@@ -11,49 +11,12 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "status": "NOT CURRENTLY OPEN",
       "score": 85,
       "flags": [],
       "reviewed_on": "2026-11-24",
       "official_page": "https://jeunesse.francophonie.org/opportunites-jeunesse/item/programme-de-bourses-de-la-cea-et-de-l-oif-a-l-intention-de-jeunes-traductrices-et-traducteurs-africains"
-    },
-    {
-      "id": "ba90b4f6986b",
-      "title": "22 September 2026 Applications open for the 2027 Ibrahim Leadership Fellowships",
-      "url": "https://mo.ibrahim.foundation/news/2026/applications-open-2027-ibrahim-leadership-fellowships",
-      "source": "Mo Ibrahim Foundation - News and calls",
-      "source_tier": 1,
-      "language": "en",
-      "published": "",
-      "first_seen": "2026-11-27",
-      "last_seen": "2026-11-30",
-      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
-      "score": 80,
-      "flags": [
-        "recurring:seen-before"
-      ],
-      "seen_before": "bdfafeccecab",
-      "exclusion_reason": "The organiser's page lists as eligibility criteria: \"minimum 7 years' of relevant work experience\" and \"Master’s degree\" (and \"The application process for the 2027 Fellowships is now closed.\"). The profile holds a Bachelor's (2024) and under one year of internships. No stored record exists for this programme.",
-      "exclusion_page": "https://mo.ibrahim.foundation/fellowships",
-      "reviewed_on": "2026-12-02"
-    },
-    {
-      "id": "f4ff1d51bcf7",
-      "title": "Offre de bourse | Devenez auxiliaire de conversation en langue française à l'étranger",
-      "url": "https://www.wbi.be/fr/actualites/offre-bourse-devenez-auxiliaire-conversation-langue-francaise-letranger",
-      "source": "Wallonie-Bruxelles International - Actualités (stages, bourses)",
-      "source_tier": 1,
-      "language": "fr",
-      "published": "",
-      "first_seen": "2026-11-21",
-      "last_seen": "2026-11-30",
-      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
-      "score": 80,
-      "flags": [],
-      "exclusion_reason": "The organiser's page states: \"Ce programme s’adresse aux candidat.e.s de moins de 35 ans qui possèdent ou sont sur le point d'obtenir un diplôme de l'enseignement supérieur (minimum bachelier) de la Fédération Wallonie-Bruxelles, un intérêt pour l’enseignement et le partage de la culture belge francophone. Il y a lieu également de résider depuis au moins un an en Belgique francophone.\" The profile is a DRC resident with no Wallonie-Bruxelles diploma recorded.",
-      "exclusion_page": "https://www.wbi.be/fr/actualites/offre-bourse-devenez-auxiliaire-conversation-langue-francaise-letranger",
-      "reviewed_on": "2026-12-02"
     },
     {
       "id": "4ba8baf8b5bd",
@@ -64,7 +27,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-03",
       "status": "NOT CURRENTLY OPEN",
       "score": 80,
       "flags": [],
@@ -80,7 +43,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-03",
       "status": "RECURRING PROGRAMME",
       "score": 80,
       "flags": [],
@@ -96,7 +59,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "status": "NOT CURRENTLY OPEN",
       "score": 78,
       "flags": [],
@@ -104,74 +67,46 @@
       "official_page": "https://jeunesse.francophonie.org/opportunites-jeunesse/item/appel"
     },
     {
-      "id": "d8e102f5ef1b",
-      "title": "Women Economic Empowerment Programme",
-      "url": "https://www.sadc.int/pillars/women-economic-empowerment-programme",
-      "source": "Southern African Development Community - Latest news (calls for entries)",
+      "id": "54b9fc8ffbcd",
+      "title": "1 December 2026 NGN member Emmanuel Adegboye named Early-Stage Investor of the Year at AESIS 2026",
+      "url": "https://mo.ibrahim.foundation/news/2026/ngn-member-emmanuel-adegboye-named-early-stage-investor-year-aesis-2026",
+      "source": "Mo Ibrahim Foundation - News and calls",
       "source_tier": 1,
       "language": "en",
       "published": "",
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25",
-      "status": "REJECTED - NOT A LEGITIMATE OPPORTUNITY",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "NEW",
       "score": 73,
-      "flags": [
-        "check:gender-term:Women"
-      ],
-      "exclusion_reason": "Read in full; policy page, not an application: 'SADC has developed a Women’s Economic Empowerment Framework as a step towards developing and implementing a regional women’s economic empowerment programme'. No call, deadline or application route. Not excluded on the gender term.",
-      "exclusion_page": "https://www.sadc.int/pillars/women-economic-empowerment-programme",
-      "reviewed_on": "2026-12-02"
+      "flags": []
     },
     {
-      "id": "46bbb2b8fd2c",
-      "title": "Strengthening National-Regional Linkages (SNRL) Programme Steering Committee reviews implementation progress towards accelerating SADC Regional Integration Agenda",
-      "url": "https://www.sadc.int/latest-news/strengthening-national-regional-linkages-snrl-programme-steering-committee-reviews",
-      "source": "Southern African Development Community - Latest news (calls for entries)",
-      "source_tier": 1,
+      "id": "8a6193dc7b44",
+      "title": "The Beit Trust Postgraduate Scholarships 2027/2028 for study in South Africa & the United Kingdom (Fully Funded)",
+      "url": "https://www.opportunitiesforafricans.com/beit-trust-postgraduate-scholarships-2027-2028/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
       "language": "en",
-      "published": "",
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25",
-      "status": "REJECTED - NOT A LEGITIMATE OPPORTUNITY",
-      "score": 73,
-      "flags": [],
-      "exclusion_reason": "News item about a steering committee meeting: 'The Steering Committee provides overall strategic direction and oversees the planning, coordination, monitoring and implementation of the SNRL Programme.' No call for applications.",
-      "exclusion_page": "https://www.sadc.int/latest-news/strengthening-national-regional-linkages-snrl-programme-steering-committee-reviews",
-      "reviewed_on": "2026-12-02"
+      "published": "2026-12-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "NEW",
+      "score": 65,
+      "flags": []
     },
     {
-      "id": "22deda61541e",
-      "title": "Grants Annexes Index Structure",
-      "url": "https://www.sadc.int/grants-annexes",
-      "source": "Southern African Development Community - Latest news (calls for entries)",
-      "source_tier": 1,
-      "language": "en",
-      "published": "",
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25",
-      "status": "REJECTED - NOT A LEGITIMATE OPPORTUNITY",
-      "score": 73,
-      "flags": [],
-      "exclusion_reason": "Index of grant-contract annex templates for organisations (e.g. 'Annex H Financial Identification Form'); no call for individuals and no application.",
-      "exclusion_page": "https://www.sadc.int/grants-annexes",
-      "reviewed_on": "2026-12-02"
-    },
-    {
-      "id": "d2421b7c42ea",
-      "title": "Offre de stage | Bureau du Conseil de l’Europe à Tunis",
-      "url": "https://www.wbi.be/fr/actualites/offre-stage-bureau-du-conseil-leurope-tunis",
-      "source": "Wallonie-Bruxelles International - Actualités (stages, bourses)",
-      "source_tier": 1,
+      "id": "18a0ff7900a8",
+      "title": "Appel à candidatures – Programme de Bourse Elevate Africa Fellowship",
+      "url": "https://www.lesopportunites.com/opportunite/afrique/bourses/recherche-innovationdeveloppt/appel-a-candidatures-programme-de-bourse-elevate-africa-fellowship/",
+      "source": "Opportunites du Monde",
+      "source_tier": 3,
       "language": "fr",
-      "published": "",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-30",
-      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
-      "score": 73,
-      "flags": [],
-      "exclusion_reason": "The organiser's page requires: \"Diplômé.e de l'enseignement supérieur financé ou organisé et subventionné par la Fédération Wallonie-Bruxelles (en Belgique)\" and \"Avoir la nationalité d'un État membre du Conseil de l'Europe ;\". The profile's degree is not from the Fédération Wallonie-Bruxelles and the DRC is not recorded as a Council of Europe member state. Deadline was 10 December 2026.",
-      "exclusion_page": "https://www.wbi.be/fr/actualites/offre-stage-bureau-du-conseil-leurope-tunis",
-      "reviewed_on": "2026-12-02"
+      "published": "2026-12-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "NEW",
+      "score": 65,
+      "flags": []
     },
     {
       "id": "55d71c33d423",
@@ -182,7 +117,7 @@
       "language": "en",
       "published": "2026-12-01",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 65,
       "flags": [
@@ -227,23 +162,6 @@
       "official_page": "https://macmillan.yale.edu/africa/visiting-african-scholars-fellowship"
     },
     {
-      "id": "477955f2193b",
-      "title": "The Acumen Green RISE East Africa Fellowship 2027 (6-month leadership program) for Green Entrepreneurs (Fully Funded)",
-      "url": "https://www.opportunitiesforafricans.com/the-acumen-green-rise-east-africa-fellowship-2027-6-month-leadership-program/",
-      "source": "Opportunities for Africans",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-24",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-25",
-      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
-      "score": 65,
-      "flags": [],
-      "exclusion_reason": "The organiser's page says: \"The Green RISE East Africa Fellowship is open to entrepreneurs working in Kenya, Uganda, Tanzania, Rwanda, Ethiopia, Burundi, South Sudan, and Somalia who are running green businesses\" - the DRC is not on the list, and the fellowship needs a running enterprise.",
-      "exclusion_page": "https://fellowship.acumenacademy.org/green-rise-east-africa-fellowship",
-      "reviewed_on": "2026-12-02"
-    },
-    {
       "id": "2aa3ca1b2c34",
       "title": "The Yale Council on African Studies Visiting African Scholars Fellowship 2027/2028 for African academics.",
       "url": "https://www.opportunitiesforafricans.com/the-yale-council-on-african-studies-visiting-african-scholars-fellowship-2027-2028/",
@@ -258,23 +176,6 @@
       "flags": [],
       "reviewed_on": "2026-12-02",
       "official_page": "https://macmillan.yale.edu/africa/visiting-african-scholars-fellowship"
-    },
-    {
-      "id": "14002c1a1bbc",
-      "title": "The East Africa Biodesign Fellowship 2027/2028 Health Innovation Fellowship for African Innovators (Funded)",
-      "url": "https://www.opportunitiesforafricans.com/the-east-africa-biodesign-fellowship-2027-2028-health-innovation-fellowship/",
-      "source": "Opportunities for Africans",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-17",
-      "first_seen": "2026-11-18",
-      "status": "PUBLISHED",
-      "score": 65,
-      "flags": [],
-      "last_seen": "2026-11-18",
-      "reviewed_on": "2026-12-02",
-      "official_page": "https://eabiodesign.org/apply",
-      "record_id": "east-africa-biodesign-fellowship-2027-2028"
     },
     {
       "id": "0ed1cb20bfd3",
@@ -341,6 +242,90 @@
       "official_page": "https://opportunitydesk.org/2026/11/11/afdb-group-shou-scholarship-masters-degree-program-2027/"
     },
     {
+      "id": "c07659b86534",
+      "title": "Merck Innovation Cup Summer Camp 2027 in Germany (Fully Funded)",
+      "url": "https://opportunitiescorners.com/merck-innovation-cup-summer-camp-2027/",
+      "source": "Opportunities Corners",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "be737b46a455",
+      "title": "Arctic Youth Dialogue 2027 in Iceland: Fully Funded Opportunity for Young People Aged 18–35 to Shape the Future of the Arctic",
+      "url": "https://opportunitiesforyouth.org/2026/12/03/arctic-youth-dialogue-2027-in-iceland-fully-funded-opportunity-for-young-people-aged-18-35-to-shape-the-future-of-the-arctic/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "7d0af5c796a8",
+      "title": "ISHR Human Rights Defenders Advocacy Programme 2027 for Human Rights Defenders (Scholarships Available)",
+      "url": "https://www.opportunitiesforafricans.com/ishr-human-rights-defenders-advocacy-programme-2027/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "51c04d1d7cfc",
+      "title": "World Press Institute Fellowship Program 2027 for Journalists worldwide (Fully Funded to the United States)",
+      "url": "https://www.opportunitiesforafricans.com/world-press-institute-fellowship-program-2027/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "1b3c974ba764",
+      "title": "United Nations OHCHR Minorities Fellowship Program 2027 (Funded)",
+      "url": "https://opportunitydesk.org/2026/12/02/un-ohchr-minorities-fellowship-program-2027/",
+      "source": "Opportunity Desk",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "067172ed83ca",
+      "title": "The Office of the High Commissioner for Human Rights (UN OHCHR) Minorities Fellowship Programme 2027 (Fully Funded to Geneva, Switzerland)",
+      "url": "https://www.opportunitiesforafricans.com/the-office-of-the-high-commissioner-for-human-rights-un-ohchr-minorities-fellowship-programme-2027/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
       "id": "b2a262bf6627",
       "title": "United Nations ECA Senior Fellowship Programme 2027",
       "url": "https://opportunitydesk.org/2026/12/01/united-nations-eca-senior-fellowship-programme-2027/",
@@ -363,10 +348,13 @@
       "language": "en",
       "published": "2026-12-01",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 60,
-      "flags": []
+      "flags": [],
+      "also_seen_in": [
+        "Opportunity Desk"
+      ]
     },
     {
       "id": "1912ea488e15",
@@ -391,7 +379,7 @@
       "language": "en",
       "published": "2026-11-30",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -450,7 +438,7 @@
       "language": "en",
       "published": "2026-11-29",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "status": "VERIFICATION REQUIRED",
       "score": 60,
       "flags": [],
@@ -469,22 +457,6 @@
       "status": "NEW",
       "score": 60,
       "flags": []
-    },
-    {
-      "id": "6f077ef0968c",
-      "title": "The International Capital Market Association (ICMA) Scholarship Programme 2027 for young professionals.",
-      "url": "https://www.opportunitiesforafricans.com/the-international-capital-market-association-icma-scholarship-programme-2027/",
-      "source": "Opportunities for Africans",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-27",
-      "first_seen": "2026-11-28",
-      "last_seen": "2026-11-29",
-      "status": "PUBLISHED",
-      "score": 60,
-      "flags": [],
-      "record_id": "icma-scholarship-programme-2027",
-      "reviewed_on": "2026-12-02"
     },
     {
       "id": "62a87465ee8f",
@@ -655,23 +627,6 @@
       "flags": []
     },
     {
-      "id": "9e4760c7576d",
-      "title": "UKRI Policy Fellowships 2027: Apply for £220,000 Funding to Work with UK Government and Policy Organisations Through an 18-Month Research Fellowship",
-      "url": "https://opportunitiesforyouth.org/2026/11/24/ukri-policy-fellowships-2027-apply-for-220000-funding-to-work-with-uk-government-and-policy-organisations-through-an-18-month-research-fellowship/",
-      "source": "Opportunities for Youth",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-24",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-24",
-      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
-      "score": 60,
-      "flags": [],
-      "exclusion_reason": "UKRI guidance: 'hold a doctorate or equivalent research experience' and 'resident in the UK when you apply, or will be resident in the UK for the duration of the project'; the profile holds a bachelor's degree and lives in the DRC. Being enrolled in or near completing a doctorate is not enough either.",
-      "exclusion_page": "https://www.ukri.org/opportunity/sector-transition-ukri-policy-fellowships-2027/",
-      "reviewed_on": "2026-12-02"
-    },
-    {
       "id": "7d34d2f27034",
       "title": "a16z FDE Fellowship 2027: Apply for an Eight-Week Fellowship for Forward Deployed Engineers and Applied AI Leaders",
       "url": "https://opportunitiesforyouth.org/2026/11/24/a16z-fde-fellowship-2027-apply-for-an-eight-week-fellowship-for-forward-deployed-engineers-and-applied-ai-leaders/",
@@ -684,23 +639,6 @@
       "status": "NEW",
       "score": 60,
       "flags": []
-    },
-    {
-      "id": "6b2245011f32",
-      "title": "Fulbright Teaching Excellence and Achievement Program 2027–2028 | Fully Funded Teacher Exchange in the USA",
-      "url": "https://oyaop.com/opportunity/exchange-programs/fulbright-teaching-excellence-and-achievement-program-2027-2028-fully-funded-teacher-exchange-in-the-usa/",
-      "source": "OYA Opportunities",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-24",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-29",
-      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
-      "score": 60,
-      "flags": [],
-      "exclusion_reason": "Same programme as lead 6ac48db5bc43: 'Secondary-level educators from participating countries and territories'; the DRC is not in the participating-country list on the organiser's page.",
-      "exclusion_page": "https://www.fulbrightteacherexchanges.org/programs/tea",
-      "reviewed_on": "2026-12-02"
     },
     {
       "id": "37f1e19e7d56",
@@ -778,23 +716,6 @@
       "reviewed_on": "2026-12-02"
     },
     {
-      "id": "6ac48db5bc43",
-      "title": "Fulbright Teaching Excellence and Achievement Program 2027/2028 (Fulbright TEA) for secondary-level teachers (Fully Funded to the United States)",
-      "url": "https://www.opportunitiesforafricans.com/fulbright-teaching-excellence-and-achievement-program-2027-2028-fulbright-tea-for-secondary-level-teachers/",
-      "source": "Opportunities for Africans",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-23",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-24",
-      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
-      "score": 60,
-      "flags": [],
-      "exclusion_reason": "Organiser's page (Fulbright Teacher Exchanges, IREX) says the programme is for 'Secondary-level educators from participating countries and territories' and its participating-country list does not include the Democratic Republic of the Congo (list runs Albania ... Vietnam, with Cameroon, Ghana, Guinea-Bissau, Kenya, Mozambique, Namibia but no DRC); it also requires a full-time secondary educator (leave approval from the school director), which the profile does not record.",
-      "exclusion_page": "https://www.fulbrightteacherexchanges.org/programs/tea",
-      "reviewed_on": "2026-12-02"
-    },
-    {
       "id": "7e32edd9d8f3",
       "title": "Dataphyte Foundation Infra-Watch Media Fellowship 2027",
       "url": "https://opportunitydesk.org/2026/11/21/dataphyte-foundation-infra-watch-media-fellowship-2027/",
@@ -838,7 +759,7 @@
       "language": "en",
       "published": "2026-11-19",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -869,7 +790,7 @@
       "language": "en",
       "published": "2026-11-19",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -990,23 +911,6 @@
       "status": "NEW",
       "score": 60,
       "flags": []
-    },
-    {
-      "id": "1d2ca2849d02",
-      "title": "PBS Accelerator Fellowship 2027–2028: Paid One-Year Media Fellowship for Producers, Journalists, Editors and Creative Media Professionals",
-      "url": "https://opportunitiesforyouth.org/2026/11/19/pbs-accelerator-fellowship-2027-2028-paid-one-year-media-fellowship-for-producers-journalists-editors-and-creative-media-professionals/",
-      "source": "Opportunities for Youth",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-19",
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19",
-      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
-      "score": 60,
-      "flags": [],
-      "exclusion_reason": "The organiser's page says: \"Have five (5) to eight (8) years of professional experience as a producer, journalist, editor, or media executive.\" The profile records under one year of internships and no media career.",
-      "exclusion_page": "https://www.pbs.org/about/producing-pbs/accelerator-fellowship",
-      "reviewed_on": "2026-12-02"
     },
     {
       "id": "c7605c5a05dc",
@@ -1391,60 +1295,6 @@
       "last_seen": "2026-11-12"
     },
     {
-      "id": "591588cbdcd0",
-      "title": "ANH Academy Science-Policy Fellowships 2027 (Round 3)",
-      "url": "https://opportunitydesk.org/2026/11/11/anh-academy-science-policy-fellowships-2027-round-3/",
-      "source": "Opportunity Desk",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-11",
-      "first_seen": "2026-11-12",
-      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
-      "score": 60,
-      "flags": [],
-      "last_seen": "2026-11-12",
-      "exclusion_reason": "Organiser's page: 'Eligible candidates may come from any country or background, with an earned doctorate in any field related to agriculture, nutrition or health.' The profile holds a Bachelor's degree.",
-      "exclusion_page": "https://www.anh-academy.org/workstreams/fellowships/round3",
-      "reviewed_on": "2026-12-02"
-    },
-    {
-      "id": "4dce148eeb23",
-      "title": "UTRIP Summer Internship 2027 in Japan (Fully Funded)",
-      "url": "https://opportunitiescorners.com/utrip-summer-internship-2027-in-japan/",
-      "source": "Opportunities Corners",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-12",
-      "first_seen": "2026-11-12",
-      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
-      "also_seen_in": [
-        "OYA Opportunities"
-      ],
-      "score": 60,
-      "flags": [],
-      "last_seen": "2026-11-18",
-      "exclusion_reason": "Organiser's page (UTRIP 2027, deadline 25 Dec 2026): 'Be enrolled in and, after participating in UTRIP, be expected to return to, a Bachelor's degree program' and 'Be enrolled in a natural science or related field.' The profile records a 2024 Business Administration degree and no current enrolment.",
-      "exclusion_page": "https://www.s.u-tokyo.ac.jp/en/utrip/apply-now/index.html",
-      "reviewed_on": "2026-12-02"
-    },
-    {
-      "id": "3daf4d27b904",
-      "title": "Thrive Capital Summer Fellowship 2027 ($100,000 salary)",
-      "url": "https://opportunitydesk.org/2026/11/12/thrive-capital-summer-fellowship-2027/",
-      "source": "Opportunity Desk",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-12",
-      "first_seen": "2026-11-12",
-      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
-      "score": 60,
-      "flags": [],
-      "last_seen": "2026-11-12",
-      "exclusion_reason": "Organiser's page: 'Current college student with US work authorization.' The profile records no current enrolment and no US work authorization.",
-      "exclusion_page": "https://fellows.thrivecap.com/",
-      "reviewed_on": "2026-12-02"
-    },
-    {
       "id": "0e74124ae507",
       "title": "Jodi Harris Scholarship 2027 for Emerging Marketing Leaders",
       "url": "https://opportunitydesk.org/2026/11/12/jodi-harris-scholarship-2027/",
@@ -1487,43 +1337,6 @@
       "last_seen": "2026-11-11"
     },
     {
-      "id": "43430ccc7423",
-      "title": "Bourse d’études complète à la Hertie School en Allemagne pour les étudiants africains – 39 500 € de frais de scolarité et 1 000 € d’allocation mensuelle",
-      "url": "https://www.lesopportunites.com/opportunite/allemagne/bourses/formation/bourse-detudes-complete-a-la-hertie-school-en-allemagne-pour-les-etudiants-africains-39-500-e-de-frais-de-scolarite-et-1-000-e-dallocation-mensuelle/",
-      "source": "Opportunites du Monde",
-      "source_tier": 3,
-      "language": "fr",
-      "published": "2026-11-10",
-      "first_seen": "2026-11-11",
-      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
-      "score": 60,
-      "flags": [],
-      "last_seen": "2026-11-11",
-      "exclusion_reason": "The Hertie School page states: \"Are nationals of one of the following African countries: Benin, Botswana, Burundi, Cape Verde, Côte d'Ivoire, Djibouti, Equatorial Guinea, Eswatini, Ethiopia, Gambia, Guinea, Guinea Bissau, Kenya, Liberia, Namibia, Nigeria, Rwanda, Senegal, Sierra Leone, Somalia, Somaliland, South Sudan, Sudan, Uganda or Zambia.\" The DRC is not on the list. (The Hertie School has other full scholarships; not examined.)",
-      "exclusion_page": "https://www.hertie-school.org/en/study/funding/full-scholarships/african-scholars-programme",
-      "reviewed_on": "2026-12-02"
-    },
-    {
-      "id": "1bffef48691a",
-      "title": "Commonwealth Shared Scholarship Programme 2027/2028 to Study in the U.K. (Fully-funded)",
-      "url": "https://opportunitydesk.org/2026/11/11/commonwealth-shared-scholarship-programme-2027-2028/",
-      "source": "Opportunity Desk",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-11",
-      "first_seen": "2026-11-11",
-      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
-      "also_seen_in": [
-        "Opportunities for Africans"
-      ],
-      "score": 60,
-      "flags": [],
-      "last_seen": "2026-11-11",
-      "exclusion_reason": "The CSC page states: \"Please note that only applicants from the eligible countries listed below can apply for Commonwealth Shared Scholarships.\" The list that follows (Bangladesh ... Zambia, 38 countries) does not include the Democratic Republic of the Congo. Also: \"Be a citizen of or have been granted refugee status by an eligible Commonwealth country.\" Closing date on the page is 8 December 2026 (16:00 GMT).",
-      "exclusion_page": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships-applications/",
-      "reviewed_on": "2026-12-02"
-    },
-    {
       "id": "04f80b135475",
       "title": "Tsinghua Amgen Internship 2027 in China (Fully Funded)",
       "url": "https://opportunitiescorners.com/tsinghua-amgen-internship-2027-in-china/",
@@ -1554,26 +1367,6 @@
       "last_seen": "2026-11-10",
       "reviewed_on": "2026-12-02",
       "official_page": "https://jias.joburg/fellowships"
-    },
-    {
-      "id": "0b1844a06736",
-      "title": "The African Wildlife Foundation (AWF) Geospatial Leaders Fellowship (GIS) 2027 for mid-level conservation GIS professionals.",
-      "url": "https://www.opportunitiesforafricans.com/the-african-wildlife-foundation-awf-geospatial-leaders-fellowship-gis-2027-for-mid-level-conservation-gis-professionals/",
-      "source": "Opportunities for Africans",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-09",
-      "first_seen": "2026-11-10",
-      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
-      "also_seen_in": [
-        "Opportunity Desk"
-      ],
-      "score": 60,
-      "flags": [],
-      "last_seen": "2026-11-10",
-      "exclusion_reason": "AWF's own application portal (DRC is on the country list) requires: 'Have at least two years of hands-on GIS experience in conservation, natural resource management or a related field.' and 'Be currently employed or attached to an organisation (NGO, government agency, research institution, private sector or community-based organisation) t hat will host your capstone project'. The profile records under one year of internships in logistics, public-sector research and campaign monitoring, no GIS experience and no employment.",
-      "exclusion_page": "https://awfchuckwallprogram.submit.com/show/18",
-      "reviewed_on": "2026-12-02"
     },
     {
       "id": "df737c1762c1",
@@ -1675,6 +1468,23 @@
       "official_page": "https://www.globalsouthopportunities.com/2026/10/23/nrf-6/"
     },
     {
+      "id": "bf95d5560a22",
+      "title": "Royal Society Africa Prize 2027 (£15,000 grant)",
+      "url": "https://opportunitydesk.org/2026/12/02/royal-society-africa-prize-2027/",
+      "source": "Opportunity Desk",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "NEW",
+      "score": 58,
+      "flags": [],
+      "also_seen_in": [
+        "Opportunities for Africans"
+      ]
+    },
+    {
       "id": "4f63636d5139",
       "title": "The Aspire Coronation Trust Foundation 2027 Grants cycle for nonprofits and social enterprises in Africa",
       "url": "https://www.opportunitiesforafricans.com/aspire-coronation-trust-foundation-2027-grants-cycle-for-nonprofits-and-social-enterprises-in-africa/",
@@ -1683,10 +1493,13 @@
       "language": "en",
       "published": "2026-12-01",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 58,
-      "flags": []
+      "flags": [],
+      "also_seen_in": [
+        "Opportunity Desk"
+      ]
     },
     {
       "id": "ff49db645952",
@@ -2440,7 +2253,7 @@
       "status": "NEW",
       "score": 55,
       "flags": [],
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "1ee5a9b9cfb1",
@@ -2564,7 +2377,7 @@
       ],
       "score": 55,
       "flags": [],
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "cf982339968d",
@@ -3086,6 +2899,146 @@
       "last_seen": "2026-10-22"
     },
     {
+      "id": "fb6a17aa50a8",
+      "title": "Parliament Youth Ambassador Program 2027",
+      "url": "https://opportunitydesk.org/2026/12/02/parliament-youth-ambassador-program-2027/",
+      "source": "Opportunity Desk",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "NEW",
+      "score": 53,
+      "flags": []
+    },
+    {
+      "id": "af2781370ec9",
+      "title": "The UNHCR Duolingo University Access Programme 2027 for Bachelor’s degrees.",
+      "url": "https://www.opportunitiesforafricans.com/the-unhcr-duolingo-university-access-programme-2027-for-bachelors-degrees/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "NEW",
+      "score": 53,
+      "flags": []
+    },
+    {
+      "id": "a97bcd9577e5",
+      "title": "Programme de formation gratuite en éducation à la conservation de la nature (Attestation incluse)",
+      "url": "https://www.lesopportunites.com/opportunite/afrique/formation/environnement/programme-de-formation-gratuite-en-education-a-la-conservation-de-la-nature-attestation-incluse/",
+      "source": "Opportunites du Monde",
+      "source_tier": 3,
+      "language": "fr",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "NEW",
+      "score": 53,
+      "flags": []
+    },
+    {
+      "id": "877b6d02f56a",
+      "title": "87 postes vacants à pourvoir au sein du Programme des Nations unies pour le développement (PNUD)",
+      "url": "https://www.lesopportunites.com/opportunite/afrique/avis-de-recrutement/developpement-durable/pnud-87-postes-vacants-au-sein-de-ses-differentes-representations-et-bureaux-a-travers-le-monde/",
+      "source": "Opportunites du Monde",
+      "source_tier": 3,
+      "language": "fr",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "NEW",
+      "score": 53,
+      "flags": []
+    },
+    {
+      "id": "76d234630269",
+      "title": "WTO Announces 2027 Internship Opportunities in Switzerland: Apply for Intellectual Property, Government Procurement, Competition Policy and Procurement Internship",
+      "url": "https://opportunitiesforyouth.org/2026/12/03/wto-announces-2027-internship-opportunities-in-switzerland-apply-for-intellectual-property-government-procurement-competition-policy-and-procurement-internship/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "NEW",
+      "score": 53,
+      "flags": []
+    },
+    {
+      "id": "74b79818e201",
+      "title": "NASA Internship Programs 2027: Paid Internship Opportunities for University Students in Science, Technology, Engineering, and Other Fields",
+      "url": "https://opportunitiesforyouth.org/2026/12/03/nasa-internship-programs-2027-paid-internship-opportunities-for-university-students-in-science-technology-engineering-and-other-fields/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "NEW",
+      "score": 53,
+      "flags": []
+    },
+    {
+      "id": "5a9e64df7a7f",
+      "title": "Airbnb and American Farmland Trust Launch $10,000 Farm to Stay Grant: Funding for Farmers to Expand Agritourism and Farm-Based Tourism",
+      "url": "https://opportunitiesforyouth.org/2026/12/02/airbnb-and-american-farmland-trust-launch-10000-farm-to-stay-grant-funding-for-farmers-to-expand-agritourism-and-farm-based-tourism/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "NEW",
+      "score": 53,
+      "flags": []
+    },
+    {
+      "id": "55eff5dc488d",
+      "title": "World Food Programme (WFP) Partnerships Internship 2026 in London, UK: 8-Month Paid Internship with a Monthly Stipend of Up to US$1,000",
+      "url": "https://opportunitiesforyouth.org/2026/12/03/world-food-programme-wfp-partnerships-internship-2026-in-london-uk-8-month-paid-internship-with-a-monthly-stipend-of-up-to-us1000/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "NEW",
+      "score": 53,
+      "flags": []
+    },
+    {
+      "id": "27e14b8a8747",
+      "title": "Rick Hansen Foundation Youth Leadership Summit 2027: Applications Open for Young Leaders Aged 12–19 Across Canada",
+      "url": "https://opportunitiesforyouth.org/2026/12/03/rick-hansen-foundation-youth-leadership-summit-2027-applications-open-for-young-leaders-aged-12-19-across-canada/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "NEW",
+      "score": 53,
+      "flags": []
+    },
+    {
+      "id": "0b58623b0f8a",
+      "title": "ren Artist-in-residence Program 2027 ($5,000 grand prize)",
+      "url": "https://opportunitydesk.org/2026/12/02/ren-artist-in-residence-program-2027/",
+      "source": "Opportunity Desk",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "NEW",
+      "score": 53,
+      "flags": []
+    },
+    {
       "id": "f0124782c91e",
       "title": "Fusion Residency Programme 2027",
       "url": "https://opportunitydesk.org/2026/12/01/fusion-residency-programme-2027/",
@@ -3111,12 +3064,13 @@
       "language": "en",
       "published": "2026-12-01",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 53,
       "flags": [],
       "also_seen_in": [
-        "Opportunities for Africans"
+        "Opportunities for Africans",
+        "OYA Opportunities"
       ]
     },
     {
@@ -3128,7 +3082,7 @@
       "language": "fr",
       "published": "2026-12-01",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -3254,7 +3208,7 @@
       "language": "en",
       "published": "2026-11-29",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -3510,27 +3464,6 @@
       "official_page": "https://www.unicef.org.uk/jobs/sport-advisory-board-member/"
     },
     {
-      "id": "2d080ae48cc8",
-      "title": "Commonwealth Study Conferences Australia 2027: Global Leadership Conference in Australia and New Zealand",
-      "url": "https://opportunitiesforyouth.org/2026/11/24/commonwealth-study-conferences-australia-2027-global-leadership-conference-in-australia-and-new-zealand/",
-      "source": "Opportunities for Youth",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-24",
-      "first_seen": "2026-11-24",
-      "last_seen": "2026-11-30",
-      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
-      "score": 53,
-      "flags": [],
-      "also_seen_in": [
-        "Opportunity Desk",
-        "OYA Opportunities"
-      ],
-      "exclusion_reason": "Official CSC 2027 candidate page: 'A resident and citizen of a Commonwealth nation or territory'. The Commonwealth member list at https://thecommonwealth.org/our-member-countries does not include the Democratic Republic of the Congo (the profile records DRC nationality and residence). Applications close 28 February 2027; 'No conference fee, accommodation or in-program travel costs - you and your organisation cover only travel to and from the Conference'.",
-      "exclusion_page": "https://cscaustralia.org/csc-2027/candidate-information/",
-      "reviewed_on": "2026-12-02"
-    },
-    {
       "id": "00266bca3b48",
       "title": "Programme de Formation gratuite Microsoft 2027 – 12 semaines entièrement virtuelle",
       "url": "https://www.lesopportunites.com/opportunite/afrique/formation/informatique-electronique/programme-de-formation-gratuite-microsoft-2027-12-semaines-entierement-virtuelle/",
@@ -3543,23 +3476,6 @@
       "status": "NEW",
       "score": 53,
       "flags": []
-    },
-    {
-      "id": "3e122a18e45a",
-      "title": "Volunteering for ALL 2027 in Norway: SALTO Training Course on Inclusive European Solidarity Corps Volunteering Projects",
-      "url": "https://opportunitiesforyouth.org/2026/11/23/volunteering-for-all-2027-in-norway-salto-training-course-on-inclusive-european-solidarity-corps-volunteering-projects/",
-      "source": "Opportunities for Youth",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-23",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
-      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
-      "score": 53,
-      "flags": [],
-      "exclusion_reason": "Official SALTO page: 'for inclusion organisations from Solidarity Corps programme countries (= European Union + Iceland, N-Macedonia, Turkey, Liechtenstein ) + from Eastern Partnership countries (= Armenia – Belarus – Georgia – Moldova - Ukraine + Norway)'. It is a training course for youth workers of organisations in those countries; the DRC is not listed.",
-      "exclusion_page": "https://www.salto-youth.net/rc/inclusion/inclusiontraining/volunteeringforall/",
-      "reviewed_on": "2026-12-02"
     },
     {
       "id": "05b4f59ac961",
@@ -3638,22 +3554,6 @@
       "also_seen_in": [
         "Opportunity Desk"
       ]
-    },
-    {
-      "id": "3efa04693e60",
-      "title": "World Economic Forum Early Careers Programme 2027: Paid Graduate Roles in Switzerland, China and USA",
-      "url": "https://opportunitiesforyouth.org/2026/11/20/world-economic-forum-early-careers-programme-2027-paid-graduate-roles-in-switzerland-china-and-usa/",
-      "source": "Opportunities for Youth",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-20",
-      "first_seen": "2026-11-20",
-      "last_seen": "2026-11-21",
-      "status": "OFFICIAL SOURCE FOUND",
-      "score": 53,
-      "flags": [],
-      "reviewed_on": "2026-12-02",
-      "official_page": "https://weforum.wd3.myworkdayjobs.com/en-US/Forum_Careers/details/Early-Careers-Programme--Spring-2027-Cohort---Geneva_R4381"
     },
     {
       "id": "36e6b091b696",
@@ -4710,6 +4610,64 @@
       "last_seen": "2026-10-22"
     },
     {
+      "id": "dc8475ff137b",
+      "title": "Formation gratuite en ligne sur la biodiversité et les systèmes agroalimentaires – Académie numérique de la FAO",
+      "url": "https://www.lesopportunites.com/opportunite/afrique/formation/environnement/formation-gratuite-en-ligne-sur-la-biodiversite-et-les-systemes-agroalimentaires-academie-numerique-de-la-fao/",
+      "source": "Opportunites du Monde",
+      "source_tier": 3,
+      "language": "fr",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "NEW",
+      "score": 45,
+      "flags": []
+    },
+    {
+      "id": "c6e13af97bab",
+      "title": "Your Big Year Global Citizens Challenge 2027",
+      "url": "https://opportunitydesk.org/2026/12/02/your-big-year-global-citizens-challenge-2027/",
+      "source": "Opportunity Desk",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "NEW",
+      "score": 45,
+      "flags": []
+    },
+    {
+      "id": "8ff5ec05037d",
+      "title": "Formation Deux formations gratuites en ligne proposées par Africa Digital Youth Training Hub",
+      "url": "https://jeunesse.francophonie.org/opportunites-jeunesse/item/deux-formations-gratuites-en-ligne-proposees-par-africa-digital-youth-training-hub",
+      "source": "Organisation internationale de la Francophonie - Portail jeunesse - opportunités",
+      "source_tier": 1,
+      "language": "fr",
+      "published": "",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "NEW",
+      "score": 45,
+      "flags": []
+    },
+    {
+      "id": "2b3e9cf21f70",
+      "title": "Bayer Foundation Women Entrepreneurs Award 2027: Win €25,000 in Funding and Join a Six-Month Global Accelerator for Women Entrepreneurs",
+      "url": "https://opportunitiesforyouth.org/2026/12/02/bayer-foundation-women-entrepreneurs-award-2027-win-e25000-in-funding-and-join-a-six-month-global-accelerator-for-women-entrepreneurs/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "NEW",
+      "score": 45,
+      "flags": [
+        "check:gender-term:Women"
+      ]
+    },
+    {
       "id": "f1c7901d15f6",
       "title": "The 1954 Project Luminary Award 2026: Apply for $1 Million in Unrestricted Funding and Three Years of Strategic Support for Education Leaders",
       "url": "https://opportunitiesforyouth.org/2026/11/29/the-1954-project-luminary-award-2026-apply-for-1-million-in-unrestricted-funding-and-three-years-of-strategic-support-for-education-leaders/",
@@ -4774,7 +4732,7 @@
       "language": "en",
       "published": "2026-11-26",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 45,
       "flags": [],
@@ -4864,7 +4822,7 @@
       "language": "en",
       "published": "2026-11-19",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -4948,7 +4906,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -5096,7 +5054,7 @@
       "language": "en",
       "published": "2026-11-06",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-25",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -5273,6 +5231,36 @@
       "last_seen": "2026-11-02"
     },
     {
+      "id": "e35e7ca850c6",
+      "title": "Appel à candidatures | Résidence de cocréation Canada-France-Belgique",
+      "url": "https://www.wbi.be/fr/actualites/appel-candidatures-residence-cocreation-canada-france-belgique",
+      "source": "Wallonie-Bruxelles International - Actualités (stages, bourses)",
+      "source_tier": 1,
+      "language": "fr",
+      "published": "",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "NEW",
+      "score": 40,
+      "flags": []
+    },
+    {
+      "id": "5b5e18319019",
+      "title": "Ghent University Special Research Fund – Doctoral Scholarships for Candidates from the Global South 2027",
+      "url": "https://opportunitydesk.org/2026/12/02/ghent-university-special-research-fund-doctoral-scholarships-for-candidates-from-the-global-south-2027/",
+      "source": "Opportunity Desk",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "NEW",
+      "score": 40,
+      "flags": [
+        "audience:level-only:Doctoral"
+      ]
+    },
+    {
       "id": "97b2e3b450df",
       "title": "Appel à candidatures 1e édition de H₂ORIZON 2027 à Québec",
       "url": "https://jeunesse.francophonie.org/opportunites-jeunesse/item/1e-edition-de-h-orizon-2027-a-quebec",
@@ -5281,7 +5269,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5295,7 +5283,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5344,7 +5332,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5358,7 +5346,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5372,7 +5360,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5418,7 +5406,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5446,7 +5434,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5460,7 +5448,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5488,7 +5476,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5502,7 +5490,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5516,27 +5504,10 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 40,
       "flags": []
-    },
-    {
-      "id": "897230cb2bbc",
-      "title": "Leading With Purpose: How Authentic Mentorship Drives Growth",
-      "url": "https://yali.state.gov/leading-with-purpose-how-authentic-mentorship-drives-growth/",
-      "source": "Young African Leaders Initiative (US Department of State) - YALI programmes and courses",
-      "source_tier": 1,
-      "language": "en",
-      "published": "",
-      "first_seen": "2026-11-18",
-      "last_seen": "2026-11-30",
-      "status": "REJECTED - NOT A LEGITIMATE OPPORTUNITY",
-      "score": 40,
-      "flags": [],
-      "exclusion_reason": "A personal blog article dated May 9, 2025, not a call for applications; the page ends 'The views and opinions expressed here do not necessarily reflect those of the YALI Network or the U.S. government.'",
-      "exclusion_page": "https://yali.state.gov/leading-with-purpose-how-authentic-mentorship-drives-growth/",
-      "reviewed_on": "2026-12-02"
     },
     {
       "id": "8309798534d3",
@@ -5561,7 +5532,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5589,7 +5560,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5617,7 +5588,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5645,7 +5616,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5659,7 +5630,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5673,7 +5644,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-03",
       "status": "UNDER REVIEW",
       "score": 40,
       "flags": [],
@@ -5691,7 +5662,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5705,7 +5676,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-03",
       "status": "NOT CURRENTLY OPEN",
       "score": 40,
       "flags": [],
@@ -5721,7 +5692,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5735,7 +5706,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5763,7 +5734,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "status": "NOT CURRENTLY OPEN",
       "score": 40,
       "flags": [],
@@ -6193,6 +6164,22 @@
       ]
     },
     {
+      "id": "d53c852ccd0b",
+      "title": "Ghent University Doctoral Scholarships 2027 in Belgium | Fully Funded PhD Opportunity",
+      "url": "https://oyaop.com/opportunity/scholarships-and-fellowships/ghent-university-doctoral-scholarships-2027-in-belgium-fully-funded-phd-opportunity/",
+      "source": "OYA Opportunities",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "NEW",
+      "score": 35,
+      "flags": [
+        "audience:level-only:Doctoral"
+      ]
+    },
+    {
       "id": "7c8d11f330b9",
       "title": "Nuffield College PhD/DPhil Scholarship in Global Governance and Human Security in the 1990s 2027/2028",
       "url": "https://opportunitydesk.org/2026/12/01/nuffield-college-phd-dphil-scholarship-2027-2028/",
@@ -6217,14 +6204,15 @@
       "language": "en",
       "published": "2026-11-30",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 35,
       "flags": [
         "audience:level-only:researchers"
       ],
       "also_seen_in": [
-        "Opportunity Desk"
+        "Opportunity Desk",
+        "OYA Opportunities"
       ]
     },
     {
@@ -6357,7 +6345,7 @@
       "language": "en",
       "published": "2026-11-25",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-12-01",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 28,
       "flags": [
@@ -6366,6 +6354,22 @@
       "also_seen_in": [
         "Opportunities Corners",
         "OYA Opportunities"
+      ]
+    },
+    {
+      "id": "2667c828aca4",
+      "title": "AESP/IPA Pan-Africa Policy Challenge 2026 for African Undergraduate Students (USD $1,000 in Prizes)",
+      "url": "https://www.opportunitiesforafricans.com/aesp-ipa-pan-africa-policy-challenge-2026/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "NEW",
+      "score": 25,
+      "flags": [
+        "audience:level-only:Undergraduate"
       ]
     },
     {
@@ -6449,6 +6453,22 @@
       "score": 23,
       "flags": [
         "audience:nationality:for young South African"
+      ]
+    },
+    {
+      "id": "a9b83e25a7ee",
+      "title": "AmaliTech AWS re/Start Cloud Programme 2027 for Ghanaian tertiary STEM graduates (12-week training programme with Stipends)",
+      "url": "https://www.opportunitiesforafricans.com/amalitech-aws-re-start-cloud-programme-2027-for-ghanaian-tertiary-stem-graduates/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-03",
+      "status": "NEW",
+      "score": 18,
+      "flags": [
+        "audience:nationality:for Ghanaian"
       ]
     },
     {
@@ -6661,7 +6681,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 15,
       "flags": [
