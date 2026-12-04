@@ -958,17 +958,17 @@
       "location_type": "International travel",
       "delivery_mode": "Hybrid",
       "program_dates": "12-month programme: virtual AFS Global Competence Certificate and preparation workshops, the AFS Youth Assembly in Geneva in August 2027, then a six-month impact project.",
-      "application_deadline": "2026-11-19",
-      "deadline_utc": "2026-11-19T23:59:00Z",
-      "deadline_text": "'November 19, 2026 23:59 UTC'. Applications are reviewed on a first come, first served basis, and early applications are encouraged because visa processing can take several months.",
+      "application_deadline": "",
+      "deadline_utc": "",
+      "deadline_text": "Last cycle closed on 2026-11-19. Next cycle not announced yet.",
       "deadline_timezone": "UTC",
       "opens_on": "",
       "open_now": false,
       "rolling": false,
       "recurring": true,
-      "expected_next_cycle": "",
-      "last_cycle_deadline": "",
-      "status": "DEADLINE PASSED",
+      "expected_next_cycle": "Recurring programme; previous cycle closed on 2026-11-19.",
+      "last_cycle_deadline": "2026-11-19",
+      "status": "UPCOMING",
       "funding_type": "Fully Funded",
       "funding_details": [
         "'12-month fully funded scholarship that covers the costs of participating in all program elements'",
@@ -1030,7 +1030,7 @@
       "source_url": "https://www.youthassembly.org/2026/10/16/young-african-leaders-scholarships/",
       "source_type": "Official",
       "source_confidence": "HIGH",
-      "verification": "VERIFIED",
+      "verification": "PARTIALLY VERIFIED",
       "sources": [
         {
           "label": "AFS Youth Assembly: Young African Leaders Scholarships (Sir Cyril Taylor Young African Leaders Program 2027)",
@@ -1077,7 +1077,7 @@
       "action": "The 2027 call closed on 19 November 2026 at 23:59 UTC. Watch the AFS Youth Assembly site for the next edition's call (the 2027 call was posted on 16 October 2026), and have a valid passport and a documented leadership or community-impact record ready before it opens.",
       "last_verified": "2026-11-19",
       "date_discovered": "2026-10-29",
-      "notes": "The AFS Youth Assembly page is dated 16 October 2026. 2 November 2026 (rerun): the programme page re-read with plain curl; text and deadline unchanged. 9 November 2026: page re-read; deadline unchanged. The page says the programme supports '10 young African leaders' (the earlier note that the number was not stated was wrong); the first two editions selected leaders from Uganda, Kenya, Nigeria, Mali, South Africa, Ghana, Malawi and Namibia. 19 November 2026 (deadline day): the programme page was re-read with the repository's plain reader and every tracked field compared (deadline 19 November 2026 23:59 UTC, eligibility list, 'fully funded' wording, travel and accommodation cover, Apply Now link to the same Google Form); nothing changed. Evidence block added. The page links an applicant FAQ hosted as a Google Doc, which does not render for a plain reader, so it was not used; no page read names the eligible countries.",
+      "notes": "The AFS Youth Assembly page is dated 16 October 2026. 2 November 2026 (rerun): the programme page re-read with plain curl; text and deadline unchanged. 9 November 2026: page re-read; deadline unchanged. The page says the programme supports '10 young African leaders' (the earlier note that the number was not stated was wrong); the first two editions selected leaders from Uganda, Kenya, Nigeria, Mali, South Africa, Ghana, Malawi and Namibia. 19 November 2026 (deadline day): the programme page was re-read with the repository's plain reader and every tracked field compared (deadline 19 November 2026 23:59 UTC, eligibility list, 'fully funded' wording, travel and accommodation cover, Apply Now link to the same Google Form); nothing changed. Evidence block added. The page links an applicant FAQ hosted as a Google Doc, which does not render for a plain reader, so it was not used; no page read names the eligible countries. [auto 2026-12-04] Cycle closed. The details below describe the previous cycle and must be re-verified when the next call opens.",
       "match_keywords": [
         "sir cyril taylor",
         "afs youth assembly"
@@ -6451,7 +6451,7 @@
       "recurring": true,
       "expected_next_cycle": "",
       "last_cycle_deadline": "",
-      "status": "OPEN",
+      "status": "CLOSING SOON",
       "funding_type": "Partially Funded",
       "funding_details": [
         "A project stipend of up to USD 5,000 for justified direct project costs (for example workshop expenses, printing, local transport, minor equipment hire), subject to approval of the project budget; the FAQ says project stipends 'are not designed to provide personal compensation'",
@@ -9063,7 +9063,7 @@
       "recurring": true,
       "expected_next_cycle": "",
       "last_cycle_deadline": "",
-      "status": "CLOSING SOON",
+      "status": "DEADLINE PASSED",
       "funding_type": "Substantially Funded",
       "funding_details": [
         "Costs covered by MCW: 'International Economy Flights for international participants'; housing from the evening of 19 July to 29 July 2027 (New York University and Champlain College); three meals a day from 20 to 29 July 2027; round trip New York - Burlington; public transport to and from JFK, LaGuardia and Newark airports",
@@ -15243,5 +15243,5 @@
       ]
     }
   ],
-  "status_computed_on": "2026-12-03"
+  "status_computed_on": "2026-12-04"
 }

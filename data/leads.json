@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "leads": [
     {
       "id": "fdd9afdcc7e3",
@@ -11,7 +11,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "NOT CURRENTLY OPEN",
       "score": 85,
       "flags": [],
@@ -59,7 +59,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "NOT CURRENTLY OPEN",
       "score": 78,
       "flags": [],
@@ -78,6 +78,20 @@
       "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 73,
+      "flags": []
+    },
+    {
+      "id": "b922febb8053",
+      "title": "The Africa Finance Corporation (AFC) 2027 Summer Internship Programme for young Africans (Fully Funded)",
+      "url": "https://www.opportunitiesforafricans.com/the-africa-finance-corporation-afc-2027-summer-internship-programme/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "status": "NEW",
+      "score": 65,
       "flags": []
     },
     {
@@ -242,6 +256,65 @@
       "official_page": "https://opportunitydesk.org/2026/11/11/afdb-group-shou-scholarship-masters-degree-program-2027/"
     },
     {
+      "id": "c88531404ce6",
+      "title": "100 Global Scholarships, Grants, Fellowships, Travel & More Closing Soon – December 3, 2026",
+      "url": "https://opportunitydesk.org/2026/12/03/100-global-scholarships-grants-fellowships-travel-more-closing-soon-december-3-2026/",
+      "source": "Opportunity Desk",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "96ea0a38469d",
+      "title": "Commonwealth Shared Scholarship 2027 in UK (Fully Funded)",
+      "url": "https://opportunitiescorners.com/commonwealth-shared-scholarship-2027/",
+      "source": "Opportunities Corners",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "status": "NEW",
+      "score": 60,
+      "flags": [
+        "recurring:seen-before"
+      ],
+      "seen_before": "1bffef48691a"
+    },
+    {
+      "id": "4a4e3cc3514b",
+      "title": "24 Bourses de Master et 12 Bourses de Doctorat en santé publique, ouvertes aux ressortissants des 12 pays de la CEDEAO",
+      "url": "https://www.lesopportunites.com/opportunite/afrique/bourses/medecine-veterinaire/24-bourses-de-master-et-12-bourses-de-doctorat-en-sante-publique-ouvertes-aux-ressortissants-des-12-pays-de-la-cedeao/",
+      "source": "Opportunites du Monde",
+      "source_tier": 3,
+      "language": "fr",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "4667ab3058a6",
+      "title": "Washington Center for Equitable Growth Announces $30,000 Research Grants for Early Career Scholars – Apply by January 25, 2027",
+      "url": "https://opportunitiesforyouth.org/2026/12/03/washington-center-for-equitable-growth-announces-30000-research-grants-for-early-career-scholars-apply-by-january-25-2027/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
       "id": "c07659b86534",
       "title": "Merck Innovation Cup Summer Camp 2027 in Germany (Fully Funded)",
       "url": "https://opportunitiescorners.com/merck-innovation-cup-summer-camp-2027/",
@@ -250,10 +323,13 @@
       "language": "en",
       "published": "2026-12-02",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "NEW",
       "score": 60,
-      "flags": []
+      "flags": [],
+      "also_seen_in": [
+        "OYA Opportunities"
+      ]
     },
     {
       "id": "be737b46a455",
@@ -264,7 +340,7 @@
       "language": "en",
       "published": "2026-12-03",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -278,7 +354,7 @@
       "language": "en",
       "published": "2026-12-02",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -292,10 +368,13 @@
       "language": "en",
       "published": "2026-12-02",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "NEW",
       "score": 60,
-      "flags": []
+      "flags": [],
+      "also_seen_in": [
+        "Opportunity Desk"
+      ]
     },
     {
       "id": "1b3c974ba764",
@@ -348,12 +427,13 @@
       "language": "en",
       "published": "2026-12-01",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "NEW",
       "score": 60,
       "flags": [],
       "also_seen_in": [
-        "Opportunity Desk"
+        "Opportunity Desk",
+        "OYA Opportunities"
       ]
     },
     {
@@ -379,7 +459,7 @@
       "language": "en",
       "published": "2026-11-30",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -759,12 +839,13 @@
       "language": "en",
       "published": "2026-11-19",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "NEW",
       "score": 60,
       "flags": [],
       "also_seen_in": [
-        "Opportunities Corners"
+        "Opportunities Corners",
+        "OYA Opportunities"
       ]
     },
     {
@@ -790,7 +871,7 @@
       "language": "en",
       "published": "2026-11-19",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -1466,6 +1547,20 @@
       "last_seen": "2026-10-24",
       "reviewed_on": "2026-11-24",
       "official_page": "https://www.globalsouthopportunities.com/2026/10/23/nrf-6/"
+    },
+    {
+      "id": "350caa2342fd",
+      "title": "The Qualcomm® Make in Africa Startup Mentorship Program 2027 for early-stage startups (Equity-Free Support plus $5,000 Stipend)",
+      "url": "https://www.opportunitiesforafricans.com/the-qualcomm-make-in-africa-startup-mentorship-program-2027/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "status": "NEW",
+      "score": 58,
+      "flags": []
     },
     {
       "id": "bf95d5560a22",
@@ -2253,7 +2348,7 @@
       "status": "NEW",
       "score": 55,
       "flags": [],
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     {
       "id": "1ee5a9b9cfb1",
@@ -2377,7 +2472,7 @@
       ],
       "score": 55,
       "flags": [],
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     {
       "id": "cf982339968d",
@@ -2899,6 +2994,64 @@
       "last_seen": "2026-10-22"
     },
     {
+      "id": "c574c90175db",
+      "title": "EIB Traineeship 2027 in Luxembourg: Apply for a 5-Month European Investment Bank Trainee Opportunity in Transport and Road Infrastructure",
+      "url": "https://opportunitiesforyouth.org/2026/12/03/eib-traineeship-2027-in-luxembourg-apply-for-a-5-month-european-investment-bank-trainee-opportunity-in-transport-and-road-infrastructure/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "status": "NEW",
+      "score": 53,
+      "flags": []
+    },
+    {
+      "id": "856bff3e134e",
+      "title": "Appel à candidatures pour le Programme de Stages de la BCEAO au titre de l’année 2027",
+      "url": "https://www.lesopportunites.com/opportunite/afrique/stages/banque/appel-a-candidatures-pour-le-programme-de-stages-de-la-bceao-au-titre-de-lannee-2027/",
+      "source": "Opportunites du Monde",
+      "source_tier": 3,
+      "language": "fr",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "status": "NEW",
+      "score": 53,
+      "flags": []
+    },
+    {
+      "id": "561fff8ff090",
+      "title": "Columbia Journalism School Opens 2027–2028 Graduate Admissions: Apply for Graduate Journalism Programmes at Columbia University in New York",
+      "url": "https://opportunitiesforyouth.org/2026/12/03/columbia-journalism-school-opens-2027-2028-graduate-admissions-apply-for-graduate-journalism-programmes-at-columbia-university-in-new-york/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "status": "NEW",
+      "score": 53,
+      "flags": []
+    },
+    {
+      "id": "41c055e3ca9c",
+      "title": "Bayer Foundation Women Empowerment Award 2027 for Female Entrepreneurs (25,000 Euro Cash Prize and Sponsored Trip to Berlin, Germany)",
+      "url": "https://www.opportunitiesforafricans.com/bayer-foundation-women-empowerment-award-2027/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "status": "NEW",
+      "score": 53,
+      "flags": [
+        "check:gender-term:Women"
+      ]
+    },
+    {
       "id": "fb6a17aa50a8",
       "title": "Parliament Youth Ambassador Program 2027",
       "url": "https://opportunitydesk.org/2026/12/02/parliament-youth-ambassador-program-2027/",
@@ -2963,7 +3116,7 @@
       "language": "en",
       "published": "2026-12-03",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -2977,7 +3130,7 @@
       "language": "en",
       "published": "2026-12-03",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -3019,10 +3172,13 @@
       "language": "en",
       "published": "2026-12-03",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "NEW",
       "score": 53,
-      "flags": []
+      "flags": [],
+      "also_seen_in": [
+        "Opportunity Desk"
+      ]
     },
     {
       "id": "0b58623b0f8a",
@@ -3064,7 +3220,7 @@
       "language": "en",
       "published": "2026-12-01",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "NEW",
       "score": 53,
       "flags": [],
@@ -4317,11 +4473,12 @@
       "first_seen": "2026-10-28",
       "status": "NEW",
       "also_seen_in": [
-        "OYA Opportunities"
+        "OYA Opportunities",
+        "Opportunities for Youth"
       ],
       "score": 48,
       "flags": [],
-      "last_seen": "2026-10-28"
+      "last_seen": "2026-12-04"
     },
     {
       "id": "fc5cd15ad4a4",
@@ -4610,6 +4767,62 @@
       "last_seen": "2026-10-22"
     },
     {
+      "id": "c5b13583e6cf",
+      "title": "Le Tunisien Youssef Ben Othman, lauréat du Prix Ibn Khaldoun-Senghor de la traduction 2026",
+      "url": "https://www.francophonie.org/laureat-prix-ibn-khaldoun-senghor-2026",
+      "source": "Organisation internationale de la Francophonie",
+      "source_tier": 1,
+      "language": "fr",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "status": "NEW",
+      "score": 45,
+      "flags": []
+    },
+    {
+      "id": "7fe43bd9a561",
+      "title": "Call for Participants: Arctic Youth Dialogue 2027",
+      "url": "https://opportunitydesk.org/2026/12/03/arctic-youth-dialogue-2027/",
+      "source": "Opportunity Desk",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "status": "NEW",
+      "score": 45,
+      "flags": []
+    },
+    {
+      "id": "4630af325277",
+      "title": "iF Design Student Award 2027 for students worldwide (EUR 50,000 in Prize Money)",
+      "url": "https://www.opportunitiesforafricans.com/if-design-student-award-2027/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "status": "NEW",
+      "score": 45,
+      "flags": []
+    },
+    {
+      "id": "40c793729758",
+      "title": "2027 LVMH Prize for Young Fashion Designers and Graduates (300,000 Euro Prize)",
+      "url": "https://www.opportunitiesforafricans.com/2027-lvmh-prize-for-young-fashion-designers-and-graduates/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "status": "NEW",
+      "score": 45,
+      "flags": []
+    },
+    {
       "id": "dc8475ff137b",
       "title": "Formation gratuite en ligne sur la biodiversité et les systèmes agroalimentaires – Académie numérique de la FAO",
       "url": "https://www.lesopportunites.com/opportunite/afrique/formation/environnement/formation-gratuite-en-ligne-sur-la-biodiversite-et-les-systemes-agroalimentaires-academie-numerique-de-la-fao/",
@@ -4646,7 +4859,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -5231,6 +5444,34 @@
       "last_seen": "2026-11-02"
     },
     {
+      "id": "a6b897db3c2b",
+      "title": "Appel à candidatures Appel à propositions de recherche – Les jeunesses en Afrique subsaharienne",
+      "url": "https://jeunesse.francophonie.org/opportunites-jeunesse/item/appel-a-propositions-de-recherche-les-jeunesses-en-afrique-subsaharienne",
+      "source": "Organisation internationale de la Francophonie - Portail jeunesse - opportunités",
+      "source_tier": 1,
+      "language": "fr",
+      "published": "",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "status": "NEW",
+      "score": 40,
+      "flags": []
+    },
+    {
+      "id": "323232c498f4",
+      "title": "Formation Appel à candidatures de l’AUF – 10 formations qualifiantes à distance",
+      "url": "https://jeunesse.francophonie.org/opportunites-jeunesse/item/appel-a-candidatures-de-l-auf-10-formations-qualifiantes-a-distance",
+      "source": "Organisation internationale de la Francophonie - Portail jeunesse - opportunités",
+      "source_tier": 1,
+      "language": "fr",
+      "published": "",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "status": "NEW",
+      "score": 40,
+      "flags": []
+    },
+    {
       "id": "e35e7ca850c6",
       "title": "Appel à candidatures | Résidence de cocréation Canada-France-Belgique",
       "url": "https://www.wbi.be/fr/actualites/appel-candidatures-residence-cocreation-canada-france-belgique",
@@ -5269,7 +5510,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5283,7 +5524,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5313,14 +5554,15 @@
       "language": "en",
       "published": "2026-11-26",
       "first_seen": "2026-11-26",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-12-04",
       "status": "NEW",
       "score": 40,
       "flags": [
         "audience:level-only:researchers"
       ],
       "also_seen_in": [
-        "Opportunities for Youth"
+        "Opportunities for Youth",
+        "Opportunity Desk"
       ]
     },
     {
@@ -5360,7 +5602,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5448,7 +5690,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5476,7 +5718,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5490,7 +5732,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5504,7 +5746,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5560,7 +5802,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5616,7 +5858,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5706,7 +5948,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5734,7 +5976,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "NOT CURRENTLY OPEN",
       "score": 40,
       "flags": [],
@@ -6164,6 +6406,22 @@
       ]
     },
     {
+      "id": "4fbfab2f6403",
+      "title": "U.S. Department of State Global Undergraduate Exchange Program 2027/2028 (Global UGRAD) for Study in the United States (Fully Funded)",
+      "url": "https://www.opportunitiesforafricans.com/u-s-department-of-state-global-undergraduate-exchange-program-2027-2028-global-ugrad/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "status": "NEW",
+      "score": 35,
+      "flags": [
+        "audience:level-only:Undergraduate"
+      ]
+    },
+    {
       "id": "d53c852ccd0b",
       "title": "Ghent University Doctoral Scholarships 2027 in Belgium | Fully Funded PhD Opportunity",
       "url": "https://oyaop.com/opportunity/scholarships-and-fellowships/ghent-university-doctoral-scholarships-2027-in-belgium-fully-funded-phd-opportunity/",
@@ -6172,11 +6430,14 @@
       "language": "en",
       "published": "2026-12-03",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "NEW",
       "score": 35,
       "flags": [
         "audience:level-only:Doctoral"
+      ],
+      "also_seen_in": [
+        "Opportunities for Youth"
       ]
     },
     {
@@ -6204,7 +6465,7 @@
       "language": "en",
       "published": "2026-11-30",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "NEW",
       "score": 35,
       "flags": [
@@ -6318,6 +6579,22 @@
       ],
       "also_seen_in": [
         "Opportunity Desk"
+      ]
+    },
+    {
+      "id": "676dff3afb5a",
+      "title": "ASFEX ouvre les inscriptions à une formation pratique en Microsoft Power BI à N’Djamena, au Tchad",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/formation/informatique-electronique/asfex-ouvre-les-inscriptions-a-une-formation-pratique-en-microsoft-power-bi-a-ndjamena-au-tchad/",
+      "source": "Opportunites du Monde",
+      "source_tier": 3,
+      "language": "fr",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "status": "NEW",
+      "score": 30,
+      "flags": [
+        "audience:country:au Tchad"
       ]
     },
     {
@@ -6464,11 +6741,14 @@
       "language": "en",
       "published": "2026-12-02",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-04",
       "status": "NEW",
       "score": 18,
       "flags": [
         "audience:nationality:for Ghanaian"
+      ],
+      "also_seen_in": [
+        "Opportunity Desk"
       ]
     },
     {
@@ -6654,6 +6934,39 @@
       ],
       "also_seen_in": [
         "Opportunity Desk"
+      ]
+    },
+    {
+      "id": "e3af811a587a",
+      "title": "Formation Saison 11 du MOOC “Doctorat et poursuite de carrière",
+      "url": "https://jeunesse.francophonie.org/opportunites-jeunesse/item/formation-gratuite-en-ligne-pour-preparer-l-apres-doctorat",
+      "source": "Organisation internationale de la Francophonie - Portail jeunesse - opportunités",
+      "source_tier": 1,
+      "language": "fr",
+      "published": "",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "status": "NEW",
+      "score": 15,
+      "flags": [
+        "audience:level-only:Doctorat"
+      ]
+    },
+    {
+      "id": "1eafef6b8cc2",
+      "title": "NLNG Undergraduate Scholarship Award 2026/2027 for young Nigerian students",
+      "url": "https://www.opportunitiesforafricans.com/nlng-undergraduate-scholarship-award-2026-2027-for-young-nigerian-students/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "status": "NEW",
+      "score": 15,
+      "flags": [
+        "audience:nationality:for young Nigerian",
+        "audience:level-only:Undergraduate"
       ]
     },
     {

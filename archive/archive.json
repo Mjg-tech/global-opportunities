@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "opportunities": [
     {
       "id": "mckinsey-forward-fall-2026",
@@ -2639,6 +2639,158 @@
       ],
       "archive_id": "kectil-program-2027@2026-11-15",
       "archived_on": "2026-11-30"
+    },
+    {
+      "id": "afs-youth-assembly-sir-cyril-taylor-young-african-leaders-2027",
+      "title": "Sir Cyril Taylor Young African Leaders Program 2027 (AFS Youth Assembly, Geneva)",
+      "organization": "AFS Intercultural Programs (AFS Youth Assembly), with a grant from the Sir Cyril Taylor Charitable Foundation",
+      "overview": "A 12-month, fully funded programme for young leaders from Sub-Saharan Africa. It combines the virtual AFS Global Competence Certificate, preparation workshops, the AFS Youth Assembly in Geneva, Switzerland in August 2027 (with the 'Effect+ in the Community' workshop), and a six-month impact project with seed funding and mentorship after the return.",
+      "category": [
+        "Leadership",
+        "Scholarship",
+        "Conference"
+      ],
+      "subcategory": [
+        "Youth leadership",
+        "Sustainable development",
+        "Africa"
+      ],
+      "education_levels": [
+        "Open to all"
+      ],
+      "country": "Switzerland",
+      "city": "Geneva",
+      "region": "Western Europe",
+      "continent": "Europe",
+      "location_type": "International travel",
+      "delivery_mode": "Hybrid",
+      "program_dates": "12-month programme: virtual AFS Global Competence Certificate and preparation workshops, the AFS Youth Assembly in Geneva in August 2027, then a six-month impact project.",
+      "application_deadline": "2026-11-19",
+      "deadline_utc": "2026-11-19T23:59:00Z",
+      "deadline_text": "'November 19, 2026 23:59 UTC'. Applications are reviewed on a first come, first served basis, and early applications are encouraged because visa processing can take several months.",
+      "deadline_timezone": "UTC",
+      "opens_on": "",
+      "open_now": false,
+      "rolling": false,
+      "recurring": true,
+      "expected_next_cycle": "",
+      "last_cycle_deadline": "",
+      "status": "DEADLINE PASSED",
+      "funding_type": "Fully Funded",
+      "funding_details": [
+        "'12-month fully funded scholarship that covers the costs of participating in all program elements'",
+        "'Travel and accommodation for the AFS Youth Assembly will be covered'",
+        "After the Assembly, leaders run a six-month impact project with seed funding and mentorship",
+        "Meals, visa fees and insurance are not itemised on the page"
+      ],
+      "coverage": {
+        "tuition": "Covered",
+        "stipend": "Not specified",
+        "flight": "Covered",
+        "accommodation": "Covered",
+        "meals": "Not specified",
+        "visa": "Not specified",
+        "insurance": "Not specified",
+        "local_transport": "Not specified"
+      },
+      "travel_funded": true,
+      "flight_funded": true,
+      "accommodation_funded": true,
+      "meals_funded": false,
+      "visa_funded": false,
+      "insurance_funded": false,
+      "local_transport_funded": false,
+      "participation_fee": "No fee is mentioned on the page read",
+      "stipend": "Not specified (seed funding is provided for the impact project)",
+      "eligibility": [
+        "Aged 18 to 35",
+        "From a Sub-Saharan African country",
+        "Holds an unexpired passport",
+        "Able to attend the AFS Youth Assembly in Geneva in person in August 2027",
+        "Proficient in English (intermediate level)",
+        "Has demonstrable leadership qualities or a proven track record of leadership experience",
+        "Enrols in the AFS Global Competence Certificate (GCC) programme",
+        "Potential for personal and professional growth",
+        "Demonstrable interest in global affairs, sustainable development and youth issues",
+        "Leading a social impact project related to the Sustainable Development Goals (preferred)"
+      ],
+      "nationality_requirements": [
+        "From a Sub-Saharan African country; the page names no individual countries, so the DRC is not named"
+      ],
+      "age_requirement": "18 to 35",
+      "education_requirement": "Unknown / Not specified",
+      "experience_requirement": "Demonstrable leadership qualities or a proven track record of leadership experience",
+      "language_requirement": "English, intermediate level",
+      "other_requirements": [
+        "Unexpired passport",
+        "In-person attendance at the AFS Youth Assembly in Geneva in August 2027",
+        "After the Assembly: run a workshop for at least 100 young people and carry out a six-month impact project"
+      ],
+      "documents_required": [],
+      "application_process": [
+        "Complete the AFS application form (Google Form) by 19 November 2026, 23:59 UTC; applications are reviewed first come, first served",
+        "Selected leaders enrol in the virtual AFS Global Competence Certificate and preparation workshops before the Assembly",
+        "The page says that using AI to write the narrative answers is highly discouraged"
+      ],
+      "official_application_url": "https://forms.gle/VEYy2UHv22nHGDbBA",
+      "official_information_url": "https://www.youthassembly.org/2026/10/16/young-african-leaders-scholarships/",
+      "source_url": "https://www.youthassembly.org/2026/10/16/young-african-leaders-scholarships/",
+      "source_type": "Official",
+      "source_confidence": "HIGH",
+      "verification": "VERIFIED",
+      "sources": [
+        {
+          "label": "AFS Youth Assembly: Young African Leaders Scholarships (Sir Cyril Taylor Young African Leaders Program 2027)",
+          "url": "https://www.youthassembly.org/2026/10/16/young-african-leaders-scholarships/",
+          "type": "Official"
+        }
+      ],
+      "eligibility_for_me": "POSSIBLY ELIGIBLE",
+      "eligibility_reason": "The age band 'under 30' fits the 18 to 35 range and the programme targets young people from Sub-Saharan Africa, although the page names no countries. The profile records no passport, no English level and no leadership track record, all of which the page asks for.",
+      "potential_issues": [
+        "Only 10 leaders are selected; the second edition 'received almost 6,000 applications'",
+        "Applications are reviewed first come, first served: late applications may meet filled places",
+        "A leadership track record is required; the profile records internships and field assignments but no leadership role",
+        "A passport valid for the whole programme is required and is not recorded; visa processing 'can take several months', and visa fees and insurance are not stated as covered",
+        "The page names no countries, so DRC eligibility rests on the 'Sub-Saharan African country' wording",
+        "The application form (Google Forms, forms.gle) answers HTTP 401 (sign-in required) to a plain reader, so its questions and any documents could not be read",
+        "The page says travel and accommodation 'will be covered' but not whether AFS books them or reimburses them after purchase; ask AFS before paying for anything yourself"
+      ],
+      "benefits": [
+        "12-month programme with the AFS Global Competence Certificate",
+        "Youth Assembly in Geneva with travel and accommodation covered",
+        "Seed funding and mentorship for a six-month impact project",
+        "Place in the AFS Youth Assembly impact network"
+      ],
+      "relevance": {
+        "academic": "Low",
+        "career": "Medium",
+        "travel": "High",
+        "networking": "High",
+        "funding": "Very High",
+        "accessibility": "Medium",
+        "profile_fit": "Medium"
+      },
+      "relevance_reason": "A fully funded youth-leadership programme with a Geneva assembly and a community project afterwards. It is not a career-entry programme and it rewards an existing leadership record, but it offers international exposure, a certificate and a network.",
+      "travel_value": "High",
+      "career_value": "Medium",
+      "academic_value": "Low",
+      "networking_value": "High",
+      "visa": {
+        "required": "Yes, for Switzerland (not stated on the page; general requirement); the page warns that visa processing can take several months",
+        "support": "Unknown / Not specified"
+      },
+      "upfront_cost_risk": "Low: no fee is mentioned; visa fees and insurance are not stated as covered",
+      "action": "The 2027 call closed on 19 November 2026 at 23:59 UTC. Watch the AFS Youth Assembly site for the next edition's call (the 2027 call was posted on 16 October 2026), and have a valid passport and a documented leadership or community-impact record ready before it opens.",
+      "last_verified": "2026-11-19",
+      "date_discovered": "2026-10-29",
+      "notes": "The AFS Youth Assembly page is dated 16 October 2026. 2 November 2026 (rerun): the programme page re-read with plain curl; text and deadline unchanged. 9 November 2026: page re-read; deadline unchanged. The page says the programme supports '10 young African leaders' (the earlier note that the number was not stated was wrong); the first two editions selected leaders from Uganda, Kenya, Nigeria, Mali, South Africa, Ghana, Malawi and Namibia. 19 November 2026 (deadline day): the programme page was re-read with the repository's plain reader and every tracked field compared (deadline 19 November 2026 23:59 UTC, eligibility list, 'fully funded' wording, travel and accommodation cover, Apply Now link to the same Google Form); nothing changed. Evidence block added. The page links an applicant FAQ hosted as a Google Doc, which does not render for a plain reader, so it was not used; no page read names the eligible countries.",
+      "match_keywords": [
+        "sir cyril taylor",
+        "afs youth assembly"
+      ],
+      "archive_id": "afs-youth-assembly-sir-cyril-taylor-young-african-leaders-2027@2026-11-19",
+      "archived_on": "2026-12-04"
     }
   ]
 }

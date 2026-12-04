@@ -2,6 +2,14 @@
   "schema_version": 1,
   "entries": [
     {
+      "date": "2026-12-04",
+      "id": "afs-youth-assembly-sir-cyril-taylor-young-african-leaders-2027",
+      "title": "Sir Cyril Taylor Young African Leaders Program 2027 (AFS Youth Assembly, Geneva)",
+      "field": "(cycle closed)",
+      "old": "2026-11-19",
+      "new": "rolled to next cycle"
+    },
+    {
       "date": "2026-12-02",
       "id": "irex-community-solutions-program",
       "title": "Community Solutions Program",
@@ -4218,14 +4226,6 @@
       "id": "internet-society-fellowship-2027",
       "title": "Internet Society Fellowship Program 2027",
       "field": "evidence:education",
-      "old": null,
-      "new": "NOT STATED"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "internet-society-fellowship-2027",
-      "title": "Internet Society Fellowship Program 2027",
-      "field": "evidence:age",
       "old": null,
       "new": "NOT STATED"
     }

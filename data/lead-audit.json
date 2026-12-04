@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "entries": [
     {
       "id": "724c7aa70a44",
@@ -3025,6 +3025,123 @@
       "url": "https://www.eac.int/press-releases/145-financial-sector/3624-regional-monitoring-committee-calls-for-accelerated-implementation-of-roadmad-to-achieven-monetary-union-by-2031",
       "reason": "no_opportunity_word",
       "detail": ""
+    },
+    {
+      "id": "84c42ffa94b9",
+      "date": "2026-12-04",
+      "source": "Organisation internationale de la Francophonie",
+      "title": "Tunisie : Hackathon « IA Ethique 360° »",
+      "url": "https://www.francophonie.org/tunisie-hackathon-ia-ethique-8810",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "e0a1333cc862",
+      "date": "2026-12-04",
+      "source": "Organisation internationale de la Francophonie",
+      "title": "Forum francophone sur l'intégrité de l'information",
+      "url": "https://www.francophonie.org/forum-francophone-integrite-information-2026",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "30eb190f4d36",
+      "date": "2026-12-04",
+      "source": "Opportunity Desk",
+      "title": "23 Job Opportunities Across Various Sectors Currently Open – December 3, 2026",
+      "url": "https://opportunitydesk.org/2026/12/03/23-job-opportunities-across-various-sectors/",
+      "reason": "not_opportunity",
+      "detail": "Job"
+    },
+    {
+      "id": "995529d7d07b",
+      "date": "2026-12-04",
+      "source": "Opportunity Desk",
+      "title": "Will AI Take All Our Jobs by 2050? Here’s What the Future of Work May Really Look Like",
+      "url": "https://opportunitydesk.org/2026/12/03/will-ai-take-all-our-jobs-by-2050-heres-what-the-future-of-work-may-really-look-like/",
+      "reason": "not_opportunity",
+      "detail": "Jobs"
+    },
+    {
+      "id": "574fad3b886c",
+      "date": "2026-12-04",
+      "source": "Opportunity Desk",
+      "title": "How to Improve Your Appearance and Present Yourself With More Confidence",
+      "url": "https://opportunitydesk.org/2026/12/03/how-to-improve-your-appearance-and-present-yourself-with-more-confidence/",
+      "reason": "not_opportunity",
+      "detail": "How to"
+    },
+    {
+      "id": "95de26767675",
+      "date": "2026-12-04",
+      "source": "Opportunity Desk",
+      "title": "JSPS–UNU Postdoctoral Fellowship Programme 2027 (Funded)",
+      "url": "https://opportunitydesk.org/2026/12/03/jsps-unu-postdoctoral-fellowship-programme-2027/",
+      "reason": "not_opportunity",
+      "detail": "Postdoc"
+    },
+    {
+      "id": "f89c4995fa78",
+      "date": "2026-12-04",
+      "source": "Opportunites du Monde",
+      "title": "La Fédération Luthérienne Mondiale (FLM) lance un appel d’offres pour recruter une Entreprise spécialisée en production audiovisuelle afin de réaliser un documentaire au Cameroun et au Tchad",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/appel-doffres/audiovisuelle/la-federation-lutherienne-mondiale-flm-lance-un-appel-doffres-pour-recruter-une-entreprise-specialisee-en-production-audiovisuelle-afin-de-realiser-un-documentaire-au-cameroun-et-au-tchad/",
+      "reason": "not_opportunity",
+      "detail": "appel d’offres"
+    },
+    {
+      "id": "8d72198e3630",
+      "date": "2026-12-04",
+      "source": "Opportunites du Monde",
+      "title": "World Vision Tchad recrute un DMEAL Officer (H/F) basé à Benoye/Moundou",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/economie/world-vision-tchad-recrute-un-dmeal-officer-h-f-base-a-benoye-moundou/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "e2c4615b970e",
+      "date": "2026-12-04",
+      "source": "Opportunites du Monde",
+      "title": "World Vision Tchad recrute un IP-Wash & Health Nutrition Facilitator (H/F) basé à Benoye/Moundou",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/assainissement/world-vision-tchad-recrute-un-ip-wash-health-nutrition-facilitator-h-f-base-a-benoye-moundou/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "9c18bdb0e985",
+      "date": "2026-12-04",
+      "source": "Opportunites du Monde",
+      "title": "World Vision Tchad recrute un DMEAL Officer (H/F) basé à Doba",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/economie/world-vision-tchad-recrute-un-dmeal-officer-h-f-base-a-doba/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "3c9506dca913",
+      "date": "2026-12-04",
+      "source": "Opportunites du Monde",
+      "title": "World Vision Tchad recrute un IP-Education & Child Protection Facilitator (H/F) basé à Benoye/Moundou",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/sciences-de-leducation/world-vision-tchad-recrute-un-ip-education-child-protection-facilitator-h-f-base-a-benoye-moundou/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "a3c331cf94fc",
+      "date": "2026-12-04",
+      "source": "Opportunites du Monde",
+      "title": "World Vision Tchad recrute un IP-Education & Child Protection Facilitator (H/F) basé à Doba",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/sciences-de-leducation/world-vision-tchad-recrute-un-ip-education-child-protection-facilitator-h-f-base-a-doba/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "549700a28bb8",
+      "date": "2026-12-04",
+      "source": "Opportunites du Monde",
+      "title": "Le Conseil Norvégien pour les Réfugiés (NRC) au Tchad lance un avis d’appel d’offres relatif aux travaux de construction de centres d’enseignement et de formation techniques et professionnels (TVET) destinés aux jeunes dans les camps de Goudrane, Touloum et Aboutengue",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/appel-doffres/construction/le-conseil-norvegien-pour-les-refugies-nrc-au-tchad-lance-un-avis-dappel-doffres-relatif-aux-travaux-de-construction-de-centres-denseignement-et-de-formation-techniques-et-professionnels-tvet/",
+      "reason": "not_opportunity",
+      "detail": "avis d’appel"
     }
   ]
 }
