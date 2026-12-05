@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "leads": [
     {
       "id": "fdd9afdcc7e3",
@@ -11,7 +11,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "NOT CURRENTLY OPEN",
       "score": 85,
       "flags": [],
@@ -59,7 +59,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "NOT CURRENTLY OPEN",
       "score": 78,
       "flags": [],
@@ -78,6 +78,48 @@
       "last_seen": "2026-12-03",
       "status": "NEW",
       "score": 73,
+      "flags": []
+    },
+    {
+      "id": "dddb72a0a5d0",
+      "title": "The 4th Rebecca H. Rhodes African Inclusive Literacy Research Prize for African scholars and practitioners (USD 5,000 research grant)",
+      "url": "https://www.opportunitiesforafricans.com/the-4th-rebecca-h-rhodes-african-inclusive-literacy-research-prize/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "status": "NEW",
+      "score": 65,
+      "flags": []
+    },
+    {
+      "id": "64ab7bc0e033",
+      "title": "Call for applications (fully funded): African Migration & Health Policy Dialogue and Training Workshop, Addis Ababa, March 2027",
+      "url": "https://opportunitiesforyouth.org/2026/12/05/call-for-applications-fully-funded-african-migration-health-policy-dialogue-and-training-workshop-addis-ababa-march-2027/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "status": "NEW",
+      "score": 65,
+      "flags": []
+    },
+    {
+      "id": "58fd575d9d3a",
+      "title": "Programme de Bourses 2027 du Haut-Commissariat des Nations Unies aux droits de l’homme (HCDH) pour les minorités – Candidatures africaines vivement encouragées",
+      "url": "https://www.lesopportunites.com/opportunite/suisse/bourses/droit/programme-de-bourses-2027-du-haut-commissariat-des-nations-unies-aux-droits-de-lhomme-hcdh-pour-les-minorites-candidatures-africaines-vivement-encouragees/",
+      "source": "Opportunites du Monde",
+      "source_tier": 3,
+      "language": "fr",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "status": "NEW",
+      "score": 65,
       "flags": []
     },
     {
@@ -256,6 +298,121 @@
       "official_page": "https://opportunitydesk.org/2026/11/11/afdb-group-shou-scholarship-masters-degree-program-2027/"
     },
     {
+      "id": "fcdb29da5c42",
+      "title": "List of Summer Programs in Japan for 2027 (Fully Funded)",
+      "url": "https://opportunitiescorners.com/list-of-summer-programs-in-japan-2027/",
+      "source": "Opportunities Corners",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "de93c72b2d0e",
+      "title": "Appel à candidatures – Bourses de Master conjoint Erasmus Mundus et appels à projets en Europe",
+      "url": "https://www.lesopportunites.com/opportunite/europe/bourses/recherche-innovationdeveloppt/appel-a-candidatures-bourses-de-master-conjoint-erasmus-mundus-et-appels-a-projets-en-europe/",
+      "source": "Opportunites du Monde",
+      "source_tier": 3,
+      "language": "fr",
+      "published": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "d290a4020b66",
+      "title": "European Solidarity Corps: Volunteering, Local Projects and Humanitarian Aid (Fully-funded)",
+      "url": "https://opportunitiesforyouth.org/2026/12/05/european-solidarity-corps-volunteering-local-projects-and-humanitarian-aid-fully-funded/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "status": "NEW",
+      "score": 60,
+      "flags": [
+        "recurring:seen-before"
+      ],
+      "seen_before": "3e122a18e45a"
+    },
+    {
+      "id": "b405b852c490",
+      "title": "DW Akademie International Media Studies (IMS) Programme 2027 for media professionals to study in Germany (Scholarships Available)",
+      "url": "https://www.opportunitiesforafricans.com/dw-akademie-international-media-studies-ims-programme-2027-for-media-professionals/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "b1bba8c81a5b",
+      "title": "KTH Scholarship in Sweden 2027 (Study in Sweden)",
+      "url": "https://opportunitiescorners.com/kth-scholarship-in-sweden-2027/",
+      "source": "Opportunities Corners",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "a8f852de12db",
+      "title": "KTH Scholarship 2027 in Sweden (Fully Funded)",
+      "url": "https://oyaop.com/opportunity/scholarships-and-fellowships/kth-scholarship-2027-in-sweden-fully-funded/",
+      "source": "OYA Opportunities",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "71bf65b6b363",
+      "title": "World Press Institute Fellowship 2027 in the USA | Fully Funded Journalism Fellowship",
+      "url": "https://oyaop.com/opportunity/scholarships-and-fellowships/world-press-institute-fellowship-2027-in-the-usa-fully-funded-journalism-fellowship/",
+      "source": "OYA Opportunities",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "1eaa33f7aa58",
+      "title": "Study in Europe with 23 Fully Funded Scholarships: Erasmus Mundus GLOBED Master’s in Education Policies for Global Development 2027–2029",
+      "url": "https://opportunitiesforyouth.org/2026/12/05/study-in-europe-with-23-fully-funded-scholarships-erasmus-mundus-globed-masters-in-education-policies-for-global-development-2027-2029/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
       "id": "c88531404ce6",
       "title": "100 Global Scholarships, Grants, Fellowships, Travel & More Closing Soon – December 3, 2026",
       "url": "https://opportunitydesk.org/2026/12/03/100-global-scholarships-grants-fellowships-travel-more-closing-soon-december-3-2026/",
@@ -278,13 +435,16 @@
       "language": "en",
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "NEW",
       "score": 60,
       "flags": [
         "recurring:seen-before"
       ],
-      "seen_before": "1bffef48691a"
+      "seen_before": "1bffef48691a",
+      "also_seen_in": [
+        "OYA Opportunities"
+      ]
     },
     {
       "id": "4a4e3cc3514b",
@@ -309,7 +469,7 @@
       "language": "en",
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -323,7 +483,7 @@
       "language": "en",
       "published": "2026-12-02",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -340,10 +500,13 @@
       "language": "en",
       "published": "2026-12-03",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "NEW",
       "score": 60,
-      "flags": []
+      "flags": [],
+      "also_seen_in": [
+        "OYA Opportunities"
+      ]
     },
     {
       "id": "7d0af5c796a8",
@@ -385,10 +548,13 @@
       "language": "en",
       "published": "2026-12-02",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-05",
       "status": "NEW",
       "score": 60,
-      "flags": []
+      "flags": [],
+      "also_seen_in": [
+        "Opportunities for Youth"
+      ]
     },
     {
       "id": "067172ed83ca",
@@ -427,7 +593,7 @@
       "language": "en",
       "published": "2026-12-01",
       "first_seen": "2026-12-01",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -839,7 +1005,7 @@
       "language": "en",
       "published": "2026-11-19",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -1549,6 +1715,20 @@
       "official_page": "https://www.globalsouthopportunities.com/2026/10/23/nrf-6/"
     },
     {
+      "id": "943a5104ca18",
+      "title": "The Google Play x Unity Game Developer Training Program 2027 for African game developers.",
+      "url": "https://www.opportunitiesforafricans.com/the-google-play-x-unity-game-developer-training-program-2027-for-african-game-developers/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "status": "NEW",
+      "score": 58,
+      "flags": []
+    },
+    {
       "id": "350caa2342fd",
       "title": "The Qualcomm® Make in Africa Startup Mentorship Program 2027 for early-stage startups (Equity-Free Support plus $5,000 Stipend)",
       "url": "https://www.opportunitiesforafricans.com/the-qualcomm-make-in-africa-startup-mentorship-program-2027/",
@@ -1557,10 +1737,13 @@
       "language": "en",
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "NEW",
       "score": 58,
-      "flags": []
+      "flags": [],
+      "also_seen_in": [
+        "Opportunity Desk"
+      ]
     },
     {
       "id": "bf95d5560a22",
@@ -2348,7 +2531,7 @@
       "status": "NEW",
       "score": 55,
       "flags": [],
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "1ee5a9b9cfb1",
@@ -2994,6 +3177,48 @@
       "last_seen": "2026-10-22"
     },
     {
+      "id": "c4b59c3e2e24",
+      "title": "The EU-Funded SYNAPSE Youth Facilitators Programme 2027 for young Africans (Training and facilitation allowance available)",
+      "url": "https://www.opportunitiesforafricans.com/the-eu-funded-synapse-youth-facilitators-programme-2027/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "status": "NEW",
+      "score": 53,
+      "flags": []
+    },
+    {
+      "id": "780ccbce1ac8",
+      "title": "The Sèmè City NEXT IMPACT Programme 2026 for Young Beninese Entrepreneurs (Up to US$7,000 in Equity-Free Funding)",
+      "url": "https://www.opportunitiesforafricans.com/the-seme-city-next-impact-programme-2026/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "status": "NEW",
+      "score": 53,
+      "flags": []
+    },
+    {
+      "id": "64509a8fa416",
+      "title": "China Youth Summit 2027 | Shenzhen (28 Jun-1 Jul)",
+      "url": "https://opportunitiescorners.com/china-youth-summit-2027/",
+      "source": "Opportunities Corners",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "status": "NEW",
+      "score": 53,
+      "flags": []
+    },
+    {
       "id": "c574c90175db",
       "title": "EIB Traineeship 2027 in Luxembourg: Apply for a 5-Month European Investment Bank Trainee Opportunity in Transport and Road Infrastructure",
       "url": "https://opportunitiesforyouth.org/2026/12/03/eib-traineeship-2027-in-luxembourg-apply-for-a-5-month-european-investment-bank-trainee-opportunity-in-transport-and-road-infrastructure/",
@@ -3002,7 +3227,7 @@
       "language": "en",
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -3030,7 +3255,7 @@
       "language": "en",
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -3044,11 +3269,14 @@
       "language": "en",
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "NEW",
       "score": 53,
       "flags": [
         "check:gender-term:Women"
+      ],
+      "also_seen_in": [
+        "Opportunity Desk"
       ]
     },
     {
@@ -3172,12 +3400,13 @@
       "language": "en",
       "published": "2026-12-03",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "NEW",
       "score": 53,
       "flags": [],
       "also_seen_in": [
-        "Opportunity Desk"
+        "Opportunity Desk",
+        "OYA Opportunities"
       ]
     },
     {
@@ -4104,6 +4333,20 @@
       "last_seen": "2026-10-25"
     },
     {
+      "id": "e69af5231f8d",
+      "title": "The UNAOC Generation Dialogue 2027 for young peacebuilders and youth-led organizations across Africa.",
+      "url": "https://www.opportunitiesforafricans.com/the-unaoc-generation-dialogue-2027-for-young-peacebuilders-and-youth-led-organizations-across-africa/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "status": "NEW",
+      "score": 50,
+      "flags": []
+    },
+    {
       "id": "bccc1df2096d",
       "title": "The Africa Climate Collaborative Young Leaders’ Committee 2026 for Young African Climate Leaders.",
       "url": "https://www.opportunitiesforafricans.com/the-africa-climate-collaborative-young-leaders-committee-2026-for-young-african-climate-leaders/",
@@ -4216,7 +4459,10 @@
       "status": "NEW",
       "score": 48,
       "flags": [],
-      "last_seen": "2026-11-08"
+      "last_seen": "2026-12-05",
+      "also_seen_in": [
+        "Opportunities Corners"
+      ]
     },
     {
       "id": "0124c38ff583",
@@ -4478,7 +4724,7 @@
       ],
       "score": 48,
       "flags": [],
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-05"
     },
     {
       "id": "fc5cd15ad4a4",
@@ -4767,6 +5013,34 @@
       "last_seen": "2026-10-22"
     },
     {
+      "id": "cffeff5d0dd4",
+      "title": "Final Call : Application for the Opportunity Desk Impact Challenge (ODIC) 2026 is Closing Soon!",
+      "url": "https://opportunitydesk.org/2026/12/04/final-call-applications-for-the-opportunity-desk-impact-challenge-odic-2026-are-closing-soon/",
+      "source": "Opportunity Desk",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "status": "NEW",
+      "score": 45,
+      "flags": []
+    },
+    {
+      "id": "b8ec93d3a503",
+      "title": "Istanbul Photo Awards 2027 ($6,000 prize)",
+      "url": "https://opportunitydesk.org/2026/12/04/istanbul-photo-awards-2027/",
+      "source": "Opportunity Desk",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "status": "NEW",
+      "score": 45,
+      "flags": []
+    },
+    {
       "id": "c5b13583e6cf",
       "title": "Le Tunisien Youssef Ben Othman, lauréat du Prix Ibn Khaldoun-Senghor de la traduction 2026",
       "url": "https://www.francophonie.org/laureat-prix-ibn-khaldoun-senghor-2026",
@@ -4775,7 +5049,7 @@
       "language": "fr",
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -4859,7 +5133,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -5444,6 +5718,22 @@
       "last_seen": "2026-11-02"
     },
     {
+      "id": "f107c34b277f",
+      "title": "The Nordic Africa Institute Claude Ake Visiting Chair Scholarship 2027 for African Researchers.",
+      "url": "https://www.opportunitiesforafricans.com/the-nordic-africa-institute-claude-ake-visiting-chair-scholarship-2027-for-african-researchers/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "status": "NEW",
+      "score": 40,
+      "flags": [
+        "audience:level-only:Researchers"
+      ]
+    },
+    {
       "id": "a6b897db3c2b",
       "title": "Appel à candidatures Appel à propositions de recherche – Les jeunesses en Afrique subsaharienne",
       "url": "https://jeunesse.francophonie.org/opportunites-jeunesse/item/appel-a-propositions-de-recherche-les-jeunesses-en-afrique-subsaharienne",
@@ -5452,7 +5742,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5466,7 +5756,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5510,7 +5800,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5524,7 +5814,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5602,7 +5892,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5690,7 +5980,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5718,7 +6008,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5732,7 +6022,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5746,7 +6036,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5802,7 +6092,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5858,7 +6148,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5948,7 +6238,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5976,7 +6266,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "NOT CURRENTLY OPEN",
       "score": 40,
       "flags": [],
@@ -6406,6 +6696,22 @@
       ]
     },
     {
+      "id": "694622d24d97",
+      "title": "NLNG Undergraduate Scholarship Scheme (UGSS) 2026/2027",
+      "url": "https://opportunitydesk.org/2026/12/04/nlng-undergraduate-scholarship-scheme-2026-2027/",
+      "source": "Opportunity Desk",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "status": "NEW",
+      "score": 35,
+      "flags": [
+        "audience:level-only:Undergraduate"
+      ]
+    },
+    {
       "id": "4fbfab2f6403",
       "title": "U.S. Department of State Global Undergraduate Exchange Program 2027/2028 (Global UGRAD) for Study in the United States (Fully Funded)",
       "url": "https://www.opportunitiesforafricans.com/u-s-department-of-state-global-undergraduate-exchange-program-2027-2028-global-ugrad/",
@@ -6414,11 +6720,14 @@
       "language": "en",
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "NEW",
       "score": 35,
       "flags": [
         "audience:level-only:Undergraduate"
+      ],
+      "also_seen_in": [
+        "Opportunity Desk"
       ]
     },
     {
@@ -6430,7 +6739,7 @@
       "language": "en",
       "published": "2026-12-03",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "NEW",
       "score": 35,
       "flags": [
@@ -6465,7 +6774,7 @@
       "language": "en",
       "published": "2026-11-30",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "NEW",
       "score": 35,
       "flags": [
@@ -6631,6 +6940,22 @@
       "also_seen_in": [
         "Opportunities Corners",
         "OYA Opportunities"
+      ]
+    },
+    {
+      "id": "5a29a109799e",
+      "title": "The Professional Provident Society (PPS) Pioneer Scholarship 2027 for young South Africans.",
+      "url": "https://www.opportunitiesforafricans.com/the-professional-provident-society-pps-pioneer-scholarship-2027-for-young-south-africans/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-05",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "status": "NEW",
+      "score": 25,
+      "flags": [
+        "audience:nationality:for young South Africans"
       ]
     },
     {
@@ -6945,7 +7270,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-05",
       "status": "NEW",
       "score": 15,
       "flags": [
@@ -7019,6 +7344,22 @@
       "also_seen_in": [
         "Opportunities for Africans",
         "Opportunity Desk"
+      ]
+    },
+    {
+      "id": "4d82d82809c4",
+      "title": "iDICE Digital and Creative Skills Bootcamp 2027 for young Nigerians",
+      "url": "https://www.opportunitiesforafricans.com/idice-digital-and-creative-skills-bootcamp-2027-for-young-nigerians/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-04",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "status": "NEW",
+      "score": 10,
+      "flags": [
+        "audience:nationality:for young Nigerians"
       ]
     }
   ]
