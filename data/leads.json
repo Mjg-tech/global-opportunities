@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "leads": [
     {
       "id": "fdd9afdcc7e3",
@@ -11,7 +11,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NOT CURRENTLY OPEN",
       "score": 85,
       "flags": [],
@@ -27,7 +27,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-06",
       "status": "NOT CURRENTLY OPEN",
       "score": 80,
       "flags": [],
@@ -43,7 +43,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-06",
       "status": "RECURRING PROGRAMME",
       "score": 80,
       "flags": [],
@@ -59,12 +59,26 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NOT CURRENTLY OPEN",
       "score": 78,
       "flags": [],
       "reviewed_on": "2026-12-02",
       "official_page": "https://jeunesse.francophonie.org/opportunites-jeunesse/item/appel"
+    },
+    {
+      "id": "1aa877064f32",
+      "title": "Stage | WBI cherche des candidat.e.s pour un stage à la Commission européenne",
+      "url": "https://www.wbi.be/fr/actualites/stage-wbi-cherche-candidates-stage-commission-europeenne",
+      "source": "Wallonie-Bruxelles International - Actualités (stages, bourses)",
+      "source_tier": 1,
+      "language": "fr",
+      "published": "",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "status": "NEW",
+      "score": 73,
+      "flags": []
     },
     {
       "id": "54b9fc8ffbcd",
@@ -75,7 +89,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 73,
       "flags": []
@@ -89,7 +103,7 @@
       "language": "en",
       "published": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 65,
       "flags": []
@@ -103,10 +117,13 @@
       "language": "en",
       "published": "2026-12-05",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 65,
-      "flags": []
+      "flags": [],
+      "also_seen_in": [
+        "Opportunities for Africans"
+      ]
     },
     {
       "id": "58fd575d9d3a",
@@ -117,7 +134,7 @@
       "language": "fr",
       "published": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 65,
       "flags": []
@@ -298,6 +315,79 @@
       "official_page": "https://opportunitydesk.org/2026/11/11/afdb-group-shou-scholarship-masters-degree-program-2027/"
     },
     {
+      "id": "cda38dfe0764",
+      "title": "Bezos Scholars Program 2027: Applications Now Open for Young Leaders and Educators Driving Community Change",
+      "url": "https://opportunitiesforyouth.org/2026/12/06/bezos-scholars-program-2027-applications-now-open-for-young-leaders-and-educators-driving-community-change/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "bf8e5b3ecda3",
+      "title": "Fully Funded University of Oxford DPhil Studentship in Public Policy 2027: Research Organisational Learning and Adult Social Care Improvement",
+      "url": "https://opportunitiesforyouth.org/2026/12/06/fully-funded-university-of-oxford-dphil-studentship-in-public-policy-2027-research-organisational-learning-and-adult-social-care-improvement/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "6a028a9d1d33",
+      "title": "Fulbright UK Summer Institutes 2027 in the United Kingdom | Fully Funded",
+      "url": "https://oyaop.com/opportunity/exchange-programs/fulbright-uk-summer-institutes-2027-in-the-united-kingdom-fully-funded/",
+      "source": "OYA Opportunities",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "status": "NEW",
+      "score": 60,
+      "flags": [
+        "recurring:seen-before"
+      ],
+      "seen_before": "68ae5926432a"
+    },
+    {
+      "id": "5e48da8caa39",
+      "title": "Global UGRAD 2027–2028 in the USA | Fully Funded",
+      "url": "https://oyaop.com/opportunity/scholarships-and-fellowships/global-ugrad-2027-2028-in-the-usa-fully-funded/",
+      "source": "OYA Opportunities",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "128f7b83ca74",
+      "title": "Woven Toyota Japan Internship 2027 (Fully Funded)",
+      "url": "https://opportunitiescorners.com/woven-toyota-japan-internship-2027/",
+      "source": "Opportunities Corners",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-06",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
       "id": "fcdb29da5c42",
       "title": "List of Summer Programs in Japan for 2027 (Fully Funded)",
       "url": "https://opportunitiescorners.com/list-of-summer-programs-in-japan-2027/",
@@ -306,7 +396,7 @@
       "language": "en",
       "published": "2026-12-05",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -320,7 +410,7 @@
       "language": "fr",
       "published": "2026-12-05",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -334,7 +424,7 @@
       "language": "en",
       "published": "2026-12-05",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 60,
       "flags": [
@@ -351,7 +441,7 @@
       "language": "en",
       "published": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -365,7 +455,7 @@
       "language": "en",
       "published": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -379,7 +469,7 @@
       "language": "en",
       "published": "2026-12-05",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -393,7 +483,7 @@
       "language": "en",
       "published": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -407,7 +497,7 @@
       "language": "en",
       "published": "2026-12-05",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -435,7 +525,7 @@
       "language": "en",
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 60,
       "flags": [
@@ -483,7 +573,7 @@
       "language": "en",
       "published": "2026-12-02",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -500,7 +590,7 @@
       "language": "en",
       "published": "2026-12-03",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -548,7 +638,7 @@
       "language": "en",
       "published": "2026-12-02",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -1005,7 +1095,7 @@
       "language": "en",
       "published": "2026-11-19",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -1723,7 +1813,7 @@
       "language": "en",
       "published": "2026-12-05",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 58,
       "flags": []
@@ -1737,7 +1827,7 @@
       "language": "en",
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 58,
       "flags": [],
@@ -2531,7 +2621,7 @@
       "status": "NEW",
       "score": 55,
       "flags": [],
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "1ee5a9b9cfb1",
@@ -3185,7 +3275,7 @@
       "language": "en",
       "published": "2026-12-05",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -3199,7 +3289,7 @@
       "language": "en",
       "published": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -3213,7 +3303,7 @@
       "language": "en",
       "published": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -3269,7 +3359,7 @@
       "language": "en",
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 53,
       "flags": [
@@ -3400,7 +3490,7 @@
       "language": "en",
       "published": "2026-12-03",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 53,
       "flags": [],
@@ -4341,7 +4431,7 @@
       "language": "en",
       "published": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 50,
       "flags": []
@@ -4459,9 +4549,10 @@
       "status": "NEW",
       "score": 48,
       "flags": [],
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "also_seen_in": [
-        "Opportunities Corners"
+        "Opportunities Corners",
+        "OYA Opportunities"
       ]
     },
     {
@@ -5021,7 +5112,7 @@
       "language": "en",
       "published": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -5035,7 +5126,7 @@
       "language": "en",
       "published": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -5049,7 +5140,7 @@
       "language": "fr",
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -5133,7 +5224,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -5393,7 +5484,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -5726,7 +5817,7 @@
       "language": "en",
       "published": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 40,
       "flags": [
@@ -5742,7 +5833,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5756,7 +5847,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5800,7 +5891,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5814,7 +5905,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5892,7 +5983,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5966,7 +6057,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5980,7 +6071,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -6008,7 +6099,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -6022,7 +6113,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -6036,7 +6127,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -6064,7 +6155,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -6092,7 +6183,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -6120,7 +6211,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -6148,7 +6239,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -6162,7 +6253,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -6176,7 +6267,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-06",
       "status": "UNDER REVIEW",
       "score": 40,
       "flags": [],
@@ -6194,7 +6285,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -6208,7 +6299,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-06",
       "status": "NOT CURRENTLY OPEN",
       "score": 40,
       "flags": [],
@@ -6238,7 +6329,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -6266,7 +6357,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NOT CURRENTLY OPEN",
       "score": 40,
       "flags": [],
@@ -6704,7 +6795,7 @@
       "language": "en",
       "published": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 35,
       "flags": [
@@ -6720,7 +6811,7 @@
       "language": "en",
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 35,
       "flags": [
@@ -6739,7 +6830,7 @@
       "language": "en",
       "published": "2026-12-03",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 35,
       "flags": [
@@ -6951,7 +7042,7 @@
       "language": "en",
       "published": "2026-12-05",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 25,
       "flags": [
@@ -7039,6 +7130,22 @@
       "score": 25,
       "flags": [
         "audience:nationality:for Central Asian"
+      ]
+    },
+    {
+      "id": "2618bdc288be",
+      "title": "The Coronation Fund Managers Graduate Programmes 2027 for South African graduates.",
+      "url": "https://www.opportunitiesforafricans.com/the-coronation-fund-managers-graduate-programmes-2027-for-south-african-graduates/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-05",
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "status": "NEW",
+      "score": 23,
+      "flags": [
+        "audience:nationality:for South African"
       ]
     },
     {
@@ -7270,7 +7377,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 15,
       "flags": [
@@ -7319,7 +7426,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-06",
       "status": "NEW",
       "score": 15,
       "flags": [

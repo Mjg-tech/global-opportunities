@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "entries": [
     {
       "id": "724c7aa70a44",
@@ -3268,6 +3268,24 @@
       "url": "https://www.lesopportunites.com/opportunite/benin/avis-de-recrutement/chaine-dapprovisionnement/la-croix-rouge-beninoise-recrute-une-coordonnateurrice-logistique-basee-a-porto-novo/",
       "reason": "not_opportunity",
       "detail": "recrut"
+    },
+    {
+      "id": "7c639c8f43a3",
+      "date": "2026-12-06",
+      "source": "Opportunities for Youth",
+      "title": "SmartRR Civic Nigeria 2027 Elections Recruitment: Apply for Community-Based Focal Persons Positions in Six Nigerian States",
+      "url": "https://opportunitiesforyouth.org/2026/12/06/smartrr-civic-nigeria-2027-elections-recruitment-apply-for-community-based-focal-persons-positions-in-six-nigerian-states/",
+      "reason": "not_opportunity",
+      "detail": "Recruit"
+    },
+    {
+      "id": "9d254985f586",
+      "date": "2026-12-06",
+      "source": "Opportunities for Youth",
+      "title": "Smithsonian Science Education Leadership Summit 2027: Apply by December 6 to Build a K-12 STEM Teacher Recruitment and Retention Coalition.",
+      "url": "https://opportunitiesforyouth.org/2026/12/06/smithsonian-science-education-leadership-summit-2027-apply-by-december-6-to-build-a-k-12-stem-teacher-recruitment-and-retention-coalition/",
+      "reason": "not_opportunity",
+      "detail": "Recruit"
     }
   ]
 }
