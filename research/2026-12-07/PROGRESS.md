@@ -82,3 +82,6 @@ December 2026, so the monthly audit (`Audit 2026-12`) is due after the final res
   condition), internet-society-fellowship-2027 RETURN again (second round: application_process and overview still carry
   old dates, "free" not on a cited page) -> ISOC is left out this cycle (runbook: one correction round) and named in the
   report. GLC corrected by the orchestrator in `scouts/E.json`; J5 asked to re-read it into `judge/verdicts-J7.json`.
+- 14:15 Audit packets written: `audit/input-A1.json` (20 items, rejected:no_opportunity_word) and `audit/input-A2.json`
+  (20 items, rejected:not_opportunity), from `reports/audit-2026-12-sample.json` (drawn with --today 2026-12-07).
+  Audit workers start after J6 and the GLC re-read; their parts go to `audit/verdicts-A1.json` and `audit/verdicts-A2.json`.
