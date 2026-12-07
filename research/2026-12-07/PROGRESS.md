@@ -59,3 +59,5 @@ December 2026, so the monthly audit (`Audit 2026-12`) is due after the final res
   Global Shapers not tried: scout E sent back to finish them (appending to the same E.json).
 - 13:10 Scout E second pass returned: all 8 phrases run, still 0 new records (everything found was closed, stored,
   reserved, or for other audiences). `judge/input-J5.json` built (2 evidence patches, 2 lead exclusions). J2 started.
+- 13:15 Judge J1 returned: 12 verdicts (9 ACCEPT, 3 DOWNGRADE: eu-delegation, obama, sciences-po; potential_issues/action
+  only), 48 quotes all found by `judge.py verify`. J3 (scouts A+B) started.

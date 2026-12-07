@@ -1,0 +1,216 @@
+{
+  "records": [
+    {
+      "id": "ned-hurford-youth-fellows-2027",
+      "decision": "ACCEPT",
+      "reason": "Official NED page read today states the 7 December 2026 application deadline and 11 December recommendation-letter deadline, the 30-or-younger age rule with the youth-democracy experience requirement (left UNKNOWN in the record, so POSSIBLY ELIGIBLE is right), the 1 May-31 August 2027 dates and the stipend, health insurance and round-trip travel; no nationality restriction or fee is stated.",
+      "evidence": [
+        {
+          "url": "https://www.ned.org/fellowships/hurford-youth-fellows-program/",
+          "quote": "Applications: December 7, 2026"
+        },
+        {
+          "url": "https://www.ned.org/fellowships/hurford-youth-fellows-program/",
+          "quote": "Recommendation Letters: December 11, 2026"
+        },
+        {
+          "url": "https://www.ned.org/fellowships/hurford-youth-fellows-program/",
+          "quote": "Applicants must be 30 years of age or younger and demonstrate a commitment to"
+        },
+        {
+          "url": "https://www.ned.org/fellowships/hurford-youth-fellows-program/",
+          "quote": "Each fellow receives a monthly stipend for living expenses, basic health insurance coverage, and roundtrip economy-class travel to and from Washington, D.C., at the beginning and end of the fellowship."
+        }
+      ]
+    },
+    {
+      "id": "gates-cambridge-2027",
+      "decision": "ACCEPT",
+      "reason": "Official timeline read today still gives the course-dependent main-round deadline of 8 December 2026 or 6 January 2027 at 11:59pm UK time (results 8 March, interviews 22-23 March, offers early April 2027); eligibility is any non-UK citizen; 'covers the full cost' backs Fully Funded. Fee finding answered: the GBP 85 is the University of Cambridge's own stated application fee for non-doctoral courses (doctoral GBP 20), not a third-party or scam fee, and the record states it accurately, including the automatic waiver for nationals of listed countries ('Congo (DRC)' is listed) who have lived there since birth.",
+      "evidence": [
+        {
+          "url": "https://www.gatescambridge.org/apply/timeline/",
+          "quote": "usually either Tuesday 8th December 2026 or Wednesday 6th January 2027"
+        },
+        {
+          "url": "https://www.gatescambridge.org/apply/eligibility/",
+          "quote": "a citizen of any country outside the United Kingdom"
+        },
+        {
+          "url": "https://www.gatescambridge.org/programme/the-scholarship/",
+          "quote": "A Gates Cambridge Scholarship covers the full cost of studying at Cambridge."
+        },
+        {
+          "url": "https://www.postgraduate.study.cam.ac.uk/apply/how/application-fee",
+          "quote": "£85 per application"
+        },
+        {
+          "url": "https://www.postgraduate.study.cam.ac.uk/apply/how/application-fee-waiver",
+          "quote": "You do not need to pay an application fee if you are a national of an eligible country listed below and have lived there since birth."
+        }
+      ]
+    },
+    {
+      "id": "mastercard-foundation-scholars-cambridge-2027",
+      "decision": "DOWNGRADE",
+      "reason": "Deadlines (8 December 2026 or 6 January 2027, 23:59 GMT, references included), the 'Be from, and live in, an African country' rule, the cover list and the offer-letter timing all match the official pages read today. But the 'Congo (Dem. Rep.)' fee-waiver country list that participation_fee and eligibility_reason rely on is not on any of the eight cited pages today (not in the visible text or the HTML); the FAQ only says the waiver covers one course. Facts are kept; a potential issue is added.",
+      "evidence": [
+        {
+          "url": "https://www.postgraduate.study.cam.ac.uk/finance/funding",
+          "quote": "Tuesday 8 December 2026"
+        },
+        {
+          "url": "https://www.postgraduate.study.cam.ac.uk/finance/funding",
+          "quote": "To be considered for funding, you must submit your complete application, including references, by 23:59 GMT on the relevant deadline."
+        },
+        {
+          "url": "https://www.mastercardfoundation.fund.cam.ac.uk/apply/eligibility",
+          "quote": "Be from, and live in, an African country."
+        },
+        {
+          "url": "https://www.mastercardfoundation.fund.cam.ac.uk/faq",
+          "quote": "No, you will receive an application fee waiver for one course."
+        },
+        {
+          "url": "https://www.mastercardfoundation.fund.cam.ac.uk/about-us/what-we-offer",
+          "quote": "In addition to course fees, a monthly living allowance and a return flight, the programme covers other expenses including the student visa and Immigration Health Surcharge (IHS)."
+        }
+      ],
+      "changes": {
+        "potential_issues": "The 'Congo (Dem. Rep.)' fee-waiver country list cited in participation_fee and eligibility_reason could not be found on any cited programme page on 7 December 2026; the FAQ says only 'you will receive an application fee waiver for one course'. Confirm in the Applicant Portal that the fee is waived before paying anything."
+      }
+    },
+    {
+      "id": "internet-society-fellowship-2027",
+      "decision": "RETURN",
+      "reason": "The 18 December 2026 deadline still holds ('no later than 18 December 2026'), but the record no longer matches the page read today: (1) there is no 'Timeline' saying '18 December 2026 Fellowship applications close', and no 29 January or 22 February 2027 date; under Review and Notification the page now says 'Review, ranking, and shortlist checks.' '21 December 2026–19 February 2027', so deadline_text and program_dates must be corrected; (2) enrolment closed on 22 November 2026 ('participants must enroll in the required Pre-Fellowship Training modules before 22 November 2026'), so the action 'Enrol in the pre-fellowship training before 22 November 2026' is out of date: only someone already enrolled can still apply, and the status and action should say so. last_verified should not be set to today until these fields match the page."
+    },
+    {
+      "id": "maastricht-nl-high-potential-2027",
+      "decision": "ACCEPT",
+      "reason": "Official UM page read today states the 10 December 2026 master's-file deadline, the 1 October 2026-1 February 2027 23:59 CET scholarship window, and the new expected_next_cycle sentence word for word; the nationality rule (outside EU/EEA, Switzerland, Surinam), the 35-or-younger age limit and the 75% grade rule (left unknown, so POSSIBLY ELIGIBLE is right) match; 'full scholarships, including tuition fee waiver and monthly stipend' backs the funding; the handling fee is correctly described as not covered by UM.",
+      "evidence": [
+        {
+          "url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+          "quote": "have submitted your application file in full, meeting all admission requirements as stated on the website, before 10 December 2026"
+        },
+        {
+          "url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+          "quote": "Applications are open from 1 October 2026 until 1 February 2027 23:59 CET."
+        },
+        {
+          "url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+          "quote": "For participating programmes for academic year 2028-2029 you can apply from 1 October 2027 onwards."
+        },
+        {
+          "url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+          "quote": "You hold a nationality in a country outside the EU/EEA, Switzerland or Surinam"
+        },
+        {
+          "url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+          "quote": "We only accept applications with a GPA of 7.5 out of 10 or higher."
+        }
+      ]
+    },
+    {
+      "id": "france-excellence-eiffel-2027",
+      "decision": "ACCEPT",
+      "reason": "Campus France pages read today: the 2027 call is open (FR page updated 2 October 2026), with institutions' deadline 6 January 2027 and results in the week of 12 April 2027; the age limit of 29 at master's level matches; the implementation rules back the EUR 1,200 monthly allowance, tuition exemption only for national diplomas at public institutions and airfare reimbursement capped at 50%, so 'Substantially Funded' and the listed issues are accurate.",
+      "evidence": [
+        {
+          "url": "https://www.campusfrance.org/fr/le-programme-de-bourses-d-excellence-eiffel",
+          "quote": "Date limite de dépôt par les établissements des dossiers de candidatures auprès de Campus France : mercredi 6 janvier 2027 inclus"
+        },
+        {
+          "url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
+          "quote": "Call for application 2027 is open."
+        },
+        {
+          "url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
+          "quote": "encourages applicants from foreign countries up to 29 years old at master’s level"
+        },
+        {
+          "url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-implementation",
+          "quote": "Master level: Eiffel scholarship recipients receive a monthly allowance of €1,200 (from January 2026) in addition to certain direct services, as explained previously."
+        },
+        {
+          "url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-implementation",
+          "quote": "in an amount not to exceed 50% of the maximum rate set by the Ministry for Europe and Foreign Affairs for travel from the country concerned."
+        }
+      ]
+    },
+    {
+      "id": "mandela-washington-fellowship-2027",
+      "decision": "DOWNGRADE",
+      "reason": "The closed status and the patch's new text hold: the About page and the application portal say the 2027 applications are closed, /apply/ returns HTTP 404, the home page shows no 2028 call (only an alumni award), and the 25-35 age band is restated. But the fee ('There is no fee to apply...') and the funding terms cannot be re-read today: the FAQ page no longer carries them, the cited 'Application FAQs' and '2027 application instructions' pages also return HTTP 404, and the instructions PDF does not decode to text for the checker. Labels are kept (already PARTIALLY VERIFIED); a potential issue is added.",
+      "evidence": [
+        {
+          "url": "https://www.mandelawashingtonfellowship.org/about/",
+          "quote": "Applications for the 2027 Mandela Washington Fellowship are now closed."
+        },
+        {
+          "url": "https://apply.mandelawashingtonfellowship.org",
+          "quote": "The application for the 2027 Mandela Washington Fellowship is now closed."
+        },
+        {
+          "url": "https://apply.mandelawashingtonfellowship.org",
+          "quote": "will be contacted by their local U.S. embassy or consulate for interviews from November 2026 through January 2027"
+        },
+        {
+          "url": "https://www.mandelawashingtonfellowship.org/about/",
+          "quote": "The Fellows, between the ages of 25 and 35, are accomplished leaders"
+        }
+      ],
+      "changes": {
+        "potential_issues": "On 7 December 2026 the cited Application FAQs (/apply-faqs/) and 2027 application instructions (/2027-application-instructions/) pages also returned HTTP 404; the no-fee statement and the funding terms rest only on the 2027 instructions PDF, so re-check them in the 2028 call documents when it is published."
+      }
+    },
+    {
+      "id": "yali-network-online-courses",
+      "decision": "ACCEPT",
+      "reason": "Official YALI pages read today: the courses page carries the new deadline_text sentence word for word, states no enrolment period, lists the three courses named in the action and gives English, French and Portuguese as course languages; the Network page presents them as 'Free Online Courses and Videos' with a certificate. No country list is published, so POSSIBLY ELIGIBLE and PARTIALLY VERIFIED stay appropriate.",
+      "evidence": [
+        {
+          "url": "https://yali.state.gov/courses/",
+          "quote": "Take online courses at your own pace and earn certificates in the courses below."
+        },
+        {
+          "url": "https://yali.state.gov/courses/",
+          "quote": "YALI Network Online Courses are currently offered in English, French, and Portuguese."
+        },
+        {
+          "url": "https://yali.state.gov/network/",
+          "quote": "Free Online Courses and Videos"
+        },
+        {
+          "url": "https://yali.state.gov/network/",
+          "quote": "The Online Courses also include discussion guides to spark conversations, quizzes to test your knowledge, and an opportunity to earn a YALI Network Certificate."
+        }
+      ]
+    },
+    {
+      "id": "orange-corners-rdc-incubation-programme",
+      "decision": "ACCEPT",
+      "reason": "Official hub page read today: no call is announced (the latest news, 17 November 2026, is an alumni trip; the APPLY NOW button still points to https://bit.ly/OCRDC2026), and the page carries the quoted yearly December-January rule, the mid-February start, the no-fee sentence and the 18-35 Congolese criterion, so UPCOMING, Participation Funded and POSSIBLY ELIGIBLE stand.",
+      "evidence": [
+        {
+          "url": "https://www.orangecorners.com/country/republique-democratique-du-congo/",
+          "quote": "Les applications au programme sont ouvertes entre décembre et janvier chaque année."
+        },
+        {
+          "url": "https://www.orangecorners.com/country/republique-democratique-du-congo/",
+          "quote": "Le programme commence mi-février."
+        },
+        {
+          "url": "https://www.orangecorners.com/country/republique-democratique-du-congo/",
+          "quote": "Il n’y a pas de coûts ou de frais de participation au programme."
+        },
+        {
+          "url": "https://www.orangecorners.com/country/republique-democratique-du-congo/",
+          "quote": "Avoir entre 18 à 35 ans et être un homme/ une femme congolais(e)"
+        }
+      ]
+    }
+  ],
+  "lead_outcomes": []
+}

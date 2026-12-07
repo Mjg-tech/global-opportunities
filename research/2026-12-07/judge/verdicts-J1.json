@@ -118,6 +118,173 @@
           "quote": "MCW requires all accepted participants to pay a $100 deposit fee by March 16, 2027."
         }
       ]
+    },
+    {
+      "id": "noha-erasmus-mundus-humanitarian-action-2027",
+      "decision": "ACCEPT",
+      "reason": "Erasmus Mundus scholarship deadline 15 December 2026 23:59 GMT, the 2027 dates, 16 scholarships with the 10% nationality cap, EUR 1,400 x 24 and the discipline list all match. Fee review: the EUR 4,000 per semester is the consortium's own stated participation cost (tuition, library and similar), quoted below and stated accurately in the record. The page does not say whether scholarship holders pay it, and the record flags that as unclear and keeps funding_type Funding Unclear. The page mentions no application fee. This is a cost risk, not a scam signal.",
+      "evidence": [
+        {
+          "url": "https://www.nohanet.org/masters",
+          "quote": "15 December 2026, 23.59pm GMT : Deadline for Erasmus Mundus scholarship applications"
+        },
+        {
+          "url": "https://www.nohanet.org/masters",
+          "quote": "Participation cost are 4.000€ per semester (4 semester)."
+        },
+        {
+          "url": "https://www.nohanet.org/masters",
+          "quote": "The scholarship is calculated as 1.400€ per month x 24"
+        },
+        {
+          "url": "https://www.nohanet.org/masters",
+          "quote": "in a discipline of relevance to humanitarian action (medical sciences, foods sciences, economics and management, engineering, law, social sciences, education sciences, humanities)"
+        }
+      ]
+    },
+    {
+      "id": "obama-foundation-leaders",
+      "decision": "DOWNGRADE",
+      "reason": "The FAQ now says the 2027-2028 Leaders Africa call is closed and the 2028-2029 call opens in fall 2027, which matches the new deadline_text, expected_next_cycle and action. No fees, the 3-year experience rule and Africa-wide eligibility also match. The untouched potential_issues still call the passed priority deadline '2 days away', and the age rule is stated as 'during your tenure', not 'on 1 September 2027', so I add a clarifying issue.",
+      "evidence": [
+        {
+          "url": "https://www.obama.org/programs/leaders/africa/faq/",
+          "quote": "Applications for the 2027-2028 Leaders Africa Program are now closed."
+        },
+        {
+          "url": "https://www.obama.org/programs/leaders/africa/faq/",
+          "quote": "Applications for the 2028-2029 Leaders Africa Program will open in Fall 2027."
+        },
+        {
+          "url": "https://www.obama.org/programs/leaders/africa/faq/",
+          "quote": "Participants selected for the Obama Foundation Leaders program incur no fees."
+        },
+        {
+          "url": "https://www.obama.org/programs/leaders/africa/faq/",
+          "quote": "You will be between 24 and 45 years of age during your tenure in the program."
+        }
+      ],
+      "changes": {
+        "potential_issues": "As of 7 December 2026 the 2027-2028 call is closed: the priority (23 November 2026) and final (4 December 2026) deadlines mentioned above have passed, and the '2 days away' wording dates from 21 November 2026. The FAQ states the age rule as 'between 24 and 45 years of age during your tenure in the program'; the 1 September 2027 reference date is inferred from the programme start, not stated as the date on which age is counted."
+      }
+    },
+    {
+      "id": "pan-african-university-scholarships",
+      "decision": "ACCEPT",
+      "reason": "No 2027-2028 call today: au-pau.org/submission still says applications closed on 15/12/2025 (call ran 15 November-15 December 2025), the newest au.int announcement is dated 1 Aug 2026 and the latest PAU item there is the 2026-2027 call, and pau-au.africa shows only old calls (2020-2021 postponement, refugee special call); full-scholarship wording is the organiser's own.",
+      "evidence": [
+        {
+          "url": "https://www.au-pau.org/submission/",
+          "quote": "Applications closed on 15/12/2025"
+        },
+        {
+          "url": "https://www.au-pau.org/submission/",
+          "quote": "The Call will be launched on November 15th, 2025 and will close on December 15th, 2025."
+        },
+        {
+          "url": "https://au.int/en/announcements",
+          "quote": "Pan African University Call for Scholarships Applications Academic Year 2026-2027"
+        },
+        {
+          "url": "https://pau-au.africa/admissions/scholarships",
+          "quote": "The PAU offers full scholarships (covering tuition and living expenses) for all successful applicants in all its institutes."
+        }
+      ]
+    },
+    {
+      "id": "sciences-po-emile-boutmy-masters-2027",
+      "decision": "DOWNGRADE",
+      "reason": "Deadline (29 November 2026, second committee, now passed), results dates, the non-EU eligibility rule and the EUR 18,500 a year exemption (tuition EUR 20,640, so about EUR 2,140 left) all match. Fee review: the application fee is Sciences Po's own; the FAQ confirms a non-refundable fee and a reduced 100-euro fee for current Sciences Po students. It is not a scam signal. But the record's quoted sentence 'It is mandatory to pay the application fees' is not on any cited page today, and no cited page mentions exemption from the application fee, so I add an issue. The DRC-grade Google sheet could not be parsed by the gate reader.",
+      "evidence": [
+        {
+          "url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+          "quote": "Deadline for master programme : 18 October (1st committee, results before January 20) or 29 November (2nd committee, results before March 2)."
+        },
+        {
+          "url": "https://www.sciencespo.fr/admissions/en/graduate/international-admissions/deadlines/",
+          "quote": "29 November 2026 , you will receive our decision before 11 February 2027"
+        },
+        {
+          "url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+          "quote": "The Émile Boutmy scholarship entitles the recipient to a €18,500 exemption from tuition fees for each of the two years of the Master's programme."
+        },
+        {
+          "url": "https://www.sciencespo.fr/admissions/en/graduate/faq/",
+          "quote": "It is important to indicate your status as a Sciences Po student in order to benefit from the reduced application fee of 100 euros."
+        }
+      ],
+      "changes": {
+        "potential_issues": "Application fee wording not confirmed on 7 December 2026: the sentence quoted in participation_fee ('It is mandatory to pay the application fees') is not on the cited pages, and those pages mention exemptions only for language tests and tuition, not for the application fee. The graduate FAQ says the application fee is not refundable and states a reduced fee of 100 euros for current Sciences Po students; the standard amount for other applicants is not stated."
+      }
+    },
+    {
+      "id": "turkiye-burslari-2027",
+      "decision": "ACCEPT",
+      "reason": "The official calendar gives the general application period as January 10 – February 20 with no year, then evaluation March–April, interviews April–June and results in early August. The 2026 announcement (posted 29/12/2025) gave 10 January–20 February 2026 for all countries. The home page lists no 2027 announcement and says applications are free of charge. The organiser itself says 'fully funded'. All of this matches the record, which writes no future date.",
+      "evidence": [
+        {
+          "url": "https://www.turkiyeburslari.gov.tr/calendar",
+          "quote": "General Application Period Application Period January 10 – February 20"
+        },
+        {
+          "url": "https://www.turkiyeburslari.gov.tr/announcements/turkiye-scholarships-2026-applications-121",
+          "quote": "applications will be open between 10th January- 20th February 2026 for international students from all countries."
+        },
+        {
+          "url": "https://www.turkiyeburslari.gov.tr/",
+          "quote": "Applications are received online through the online application system, free of charge."
+        },
+        {
+          "url": "https://www.turkiyeburslari.gov.tr/whyturkiyescholarships",
+          "quote": "Apply now to get a fully funded and,"
+        }
+      ]
+    },
+    {
+      "id": "auc-african-graduate-fellowship-2027",
+      "decision": "ACCEPT",
+      "reason": "Fall 2027 regular graduate admission deadline is still December 15, 2026 (late admission April 1, 2027). The Fall 2027 fellowship cycles in the deadlines page HTML are 22 Dec-17 Jan and 6 Apr-6 May; the gate text drops the day numbers, so they are not quoted. Non-Egyptian African nationals are eligible, with no country list, so POSSIBLY ELIGIBLE is right. The mandatory TOEFL/IELTS score, the application fee with no stated amount, and tuition (max nine credits), stipend and housing all match the record.",
+      "evidence": [
+        {
+          "url": "https://www.aucegypt.edu/admissions/graduate/how-apply",
+          "quote": "December 15, 2026 (Regular admission)"
+        },
+        {
+          "url": "https://aucegypt.edu/admissions/fellowships/listings/african-graduate",
+          "quote": "Non-Egyptian African nationals."
+        },
+        {
+          "url": "https://aucegypt.edu/admissions/fellowships/listings/african-graduate",
+          "quote": "Submit an International TOEFL iBT exam score or an academic IELTS exam score as per the cut-off scores for AUC graduate admissions"
+        },
+        {
+          "url": "https://aucegypt.edu/admissions/fellowships/listings/african-graduate",
+          "quote": "Tuition fees, for a maximum of nine credits per semester"
+        }
+      ]
+    },
+    {
+      "id": "french-african-foundation-young-leaders",
+      "decision": "ACCEPT",
+      "reason": "2027 edition still open with 'apply before 16 December 2026 at 15:00 GMT' (FR and EN pages). The criteria are age 28-40, fluent English and at least 5 years of professional experience. The profile records under one year of experience, so NOT ELIGIBLE is right. The page states no funding or costs (Funding Unclear), and 8,000+ applications in 2025 matches the record.",
+      "evidence": [
+        {
+          "url": "https://french-african.org/young-leaders/",
+          "quote": "Candidatez avant le 16 décembre 2026 à 15H GMT"
+        },
+        {
+          "url": "https://french-african.org/en/young-leaders/",
+          "quote": "Apply before December 16, 2026 at 3:00 PM GMT"
+        },
+        {
+          "url": "https://french-african.org/young-leaders/",
+          "quote": "Avoir entre 28 et 40 ans."
+        },
+        {
+          "url": "https://french-african.org/young-leaders/",
+          "quote": "Justifier d’au moins 5 années d’expérience professionnelle"
+        }
+      ]
     }
   ],
   "lead_outcomes": []
