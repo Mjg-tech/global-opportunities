@@ -1,0 +1,1036 @@
+{
+ "part": "J6",
+ "records": [
+  {
+   "id": "fortis-fellowship-2027",
+   "evidence": {
+    "criteria": [
+     {
+      "criterion": "nationality",
+      "requirement": "Open to applicants worldwide",
+      "applicant": "DRC national",
+      "assessment": "MET",
+      "quote": "We're open to applicants everywhere and expect this class to span many regions.",
+      "page": "https://fortissociety.org/fellowship"
+     },
+     {
+      "criterion": "education",
+      "requirement": "No degree required",
+      "applicant": "Licence in Business Administration (2024)",
+      "assessment": "MET",
+      "quote": "No. There is no education requirement.",
+      "page": "https://fortissociety.org/fellowship"
+     },
+     {
+      "criterion": "other",
+      "requirement": "Humble beginnings: low-income background and first in the family on the path",
+      "applicant": "Family background is not recorded in the profile",
+      "assessment": "UNKNOWN",
+      "missing": "applicant's family income background and whether first in family on this path",
+      "quote": "Anyone from humble beginnings with the ambition to have a significant, positive impact can apply.",
+      "page": "https://fortissociety.org/fellowship"
+     }
+    ],
+    "funding": [
+     {
+      "item": "other_support",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "Cohort programming and the Summit are funded for fellows; the page does not itemise airfare, accommodation or visa",
+      "quote": "Cohort programming and the Summit are funded for fellows.",
+      "page": "https://fortissociety.org/fellowship"
+     },
+     {
+      "item": "participation_fee",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "No fee: nothing to pay to apply or to take part",
+      "quote": "Nothing to apply, and nothing for the fellowship. Your cohort days and the Summit are funded.",
+      "page": "https://fortissociety.org/fellowship"
+     }
+    ],
+    "out_of_pocket": "Unknown; travel to Medellin is not itemised on the page.",
+    "cycles": [
+     {
+      "cycle": "2027 cohort",
+      "state": "HISTORICAL CYCLE",
+      "opens_on": "",
+      "deadline": "2026-11-08",
+      "quote": "Applications close November 8th. Shortlisted candidates are invited to interview in November and December.",
+      "page": "https://fortissociety.org/fellowship"
+     }
+    ]
+   },
+   "last_verified": "2026-12-07"
+  },
+  {
+   "id": "kectil-program-2027",
+   "evidence": {
+    "criteria": [
+     {
+      "criterion": "nationality",
+      "requirement": "Residents of least developed and developing countries; no country list on the page",
+      "applicant": "DRC resident",
+      "assessment": "UNKNOWN",
+      "missing": "page does not name the DRC as eligible; DRC would need to be read as a developing country",
+      "quote": "Applicants live in least developed and developing countries and intend to serve their communities and countries.",
+      "page": "https://kectil.com/program/who-can-apply"
+     },
+     {
+      "criterion": "age",
+      "requirement": "Aged 17 to 26",
+      "applicant": "Recorded only as under 30.",
+      "assessment": "UNKNOWN",
+      "missing": "exact age (26 or under?)",
+      "quote": "High-potential youth aged 17–26 who have demonstrated a talent and passion for leadership, scholarship, or innovation.",
+      "page": "https://kectil.com/program/who-can-apply"
+     },
+     {
+      "criterion": "language",
+      "requirement": "Proficient in English",
+      "applicant": "English listed among languages; no test recorded",
+      "assessment": "UNKNOWN",
+      "missing": "English proficiency level",
+      "quote": "The program year is in English. Applicants must be proficient in English to join webcasts, write, and collaborate.",
+      "page": "https://kectil.com/program/who-can-apply"
+     }
+    ],
+    "funding": [
+     {
+      "item": "tuition",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "Programme is free to accepted applicants; web-based, so no travel",
+      "quote": "It is fully supported by the Malmar Knowles Family Foundation.",
+      "page": "https://kectil.com/program/who-can-apply"
+     },
+     {
+      "item": "participation_fee",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "No fee: the 2027 programme is free to accepted applicants; web-based, no travel",
+      "quote": "The 2027 Program is provided free to accepted applicants.",
+      "page": "https://kectil.com/"
+     }
+    ],
+    "out_of_pocket": "None stated; a computer and internet access are required.",
+    "cycles": [
+     {
+      "cycle": "2027",
+      "state": "HISTORICAL CYCLE",
+      "opens_on": "",
+      "deadline": "",
+      "quote": "The 2027 application portal is closed",
+      "page": "https://kectil.com/apply"
+     }
+    ]
+   },
+   "last_verified": "2026-12-07",
+   "eligibility_for_me": "INSUFFICIENT INFORMATION",
+   "eligibility_reason": "No criterion can be settled from the profile: applicants must live in least developed and developing countries (no country list, the DRC is not named), be aged 17-26 (the profile records only 'under 30') and be proficient in English (no level or test recorded). The 2027 application portal is closed."
+  },
+  {
+   "id": "mozilla-foundation-fellowship-2027-2028",
+   "title": "Mozilla Foundation Fellowship 2027-2028",
+   "organization": "Mozilla Foundation",
+   "overview": "Twelve-month fellowship for individual technology builders, starting 1 June 2027; Mozilla Foundation plans 10 Fellowships. Embedded Fellows (with a civil society host) receive USD 100,000 and Independent Fellows USD 125,000, each including a USD 25,000 project budget. Applications start with a Letter of Intent due 17 December 2026.",
+   "category": [
+    "Fellowship"
+   ],
+   "subcategory": [
+    "Technology fellowship",
+    "Foundation grant"
+   ],
+   "education_levels": [
+    "Open to all"
+   ],
+   "country": "Not specified",
+   "city": "",
+   "region": "Global",
+   "continent": "Global",
+   "location_type": "Hybrid",
+   "delivery_mode": "Hybrid",
+   "program_dates": "Starts 1 June 2027 and runs for 12 months.",
+   "application_deadline": "2026-12-17",
+   "deadline_utc": "2026-12-18T07:59:00Z",
+   "deadline_text": "Letter of Intent deadline: December 17, 2026 at 11:59 PM Pacific (UTC-8). Invitation to submit full application: February 16, 2027. Full application deadline: March 12, 2027 at 11:59 PM Pacific (UTC-8).",
+   "deadline_timezone": "Pacific (UTC-8)",
+   "opens_on": "",
+   "open_now": true,
+   "rolling": false,
+   "recurring": true,
+   "expected_next_cycle": "",
+   "last_cycle_deadline": "",
+   "status": "CLOSING SOON",
+   "funding_type": "Substantially Funded",
+   "funding_details": [
+    "Embedded track: USD 100,000 in total, as a USD 75,000 stipend and a USD 25,000 project budget",
+    "Independent track: USD 125,000 in total, as a USD 100,000 stipend and a USD 25,000 project budget",
+    "Travel and accommodation for program gatherings are covered by Mozilla Foundation (FAQ); how they are paid (booked or reimbursed) is not stated",
+    "Stipends are paid to individuals into a bank account in the Fellow's own name that can accept U.S. funds; Fellows are responsible for their own taxes"
+   ],
+   "coverage": {
+    "tuition": "Not applicable",
+    "stipend": "Covered",
+    "flight": "Covered",
+    "accommodation": "Covered",
+    "meals": "Not specified",
+    "visa": "Not specified",
+    "insurance": "Not specified",
+    "local_transport": "Not specified"
+   },
+   "travel_funded": true,
+   "flight_funded": true,
+   "accommodation_funded": true,
+   "meals_funded": false,
+   "visa_funded": false,
+   "insurance_funded": false,
+   "local_transport_funded": false,
+   "participation_fee": "None stated",
+   "stipend": "USD 75,000 (Embedded) or USD 100,000 (Independent) stipend, plus a USD 25,000 project budget",
+   "eligibility": [
+    "Individuals only; the person must be able to receive funding from a U.S.-based 501(c)(3) organization",
+    "No U.S. citizenship or permanent residency required",
+    "Builders working on technology projects in the call's focus areas, or a Wildcard project",
+    "Employees and students may apply",
+    "Independent Fellows are generally more senior and working on a fully-fleshed out prototype or project"
+   ],
+   "nationality_requirements": [
+    "No U.S. citizenship, permanent residency or work authorization needed; no country list on the pages read"
+   ],
+   "age_requirement": "Not specified",
+   "education_requirement": "Not specified",
+   "experience_requirement": "Not specified (Independent Fellows are generally more senior)",
+   "language_requirement": "English: 'The Fellowship is run in English, including meetings, emails, and all contracts and agreements.' Native speakers are not required, but Fellows should be comfortable sharing ideas in conversation and reading programme documents in English (FAQ).",
+   "other_requirements": [
+    "Bank account in the Fellow's own name that can accept U.S. funds",
+    "A technology project fitting a focus area or the Wildcard category"
+   ],
+   "documents_required": [
+    "Letter of Intent (first stage)",
+    "Full application for shortlisted applicants"
+   ],
+   "application_process": [
+    "Submit a Letter of Intent by 17 December 2026",
+    "Shortlisted applicants are invited on 16 February 2027 to submit a full application by 12 March 2027",
+    "Final applicants notified 30 April 2027"
+   ],
+   "official_application_url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+   "official_information_url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+   "source_url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+   "source_type": "Official",
+   "source_confidence": "HIGH",
+   "verification": "PARTIALLY VERIFIED",
+   "sources": [
+    {
+     "label": "Mozilla Foundation: 2027 Call for Applications",
+     "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+     "type": "Official"
+    },
+    {
+     "label": "Mozilla Foundation: 2027 call FAQs",
+     "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
+     "type": "Official"
+    }
+   ],
+   "eligibility_for_me": "POSSIBLY ELIGIBLE",
+   "eligibility_reason": "No citizenship requirement is stated and students and employees may apply, but the profile records no technology project and the focus areas are technical. The Fellowship is run in English and the profile records no English level or test. Whether a DRC resident can receive funds in a U.S.-dollar bank account is not recorded.",
+   "potential_issues": [
+    "Focus areas are technology (neurotech, AI, quantum, infrastructure, security); a business administration profile needs a concrete technology project",
+    "Only a small number of Letter of Intent applicants are shortlisted",
+    "The full RFP and the eligibility guidelines (a PDF and a Google document linked from the FAQ) were not read: they may hold country, sanctions or project rules",
+    "Late submissions are not accepted"
+   ],
+   "benefits": [
+    "USD 100,000 to 125,000 total package for 12 months",
+    "Network of over 200 Fellows",
+    "Travel and accommodation to programme gatherings covered"
+   ],
+   "relevance": {
+    "academic": "Low",
+    "career": "Medium",
+    "travel": "Medium",
+    "networking": "High",
+    "funding": "Very High",
+    "accessibility": "Low",
+    "profile_fit": "Low"
+   },
+   "relevance_reason": "Large award, but it funds an ambitious technology project; the recorded profile (business administration, logistics, programme coordination) has no such project.",
+   "travel_value": "Medium",
+   "career_value": "Medium",
+   "academic_value": "Low",
+   "networking_value": "High",
+   "visa": {
+    "required": "Not specified",
+    "support": "Not specified"
+   },
+   "upfront_cost_risk": "Low: nothing to apply is stated on the pages read.",
+   "action": "Decide by 17 December 2026 whether you have a concrete technology project that fits a focus area; if so, read the full RFP and submit the Letter of Intent on the Mozilla Foundation page. Skip if you have no such project.",
+   "last_verified": "2026-12-07",
+   "date_discovered": "2026-12-07",
+   "notes": "Found through a web search for foundation fellowships; the first-stage deadline is 10 days away.",
+   "match_keywords": [
+    "mozilla foundation fellowship",
+    "mozilla foundation fellowships 2027",
+    "mozilla fellows 2027"
+   ],
+   "evidence": {
+    "criteria": [
+     {
+      "criterion": "nationality",
+      "requirement": "No U.S. citizenship or residency required; no country list",
+      "applicant": "DRC national and resident",
+      "assessment": "UNKNOWN",
+      "missing": "page names no country list, so the DRC position is not settled by a quote",
+      "quote": "No. Fellows do not need U.S. citizenship, permanent residency, or independent work authorization to receive funding.",
+      "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/"
+     },
+     {
+      "criterion": "employment",
+      "requirement": "Fellows may be employed or students during the Fellowship if they can complete the project and take part in gatherings and meetings",
+      "applicant": "No full-time employment and no enrolment recorded; neither is required",
+      "assessment": "MET",
+      "quote": "Fellows can be employed or be a student during the Fellowship period as long as they are able to complete the project outlined in their proposal and reasonably participate in gatherings, virtual meetings, and community events.",
+      "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/"
+     },
+     {
+      "criterion": "other",
+      "requirement": "A technology project in a focus area, or Wildcard",
+      "applicant": "No technology project recorded in the profile",
+      "assessment": "UNKNOWN",
+      "missing": "whether the applicant has a technology project fitting the call",
+      "quote": "If your work doesn't fit any of these, apply as a Wildcard .",
+      "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/"
+     },
+     {
+      "criterion": "language",
+      "requirement": "The Fellowship is run in English; Fellows need not be native speakers but should be comfortable discussing ideas and reading programme documents in English",
+      "applicant": "English is listed among the profile's languages; no level or test is recorded",
+      "assessment": "UNKNOWN",
+      "missing": "English level",
+      "quote": "The Fellowship is run in English, including meetings, emails, and all contracts and agreements.",
+      "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/"
+     }
+    ],
+    "funding": [
+     {
+      "item": "daily_allowance",
+      "arrangement": "Covered through an allowance",
+      "amount": "75000",
+      "currency": "USD",
+      "conditions": "Embedded track, total USD 100,000 including a USD 25,000 project budget",
+      "quote": "What Mozilla provides: $100,000 USD in total, as a $75,000 stipend and a $25,000 project budget.",
+      "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/"
+     },
+     {
+      "item": "other_support",
+      "arrangement": "Covered through an allowance",
+      "amount": "100000",
+      "currency": "USD",
+      "conditions": "Independent track stipend, total USD 125,000 including a USD 25,000 project budget",
+      "quote": "What Mozilla provides: $125,000 USD in total, as a $100,000 stipend and a $25,000 project budget.",
+      "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/"
+     },
+     {
+      "item": "airfare",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "Programme gatherings only. The FAQ says only that travel and accommodation 'are covered by Mozilla Foundation': whether tickets and rooms are booked for the Fellow or reimbursed is not stated. In-person attendance is preferred, not mandatory.",
+      "quote": "Travel and accommodation for program gatherings are covered by Mozilla Foundation.",
+      "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/"
+     },
+     {
+      "item": "accommodation",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "Programme gatherings only. The FAQ says only that travel and accommodation 'are covered by Mozilla Foundation': whether tickets and rooms are booked for the Fellow or reimbursed is not stated. In-person attendance is preferred, not mandatory.",
+      "quote": "Travel and accommodation for program gatherings are covered by Mozilla Foundation.",
+      "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/"
+     }
+    ],
+    "out_of_pocket": "Unknown; the stipend is taxable at the Fellow's own expense and a US-dollar bank account is needed.",
+    "cycles": [
+     {
+      "cycle": "2027-2028",
+      "state": "CONFIRMED CURRENT CYCLE",
+      "opens_on": "",
+      "deadline": "2026-12-17",
+      "quote": "Letter of Intent deadline: December 17, 2026 at 11:59 PM Pacific (UTC-8)",
+      "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/"
+     }
+    ]
+   }
+  }
+ ],
+ "merged": {
+  "fortis-fellowship-2027": {
+   "id": "fortis-fellowship-2027",
+   "title": "Fortis Fellowship 2027",
+   "organization": "Fortis Society (launched by the Future Leaders Foundation, a US 501(c)(3) nonprofit)",
+   "overview": "Five-month fellowship (January to June 2027) that is the entry route into the Fortis Society, a lifelong cross-sector network of leaders 'from humble beginnings'. Monthly online sessions and one-to-one mentorship with a member, ending with a cohort retreat and the Fortis Summit in Medellín, Colombia, in June 2027.",
+   "category": [
+    "Fellowship",
+    "Leadership",
+    "Travel"
+   ],
+   "subcategory": [
+    "Network",
+    "Mentorship",
+    "Summit"
+   ],
+   "education_levels": [
+    "Bachelor's",
+    "Professional"
+   ],
+   "country": "Colombia",
+   "city": "Medellín (retreat and Summit)",
+   "region": "South America",
+   "continent": "South America",
+   "location_type": "Hybrid",
+   "delivery_mode": "Hybrid",
+   "program_dates": "Fellowship January to June 2027 (2-4 hours of monthly virtual sessions and mentorship); two-day Fellows Retreat in Medellín followed immediately by the Fortis Summit, June 2027 (the FAQ says 'four full days in Medellín').",
+   "application_deadline": "",
+   "deadline_utc": "",
+   "deadline_text": "Last cycle closed on 2026-11-08. Next cycle not announced yet.",
+   "deadline_timezone": "Unknown / Not specified",
+   "opens_on": "",
+   "open_now": false,
+   "rolling": false,
+   "recurring": true,
+   "expected_next_cycle": "Recurring programme; previous cycle closed on 2026-11-08.",
+   "last_cycle_deadline": "2026-11-08",
+   "status": "UPCOMING",
+   "funding_type": "Participation Funded",
+   "funding_details": [
+    "'Cohort programming and the Summit are funded for fellows.'",
+    "FAQ: 'Nothing to apply, and nothing for the fellowship. Your cohort days and the Summit are funded.'",
+    "The pages read do not say whether flights, accommodation, meals or visa costs for the trip to Medellín are paid"
+   ],
+   "coverage": {
+    "tuition": "Not applicable",
+    "stipend": "Not specified",
+    "flight": "Not specified",
+    "accommodation": "Not specified",
+    "meals": "Not specified",
+    "visa": "Not specified",
+    "insurance": "Not specified",
+    "local_transport": "Not specified"
+   },
+   "travel_funded": false,
+   "flight_funded": false,
+   "accommodation_funded": false,
+   "meals_funded": false,
+   "visa_funded": false,
+   "insurance_funded": false,
+   "local_transport_funded": false,
+   "participation_fee": "None: 'Nothing to apply, and nothing for the fellowship.'",
+   "stipend": "Unknown / Not specified",
+   "eligibility": [
+    "'Anyone from humble beginnings with the ambition to have a significant, positive impact can apply.' Humble beginnings is described as coming from a low-income background and being the first in the family to take the path you are on",
+    "Evaluated against four pillars: humble beginnings, an altruistic focus, ambition at scale (something already started), generosity",
+    "No nomination or institutional endorsement needed",
+    "Open to all sectors; any years of work experience (cohorts skew towards one to five years of full-time work)"
+   ],
+   "nationality_requirements": [
+    "'We're open to applicants everywhere'; extra recruitment effort in Latin America this cycle"
+   ],
+   "age_requirement": "Unknown / Not specified",
+   "education_requirement": "None: 'There is no education requirement.'",
+   "experience_requirement": "Any years of work experience accepted; cohorts skew towards one to five years of full-time work",
+   "language_requirement": "English",
+   "other_requirements": [
+    "Availability for monthly virtual sessions January-June 2027 and for the Medellín retreat and Summit in June 2027"
+   ],
+   "documents_required": [
+    "Resume or portfolio",
+    "Three short written answers about where you started and where you are going",
+    "Two-minute video introduction filmed on a laptop or phone"
+   ],
+   "application_process": [
+    "Apply on fortissociety.org before 8 November 2026 (two to three hours)",
+    "Shortlisted candidates: virtual interview with the recruitment committee, November-December 2026",
+    "Decision by end of January 2027"
+   ],
+   "official_application_url": "",
+   "official_information_url": "https://fortissociety.org/fellowship",
+   "source_url": "https://fortissociety.org/fellowship",
+   "source_type": "Official",
+   "source_confidence": "HIGH",
+   "verification": "PARTIALLY VERIFIED",
+   "sources": [
+    {
+     "label": "Apply to the Fortis Fellowship (2027 cohort)",
+     "url": "https://fortissociety.org/fellowship",
+     "type": "Official"
+    },
+    {
+     "label": "Fortis Society home",
+     "url": "https://fortissociety.org/",
+     "type": "Official"
+    },
+    {
+     "label": "About us (Future Leaders Foundation, governance)",
+     "url": "https://fortissociety.org/about",
+     "type": "Official"
+    },
+    {
+     "label": "Global South Opportunities listing (lead)",
+     "url": "https://www.globalsouthopportunities.com/2026/10/25/fortis/",
+     "type": "Aggregator"
+    }
+   ],
+   "eligibility_for_me": "POSSIBLY ELIGIBLE",
+   "eligibility_reason": "There is no age, nationality or degree rule and early-career applicants are accepted. Selection turns on a 'humble beginnings' background (low-income, first in the family on this path), which the profile does not record, and on evidence of something already started at scale.",
+   "potential_issues": [
+    "Travel costs to Medellín are not itemised: the organiser says only that cohort days and the Summit are funded",
+    "A Colombian visa may be needed; the pages read say nothing about visa support",
+    "The fellowship page says two days of cohort programming in Medellín; the FAQ says four full days",
+    "The 'fellowship' apply button target was not captured; apply from the official fellowship page"
+   ],
+   "benefits": [
+    "Mentor from the Society",
+    "Online trainings and introductions across sectors and continents",
+    "Lifetime membership of the Fortis Society after the Summit",
+    "Summit and cohort days funded"
+   ],
+   "relevance": {
+    "academic": "Low",
+    "career": "High",
+    "travel": "Medium",
+    "networking": "Very High",
+    "funding": "Medium",
+    "accessibility": "High",
+    "profile_fit": "Medium"
+   },
+   "relevance_reason": "No degree, age or nationality barrier and a strong international network suit an early-career business graduate. Profile fit depends on the 'humble beginnings' story, and the travel funding to Colombia is not confirmed.",
+   "travel_value": "Medium",
+   "career_value": "High",
+   "academic_value": "Low",
+   "networking_value": "Very High",
+   "visa": {
+    "required": "Probably, for Colombia (not stated on the pages read)",
+    "support": "Unknown / Not specified"
+   },
+   "upfront_cost_risk": "Medium: flights and accommodation to Medellín are not confirmed as paid",
+   "action": "Closed on 8 November 2026 (not extended when re-read on 9 November). If you applied, expect interviews in November-December 2026 and a decision by the end of January 2027.",
+   "last_verified": "2026-12-07",
+   "date_discovered": "2026-10-26",
+   "notes": "Organiser identified on its About page: the Future Leaders Foundation (registered 501(c)(3), August 2014) launched the Fortis Society in 2018; the Society is member-governed. Members' testimonials and past summit cities (Paris, Seattle, Marrakesh, Sitges, Athens, Medellín) are on the site. No fee anywhere. 9 November 2026: fellowship page re-read; the deadline was not extended. [auto 2026-11-23] Cycle closed. The details below describe the previous cycle and must be re-verified when the next call opens.",
+   "match_keywords": [
+    "fortis fellowship",
+    "fortis society"
+   ],
+   "evidence": {
+    "criteria": [
+     {
+      "criterion": "nationality",
+      "requirement": "Open to applicants worldwide",
+      "applicant": "DRC national",
+      "assessment": "MET",
+      "quote": "We're open to applicants everywhere and expect this class to span many regions.",
+      "page": "https://fortissociety.org/fellowship"
+     },
+     {
+      "criterion": "education",
+      "requirement": "No degree required",
+      "applicant": "Licence in Business Administration (2024)",
+      "assessment": "MET",
+      "quote": "No. There is no education requirement.",
+      "page": "https://fortissociety.org/fellowship"
+     },
+     {
+      "criterion": "other",
+      "requirement": "Humble beginnings: low-income background and first in the family on the path",
+      "applicant": "Family background is not recorded in the profile",
+      "assessment": "UNKNOWN",
+      "missing": "applicant's family income background and whether first in family on this path",
+      "quote": "Anyone from humble beginnings with the ambition to have a significant, positive impact can apply.",
+      "page": "https://fortissociety.org/fellowship"
+     }
+    ],
+    "funding": [
+     {
+      "item": "other_support",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "Cohort programming and the Summit are funded for fellows; the page does not itemise airfare, accommodation or visa",
+      "quote": "Cohort programming and the Summit are funded for fellows.",
+      "page": "https://fortissociety.org/fellowship"
+     },
+     {
+      "item": "participation_fee",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "No fee: nothing to pay to apply or to take part",
+      "quote": "Nothing to apply, and nothing for the fellowship. Your cohort days and the Summit are funded.",
+      "page": "https://fortissociety.org/fellowship"
+     }
+    ],
+    "out_of_pocket": "Unknown; travel to Medellin is not itemised on the page.",
+    "cycles": [
+     {
+      "cycle": "2027 cohort",
+      "state": "HISTORICAL CYCLE",
+      "opens_on": "",
+      "deadline": "2026-11-08",
+      "quote": "Applications close November 8th. Shortlisted candidates are invited to interview in November and December.",
+      "page": "https://fortissociety.org/fellowship"
+     }
+    ]
+   }
+  },
+  "kectil-program-2027": {
+   "id": "kectil-program-2027",
+   "title": "The Kectil Program 2027",
+   "organization": "Malmar Knowles Family Foundation",
+   "overview": "One-year online leadership programme for young people aged 17 to 26 in developing and least developed countries. Free for accepted applicants.",
+   "category": [
+    "Leadership",
+    "Training"
+   ],
+   "subcategory": [
+    "Online programme",
+    "Youth"
+   ],
+   "education_levels": [
+    "Open to all"
+   ],
+   "country": "Online",
+   "city": "Online",
+   "region": "Global",
+   "continent": "Global",
+   "location_type": "Remote",
+   "delivery_mode": "Online",
+   "program_dates": "2027 programme year",
+   "application_deadline": "",
+   "deadline_utc": "",
+   "deadline_text": "Last cycle closed on 2026-11-15. Next cycle not announced yet.",
+   "deadline_timezone": "Unknown / Not specified",
+   "opens_on": "",
+   "open_now": false,
+   "rolling": false,
+   "recurring": true,
+   "expected_next_cycle": "Recurring programme; previous cycle closed on 2026-11-15.",
+   "last_cycle_deadline": "2026-11-15",
+   "status": "UPCOMING",
+   "funding_type": "Fully Funded",
+   "funding_details": [
+    "'The 2027 Program is provided free to accepted applicants.'"
+   ],
+   "coverage": {
+    "tuition": "Covered",
+    "stipend": "Not applicable",
+    "flight": "Not applicable",
+    "accommodation": "Not applicable",
+    "meals": "Not applicable",
+    "visa": "Not applicable",
+    "insurance": "Not applicable",
+    "local_transport": "Not applicable"
+   },
+   "travel_funded": false,
+   "flight_funded": false,
+   "accommodation_funded": false,
+   "meals_funded": false,
+   "visa_funded": false,
+   "insurance_funded": false,
+   "local_transport_funded": false,
+   "participation_fee": "None",
+   "stipend": "Unknown / Not specified",
+   "eligibility": [
+    "High-potential youth aged 17 to 26",
+    "Living in a least developed or developing country",
+    "Demonstrated talent and passion for leadership, scholarship or innovation",
+    "Proficient in English, with access to a computer and the internet"
+   ],
+   "nationality_requirements": [
+    "Residents of least developed and developing countries"
+   ],
+   "age_requirement": "17 to 26",
+   "education_requirement": "Unknown / Not specified",
+   "experience_requirement": "Unknown / Not specified",
+   "language_requirement": "English",
+   "other_requirements": [],
+   "documents_required": [],
+   "application_process": [
+    "Apply on the Kectil site before 15 November 2026"
+   ],
+   "official_application_url": "https://kectil.com/apply",
+   "official_information_url": "https://kectil.com/program/who-can-apply",
+   "source_url": "https://kectil.com/",
+   "source_type": "Official",
+   "source_confidence": "HIGH",
+   "verification": "PARTIALLY VERIFIED",
+   "sources": [
+    {
+     "label": "Kectil Program",
+     "url": "https://kectil.com/",
+     "type": "Official"
+    },
+    {
+     "label": "Who can apply",
+     "url": "https://kectil.com/program/who-can-apply",
+     "type": "Official"
+    },
+    {
+     "label": "Apply page (2027 application portal closed)",
+     "url": "https://kectil.com/apply",
+     "type": "Official"
+    }
+   ],
+   "eligibility_for_me": "INSUFFICIENT INFORMATION",
+   "eligibility_reason": "No criterion can be settled from the profile: applicants must live in least developed and developing countries (no country list, the DRC is not named), be aged 17-26 (the profile records only 'under 30') and be proficient in English (no level or test recorded). The 2027 application portal is closed.",
+   "potential_issues": [
+    "Age limit of 26",
+    "Requires a computer and internet access for webcasts",
+    "The 2027 cycle is closed: the official site (read 21 November 2026) shows '2027 applications closed' and states no date for a next call"
+   ],
+   "benefits": [
+    "Year-long leadership curriculum",
+    "Community projects and essays",
+    "International peer group"
+   ],
+   "relevance": {
+    "academic": "Low",
+    "career": "Medium",
+    "travel": "Low",
+    "networking": "Medium",
+    "funding": "High",
+    "accessibility": "Very High",
+    "profile_fit": "Medium"
+   },
+   "relevance_reason": "Easy to join and free, but aimed at a slightly younger group than a 2024 graduate.",
+   "travel_value": "Low",
+   "career_value": "Medium",
+   "academic_value": "Low",
+   "networking_value": "Medium",
+   "visa": {
+    "required": "No",
+    "support": "Not applicable (online)"
+   },
+   "upfront_cost_risk": "None stated.",
+   "action": "The 2027 application portal is closed (stored deadline 15 November 2026; the official site announces no new call). Check kectil.com again before the next programme year.",
+   "last_verified": "2026-12-07",
+   "date_discovered": "2026-10-02",
+   "notes": "9 November 2026: who-can-apply and home pages re-read; deadline (15 November 2026), ages 17-26 and 'provided free to accepted applicants' unchanged. 21 November 2026: home, who-can-apply, apply, program and news pages re-read. The 2027 portal is closed ('2027 applications closed', 'The 2027 application portal is closed'); no 2028 cycle or reopening date is stated anywhere on the site; the closing date 15 November 2026 is no longer written on the pages; ages 17-26, developing and least developed countries, English, computer and internet, and 'provided free to accepted applicants' ('fully supported by the Malmar Knowles Family Foundation') are unchanged. The apply page lists 'Congo - Kinshasa' among the countries 'that have already applied' (an applicant list, not an eligibility list). [auto 2026-11-30] Cycle closed. The details below describe the previous cycle and must be re-verified when the next call opens.",
+   "match_keywords": [
+    "kectil"
+   ],
+   "evidence": {
+    "criteria": [
+     {
+      "criterion": "nationality",
+      "requirement": "Residents of least developed and developing countries; no country list on the page",
+      "applicant": "DRC resident",
+      "assessment": "UNKNOWN",
+      "missing": "page does not name the DRC as eligible; DRC would need to be read as a developing country",
+      "quote": "Applicants live in least developed and developing countries and intend to serve their communities and countries.",
+      "page": "https://kectil.com/program/who-can-apply"
+     },
+     {
+      "criterion": "age",
+      "requirement": "Aged 17 to 26",
+      "applicant": "Recorded only as under 30.",
+      "assessment": "UNKNOWN",
+      "missing": "exact age (26 or under?)",
+      "quote": "High-potential youth aged 17–26 who have demonstrated a talent and passion for leadership, scholarship, or innovation.",
+      "page": "https://kectil.com/program/who-can-apply"
+     },
+     {
+      "criterion": "language",
+      "requirement": "Proficient in English",
+      "applicant": "English listed among languages; no test recorded",
+      "assessment": "UNKNOWN",
+      "missing": "English proficiency level",
+      "quote": "The program year is in English. Applicants must be proficient in English to join webcasts, write, and collaborate.",
+      "page": "https://kectil.com/program/who-can-apply"
+     }
+    ],
+    "funding": [
+     {
+      "item": "tuition",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "Programme is free to accepted applicants; web-based, so no travel",
+      "quote": "It is fully supported by the Malmar Knowles Family Foundation.",
+      "page": "https://kectil.com/program/who-can-apply"
+     },
+     {
+      "item": "participation_fee",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "No fee: the 2027 programme is free to accepted applicants; web-based, no travel",
+      "quote": "The 2027 Program is provided free to accepted applicants.",
+      "page": "https://kectil.com/"
+     }
+    ],
+    "out_of_pocket": "None stated; a computer and internet access are required.",
+    "cycles": [
+     {
+      "cycle": "2027",
+      "state": "HISTORICAL CYCLE",
+      "opens_on": "",
+      "deadline": "",
+      "quote": "The 2027 application portal is closed",
+      "page": "https://kectil.com/apply"
+     }
+    ]
+   }
+  },
+  "mozilla-foundation-fellowship-2027-2028": {
+   "id": "mozilla-foundation-fellowship-2027-2028",
+   "title": "Mozilla Foundation Fellowship 2027-2028",
+   "organization": "Mozilla Foundation",
+   "overview": "Twelve-month fellowship for individual technology builders, starting 1 June 2027; Mozilla Foundation plans 10 Fellowships. Embedded Fellows (with a civil society host) receive USD 100,000 and Independent Fellows USD 125,000, each including a USD 25,000 project budget. Applications start with a Letter of Intent due 17 December 2026.",
+   "category": [
+    "Fellowship"
+   ],
+   "subcategory": [
+    "Technology fellowship",
+    "Foundation grant"
+   ],
+   "education_levels": [
+    "Open to all"
+   ],
+   "country": "Not specified",
+   "city": "",
+   "region": "Global",
+   "continent": "Global",
+   "location_type": "Hybrid",
+   "delivery_mode": "Hybrid",
+   "program_dates": "Starts 1 June 2027 and runs for 12 months.",
+   "application_deadline": "2026-12-17",
+   "deadline_utc": "2026-12-18T07:59:00Z",
+   "deadline_text": "Letter of Intent deadline: December 17, 2026 at 11:59 PM Pacific (UTC-8). Invitation to submit full application: February 16, 2027. Full application deadline: March 12, 2027 at 11:59 PM Pacific (UTC-8).",
+   "deadline_timezone": "Pacific (UTC-8)",
+   "opens_on": "",
+   "open_now": true,
+   "rolling": false,
+   "recurring": true,
+   "expected_next_cycle": "",
+   "last_cycle_deadline": "",
+   "status": "CLOSING SOON",
+   "funding_type": "Substantially Funded",
+   "funding_details": [
+    "Embedded track: USD 100,000 in total, as a USD 75,000 stipend and a USD 25,000 project budget",
+    "Independent track: USD 125,000 in total, as a USD 100,000 stipend and a USD 25,000 project budget",
+    "Travel and accommodation for program gatherings are covered by Mozilla Foundation (FAQ); how they are paid (booked or reimbursed) is not stated",
+    "Stipends are paid to individuals into a bank account in the Fellow's own name that can accept U.S. funds; Fellows are responsible for their own taxes"
+   ],
+   "coverage": {
+    "tuition": "Not applicable",
+    "stipend": "Covered",
+    "flight": "Covered",
+    "accommodation": "Covered",
+    "meals": "Not specified",
+    "visa": "Not specified",
+    "insurance": "Not specified",
+    "local_transport": "Not specified"
+   },
+   "travel_funded": true,
+   "flight_funded": true,
+   "accommodation_funded": true,
+   "meals_funded": false,
+   "visa_funded": false,
+   "insurance_funded": false,
+   "local_transport_funded": false,
+   "participation_fee": "None stated",
+   "stipend": "USD 75,000 (Embedded) or USD 100,000 (Independent) stipend, plus a USD 25,000 project budget",
+   "eligibility": [
+    "Individuals only; the person must be able to receive funding from a U.S.-based 501(c)(3) organization",
+    "No U.S. citizenship or permanent residency required",
+    "Builders working on technology projects in the call's focus areas, or a Wildcard project",
+    "Employees and students may apply",
+    "Independent Fellows are generally more senior and working on a fully-fleshed out prototype or project"
+   ],
+   "nationality_requirements": [
+    "No U.S. citizenship, permanent residency or work authorization needed; no country list on the pages read"
+   ],
+   "age_requirement": "Not specified",
+   "education_requirement": "Not specified",
+   "experience_requirement": "Not specified (Independent Fellows are generally more senior)",
+   "language_requirement": "English: 'The Fellowship is run in English, including meetings, emails, and all contracts and agreements.' Native speakers are not required, but Fellows should be comfortable sharing ideas in conversation and reading programme documents in English (FAQ).",
+   "other_requirements": [
+    "Bank account in the Fellow's own name that can accept U.S. funds",
+    "A technology project fitting a focus area or the Wildcard category"
+   ],
+   "documents_required": [
+    "Letter of Intent (first stage)",
+    "Full application for shortlisted applicants"
+   ],
+   "application_process": [
+    "Submit a Letter of Intent by 17 December 2026",
+    "Shortlisted applicants are invited on 16 February 2027 to submit a full application by 12 March 2027",
+    "Final applicants notified 30 April 2027"
+   ],
+   "official_application_url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+   "official_information_url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+   "source_url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+   "source_type": "Official",
+   "source_confidence": "HIGH",
+   "verification": "PARTIALLY VERIFIED",
+   "sources": [
+    {
+     "label": "Mozilla Foundation: 2027 Call for Applications",
+     "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+     "type": "Official"
+    },
+    {
+     "label": "Mozilla Foundation: 2027 call FAQs",
+     "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
+     "type": "Official"
+    }
+   ],
+   "eligibility_for_me": "POSSIBLY ELIGIBLE",
+   "eligibility_reason": "No citizenship requirement is stated and students and employees may apply, but the profile records no technology project and the focus areas are technical. The Fellowship is run in English and the profile records no English level or test. Whether a DRC resident can receive funds in a U.S.-dollar bank account is not recorded.",
+   "potential_issues": [
+    "Focus areas are technology (neurotech, AI, quantum, infrastructure, security); a business administration profile needs a concrete technology project",
+    "Only a small number of Letter of Intent applicants are shortlisted",
+    "The full RFP and the eligibility guidelines (a PDF and a Google document linked from the FAQ) were not read: they may hold country, sanctions or project rules",
+    "Late submissions are not accepted"
+   ],
+   "benefits": [
+    "USD 100,000 to 125,000 total package for 12 months",
+    "Network of over 200 Fellows",
+    "Travel and accommodation to programme gatherings covered"
+   ],
+   "relevance": {
+    "academic": "Low",
+    "career": "Medium",
+    "travel": "Medium",
+    "networking": "High",
+    "funding": "Very High",
+    "accessibility": "Low",
+    "profile_fit": "Low"
+   },
+   "relevance_reason": "Large award, but it funds an ambitious technology project; the recorded profile (business administration, logistics, programme coordination) has no such project.",
+   "travel_value": "Medium",
+   "career_value": "Medium",
+   "academic_value": "Low",
+   "networking_value": "High",
+   "visa": {
+    "required": "Not specified",
+    "support": "Not specified"
+   },
+   "upfront_cost_risk": "Low: nothing to apply is stated on the pages read.",
+   "action": "Decide by 17 December 2026 whether you have a concrete technology project that fits a focus area; if so, read the full RFP and submit the Letter of Intent on the Mozilla Foundation page. Skip if you have no such project.",
+   "last_verified": "2026-12-07",
+   "date_discovered": "2026-12-07",
+   "notes": "Found through a web search for foundation fellowships; the first-stage deadline is 10 days away.",
+   "match_keywords": [
+    "mozilla foundation fellowship",
+    "mozilla foundation fellowships 2027",
+    "mozilla fellows 2027"
+   ],
+   "evidence": {
+    "criteria": [
+     {
+      "criterion": "nationality",
+      "requirement": "No U.S. citizenship or residency required; no country list",
+      "applicant": "DRC national and resident",
+      "assessment": "UNKNOWN",
+      "missing": "page names no country list, so the DRC position is not settled by a quote",
+      "quote": "No. Fellows do not need U.S. citizenship, permanent residency, or independent work authorization to receive funding.",
+      "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/"
+     },
+     {
+      "criterion": "employment",
+      "requirement": "Fellows may be employed or students during the Fellowship if they can complete the project and take part in gatherings and meetings",
+      "applicant": "No full-time employment and no enrolment recorded; neither is required",
+      "assessment": "MET",
+      "quote": "Fellows can be employed or be a student during the Fellowship period as long as they are able to complete the project outlined in their proposal and reasonably participate in gatherings, virtual meetings, and community events.",
+      "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/"
+     },
+     {
+      "criterion": "other",
+      "requirement": "A technology project in a focus area, or Wildcard",
+      "applicant": "No technology project recorded in the profile",
+      "assessment": "UNKNOWN",
+      "missing": "whether the applicant has a technology project fitting the call",
+      "quote": "If your work doesn't fit any of these, apply as a Wildcard .",
+      "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/"
+     },
+     {
+      "criterion": "language",
+      "requirement": "The Fellowship is run in English; Fellows need not be native speakers but should be comfortable discussing ideas and reading programme documents in English",
+      "applicant": "English is listed among the profile's languages; no level or test is recorded",
+      "assessment": "UNKNOWN",
+      "missing": "English level",
+      "quote": "The Fellowship is run in English, including meetings, emails, and all contracts and agreements.",
+      "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/"
+     }
+    ],
+    "funding": [
+     {
+      "item": "daily_allowance",
+      "arrangement": "Covered through an allowance",
+      "amount": "75000",
+      "currency": "USD",
+      "conditions": "Embedded track, total USD 100,000 including a USD 25,000 project budget",
+      "quote": "What Mozilla provides: $100,000 USD in total, as a $75,000 stipend and a $25,000 project budget.",
+      "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/"
+     },
+     {
+      "item": "other_support",
+      "arrangement": "Covered through an allowance",
+      "amount": "100000",
+      "currency": "USD",
+      "conditions": "Independent track stipend, total USD 125,000 including a USD 25,000 project budget",
+      "quote": "What Mozilla provides: $125,000 USD in total, as a $100,000 stipend and a $25,000 project budget.",
+      "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/"
+     },
+     {
+      "item": "airfare",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "Programme gatherings only. The FAQ says only that travel and accommodation 'are covered by Mozilla Foundation': whether tickets and rooms are booked for the Fellow or reimbursed is not stated. In-person attendance is preferred, not mandatory.",
+      "quote": "Travel and accommodation for program gatherings are covered by Mozilla Foundation.",
+      "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/"
+     },
+     {
+      "item": "accommodation",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "Programme gatherings only. The FAQ says only that travel and accommodation 'are covered by Mozilla Foundation': whether tickets and rooms are booked for the Fellow or reimbursed is not stated. In-person attendance is preferred, not mandatory.",
+      "quote": "Travel and accommodation for program gatherings are covered by Mozilla Foundation.",
+      "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/"
+     }
+    ],
+    "out_of_pocket": "Unknown; the stipend is taxable at the Fellow's own expense and a US-dollar bank account is needed.",
+    "cycles": [
+     {
+      "cycle": "2027-2028",
+      "state": "CONFIRMED CURRENT CYCLE",
+      "opens_on": "",
+      "deadline": "2026-12-17",
+      "quote": "Letter of Intent deadline: December 17, 2026 at 11:59 PM Pacific (UTC-8)",
+      "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/"
+     }
+    ]
+   }
+  }
+ },
+ "findings": {
+  "fortis-fellowship-2027": [],
+  "kectil-program-2027": [
+   {
+    "severity": "note",
+    "rule": "lowered:eligibility_for_me",
+    "message": "eligibility_for_me: POSSIBLY ELIGIBLE -> INSUFFICIENT INFORMATION"
+   }
+  ],
+  "mozilla-foundation-fellowship-2027-2028": []
+ },
+ "lead_exclusions": []
+}

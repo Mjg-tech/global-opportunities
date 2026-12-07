@@ -75,3 +75,5 @@ December 2026, so the monthly audit (`Audit 2026-12`) is due after the final res
   J5 started. The orchestrator makes the correction pass on fortis/kectil/mozilla in `scouts/A.json` (re-judged in J6).
 - 13:50 Judge J4 returned: humanresponse ACCEPT, mastercard-foundation-associates-program DOWNGRADE (potential issue: age
   18-35 from aggregators, organiser FAQ PDF says 18-34), 5 lead exclusions CONFIRMED. 20 quotes found.
+- 14:00 Correction pass on the J3 RETURNs written in `scouts/A.json` by the orchestrator (fortis, kectil, mozilla; see the
+  file's notes). `judge/input-J6.json` built; J6 re-judges the three. J5 still running.

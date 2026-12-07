@@ -1,0 +1,12 @@
+{"records": [
+  {"id": "global-leadership-challenge-2026", "decision": "RETURN",
+   "reason": "Evidence block, criterion 'education': the requirement is written as 'Enrolled in a Master's or PhD, or a young professional aged 21-30 who has finished undergraduate studies' and assessed MET, but the quote 'You have finished your undergraduate studies.' supports only the finished-undergraduate part; the profile records no enrolment and does not settle the student-or-young-professional condition the page states separately ('You are a student (currently enrolled in a Masters or a PhD programme ) or a young professional (aged between 21-30 years ).'). Correction: limit that entry's requirement to 'Undergraduate studies finished' (MET, same quote) and add a separate criterion (employment or other) for the student-or-young-professional condition with that quote, assessed UNKNOWN (missing: whether internships without full-time employment count as 'young professional', and the exact age); optionally an 'experience' entry for 'You have already demonstrated your commitment to responsible leadership through extra-curricular activities and/or work experience.' (UNKNOWN). The rest is right: age UNKNOWN, nationality UNKNOWN ('around the world' names no country list) and the 2026 HISTORICAL CYCLE ('Application Closes: 5 November 2026'). not-re-read-today is expected for an evidence-only patch: the apply page and the About page are readable today (HTTP 200) and the apply page says 'Applications are Closed'; all four evidence-block quotes are found by the gate reader.",
+   "evidence": [
+     {"url": "https://www.leadership-challenge.org/applynow", "quote": "You are a student (currently enrolled in a Masters or a PhD programme ) or a young professional (aged between 21-30 years )."},
+     {"url": "https://www.leadership-challenge.org/applynow", "quote": "You have finished your undergraduate studies."},
+     {"url": "https://www.leadership-challenge.org/applynow", "quote": "Application Closes: 5 November 2026"},
+     {"url": "https://www.leadership-challenge.org/applynow", "quote": "Applications are Closed"}
+   ]}
+ ],
+ "lead_outcomes": []
+}
