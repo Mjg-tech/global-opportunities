@@ -1,12 +1,54 @@
-{"records": [
-  {"id": "global-leadership-challenge-2026", "decision": "RETURN",
+{
+ "records": [
+  {
+   "id": "global-leadership-challenge-2026",
+   "decision": "RETURN",
    "reason": "Evidence block, criterion 'education': the requirement is written as 'Enrolled in a Master's or PhD, or a young professional aged 21-30 who has finished undergraduate studies' and assessed MET, but the quote 'You have finished your undergraduate studies.' supports only the finished-undergraduate part; the profile records no enrolment and does not settle the student-or-young-professional condition the page states separately ('You are a student (currently enrolled in a Masters or a PhD programme ) or a young professional (aged between 21-30 years ).'). Correction: limit that entry's requirement to 'Undergraduate studies finished' (MET, same quote) and add a separate criterion (employment or other) for the student-or-young-professional condition with that quote, assessed UNKNOWN (missing: whether internships without full-time employment count as 'young professional', and the exact age); optionally an 'experience' entry for 'You have already demonstrated your commitment to responsible leadership through extra-curricular activities and/or work experience.' (UNKNOWN). The rest is right: age UNKNOWN, nationality UNKNOWN ('around the world' names no country list) and the 2026 HISTORICAL CYCLE ('Application Closes: 5 November 2026'). not-re-read-today is expected for an evidence-only patch: the apply page and the About page are readable today (HTTP 200) and the apply page says 'Applications are Closed'; all four evidence-block quotes are found by the gate reader.",
    "evidence": [
-     {"url": "https://www.leadership-challenge.org/applynow", "quote": "You are a student (currently enrolled in a Masters or a PhD programme ) or a young professional (aged between 21-30 years )."},
-     {"url": "https://www.leadership-challenge.org/applynow", "quote": "You have finished your undergraduate studies."},
-     {"url": "https://www.leadership-challenge.org/applynow", "quote": "Application Closes: 5 November 2026"},
-     {"url": "https://www.leadership-challenge.org/applynow", "quote": "Applications are Closed"}
-   ]}
+    {
+     "url": "https://www.leadership-challenge.org/applynow",
+     "quote": "You are a student (currently enrolled in a Masters or a PhD programme ) or a young professional (aged between 21-30 years )."
+    },
+    {
+     "url": "https://www.leadership-challenge.org/applynow",
+     "quote": "You have finished your undergraduate studies."
+    },
+    {
+     "url": "https://www.leadership-challenge.org/applynow",
+     "quote": "Application Closes: 5 November 2026"
+    },
+    {
+     "url": "https://www.leadership-challenge.org/applynow",
+     "quote": "Applications are Closed"
+    }
+   ]
+  },
+  {
+   "id": "nasser-fellowship-international-leadership",
+   "decision": "DOWNGRADE",
+   "reason": "Evidence block is right: the four quotes are found on the criteria page today (HTTP 200); nationality MET rests on 'open to youth from all countries worldwide', residence MET on 'Not resident in Egypt' (profile: resident in the DRC), age and English correctly UNKNOWN; cycles empty. not-re-read-today is expected for an evidence-only patch: the criteria page and the home page are readable today, and the home page still shows no launch of a new batch (latest fellowship items: the fifth edition concluding, alumni news), so the stored 'next batch not announced' status holds. One issue added: the stored eligibility_reason says 'The general conditions are met: age 18 to 40 ... English', which assumes the exact age and the English level the profile does not record (rule 5) and contradicts the UNKNOWN assessments; the label POSSIBLY ELIGIBLE is already consistent.",
+   "evidence": [
+    {
+     "url": "https://nasseryouthmovement.net/Criteria",
+     "quote": "Nationality: The fellowship is open to youth from all countries worldwide."
+    },
+    {
+     "url": "https://nasseryouthmovement.net/Criteria",
+     "quote": "Age Group: Applicants must be aged between 18 and 40 years."
+    },
+    {
+     "url": "https://nasseryouthmovement.net/Criteria",
+     "quote": "Language: Proficiency in English is required, as it is the official language of the fellowship."
+    },
+    {
+     "url": "https://nasseryouthmovement.net/",
+     "quote": "Nasser Fellowship for International Leadership closes the submissions and publishes the statistics of applicants for the fellowship"
+    }
+   ],
+   "changes": {
+    "potential_issues": "Age and English are not settled: the page requires ages 18 to 40 and English proficiency, while the profile records only an under-30 band and no English level or test (both UNKNOWN in the criteria), so 'general conditions are met' is an assumption"
+   }
+  }
  ],
  "lead_outcomes": []
 }
