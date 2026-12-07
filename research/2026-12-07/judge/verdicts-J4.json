@@ -1,0 +1,138 @@
+{
+  "records": [
+    {
+      "id": "humanresponse-erasmus-mundus-humanitarian-2027",
+      "decision": "ACCEPT",
+      "reason": "Evidence-only patch (last_verified correctly left at 2026-10-26); the judge re-read the applications, programme, about and home pages today (2026-12-07): the 2027/2029 round is open until 7 January 2027, EUR 1,400/month plus tuition waiver and insurance for scholarship holders, no application fee, Bachelor (180 ECTS) and an English test required; no nationality rule on the page, so nationality NOT STATED and INSUFFICIENT INFORMATION (a lowering) are supported. All 8 evidence-block quotes found by the gate reader; the allowance line's conditions omit that it is for scholarship holders and is first paid 3-4 weeks after arrival, which the record's funding_details and potential_issues already state.",
+      "evidence": [
+        {
+          "url": "https://humanresponse.eu/applications1/",
+          "quote": "Scholarship round of Applications end 7 January 2027"
+        },
+        {
+          "url": "https://humanresponse.eu/applications1/",
+          "quote": "Each student will be allocated 1400 Euros per month. No additional payments are made ."
+        },
+        {
+          "url": "https://humanresponse.eu/applications1/",
+          "quote": "Erasmus Mundus Human Response applicants do not need to pay application fees."
+        },
+        {
+          "url": "https://humanresponse.eu/applications1/",
+          "quote": "Only candidates with a Bachelor degree (180 ECTS) can be admitted."
+        }
+      ]
+    },
+    {
+      "id": "mastercard-foundation-associates-program",
+      "decision": "DOWNGRADE",
+      "reason": "Evidence-only patch (last_verified correctly left at 2026-11-09); the judge re-read both official pages today (2026-12-07): roles posted on an ongoing basis, stipend with no amount, 'young people across Africa' (no country list, so nationality and residence UNKNOWN and INSUFFICIENT INFORMATION are supported), Francophone Africa route (Academy4Africa by Talent2Africa) still 'Closed for Applications'. All 3 evidence-block quotes found by the gate reader. Not ACCEPT because the record's age rule '18 to 35' (aggregators) cannot be found on a cited page and the organiser's own applicant FAQ PDF linked from the official page (https://cdn.buttercms.com/42BaxyNfRkmbppZDS73B, readable only as a PDF, so not quotable through the gate) states 'Be between 18 and 34 years old', 'Hold a minimum of a diploma or its equivalent' and 'Be currently unemployed or underemployed'; the scout should add that FAQ to sources and correct age_requirement/eligibility next cycle. For the orchestrator: academy4africa.com/careers currently lists 'Programme Associés Mastercard Foundation – Candidature Spontanée'.",
+      "evidence": [
+        {
+          "url": "https://mastercardfdn.org/en/mastercard-foundation-associates-program-for-associates/",
+          "quote": "Applications are currently open to Mastercard Foundation Alumni and young people across Africa ."
+        },
+        {
+          "url": "https://mastercardfdn.org/en/mastercard-foundation-associates-program-for-associates/",
+          "quote": "Roles will be posted on an ongoing basis."
+        },
+        {
+          "url": "https://mastercardfdn.org/en/mastercard-foundation-associates-program-for-associates/",
+          "quote": "A stipend is provided for the duration of the internship."
+        },
+        {
+          "url": "https://mastercardfdn.org/en/mastercard-foundation-associates-program-for-associates/",
+          "quote": "Please apply for roles based only in your country of residence or remote roles."
+        }
+      ],
+      "changes": {
+        "potential_issues": "The age range 18 to 35 comes from aggregators; the organiser's applicant FAQ (PDF linked from the official page under 'Read the frequently asked questions') was readable on 7 December 2026 and states 'Be between 18 and 34 years old', 'Hold a minimum of a diploma or its equivalent' and 'Be currently unemployed or underemployed'; check these rules there before applying."
+      }
+    }
+  ],
+  "lead_outcomes": [
+    {
+      "lead_id": "8a6193dc7b44",
+      "decision": "CONFIRM",
+      "reason": "The current page (next window opens 1 December 2026, closes 12 February 2027) limits the scholarships to nationals and permanent residents of Zambia, Zimbabwe or Malawi; the profile is a DRC national and resident.",
+      "evidence": [
+        {
+          "url": "https://beittrust.org.uk/scholarships/",
+          "quote": "By Act of Parliament, the Beit Trust supports only applicants who:"
+        },
+        {
+          "url": "https://beittrust.org.uk/scholarships/",
+          "quote": "Are nationals of Zambia, Zimbabwe, or Malawi."
+        },
+        {
+          "url": "https://beittrust.org.uk/scholarships/",
+          "quote": "Close: 12 February 2027. No applications can be processed after this date."
+        }
+      ]
+    },
+    {
+      "lead_id": "1aa877064f32",
+      "decision": "CONFIRM",
+      "reason": "The WBI notice dated 03/12/2026 (stage at DG GROW, 1 February to 30 June 2027, applications due 9 December 2026) requires Belgian residence and a degree from a Wallonia-Brussels Federation institution; the profile is a DRC resident with a DRC Licence.",
+      "evidence": [
+        {
+          "url": "https://www.wbi.be/fr/actualites/stage-wbi-cherche-candidates-stage-commission-europeenne",
+          "quote": "Le.la candidat.e doit être résident.e belge."
+        },
+        {
+          "url": "https://www.wbi.be/fr/actualites/stage-wbi-cherche-candidates-stage-commission-europeenne",
+          "quote": "le diplôme de Bachelier ou de Master doit être délivré par une université ou une haute école financée ou organisée par la Fédération Wallonie-Bruxelles de Belgique"
+        }
+      ]
+    },
+    {
+      "lead_id": "54b9fc8ffbcd",
+      "decision": "CONFIRM",
+      "reason": "The page (dated 01 December 2026) is a news item reporting an award already received by a network member; it contains no call for applications, nominations, deadline or eligibility. This confirms only that this news item is not an opportunity; the scout's side remark about the Ibrahim Leadership Fellowships was not judged here.",
+      "evidence": [
+        {
+          "url": "https://mo.ibrahim.foundation/news/2026/ngn-member-emmanuel-adegboye-named-early-stage-investor-year-aesis-2026",
+          "quote": "NGN member Emmanuel Adegboye has received the Early-Stage Investor of the Year Award at the 2026 Africa Early Stage Investor Summit (AESIS)"
+        }
+      ]
+    },
+    {
+      "lead_id": "90fa5671da3c",
+      "decision": "CONFIRM",
+      "reason": "ESA's standing internship rules require citizenship of an ESA Member State, Associate Member or Cooperating State (and current student enrolment); ESA's member-states page lists 23 European Member States, Canada, four Associate Members and three EU cooperating states, none of them the DRC, so a DRC national cannot apply.",
+      "evidence": [
+        {
+          "url": "https://www.esa.int/articles/careers/careers/student-internships-frequently-asked-questions",
+          "quote": "you must be a citizen of one of the ESA Member States, Associate Members or (European) Cooperating States"
+        },
+        {
+          "url": "https://www.esa.int/articles/careers/careers/student-internships-frequently-asked-questions",
+          "quote": "To be eligible for an ESA internship, you must be a citizen of one of the countries listed above."
+        },
+        {
+          "url": "https://www.esa.int/about-us/who-we-are/member-states",
+          "quote": "ESA has 23 Member States: Austria, Belgium, Czechia (Czech Republic), Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Luxembourg, Netherlands, Norway, Poland, Portugal, Romania, Slovenia, Spain, Sweden, Switzerland, and the United Kingdom."
+        },
+        {
+          "url": "https://www.esa.int/about-us/who-we-are/member-states",
+          "quote": "Cyprus, Slovakia, Latvia and Lithuania are Associate Members. Three other EU states have Cooperation Agreements with ESA: Bulgaria, Croatia and Malta."
+        }
+      ]
+    },
+    {
+      "lead_id": "a7090d23bbc0",
+      "decision": "CONFIRM",
+      "reason": "The current Skoll FAQ (admissions stages to 6 January 2027, i.e. the 2027-28 MBA) states a hard minimum of three years building and leading a social venture; the profile records under one year of internships in total and no business, so the rule cannot be met.",
+      "evidence": [
+        {
+          "url": "https://www.skollcentre.org/scholarship-faqs",
+          "quote": "To be eligible for the Skoll Scholarship, candidates must have a minimum of three years of experience building and leading a social venture, with demonstrated evidence of significant social impact."
+        },
+        {
+          "url": "https://www.skollcentre.org/scholarship-faqs",
+          "quote": "Stage 4: Wednesday 6 January 2027"
+        }
+      ]
+    }
+  ]
+}

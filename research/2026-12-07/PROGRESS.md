@@ -69,3 +69,7 @@ December 2026, so the monthly audit (`Audit 2026-12`) is due after the final res
   first potential issue, notes) from the page read today; `judge/input-J5.json` rebuilt: E's 2 evidence patches + the
   corrected ISOC patch + E's 2 lead exclusions. J5 starts when J3 or J4 returns. When merging, J5's ISOC verdict replaces
   J2's RETURN.
+- 13:45 Judge J3 returned: 3 RETURN (fortis and kectil: participation_fee funding line "Not covered" for a programme with no
+  fee, kectil eligibility_reason contradicts the new UNKNOWN criteria; mozilla: employment criterion quote, language
+  requirement (FAQ: run in English), airfare "Paid directly" stronger than the page), 4 lead exclusions CONFIRMED.
+  J5 started. The orchestrator makes the correction pass on fortis/kectil/mozilla in `scouts/A.json` (re-judged in J6).

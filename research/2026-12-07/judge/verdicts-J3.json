@@ -1,0 +1,93 @@
+{
+ "records": [
+  {
+   "id": "fortis-fellowship-2027",
+   "decision": "RETURN",
+   "reason": "Evidence funding line participation_fee is wrong: arrangement 'Not covered' (the site renders it as a red 'Not covered' participation fee, i.e. a cost the applicant pays) contradicts its own quote 'Nothing to apply, and nothing for the fellowship. Your cohort days and the Summit are funded.' (https://fortissociety.org/fellowship). Correction: set the arrangement to 'Paid directly by organiser' (the repository's convention for a programme with no fee, e.g. data/evidence/aspire-leaders-program-2026-cohort-4.json) or drop the line. Everything else checks out on the page re-read today: 'Application deadline November 8th, 2026' has passed, so the closed-cycle fields are right (the page's 'Applications for the 2027 Fellowship are now open' banner is stale); all 6 evidence quotes are found literally; nationality MET rests on 'We're open to applicants everywhere and expect this class to span many regions.' (applicants everywhere = all countries); education MET ('No. There is no education requirement.') and humble-beginnings UNKNOWN are supported; last_verified today is consistent with the page."
+  },
+  {
+   "id": "kectil-program-2027",
+   "decision": "RETURN",
+   "reason": "Evidence funding line participation_fee is wrong: arrangement 'Not covered' (rendered on the site as a red 'Not covered' participation fee, a cost to the applicant) contradicts its quote 'The 2027 Program is provided free to accepted applicants.' (https://kectil.com/). Correction: 'Paid directly by organiser' (the repository's convention for no fee) or drop the line. Also align the stored eligibility_reason 'Country and language fit', which the new block contradicts (nationality and language are assessed UNKNOWN). Finding lowered:eligibility_for_me (POSSIBLY ELIGIBLE -> INSUFFICIENT INFORMATION) is acceptable: 'High-potential youth aged 17–26 who have demonstrated a talent and passion for leadership, scholarship, or innovation.' against a profile recorded only as under 30 leaves the deciding fact unknown, and rule 5 allows either label. All 6 evidence quotes are found literally; the pages read today show '2027 applications closed' and 'The 2027 application portal is closed' with no next date, consistent with the closed-cycle fields."
+  },
+  {
+   "id": "mozilla-foundation-fellowship-2027-2028",
+   "decision": "RETURN",
+   "reason": "Evidence criterion 'employment' is MET on a quote that does not address employment: 'Anyone can apply directly. Nominations are an extra route: nominees who meet the eligibility criteria will be contacted...' is the call page's sentence about applying versus being nominated, and it points to separate eligibility criteria. Correction: cite the FAQ sentence 'Yes. Fellows can be employed or be a student during the Fellowship period as long as they are able to complete the project outlined in their proposal and reasonably participate in gatherings, virtual meetings, and community events.' (https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/); it only permits employment or study, so assess the criterion NOT STATED (no employment requirement) or MET with that quote. Also wrong: language_requirement 'Not specified'; the FAQ says 'The Fellowship is run in English, including meetings, emails, and all contracts and agreements.' And the airfare line's 'Paid directly by organiser' goes beyond the FAQ's 'Travel and accommodation for program gatherings are covered by Mozilla Foundation.' (direct booking or reimbursement is not stated): say so in conditions or potential_issues. Verified on the call page and FAQ read today: 10 Fellowships for 2027–2028; USD 100,000 ($75,000 stipend + $25,000 project budget) and USD 125,000 ($100,000 + $25,000); 'Letter of Intent deadline: December 17, 2026 at 11:59 PM Pacific (UTC-8)' (07:59 UTC on 18 December is right); full application 12 March 2027; notification 30 April 2027; start 1 June 2027 for 12 months; no citizenship requirement; all 8 evidence quotes found literally; PARTIALLY VERIFIED and POSSIBLY ELIGIBLE are not too high since the eligibility guidelines were not read."
+  }
+ ],
+ "lead_outcomes": [
+  {
+   "lead_id": "55d71c33d423",
+   "decision": "CONFIRM",
+   "reason": "The scout cited the 2026 edition page (deadline 31 March 2026), but the current 2027 call page (published 19 November 2026, deadline 15 March 2027) states the same rule: 'Must hold a PhD in the field of life sciences.' The profile holds a bachelor's degree in business administration (2024), so the degree requirement is unmet. Applications also come only through governments of African Member States; that alone would not exclude a DRC national, but the PhD rule does.",
+   "evidence": [
+    {
+     "url": "https://www.unesco.org/en/articles/2027-call-applications-unesco-equatorial-guinea-fellowship-programme-young-women-scientists-africa",
+     "quote": "Must hold a PhD in the field of life sciences."
+    },
+    {
+     "url": "https://www.unesco.org/en/articles/2027-call-applications-unesco-equatorial-guinea-fellowship-programme-young-women-scientists-africa",
+     "quote": "Deadline for applications: 15 March 2027"
+    }
+   ]
+  },
+  {
+   "lead_id": "ad341943162f",
+   "decision": "CONFIRM",
+   "reason": "The current page for the 2027 Switzer Fellowships (closes 14 December 2026) requires U.S. citizenship, permanent residence, DACA, refugee or asylee status, and enrolment at an accredited graduate institution in the United States or U.S. territories; 'International students are not eligible.' The profile records a DRC national resident in the DRC who is not enrolled, so both rules are unmet.",
+   "evidence": [
+    {
+     "url": "https://switzernetwork.org/become-fellow/",
+     "quote": "Applicants must be a U.S. citizen, permanent resident, Deferred Action for Childhood Arrivals (DACA) recipient, or a refugee or asylee"
+    },
+    {
+     "url": "https://switzernetwork.org/become-fellow/",
+     "quote": "Applicants must be enrolled in an accredited graduate institution in the United States or U.S. territories."
+    },
+    {
+     "url": "https://switzernetwork.org/become-fellow/",
+     "quote": "International students are not eligible."
+    }
+   ]
+  },
+  {
+   "lead_id": "6a028a9d1d33",
+   "decision": "CONFIRM",
+   "reason": "The current page for the 2027 UK Summer Institutes (applications opened 12 November 2026, close 2 February 2027) requires U.S. citizenship and a U.S. passport; the profile records DRC nationality. A second unmet rule: applicants must still have two years of undergraduate study to complete, while the profile already holds a bachelor's degree (2024).",
+   "evidence": [
+    {
+     "url": "https://fulbright.org.uk/our-programmes/undergraduate-and-pre-university-programmes/uk-summer-institutes/",
+     "quote": "We require all applicants for our UK Summer Institutes Programme to be U.S. citizens."
+    },
+    {
+     "url": "https://fulbright.org.uk/our-programmes/undergraduate-and-pre-university-programmes/uk-summer-institutes/",
+     "quote": "Be a US citizen and possess a US passport"
+    },
+    {
+     "url": "https://fulbright.org.uk/our-programmes/undergraduate-and-pre-university-programmes/uk-summer-institutes/",
+     "quote": "applicants must have two years of undergraduate study left to complete to participate in this programme."
+    }
+   ]
+  },
+  {
+   "lead_id": "f22d8bda4926",
+   "decision": "CONFIRM",
+   "reason": "The Blavatnik School's current MPP fees and funding page (fees for entry in 2027–28) lists the FirstRand scholarship with the rule 'Those ordinarily resident in South Africa will be considered.' The profile records residence in the DRC, so the residence rule is unmet. The rule is stated in words, not inferred from geography.",
+   "evidence": [
+    {
+     "url": "https://www.bsg.ox.ac.uk/study/mpp/mpp-fees-and-funding",
+     "quote": "The FirstRand Oxford Blavatnik School of Government Scholarship for a Master of Public Policy"
+    },
+    {
+     "url": "https://www.bsg.ox.ac.uk/study/mpp/mpp-fees-and-funding",
+     "quote": "Eligibility : Those ordinarily resident in South Africa will be considered."
+    },
+    {
+     "url": "https://www.bsg.ox.ac.uk/study/mpp/mpp-fees-and-funding",
+     "quote": "Annual fees for entry in 2027–28"
+    }
+   ]
+  }
+ ]
+}
