@@ -77,3 +77,8 @@ December 2026, so the monthly audit (`Audit 2026-12`) is due after the final res
   18-35 from aggregators, organiser FAQ PDF says 18-34), 5 lead exclusions CONFIRMED. 20 quotes found.
 - 14:00 Correction pass on the J3 RETURNs written in `scouts/A.json` by the orchestrator (fortis, kectil, mozilla; see the
   file's notes). `judge/input-J6.json` built; J6 re-judges the three. J5 still running.
+- 14:10 Judge J5 returned: nasser DOWNGRADE (potential issue), 2 lead outcomes CONFIRMED (Hoffmann, One Future),
+  global-leadership-challenge-2026 RETURN (first round: education criterion bundles the student/young-professional
+  condition), internet-society-fellowship-2027 RETURN again (second round: application_process and overview still carry
+  old dates, "free" not on a cited page) -> ISOC is left out this cycle (runbook: one correction round) and named in the
+  report. GLC corrected by the orchestrator in `scouts/E.json`; J5 asked to re-read it into `judge/verdicts-J7.json`.

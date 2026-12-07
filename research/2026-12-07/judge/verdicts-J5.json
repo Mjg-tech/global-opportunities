@@ -48,7 +48,73 @@
    "changes": {
     "potential_issues": "Age and English are not settled: the page requires ages 18 to 40 and English proficiency, while the profile records only an under-30 band and no English level or test (both UNKNOWN in the criteria), so 'general conditions are met' is an assumption"
    }
+  },
+  {
+   "id": "internet-society-fellowship-2027",
+   "decision": "RETURN",
+   "reason": "The patched fields match the page read today (HTTP 200): enrol 'before 22 November 2026', apply 'no later than 18 December 2026', Applicant Journey 'Opens 23 September 2026' / 'By 18 December 2026', review and notification '21 December 2026–19 February 2027', the selected-fellows dates (24 February 2027; 1 March–28 May; 1 June–30 November; 29 November–13 December 2027), passport and English requirements. But the merged record, stamped last_verified 2026-12-07, still carries two facts the page contradicts, plus one unsupported fee claim: (1) application_process step 4 says 'Review and selection 21 December 2026 - 29 January 2027'; the page says 'Review, ranking, and shortlist checks. 21 December 2026–19 February 2027' (the record's own notes say the 29 January date is gone). (2) overview says 'Anyone who completes the free pre-fellowship training by 22 November 2026 receives the application link'; the page says participants 'must enroll in the required Pre-Fellowship Training modules before 22 November 2026' and complete them 'By 18 December 2026', after which the link is emailed within 24 hours; enrolment, not completion, was due by 22 November. (3) overview and the patched eligibility_reason call the training 'free'; neither cited page says so (the only 'free' on either is the generic menu link 'Take a free online course'): drop 'free' or cite the page that states it. Fix these two fields and the word, and the record can be accepted.",
+   "evidence": [
+    {
+     "url": "https://www.internetsociety.org/fellowship/",
+     "quote": "To become eligible to apply for the fellowship program, participants must enroll in the required Pre-Fellowship Training modules before 22 November 2026"
+    },
+    {
+     "url": "https://www.internetsociety.org/fellowship/",
+     "quote": "Eligible participants may submit their application as soon as they receive the application link and no later than 18 December 2026"
+    },
+    {
+     "url": "https://www.internetsociety.org/fellowship/",
+     "quote": "Review, ranking, and shortlist checks. 21 December 2026–19 February 2027"
+    },
+    {
+     "url": "https://www.internetsociety.org/fellowship/",
+     "quote": "Complete the modules and prepare your project proposal 2–20 hours max By 18 December 2026"
+    }
+   ]
   }
  ],
- "lead_outcomes": []
+ "lead_outcomes": [
+  {
+   "lead_id": "080bc27d836e",
+   "decision": "CONFIRM",
+   "reason": "The organiser's page (read today, HTTP 200) states the audience as leaders with 10-15 years of experience who already lead work, people or ideas, and describes a candidate as someone who 'Leads a team, programme or body of work'; the profile records under one year of internships and field assignments and no full-time employment, so the experience requirement cannot be met. The FAQ answers are collapsed and add nothing readable.",
+   "evidence": [
+    {
+     "url": "https://initiatives.weforum.org/hoffmann-planetary-futures/home",
+     "quote": "For leaders with 10-15 years of experience who already lead work, people or ideas from research, business, finance, policy, civil society, Indigenous people's and local communities."
+    },
+    {
+     "url": "https://initiatives.weforum.org/hoffmann-planetary-futures/home",
+     "quote": "Leads a team, programme or body of work"
+    }
+   ]
+  },
+  {
+   "lead_id": "16624a3cd069",
+   "decision": "CONFIRM",
+   "reason": "The organiser's page (read today, HTTP 200) advertises a 'Fully Funded Youth Conference' but charges a 'Single Universal Evaluation Fee' of USD 17.99 to be considered for the funded seats (the header button says $19.99), sells 200 paid 'guaranteed' passes (USD 799 / 399) and a USD 99 visa-letter package, and shows 'Deadline for funded application seats 25 Feb 2027' beside 'Applications are now closed'; it also says 'all two funded categories' in one place and 'all three funded tiers' in another. A fee to apply for a funded place plus contradictory dates and paid seats under a fully-funded headline: not a legitimate funded opportunity for this profile.",
+   "evidence": [
+    {
+     "url": "https://one-future.org/switzerland2027",
+     "quote": "A single USD 17.99 application automatically considers you for both funded categories."
+    },
+    {
+     "url": "https://one-future.org/switzerland2027",
+     "quote": "Single Universal Evaluation Fee $17.99 USD"
+    },
+    {
+     "url": "https://one-future.org/switzerland2027",
+     "quote": "Apply for Funded Seats ($19.99)"
+    },
+    {
+     "url": "https://one-future.org/switzerland2027",
+     "quote": "Deadline for funded application seats 25 Feb 2027"
+    },
+    {
+     "url": "https://one-future.org/switzerland2027",
+     "quote": "Applications are now closed"
+    }
+   ]
+  }
+ ]
 }
