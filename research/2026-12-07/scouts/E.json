@@ -32,18 +32,6 @@
       "page": "https://www.leadership-challenge.org/applynow"
      }
     ],
-    "funding": [
-     {
-      "item": "airfare",
-      "arrangement": "Partially covered",
-      "amount": "",
-      "currency": "",
-      "conditions": "Only for the four winning teams invited to the St. Gallen Symposium, April 2027; the December challenge is virtual-capable",
-      "quote": "As Leaders of Tomorrow, their expenses for travel and accommodation will be fully covered.",
-      "page": "https://www.leadership-challenge.org/applynow"
-     }
-    ],
-    "out_of_pocket": "Unknown",
     "cycles": [
      {
       "cycle": "2026",
@@ -99,8 +87,92 @@
    }
   }
  ],
- "lead_outcomes": [],
- "blocked": [],
+ "lead_outcomes": [
+  {
+   "lead_id": "119f78638187",
+   "outcome": "OFFICIAL SOURCE FOUND",
+   "page": "https://www.icann.org/fellowshipprogram"
+  },
+  {
+   "lead_id": "080bc27d836e",
+   "outcome": "EXCLUDED - CONFIRMED INELIGIBLE",
+   "reason": "Organiser's page: \"For leaders with 10-15 years of experience who already lead work, people or ideas from research, business, finance, policy, civil society, Indigenous people's and local communities.\" Profile records under one year of internships.",
+   "page": "https://initiatives.weforum.org/hoffmann-planetary-futures/home"
+  },
+  {
+   "lead_id": "16624a3cd069",
+   "outcome": "REJECTED - NOT A LEGITIMATE OPPORTUNITY",
+   "reason": "Organiser's page charges an application fee for the funded seats (\"A single USD 17.99 application automatically considers you for both funded categories.\"), the page header says $19.99, shows \"Deadline for funded application seats 25 Feb 2027\" next to \"Applications are now closed\", and also sells paid guaranteed passes.",
+   "page": "https://one-future.org/switzerland2027"
+  },
+  {
+   "lead_id": "b6fbd91a219a",
+   "outcome": "VERIFICATION REQUIRED"
+  },
+  {
+   "lead_id": "c07659b86534",
+   "outcome": "VERIFICATION REQUIRED"
+  },
+  {
+   "lead_id": "ff49db645952",
+   "outcome": "VERIFICATION REQUIRED"
+  },
+  {
+   "lead_id": "d290a4020b66",
+   "outcome": "OFFICIAL SOURCE FOUND",
+   "page": "https://youth.europa.eu/solidarity/young-people/volunteering_en"
+  },
+  {
+   "lead_id": "71b7ed44b657",
+   "outcome": "VERIFICATION REQUIRED"
+  },
+  {
+   "lead_id": "64ab7bc0e033",
+   "outcome": "VERIFICATION REQUIRED"
+  },
+  {
+   "lead_id": "d99f1eb29402",
+   "outcome": "VERIFICATION REQUIRED"
+  },
+  {
+   "lead_id": "023321e14500",
+   "outcome": "VERIFICATION REQUIRED"
+  },
+  {
+   "lead_id": "2e10b5d1f15f",
+   "outcome": "UNDER REVIEW"
+  }
+ ],
+ "blocked": [
+  {
+   "url": "https://www.afdb.org/en/news-and-events",
+   "what": "HTTP 403 to the gate reader"
+  },
+  {
+   "url": "https://www.undp.org/youth",
+   "what": "HTTP 403 to the gate reader"
+  },
+  {
+   "url": "https://www.unaoc.org/what-we-do/",
+   "what": "HTTP 403 to the gate reader"
+  },
+  {
+   "url": "https://www.afreximbank.com/news-and-events/",
+   "what": "HTTP 403 to the gate reader"
+  },
+  {
+   "url": "https://www.emdgroup.com/en/research/open-innovation/innovation-cup",
+   "what": "HTTP 403 to the gate reader (Merck Innovation Cup official page)"
+  },
+  {
+   "url": "https://act.one.org/survey/champions-application-2027-africa",
+   "what": "HTTP 403 to the gate reader (ONE Champions form)"
+  },
+  {
+   "url": "https://opportunitiesforyouth.org/2026/12/05/call-for-applications-fully-funded-african-migration-health-policy-dialogue-and-training-workshop-addis-ababa-march-2027/",
+   "what": "HTTP 403; no organiser page found by search"
+  }
+ ],
  "source_proposals": [],
- "notes": "Evidence: GLC and Nasser patches written from gate-read pages. HSC evidence skipped: the gate-read HSC page (hsc27youth) shows no criteria or funding text; stored sources not readable for quotes. "
+ "notes": "Evidence: GLC and Nasser patches written from gate-read pages. HSC evidence skipped: the gate-read HSC page (hsc27youth) shows no criteria or funding text; stored sources not readable for quotes. No new records: no lead reached an organiser's page showing an open, funded, DRC-eligible call. Evidence patches for GLC and Nasser only (GLC cycle closed 2026-11-05; funding only for winning teams; nationality UNKNOWN). ICANN89 Policy Forum is alumni-only per icann.org and already stored as icann-fellowship (no change). Hoffmann excluded for 10-15 years experience requirement. One Future Conference has a fee and contradictory deadline/closed notice. European Solidarity Corps: page says volunteers are 18-30 and reside in EU 'and other countries covered'; DRC position not read (country list page not found), travel/accommodation/food covered per page. ONE Champions Africa deadline reported as 30 Nov 2026 by aggregator only (official form 403). UN Youth Affairs page read (200): no open call seen. UNV conditions-service read: age 18-80 only, no youth programme detail; watchlist not resolved. Global Shapers not tried. Search phrases: 2 of 8 run (en, fr); results only aggregator/unofficial (Youth Global Forum Paris 2027, Forum Jeunes Autonomes Paris, Sir Cyril Taylor program closed 19 Nov 2026), none verified. GLC funding block omitted: funding applies only to winning teams (St. Gallen 2027) and conflicts with stored coverage; judge to review stored coverage."
 }

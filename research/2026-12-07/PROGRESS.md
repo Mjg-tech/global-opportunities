@@ -54,3 +54,6 @@ December 2026, so the monthly audit (`Audit 2026-12`) is due after the final res
   J3 = scouts A+B (3 records, 4 lead exclusions), J4 = scouts C+D (2 records, 5 lead exclusions), J5 = scout E.
 - Order: scout E + J1, then J2 + J3, then J4 + J5 (two subagents at a time). Judges read pages with the gate's own
   reader (`oplib.fetch` + `visible_lines`), so their quotes pass `judge.py apply`.
+- 12:55 Scout E returned (first pass): 0 new records, evidence-only patches global-leadership-challenge-2026 and
+  nasser-fellowship-international-leadership, 12 lead outcomes (1 exclusion, 1 rejection). Only 2 of 8 phrases run and
+  Global Shapers not tried: scout E sent back to finish them (appending to the same E.json).
