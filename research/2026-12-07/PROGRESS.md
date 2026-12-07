@@ -73,3 +73,5 @@ December 2026, so the monthly audit (`Audit 2026-12`) is due after the final res
   fee, kectil eligibility_reason contradicts the new UNKNOWN criteria; mozilla: employment criterion quote, language
   requirement (FAQ: run in English), airfare "Paid directly" stronger than the page), 4 lead exclusions CONFIRMED.
   J5 started. The orchestrator makes the correction pass on fortis/kectil/mozilla in `scouts/A.json` (re-judged in J6).
+- 13:50 Judge J4 returned: humanresponse ACCEPT, mastercard-foundation-associates-program DOWNGRADE (potential issue: age
+  18-35 from aggregators, organiser FAQ PDF says 18-34), 5 lead exclusions CONFIRMED. 20 quotes found.
