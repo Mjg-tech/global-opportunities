@@ -1,0 +1,247 @@
+{
+ "month": "2026-12",
+ "audited_on": "2026-12-07",
+ "note": "Verdicts by two audit workers (A1: rejected:no_opportunity_word, A2: rejected:not_opportunity), each page opened with the repository reader; three A1 items re-read by the orchestrator. lesopportunites.com job pages render no article body to the reader, so their job-vacancy verdicts rest on the page title and listing.",
+ "items": [
+  {
+   "id": "92a087918246",
+   "verdict": "CORRECT",
+   "note": "Travel information page for visitors to the SADC region, no programme or call.",
+   "page": "https://www.sadc.int/pages/travel-sadc-region"
+  },
+  {
+   "id": "2434b55057ba",
+   "verdict": "CORRECT",
+   "note": "Aggregator roundup of 207 regular UNICEF job vacancies (not an internship or young-professional scheme); regular paid jobs are out of scope.",
+   "page": "https://www.lesopportunites.com/opportunite/afrique/avis-de-recrutement/droit/207-postes-vacants-a-pourvoir-au-sein-du-fonds-des-nations-unies-pour-lenfance-unicef/"
+  },
+  {
+   "id": "52bcfb522661",
+   "verdict": "CORRECT",
+   "note": "SEO article on online French courses (free to 15 USD/month), no specific programme, deadline or certificate offer; applicant already speaks French.",
+   "page": "https://www.lesopportunites.com/opportunite/france/formation/langue-litterature/cours-de-francais-en-ligne-ouverts-aux-personnes-agees-de-18-a-65-ans-et-plus/"
+  },
+  {
+   "id": "e35e7ca850c6",
+   "verdict": "CORRECT",
+   "note": "Co-creation residence for francophone Canada/Belgium/France film producer-writer duos with a produced feature or series, fee 275 CAD/175 EUR per duo, deadline 8 Dec 2026; profile cannot enter.",
+   "page": "https://www.wbi.be/fr/actualites/appel-candidatures-residence-cocreation-canada-france-belgique"
+  },
+  {
+   "id": "6da0cfc51ba0",
+   "verdict": "CORRECT",
+   "note": "SADC news item about partners reaffirming commitment, not a call.",
+   "page": "https://www.sadc.int/latest-news/sadc-development-partners-reaffirm-commitment-regional-integration-and-sustainable"
+  },
+  {
+   "id": "a86a331e7cc7",
+   "verdict": "CORRECT",
+   "note": "SADC pillar topic page on standards and quality infrastructure, no call.",
+   "page": "https://www.sadc.int/pillars/standards-quality-infrastructure"
+  },
+  {
+   "id": "e036c76500f7",
+   "verdict": "CORRECT",
+   "note": "EAC press release of 3 December 2026 on ambassadors presenting their credentials to the Secretary General; no call (page re-read by the orchestrator on 7 December 2026).",
+   "page": "https://www.eac.int/press-releases/151-international-relations/3640-eac-secretary-general-receives-credentials-from-two-ambassadors,-holds-talks-with-swiss-envoy-and-unep-representative"
+  },
+  {
+   "id": "521763e587ce",
+   "verdict": "CORRECT",
+   "note": "OIF news item on two new observer members, no call.",
+   "page": "https://www.francophonie.org/deux-nouveaux-membres-observateurs-rejoignent-loif-8780"
+  },
+  {
+   "id": "323c7b39a7ea",
+   "verdict": "CORRECT",
+   "note": "SADC news item on anti-money-laundering cooperation, not a call.",
+   "page": "https://www.sadc.int/latest-news/sadc-strengthens-regional-cooperation-combat-money-laundering-terrorist-and"
+  },
+  {
+   "id": "232861547fa1",
+   "verdict": "CORRECT",
+   "note": "EAC press release on the EACJ 25th anniversary, not an opportunity.",
+   "page": "https://www.eac.int/press-releases/3616-a-quarter-century-of-regional-justice-eacj-turns-25-and-charts-its-next-chapter"
+  },
+  {
+   "id": "3cab634bfea4",
+   "verdict": "CORRECT",
+   "note": "COMESA regular General Service GS6 secretary job vacancy (posted 19/11/2026), not an internship or young-professional scheme.",
+   "page": "https://www.comesa.int/secretary-gs6/"
+  },
+  {
+   "id": "2dad89e731f0",
+   "verdict": "CORRECT",
+   "note": "SADC youth pillar topic page, no application call found on it.",
+   "page": "https://www.sadc.int/pillars/youth-development-empowerment"
+  },
+  {
+   "id": "8d634c7e4e19",
+   "verdict": "FALSE_EXCLUSION",
+   "note": "Free UNICEF Agora online courses with free certificates, self-paced and open now; the organiser's site says 'Free and open to all' (agora.unicef.org, read 7 December 2026). In scope like the stored free-MOOC records. Rejected by the title filter for having no opportunity word.",
+   "page": "https://agora.unicef.org/"
+  },
+  {
+   "id": "372f40b12b02",
+   "verdict": "CORRECT",
+   "note": "FAO Chad call for expressions of interest to select an NGO/national institution for a service contract (tender), not for individuals.",
+   "page": "https://www.lesopportunites.com/opportunite/tchad/appel-doffres/prestation-de-service/fao-tchad-lance-un-appel-a-manifestation-dinteret-pour-la-selection-dune-ong-ou-institution-nationale-chargee-devaluer-la-qualite-sanitaire-et-nutritionnelle-de-la-spiruline/"
+  },
+  {
+   "id": "e744c1d7ffb8",
+   "verdict": "CORRECT",
+   "note": "YALI blog story about an entrepreneur; the page has no application, deadline or call (re-read by the orchestrator on 7 December 2026).",
+   "page": "https://yali.state.gov/shes-helping-mothers-access-affordable-mobile-ultrasounds/"
+  },
+  {
+   "id": "1c05452eda54",
+   "verdict": "CORRECT",
+   "note": "UN Youth Office Spanish home page (language switch link), general page with no call.",
+   "page": "https://www.un.org/youthaffairs/es"
+  },
+  {
+   "id": "0aea7f04c1b0",
+   "verdict": "CORRECT",
+   "note": "OIF call funding artists' mobility and cultural goods circulation (initiatives 1 Mar-30 Jun 2027, deadline 18 Dec 2026) targets artists/cultural projects, not this profile (business graduate, no arts practice).",
+   "page": "https://www.francophonie.org/appel-projet-mobilite-des-artistes-et-circulation-des-biens-culturels-8794"
+  },
+  {
+   "id": "d1d5fcafee6e",
+   "verdict": "CORRECT",
+   "note": "COMESA regular General Service GS7 job vacancy, not an internship or young-professional scheme (same call as GS6).",
+   "page": "https://www.comesa.int/senior-secretary-gs7/"
+  },
+  {
+   "id": "5656cf121f8a",
+   "verdict": "CORRECT",
+   "note": "SADC pillar topic page on environment and climate change, no call.",
+   "page": "https://www.sadc.int/pillars/environment-climate-change"
+  },
+  {
+   "id": "d5dcc013c9ad",
+   "verdict": "CORRECT",
+   "note": "YALI webinar already streamed live on 11 June 2026, before the audit window; event recap.",
+   "page": "https://yali.state.gov/yali-sports-webinar-the-business-of-sport-from-fan-to-professional-2026/"
+  },
+  {
+   "id": "3c9506dca913",
+   "verdict": "CORRECT",
+   "note": "Regular paid job vacancy with a Chad/Niger-based employer (not an internship or young-professional scheme); listing page shows no scheme details.",
+   "page": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/sciences-de-leducation/world-vision-tchad-recrute-un-ip-education-child-protection-facilitator-h-f-base-a-benoye-moundou/"
+  },
+  {
+   "id": "52f9a97f037e",
+   "verdict": "CORRECT",
+   "note": "Consultancy RFP (procurement), submission deadline 19 November 2026.",
+   "page": "https://www.comesa.int/csm-rfp-2026-047-consultancy-services-to-develop-the-comesa-communications-strategy/"
+  },
+  {
+   "id": "d678f9d999b9",
+   "verdict": "CORRECT",
+   "note": "Regular paid job vacancy with a Chad/Niger-based employer (not an internship or young-professional scheme); listing page shows no scheme details. Page body not rendered by the reader.",
+   "page": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/logistique/catholic-relief-services-programme-du-tchad-recrute-un-charge-de-transport-base-a-adre/"
+  },
+  {
+   "id": "464082aaaebb",
+   "verdict": "CORRECT",
+   "note": "National UN Volunteer post requiring Beninese nationality or legal residence/refugee status in Benin; DRC applicant cannot enter.",
+   "page": "https://www.lesopportunites.com/opportunite/benin/volontaires/commerce/le-programme-des-volontaires-des-nations-unies-vnu-recrute-une-assistante-a-lengagement-client-au-benin/"
+  },
+  {
+   "id": "8d72198e3630",
+   "verdict": "CORRECT",
+   "note": "Regular paid job vacancy with a Chad/Niger-based employer (not an internship or young-professional scheme); listing page shows no scheme details.",
+   "page": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/economie/world-vision-tchad-recrute-un-dmeal-officer-h-f-base-a-benoye-moundou/"
+  },
+  {
+   "id": "fa575b22502e",
+   "verdict": "CORRECT",
+   "note": "Individual consultant RFP (procurement), submission deadline 8 December 2026.",
+   "page": "https://www.comesa.int/rfp-individual-consultant-end-term-review-of-the-raeresa-strategic-plan-2017-2026/"
+  },
+  {
+   "id": "91db3ebfd3da",
+   "verdict": "CORRECT",
+   "note": "Local private-company gardener job in N'Djamena, not an opportunity in scope.",
+   "page": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/agriculture/une-entreprise-de-la-place-basee-a-ndjamena-lance-un-recrutement-pour-le-poste-de-jardinier-paysagiste-h-f/"
+  },
+  {
+   "id": "30eb190f4d36",
+   "verdict": "CORRECT",
+   "note": "Roundup of paid job listings (e.g. EBRD, deadlines Dec 9-10), not a single opportunity; aggregator list.",
+   "page": "https://opportunitydesk.org/2026/12/03/23-job-opportunities-across-various-sectors/"
+  },
+  {
+   "id": "577ff240cc7d",
+   "verdict": "CORRECT",
+   "note": "Promotional article about a CV generator, not an opportunity.",
+   "page": "https://afri-carrieres.com/creer-un-cv-avec-kleva/"
+  },
+  {
+   "id": "d4fcba740a9f",
+   "verdict": "CORRECT",
+   "note": "Regular paid job vacancy with a Chad/Niger-based employer (not an internship or young-professional scheme); listing page shows no scheme details.",
+   "page": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/administration/catholic-relief-services-programme-du-tchad-recrute-02-charges-de-ladministration-bases-a-adre-et-abeche/"
+  },
+  {
+   "id": "0861922f0bcf",
+   "verdict": "CORRECT",
+   "note": "Same fellowship as the Opportunity Desk post: reserved for recent PhD graduates of UT Austin (deadline 15 Jan 2027); profile has no doctorate. Own page returned 403.",
+   "page": "https://opportunitiesforyouth.org/2026/11/20/clements-archer-national-security-policy-postdoctoral-fellowship-2027-2029-earn-an-80000-stipend-through-a-fully-funded-two-year-policy-fellowship-in-washington-d-c/"
+  },
+  {
+   "id": "03281d46b321",
+   "verdict": "CORRECT",
+   "note": "Call for expressions of interest to road-haulage companies (procurement), not a scheme for individuals.",
+   "page": "https://www.lesopportunites.com/opportunite/tchad/appel-doffres/chauffeur/le-ciaud-lance-un-avis-dappel-a-manifestation-dinteret-au-tchad-pour-selectionner-des-transporteurs-routiers-charges-de-lacheminement-de-marchandises-par-camions-gros-porteu/"
+  },
+  {
+   "id": "1e4dde09d79e",
+   "verdict": "CORRECT",
+   "note": "Page states 'you must have completed your doctorate at UT Austin by August 2027'; profile has a bachelor's only (deadline 15 Jan 2027).",
+   "page": "https://opportunitydesk.org/2026/11/21/clements-archer-national-security-policy-postdoctoral-fellowship-2027-2028/"
+  },
+  {
+   "id": "6f87b3da4d80",
+   "verdict": "UNCLEAR",
+   "note": "Procurement internship in N'Djamena, but the reader returned no article body, so requirements (likely Chadian residents/recent graduates) and deadline could not be read.",
+   "page": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/achat-transport/catholic-relief-services-programme-du-tchad-recrute-une-stagiaire-aux-achats-basee-a-ndjamena/"
+  },
+  {
+   "id": "54533ba8c47b",
+   "verdict": "CORRECT",
+   "note": "Answers to bidders' questions on a construction tender (procurement).",
+   "page": "https://www.lesopportunites.com/opportunite/tchad/appel-doffres/construction/consultez-les-reponses-aux-questions-des-soumissionnaires-concernant-lappel-doffres-national-de-catholic-relief-services-crs-pour-la-realisation-dinfrastructures-dans-la-p/"
+  },
+  {
+   "id": "559240bfcb18",
+   "verdict": "CORRECT",
+   "note": "Regular paid job vacancy with a Chad/Niger-based employer (not an internship or young-professional scheme); listing page shows no scheme details.",
+   "page": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/administration/catholic-relief-services-programme-du-tchad-recrute-une-assistante-administratifve-basee-a-amzoer/"
+  },
+  {
+   "id": "9efde73b0fe2",
+   "verdict": "CORRECT",
+   "note": "Regular UNICEF staff vacancy (child protection specialist, Niamey), senior paid job not entry-level scheme.",
+   "page": "https://www.lesopportunites.com/opportunite/niger/avis-de-recrutement/developpement-international/lunicef-recrute-une-responsable-de-la-protection-de-lenfance-pour-son-bureau-base-a-niamey-au-niger/"
+  },
+  {
+   "id": "b367f436d8b3",
+   "verdict": "UNCLEAR",
+   "note": "Title says 2-year postdoctoral fellowship (profile has no doctorate) but opportunitiesforyouth.org and cdc.gov both returned 403 to every reader, so criteria could not be read.",
+   "page": "https://opportunitiesforyouth.org/2026/12/01/cdc-prevention-effectiveness-fellowship-2027-fully-funded-2-year-postdoctoral-fellowship-in-the-united-states/"
+  },
+  {
+   "id": "614a0dbf017e",
+   "verdict": "CORRECT",
+   "note": "Eugen Ionescu scholarship is for doctoral students and teacher-researchers of AUF member institutions; profile is not a doctoral student or researcher (deadline 15 Dec 2026).",
+   "page": "https://jeunesse.francophonie.org/opportunites-jeunesse/item/bourses-de-recherche-doctorale-et-postdoctorale-eugen-ionescu-2026-2027"
+  },
+  {
+   "id": "76d08c4d948e",
+   "verdict": "UNCLEAR",
+   "note": "Canada Summer Jobs page returned 403 to all readers; the programme is a Canadian wage subsidy for employers and could not be checked for non-resident youth eligibility.",
+   "page": "https://opportunitiesforyouth.org/2026/12/01/canada-summer-jobs-program-paid-summer-work-experience-for-youth-aged-15-30-across-canada/"
+  }
+ ]
+}

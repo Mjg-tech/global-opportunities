@@ -100,3 +100,6 @@ December 2026, so the monthly audit (`Audit 2026-12`) is due after the final res
 ## Next
 - Monthly audit: re-check the A1/A2 items decided without opening the page, merge into
   `reports/audit-2026-12-verdicts.json`, `audit.py record --month 2026-12`, commit `Audit 2026-12`, then COMPLETE.md.
+- 15:00 Monthly audit: verdicts merged into `reports/audit-2026-12-verdicts.json` (36 CORRECT, 3 UNCLEAR, 1
+  FALSE_EXCLUSION: UNICEF Agora free courses), `audit.py record --month 2026-12` -> `reports/audit-2026-12.md`: 5% and 0%,
+  no stratum above 10%, sources: nothing to change. Committed as `Audit 2026-12`.

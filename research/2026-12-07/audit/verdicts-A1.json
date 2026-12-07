@@ -39,8 +39,8 @@
   {
    "id": "e036c76500f7",
    "verdict": "CORRECT",
-   "note": "EAC press release about ambassadors presenting credentials, not an opportunity (by title/type; page not read in full).",
-   "page": "https://www.eac.int/press-releases/151-international-relations/3640-eac-secretary-general-receives-credentials-from-three-ambassadors,-reaffirms-commitment-to-stronger-partnerships"
+   "note": "EAC press release of 3 December 2026 on ambassadors presenting their credentials to the Secretary General; no call (page re-read by the orchestrator on 7 December 2026).",
+   "page": "https://www.eac.int/press-releases/151-international-relations/3640-eac-secretary-general-receives-credentials-from-two-ambassadors,-holds-talks-with-swiss-envoy-and-unep-representative"
   },
   {
    "id": "521763e587ce",
@@ -75,8 +75,8 @@
   {
    "id": "8d634c7e4e19",
    "verdict": "FALSE_EXCLUSION",
-   "note": "Free UNICEF Agora online courses with free certificate, open to anyone worldwide with no prerequisite, self-paced and ongoing (open now); in scope as free training with certificate.",
-   "page": "https://www.lesopportunites.com/opportunite/afrique/formation/achat-transport/cours-en-ligne-gratuits-de-lunicef-agora-avec-certificats-2026/"
+   "note": "Free UNICEF Agora online courses with free certificates, self-paced and open now; the organiser's site says 'Free and open to all' (agora.unicef.org, read 7 December 2026). In scope like the stored free-MOOC records. Rejected by the title filter for having no opportunity word.",
+   "page": "https://agora.unicef.org/"
   },
   {
    "id": "372f40b12b02",
@@ -87,7 +87,7 @@
   {
    "id": "e744c1d7ffb8",
    "verdict": "CORRECT",
-   "note": "YALI blog profile of a Ugandan entrepreneur, a story not a call (by title/type; page not read in full).",
+   "note": "YALI blog story about an entrepreneur; the page has no application, deadline or call (re-read by the orchestrator on 7 December 2026).",
    "page": "https://yali.state.gov/shes-helping-mothers-access-affordable-mobile-ultrasounds/"
   },
   {
