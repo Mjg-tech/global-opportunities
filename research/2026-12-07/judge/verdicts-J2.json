@@ -210,6 +210,67 @@
           "quote": "Avoir entre 18 à 35 ans et être un homme/ une femme congolais(e)"
         }
       ]
+    },
+    {
+      "id": "stipendium-hungaricum-2027",
+      "decision": "DOWNGRADE",
+      "reason": "The new deadline_text matches the official pages read today (home page: 2027/28 application 'will open soon', 2026/27 closed; news of 26 November 2026; the Apply page still shows the 2026 timeline), and the free application, the nomination rule and the HUF 43,700 (about EUR 110) stipend are confirmed. But the DRC position cannot be re-read: the Sending Partners page loads its country list by script (no country names in its text) and the 2026/27 call PDF does not decode to text for the checker, so the claim that the DRC is a sending partner rests on an earlier reading. Labels are kept; a potential issue is added.",
+      "evidence": [
+        {
+          "url": "https://stipendiumhungaricum.hu/",
+          "quote": "Application is closed for the 2026/27 academic year."
+        },
+        {
+          "url": "https://stipendiumhungaricum.hu/news/stipendium-hungaricum-scholarship-applications-opening-soon/",
+          "quote": "Applications for the 2027/2028 Stipendium Hungaricum Scholarship Programme will open soon. Stay tuned!"
+        },
+        {
+          "url": "https://stipendiumhungaricum.hu/apply/",
+          "quote": "No, the online application (registration) and the participation in the admission examinations is free of charge."
+        },
+        {
+          "url": "https://stipendiumhungaricum.hu/apply/",
+          "quote": "Yes, only the nominated applicants can proceed with their applications."
+        },
+        {
+          "url": "https://stipendiumhungaricum.hu/about/",
+          "quote": "monthly amount of HUF 43,700 (cca EUR 110) contribution to the living expenses in Hungary"
+        }
+      ],
+      "changes": {
+        "potential_issues": "The DRC's place on the Sending Partners list could not be re-read on 7 December 2026: the partners page shows its countries only through a script and the 2026/27 call PDF is the only cited source that names the DRC. Confirm that the DRC is listed when the 2027/28 call is published."
+      }
+    },
+    {
+      "id": "ebuteli-fellowship",
+      "decision": "ACCEPT",
+      "reason": "The official sixth-edition call (dated 19 October 2026) read today supports every changed line: deadline Friday 30 October 2026 at 23:59 Kinshasa time, the three research pillars, the original concept note distinct from study work, full-time availability from November 2026, an allowance with no amount, six fellows a year, and a written test then an interview; DRC nationals aged 18-30 with a relevant degree are the target. The ebuteli.org home page (latest items 27 November and 3 December 2026) shows no seventh call, so UPCOMING with an empty deadline stands.",
+      "evidence": [
+        {
+          "url": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises",
+          "quote": "jusqu’au vendredi 30 octobre 2026 à 23h59’ (heure de Kinshasa)"
+        },
+        {
+          "url": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises",
+          "quote": "Couvrir, autant que possible, des thématiques en rapport avec les trois piliers de recherche d’Ebuteli : politique nationale, gouvernance économique et violence armée."
+        },
+        {
+          "url": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises",
+          "quote": "Être disponible à temps plein pour commencer la sixième édition du programme, prévue en novembre 2026."
+        },
+        {
+          "url": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises",
+          "quote": "Allocation financière : chaque fellow reçoit une allocation financière pour couvrir les frais liés à la participation au programme."
+        },
+        {
+          "url": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises",
+          "quote": "Ce programme accueille six jeunes chercheuses et chercheurs chaque année, à raison de trois fellows par semestre."
+        },
+        {
+          "url": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises",
+          "quote": "Seules les personnes présélectionnées seront contactées pour la suite du processus, qui comprend un test écrit puis un entretien."
+        }
+      ]
     }
   ],
   "lead_outcomes": []

@@ -61,3 +61,7 @@ December 2026, so the monthly audit (`Audit 2026-12`) is due after the final res
   reserved, or for other audiences). `judge/input-J5.json` built (2 evidence patches, 2 lead exclusions). J2 started.
 - 13:15 Judge J1 returned: 12 verdicts (9 ACCEPT, 3 DOWNGRADE: eu-delegation, obama, sciences-po; potential_issues/action
   only), 48 quotes all found by `judge.py verify`. J3 (scouts A+B) started.
+- 13:25 Judge J2 returned: 11 verdicts (6 ACCEPT, 4 DOWNGRADE: mcf-cambridge, mandela-washington, stipendium-hungaricum
+  (potential_issues only) and 1 RETURN: internet-society-fellowship-2027 (timeline wording and review dates changed,
+  enrolment closed 22 Nov so the action is stale). 47 quotes found. J4 (scouts C+D) started. The orchestrator corrects
+  the ISOC patch in `scouts/orchestrator.json`; it is re-judged in J5 together with scout E.
