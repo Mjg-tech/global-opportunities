@@ -1,1 +1,131 @@
-{"channel":"D","records":[],"lead_outcomes":[],"blocked":[],"source_proposals":[],"notes":""}
+{
+ "channel": "D",
+ "records": [
+  {
+   "id": "mastercard-foundation-associates-program",
+   "evidence": {
+    "criteria": [
+     {
+      "criterion": "nationality",
+      "requirement": "Open to young people across Africa; no country list on the page",
+      "applicant": "Nationality recorded: Democratic Republic of the Congo.",
+      "assessment": "UNKNOWN",
+      "missing": "A sentence or list naming the DRC (or all African nationalities) for the roles open to a DRC resident",
+      "quote": "Applications are currently open to Mastercard Foundation Alumni and young people across Africa .",
+      "page": "https://mastercardfdn.org/en/mastercard-foundation-associates-program-for-associates/"
+     },
+     {
+      "criterion": "residence",
+      "requirement": "Apply only for roles based in the applicant's country of residence, or for remote roles",
+      "applicant": "Resident in the Democratic Republic of the Congo.",
+      "assessment": "UNKNOWN",
+      "missing": "Whether any role based in the DRC, or any remote role open to DRC residents, is currently posted",
+      "quote": "Please apply for roles based only in your country of residence or remote roles.",
+      "page": "https://mastercardfdn.org/en/mastercard-foundation-associates-program-for-associates/"
+     }
+    ],
+    "funding": [
+     {
+      "item": "daily_allowance",
+      "arrangement": "Covered through an allowance",
+      "amount": "",
+      "currency": "",
+      "conditions": "Stipend for the duration of the internship; no amount stated on this page",
+      "quote": "A stipend is provided for the duration of the internship.",
+      "page": "https://mastercardfdn.org/en/mastercard-foundation-associates-program-for-associates/"
+     }
+    ],
+    "out_of_pocket": "Unknown / Not specified",
+    "cycles": []
+   },
+   "eligibility_for_me": "INSUFFICIENT INFORMATION",
+   "eligibility_reason": "The official page says applications are open to young people across Africa and to apply for roles in the country of residence or remote roles; it does not name the DRC, and it is not confirmed that a DRC-based or remote role is open to a DRC resident."
+  }
+ ],
+ "lead_outcomes": [
+  {
+   "lead_id": "54b9fc8ffbcd",
+   "outcome": "REJECTED - NOT A LEGITIMATE OPPORTUNITY",
+   "reason": "The page is a news item about an award to a network member, not a call for applications. 'NGN member Emmanuel Adegboye has received the Early-Stage Investor of the Year Award at the 2026 Africa Early Stage Investor Summit (AESIS)'. Related finding: the Ibrahim Leadership Fellowships need a master's and 7 years of experience (see notes).",
+   "page": "https://mo.ibrahim.foundation/news/2026/ngn-member-emmanuel-adegboye-named-early-stage-investor-year-aesis-2026"
+  },
+  {
+   "lead_id": "90fa5671da3c",
+   "outcome": "EXCLUDED - CONFIRMED INELIGIBLE",
+   "reason": "ESA page: 'As long as you are a citizen of an ESA Member State , Associate Member State or Cooperating State and are a student, preferably in your final or second-to-last year of a university course at Master’s level, you are eligible to apply for the ESA Internship Programme.' The profile is DRC national and not recorded as enrolled.",
+   "page": "https://www.esa.int/articles/careers/careers/student-internships-frequently-asked-questions"
+  },
+  {
+   "lead_id": "a7090d23bbc0",
+   "outcome": "EXCLUDED - CONFIRMED INELIGIBLE",
+   "reason": "Skoll Centre FAQ: 'candidates must have a minimum of three years of experience building and leading a social venture, with demonstrated evidence of significant social impact.' The profile records under one year of internships and no business.",
+   "page": "https://www.skollcentre.org/scholarship-faqs"
+  },
+  {
+   "lead_id": "350caa2342fd",
+   "outcome": "VERIFICATION REQUIRED",
+   "reason": "Aggregator says deadline 24 Jan 2027 but the official Qualcomm page (.md) says 'Registrations are closed for this year. Stay tuned for 2027.'",
+   "page": "https://www.qualcomm.com/company/locations/africa/qualcomm-make-in-africa.md"
+  },
+  {
+   "lead_id": "6376363396d6",
+   "outcome": "UNDER REVIEW",
+   "reason": "Official Merck page returned 403; secondary sources give 31 Jan 2027 and conflicting eligibility (PhD vs broader). Profile is not enrolled; needs a browser read of the official eligibility."
+  },
+  {
+   "lead_id": "f3de69d4cd6c",
+   "outcome": "UNDER REVIEW",
+   "reason": "Programme is for businesses (African-registered EO businesses per secondary sources; deadline 4 Jan 2027 reported). Profile has no registered business. Official call text not read this cycle."
+  },
+  {
+   "lead_id": "9391ad6dc3f1",
+   "outcome": "UNDER REVIEW",
+   "reason": "Duplicate of lead f3de69d4cd6c (same AESPP Business Innovation Programme); aggregator only; for businesses, profile has none."
+  },
+  {
+   "lead_id": "102c1b5e0cdd",
+   "outcome": "OFFICIAL SOURCE FOUND",
+   "page": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/"
+  },
+  {
+   "lead_id": "1e5dcd364d85",
+   "outcome": "UNDER REVIEW",
+   "reason": "Official 2026 call (previous cycle) limits it to citizens or residents of Zimbabwe, Malawi and Tanzania; 2027 deadline reported as 29 Nov 2026, already passed. 2027 official page not read."
+  },
+  {
+   "lead_id": "bf95d5560a22",
+   "outcome": "UNDER REVIEW",
+   "reason": "Official Royal Society page returned 403. Aggregator: nominations for scientists based in Africa in biological or physical sciences, deadline 19 Feb 2027; likely not a fit for the profile but not confirmed on the organiser page."
+  },
+  {
+   "lead_id": "89a54b138a62",
+   "outcome": "UNDER REVIEW",
+   "reason": "Aggregator says all Oxford MBA applicants are eligible; official SBS page returned 403. Tied to MBA admission; not confirmed."
+  },
+  {
+   "lead_id": "dddb72a0a5d0",
+   "outcome": "UNDER REVIEW",
+   "reason": "Not read beyond the aggregator title (research prize for scholars and practitioners); out of budget; official page not found."
+  }
+ ],
+ "blocked": [
+  {
+   "url": "https://royalsociety.org/grants/africa-prize/",
+   "what": "HTTP 403 to automated reader"
+  },
+  {
+   "url": "https://www.emdgroup.com/en/research/open-innovation/innovation-cup/application",
+   "what": "HTTP 403 to automated reader; WebFetch rate-limited"
+  },
+  {
+   "url": "https://www.sbs.ox.ac.uk/oxford-experience/scholarships-and-funding/said-future-leaders-scholarships",
+   "what": "HTTP 403 to automated reader"
+  },
+  {
+   "url": "https://www.qualcomm.com/company/locations/africa/qualcomm-make-in-africa",
+   "what": "JavaScript shell for the repository reader; only the .md variants were readable"
+  }
+ ],
+ "source_proposals": [],
+ "notes": "Ibrahim Leadership Fellowships 2027 (not stored, closed 20 Nov 2026): official page https://mo.ibrahim.foundation/fellowships requires a master's degree, minimum 7 years' relevant experience, under 40; profile cannot meet it; no record written. Search phrases (8, four languages) found no open 2027 programme that fits: nearly all were closed, business-only or already stored. Unread leads: Rhodes prize, Royal Society (403), Merck (403). Mastercard Associates evidence patch is evidence-only; last_verified untouched. No new records. Reserved-record note: tony-elumelu 2026 cycle closed 1 Mar 2026 per secondary sources; jim-leech 2027 cohort open per aggregator, no deadline seen."
+}

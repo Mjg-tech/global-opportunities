@@ -88,7 +88,9 @@
       "page": "https://humanresponse.eu/applications1/"
      }
     ]
-   }
+   },
+   "eligibility_for_me": "INSUFFICIENT INFORMATION",
+   "eligibility_reason": "The applications page states no nationality rule, so the DRC position is not settled. The Licence's ECTS equivalence, an accepted English test score (none recorded, mandatory unless exempt) and a valid passport (not recorded) are also unknown."
   }
  ],
  "lead_outcomes": [
@@ -97,9 +99,111 @@
    "outcome": "EXCLUDED - CONFIRMED INELIGIBLE",
    "page": "https://beittrust.org.uk/scholarships/",
    "reason": "The organiser's page states under Eligibility Requirements: \"Are nationals of Zambia, Zimbabwe, or Malawi.\" The profile is a DRC national. Window: opens 1 December 2026, closes 12 February 2027."
+  },
+  {
+   "lead_id": "1aa877064f32",
+   "outcome": "EXCLUDED - CONFIRMED INELIGIBLE",
+   "page": "https://www.wbi.be/fr/actualites/stage-wbi-cherche-candidates-stage-commission-europeenne",
+   "reason": "The organiser's page states: \"Le.la candidat.e doit être résident.e belge.\" The profile is a DRC resident."
+  },
+  {
+   "lead_id": "aebadcabc2d7",
+   "outcome": "VERIFICATION REQUIRED",
+   "reason": "The organiser's AfDB vacancy page returned HTTP 403 to automated readers; only the aggregator page was read, and it states the master's application deadline as 17 November 2026, which has passed. Reported by secondary sources only. Needs a browser check of afdb.org for any later round."
+  },
+  {
+   "lead_id": "df737c1762c1",
+   "outcome": "VERIFICATION REQUIRED",
+   "reason": "Same AfDB-Shanghai Ocean University 2027 call (bachelor's track, which the profile does not need); official afdb.org page not readable (HTTP 403) and the aggregator deadline of mid-November 2026 has passed."
+  },
+  {
+   "lead_id": "0ed1cb20bfd3",
+   "outcome": "VERIFICATION REQUIRED",
+   "reason": "Only the aggregator page was read: it lists PhD and Postdoctoral levels and a deadline of 7 December 2026 (today). The organiser's site digispaceafrica.org was read only as a home page without call details."
+  },
+  {
+   "lead_id": "2aa3ca1b2c34",
+   "outcome": "VERIFICATION REQUIRED",
+   "reason": "Official Yale MacMillan Center page for the Visiting African Scholars Fellowship could not be read (fellowships page links it; no eligibility or deadline text retrieved). Aggregator and Yale job board only show it opened 17 November 2026 for AY 2027-28, which suggests an academic-appointment fellowship. Not read, so no eligibility judged."
+  },
+  {
+   "lead_id": "8fe918dad649",
+   "outcome": "VERIFICATION REQUIRED",
+   "reason": "Duplicate of the Yale Visiting African Scholars Fellowship lead; official terms not read."
+  },
+  {
+   "lead_id": "b25de5a4f2dc",
+   "outcome": "VERIFICATION REQUIRED",
+   "reason": "Official Georgetown LAWA page not read this cycle; the title flags a women-only programme, which the profile (gender not recorded) cannot settle. Not excluded without the organiser's page."
+  },
+  {
+   "lead_id": "18a0ff7900a8",
+   "outcome": "VERIFICATION REQUIRED",
+   "reason": "Official Elevate Africa site unreachable (no HTTP response). Secondary sources describe a mid-career leadership fellowship for professionals with about 10-15 years of experience, with a reported close of 3 January 2027; the profile has under one year of experience. Reported by secondary sources only; not excluded."
+  },
+  {
+   "lead_id": "58fd575d9d3a",
+   "outcome": "OFFICIAL SOURCE FOUND",
+   "page": "https://www.ohchr.org/en/about-us/fellowship-programmes/call-applications-ohchr-minorities-fellowship-program-2027",
+   "reason": "Official OHCHR call page exists but returns HTTP 403 to both readers. Search snippet (not page text read by me) says deadline 31 January 2027 and that applicants must belong to a minority; the profile does not record minority membership. Browser check needed."
+  },
+  {
+   "lead_id": "246bfd9d6c3b",
+   "outcome": "VERIFICATION REQUIRED",
+   "reason": "Official CRASSH page returned HTTP 403. Only the aggregator was read: it says applicants should have a PhD awarded at least five years earlier (deadline 22 January 2027), which the profile lacks. Reported by secondary sources only, so not excluded."
+  },
+  {
+   "lead_id": "4808dac5ccdf",
+   "outcome": "VERIFICATION REQUIRED",
+   "reason": "Same AfDB 2027 scholarship call (aggregator in French); official afdb.org pages return HTTP 403 and the reported mid-November 2026 deadlines have passed. Reported by secondary sources only."
   }
  ],
- "blocked": [],
+ "blocked": [
+  {
+   "url": "https://globallocal-erasmusmundus.eu/",
+   "what": "no HTTP response to either reader (GLOCAL pages)"
+  },
+  {
+   "url": "https://www.afdb.org/en/vacancy/2027-african-development-bank-group-shanghai-ocean-98320",
+   "what": "HTTP 403 to automated readers"
+  },
+  {
+   "url": "https://www.ohchr.org/en/about-us/fellowship-programmes/call-applications-ohchr-minorities-fellowship-program-2027",
+   "what": "HTTP 403 to both readers"
+  },
+  {
+   "url": "https://www.crassh.cam.ac.uk/fellowships/visiting-fellowships/",
+   "what": "HTTP 403"
+  },
+  {
+   "url": "https://www.dundee.ac.uk/study/international/scholarships",
+   "what": "HTTP 403 (Africa masters scholarship, aggregators say deadline 31 January 2027)"
+  },
+  {
+   "url": "https://www.daad.de/en/study-and-research-in-germany/scholarships/",
+   "what": "HTTP 403 / 503"
+  },
+  {
+   "url": "https://auf.org/",
+   "what": "HTTP 403"
+  },
+  {
+   "url": "https://erasmus-plus.ec.europa.eu/news",
+   "what": "HTTP 403"
+  },
+  {
+   "url": "https://www.unesco.org/en/fellowships",
+   "what": "no HTTP response"
+  },
+  {
+   "url": "https://www.chevening.org/scholarships/",
+   "what": "no response to the gate reader; WebFetch read the page but it gives no dates"
+  },
+  {
+   "url": "https://site.unibo.it/grenfin-emjm/en/notice_for_admission-grenfin-emjm-25-26_en-last-signed.pdf/@@download/file/AvvisoLM-GrEnFIn-EMJM-27-28_EN-2-PROT.pdf",
+   "what": "PDF is not readable by the gate reader and WebFetch safety check was rate-limited; no GrEnFIn evidence written"
+  }
+ ],
  "source_proposals": [],
- "notes": ""
+ "notes": "Evidence patch written only for humanresponse (all quotes passed gatecheck on humanresponse.eu/applications1/; nationality is NOT STATED on that page). GrEnFIn and GLOCAL evidence not written: PDF unreadable for the gate / site unreachable. GLODEP: web search found no GLODEP programme page, nothing recorded. GLOBAL COOP (27 Jan 2027 13:00 Paris) runs on the EPOG application platform; epog.eu/admission-and-scholarships/admission/ read today confirms 'The deadline is January 27, 2027 at 13:00 (Paris time)' for the 2-year programme; already covered by stored epog-jm-erasmus-mundus-2027 (orchestrator may add Global Coop keywords). EMMIE (Erasmus Mundus impact entrepreneurship): official ULiege page says 'Applications are currently closed... next recruitment should take place in 2027'; not open, no record. GLOBED (education policy, deadline reported 12 Feb 2027) not business-related; not recorded. Beit Trust excluded (Zambia, Zimbabwe, Malawi nationals only). No new records: every open lead either failed the official-page test or was blocked. Searches in en, fr, pt, es done; Spanish and Portuguese results gave only closed 2026-27 calls (AECID Africa-Med closed 15 July 2026)."
 }

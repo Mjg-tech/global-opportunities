@@ -39,6 +39,10 @@ December 2026, so the monthly audit (`Audit 2026-12`) is due after the final res
 - 08:10 `scouts/orchestrator.json` written: 23 patches (steps 2-3), `judge.py check` 0 blocked, 3 review (fee-present on
   NOHA, Sciences Po, Gates: stored fees, unchanged). Scout D started 08:02.
 
+- Judge J1 (orchestrator.json, 23 patches) started 08:20 on the full model, input `judge/input-J1.json`.
+- Scout C returned 08:26: evidence patch humanresponse-erasmus-mundus-humanitarian-2027, 12 lead outcomes (2 exclusions).
+- Scout D returned 08:27: evidence patch mastercard-foundation-associates-program, 12 lead outcomes (1 rejection, 2 exclusions).
+
 ## Next
-- Scouts C and D running; then E and an evidence helper (NOHA and AUC evidence blocks -> merged into orchestrator.json); then D, E. Finish re-verification (gates, isoc, maastricht, mcf-cambridge, eiffel,
+- Scout E; J1 running. Then judges for A-E; then D, E. Finish re-verification (gates, isoc, maastricht, mcf-cambridge, eiffel,
   MWF, YALI, UN YPP, orange corners, stipendium hungaricum) and write scouts/orchestrator.json.
