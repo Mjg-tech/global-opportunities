@@ -11,7 +11,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NOT CURRENTLY OPEN",
       "score": 85,
       "flags": [],
@@ -27,12 +27,15 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NOT CURRENTLY OPEN",
       "score": 80,
       "flags": [],
       "reviewed_on": "2026-11-24",
-      "official_page": "https://www.turkiyeburslari.gov.tr/announcements/ytb-islamic-development-bank-isdb-joint-scholarship-program-2026-applicaiton-period-122"
+      "official_page": "https://www.turkiyeburslari.gov.tr/announcements/ytb-islamic-development-bank-isdb-joint-scholarship-program-2026-applicaiton-period-122",
+      "also_seen_in": [
+        "Opportunities for Africans"
+      ]
     },
     {
       "id": "240032f729ef",
@@ -59,46 +62,12 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NOT CURRENTLY OPEN",
       "score": 78,
       "flags": [],
       "reviewed_on": "2026-12-02",
       "official_page": "https://jeunesse.francophonie.org/opportunites-jeunesse/item/appel"
-    },
-    {
-      "id": "1aa877064f32",
-      "title": "Stage | WBI cherche des candidat.e.s pour un stage à la Commission européenne",
-      "url": "https://www.wbi.be/fr/actualites/stage-wbi-cherche-candidates-stage-commission-europeenne",
-      "source": "Wallonie-Bruxelles International - Actualités (stages, bourses)",
-      "source_tier": 1,
-      "language": "fr",
-      "published": "",
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
-      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
-      "score": 73,
-      "flags": [],
-      "exclusion_reason": "The organiser's page states: \"Le.la candidat.e doit être résident.e belge.\" The profile is a DRC resident.",
-      "exclusion_page": "https://www.wbi.be/fr/actualites/stage-wbi-cherche-candidates-stage-commission-europeenne",
-      "reviewed_on": "2026-12-07"
-    },
-    {
-      "id": "54b9fc8ffbcd",
-      "title": "1 December 2026 NGN member Emmanuel Adegboye named Early-Stage Investor of the Year at AESIS 2026",
-      "url": "https://mo.ibrahim.foundation/news/2026/ngn-member-emmanuel-adegboye-named-early-stage-investor-year-aesis-2026",
-      "source": "Mo Ibrahim Foundation - News and calls",
-      "source_tier": 1,
-      "language": "en",
-      "published": "",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-06",
-      "status": "REJECTED - NOT A LEGITIMATE OPPORTUNITY",
-      "score": 73,
-      "flags": [],
-      "exclusion_reason": "The page is a news item about an award to a network member, not a call for applications. 'NGN member Emmanuel Adegboye has received the Early-Stage Investor of the Year Award at the 2026 Africa Early Stage Investor Summit (AESIS)'. Related finding: the Ibrahim Leadership Fellowships need a master's and 7 years of experience (see notes).",
-      "exclusion_page": "https://mo.ibrahim.foundation/news/2026/ngn-member-emmanuel-adegboye-named-early-stage-investor-year-aesis-2026",
-      "reviewed_on": "2026-12-07"
     },
     {
       "id": "dddb72a0a5d0",
@@ -109,11 +78,14 @@
       "language": "en",
       "published": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "UNDER REVIEW",
       "score": 65,
       "flags": [],
-      "reviewed_on": "2026-12-07"
+      "reviewed_on": "2026-12-07",
+      "also_seen_in": [
+        "Opportunity Desk"
+      ]
     },
     {
       "id": "64ab7bc0e033",
@@ -124,12 +96,13 @@
       "language": "en",
       "published": "2026-12-05",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "VERIFICATION REQUIRED",
       "score": 65,
       "flags": [],
       "also_seen_in": [
-        "Opportunities for Africans"
+        "Opportunities for Africans",
+        "Opportunity Desk"
       ],
       "reviewed_on": "2026-12-07"
     },
@@ -166,23 +139,6 @@
       "official_page": "https://www.africafc.org/careers"
     },
     {
-      "id": "8a6193dc7b44",
-      "title": "The Beit Trust Postgraduate Scholarships 2027/2028 for study in South Africa & the United Kingdom (Fully Funded)",
-      "url": "https://www.opportunitiesforafricans.com/beit-trust-postgraduate-scholarships-2027-2028/",
-      "source": "Opportunities for Africans",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-12-02",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
-      "score": 65,
-      "flags": [],
-      "exclusion_reason": "The organiser's page states under Eligibility Requirements: \"Are nationals of Zambia, Zimbabwe, or Malawi.\" The profile is a DRC national. Window: opens 1 December 2026, closes 12 February 2027.",
-      "exclusion_page": "https://beittrust.org.uk/scholarships/",
-      "reviewed_on": "2026-12-07"
-    },
-    {
       "id": "18a0ff7900a8",
       "title": "Appel à candidatures – Programme de Bourse Elevate Africa Fellowship",
       "url": "https://www.lesopportunites.com/opportunite/afrique/bourses/recherche-innovationdeveloppt/appel-a-candidatures-programme-de-bourse-elevate-africa-fellowship/",
@@ -195,28 +151,6 @@
       "status": "VERIFICATION REQUIRED",
       "score": 65,
       "flags": [],
-      "reviewed_on": "2026-12-07"
-    },
-    {
-      "id": "55d71c33d423",
-      "title": "UNESCO-Equatorial Guinea Fellowship Programme for Young Women Scientists in Africa 2027 (up to $50,000)",
-      "url": "https://opportunitydesk.org/2026/12/01/unesco-equatorial-guinea-fellowship-programme-for-young-women-scientists-in-africa-2027/",
-      "source": "Opportunity Desk",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-12-01",
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-03",
-      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
-      "score": 65,
-      "flags": [
-        "check:gender-term:Women"
-      ],
-      "also_seen_in": [
-        "Opportunities for Africans"
-      ],
-      "exclusion_reason": "The organiser's call (2026 edition page; the 2027 call page was not found) states: 'Must hold a PhD in the field of life sciences.' and 'Please note that only Governments of African Member States , in consultation with their National Commissions can submit applications.' The profile has a bachelor's degree and the route is government nomination only.",
-      "exclusion_page": "https://www.unesco.org/en/articles/2026-call-applications-unesco-equatorial-guinea-fellowship-programme-young-women-scientists-africa",
       "reviewed_on": "2026-12-07"
     },
     {
@@ -334,6 +268,104 @@
       "official_page": "https://opportunitydesk.org/2026/11/11/afdb-group-shou-scholarship-masters-degree-program-2027/"
     },
     {
+      "id": "f77d5870bd30",
+      "title": "OpenAI Foundation Fellowship 2027",
+      "url": "https://opportunitydesk.org/2026/12/07/openai-foundation-fellowship-2027/",
+      "source": "Opportunity Desk",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "595472794e4e",
+      "title": "Appel à candidatures – Programme de Bourses du gouvernement chinois aux étudiants étrangers (Bourses entièrement financées)",
+      "url": "https://www.lesopportunites.com/opportunite/chine/bourses/formation/appel-a-candidatures-programme-de-bourses-du-gouvernement-chinois-aux-etudiants-etrangers-bourses-entierement-financees/",
+      "source": "Opportunites du Monde",
+      "source_tier": 3,
+      "language": "fr",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "4e5eed7dbb99",
+      "title": "KINDLING Global Summit 2027 in Malaysia (Fully Funded)",
+      "url": "https://opportunitiescorners.com/kindling-global-summit-2027/",
+      "source": "Opportunities Corners",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "4113f675caa4",
+      "title": "Cambridge Digital Minds Fellowship 2027 (Funded)",
+      "url": "https://opportunitydesk.org/2026/12/07/cambridge-digital-minds-fellowship-2027/",
+      "source": "Opportunity Desk",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "2d24b065f9e2",
+      "title": "Bourses d’études entièrement financées 2027-2028 de la Banque Islamique de Développement (BID) – 4 programmes ouverts aux étudiants internationaux",
+      "url": "https://www.lesopportunites.com/opportunite/asie/bourses/formation/bourses-detudes-entierement-financees-2027-2028-de-la-banque-islamique-de-developpement-bid-4-programmes-ouverts-aux-etudiants-internationaux/",
+      "source": "Opportunites du Monde",
+      "source_tier": 3,
+      "language": "fr",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "13a0af549e17",
+      "title": "Bolsas Erasmus Mundus 2027 para fazer mestrado na Europa com tudo pago",
+      "url": "https://partiuintercambio.org/bolsas-erasmus-mundus-para-fazer-mestrado-na-europa/",
+      "source": "Partiu Intercambio",
+      "source_tier": 3,
+      "language": "pt",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "135954fecdd2",
+      "title": "Bolsas de estudo para fazer intercâmbio gratuito e estudar fora para brasileiros em 2027",
+      "url": "https://partiuintercambio.org/bolsas-de-estudo-2026-intercambio-gratuito/",
+      "source": "Partiu Intercambio",
+      "source_tier": 3,
+      "language": "pt",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
       "id": "cda38dfe0764",
       "title": "Bezos Scholars Program 2027: Applications Now Open for Young Leaders and Educators Driving Community Change",
       "url": "https://opportunitiesforyouth.org/2026/12/06/bezos-scholars-program-2027-applications-now-open-for-young-leaders-and-educators-driving-community-change/",
@@ -362,26 +394,6 @@
       "flags": []
     },
     {
-      "id": "6a028a9d1d33",
-      "title": "Fulbright UK Summer Institutes 2027 in the United Kingdom | Fully Funded",
-      "url": "https://oyaop.com/opportunity/exchange-programs/fulbright-uk-summer-institutes-2027-in-the-united-kingdom-fully-funded/",
-      "source": "OYA Opportunities",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-12-06",
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
-      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
-      "score": 60,
-      "flags": [
-        "recurring:seen-before"
-      ],
-      "seen_before": "68ae5926432a",
-      "exclusion_reason": "Organiser's page states: \"We require all applicants for our UK Summer Institutes Programme to be U.S. citizens.\" The applicant is a DRC national.",
-      "exclusion_page": "https://fulbright.org.uk/our-programmes/undergraduate-and-pre-university-programmes/uk-summer-institutes/",
-      "reviewed_on": "2026-12-07"
-    },
-    {
       "id": "5e48da8caa39",
       "title": "Global UGRAD 2027–2028 in the USA | Fully Funded",
       "url": "https://oyaop.com/opportunity/scholarships-and-fellowships/global-ugrad-2027-2028-in-the-usa-fully-funded/",
@@ -390,7 +402,7 @@
       "language": "en",
       "published": "2026-12-06",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -404,7 +416,7 @@
       "language": "en",
       "published": "2026-12-06",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -418,7 +430,7 @@
       "language": "en",
       "published": "2026-12-05",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -432,7 +444,7 @@
       "language": "fr",
       "published": "2026-12-05",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -465,7 +477,7 @@
       "language": "en",
       "published": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -479,7 +491,7 @@
       "language": "en",
       "published": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -493,7 +505,7 @@
       "language": "en",
       "published": "2026-12-05",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -507,7 +519,7 @@
       "language": "en",
       "published": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -549,7 +561,7 @@
       "language": "en",
       "published": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 60,
       "flags": [
@@ -615,7 +627,7 @@
       "language": "en",
       "published": "2026-12-03",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -790,23 +802,6 @@
       "status": "NEW",
       "score": 60,
       "flags": []
-    },
-    {
-      "id": "16624a3cd069",
-      "title": "One Future Conference Switzerland 2027 (Fully Funded)",
-      "url": "https://opportunitiescorners.com/one-future-conference-switzerland-2027/",
-      "source": "Opportunities Corners",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-29",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-12-03",
-      "status": "REJECTED - NOT A LEGITIMATE OPPORTUNITY",
-      "score": 60,
-      "flags": [],
-      "reviewed_on": "2026-12-07",
-      "exclusion_reason": "Organiser's page charges an application fee for the funded seats (\"A single USD 17.99 application automatically considers you for both funded categories.\"), the page header says $19.99, shows \"Deadline for funded application seats 25 Feb 2027\" next to \"Applications are now closed\", and also sells paid guaranteed passes.",
-      "exclusion_page": "https://one-future.org/switzerland2027"
     },
     {
       "id": "9dae5ac01ca9",
@@ -1048,23 +1043,6 @@
       "also_seen_in": [
         "OYA Opportunities"
       ]
-    },
-    {
-      "id": "a7090d23bbc0",
-      "title": "Skoll Scholarship 2027–2028 at the University of Oxford: MBA Scholarship for Social Entrepreneurs, Innovators and Global Changemakers",
-      "url": "https://opportunitiesforyouth.org/2026/11/23/the-skoll-scholarship-empowering-social-entrepreneurs-to-lead-change-at-oxford/",
-      "source": "Opportunities for Youth",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-23",
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-11-23",
-      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
-      "score": 60,
-      "flags": [],
-      "reviewed_on": "2026-12-07",
-      "exclusion_reason": "Skoll Centre FAQ: 'candidates must have a minimum of three years of experience building and leading a social venture, with demonstrated evidence of significant social impact.' The profile records under one year of internships and no business.",
-      "exclusion_page": "https://www.skollcentre.org/scholarship-faqs"
     },
     {
       "id": "7eac4a79c03d",
@@ -1591,23 +1569,6 @@
       "last_seen": "2026-11-13"
     },
     {
-      "id": "ad341943162f",
-      "title": "Switzer Fellowship 2027: $18,000 Environmental Leadership Fellowship for Graduate Students in the United States",
-      "url": "https://opportunitiesforyouth.org/2026/11/13/2027-switzer-fellowship-in-the-usa-18000-award-for-environmental-leaders/",
-      "source": "Opportunities for Youth",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-13",
-      "first_seen": "2026-11-13",
-      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
-      "score": 60,
-      "flags": [],
-      "last_seen": "2026-11-13",
-      "exclusion_reason": "Organiser's page: 'Applicants must be enrolled in an accredited graduate institution in the United States or U.S. territories.' and 'international students are ineligible'; the profile is DRC resident and not enrolled.",
-      "exclusion_page": "https://switzernetwork.org/become-fellow/",
-      "reviewed_on": "2026-12-07"
-    },
-    {
       "id": "18609da22e53",
       "title": "RC Trust Internship 2027 in Germany (Fully Funded)",
       "url": "https://opportunitiescorners.com/rc-trust-internship-2027/",
@@ -1851,10 +1812,13 @@
       "language": "en",
       "published": "2026-12-05",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 58,
-      "flags": []
+      "flags": [],
+      "also_seen_in": [
+        "Opportunity Desk"
+      ]
     },
     {
       "id": "350caa2342fd",
@@ -2411,24 +2375,6 @@
       "last_seen": "2026-11-06"
     },
     {
-      "id": "f22d8bda4926",
-      "title": "The FirstRand Oxford Blavatnik School of Government Scholarship 2027/2028 for a Master of Public Policy at the University of Oxford (Fully Funded)",
-      "url": "https://www.opportunitiesforafricans.com/the-firstrand-oxford-blavatnik-school-of-government-scholarship-2027-2028-for-a-master-of-public-policy/",
-      "source": "Opportunities for Africans",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-04",
-      "first_seen": "2026-11-05",
-      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
-      "score": 55,
-      "flags": [],
-      "last_seen": "2026-11-05",
-      "review_note": "excluded - confirmed ineligible proposed but not confirmed by the judge",
-      "reviewed_on": "2026-12-07",
-      "exclusion_reason": "Oxford Blavatnik School of Government funding page states for this award: \"Eligibility : Those ordinarily resident in South Africa will be considered.\" The applicant resides in the DRC.",
-      "exclusion_page": "https://www.bsg.ox.ac.uk/study/mpp/mpp-fees-and-funding"
-    },
-    {
       "id": "b6fbd91a219a",
       "title": "New Generation Leaders Summit 2027 in Thailand (Fully Funded)",
       "url": "https://opportunitiescorners.com/new-generation-leaders-summit-2027-in-thailand/",
@@ -2666,7 +2612,7 @@
       "status": "NEW",
       "score": 55,
       "flags": [],
-      "last_seen": "2026-12-06"
+      "last_seen": "2026-12-07"
     },
     {
       "id": "1ee5a9b9cfb1",
@@ -2791,24 +2737,6 @@
       "score": 55,
       "flags": [],
       "last_seen": "2026-12-04"
-    },
-    {
-      "id": "cf982339968d",
-      "title": "Mozilla Foundation Fellowships 2027-2028 (up to $125,000)",
-      "url": "https://opportunitydesk.org/2026/10/29/mozilla-foundation-fellowships-2027-2028/",
-      "source": "Opportunity Desk",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-10-29",
-      "first_seen": "2026-10-30",
-      "status": "NEW",
-      "also_seen_in": [
-        "Opportunities for Africans",
-        "OYA Opportunities"
-      ],
-      "score": 55,
-      "flags": [],
-      "last_seen": "2026-10-30"
     },
     {
       "id": "a753aa8c6e8d",
@@ -3062,7 +2990,7 @@
       ],
       "score": 55,
       "flags": [],
-      "last_seen": "2026-10-26"
+      "last_seen": "2026-12-07"
     },
     {
       "id": "cf1029038aff",
@@ -3270,46 +3198,35 @@
       "last_seen": "2026-10-23"
     },
     {
-      "id": "d4026e0129b2",
-      "title": "Bolsas para estudar Direito no exterior: conheça as principais oportunidades",
-      "url": "https://partiuintercambio.org/bolsas-para-estudar-direito-no-exterior/",
-      "source": "Partiu Intercambio",
-      "source_tier": 3,
-      "language": "pt",
-      "published": "2026-10-22",
-      "first_seen": "2026-10-22",
-      "status": "NEW",
-      "score": 55,
-      "flags": [],
-      "last_seen": "2026-11-21"
-    },
-    {
-      "id": "7775ef94a5fa",
-      "title": "CDC Public Health Informatics Fellowship Program 2027",
-      "url": "https://opportunitydesk.org/2026/10/21/cdc-public-health-informatics-fellowship-program-2027/",
+      "id": "c0a196815338",
+      "title": "WIPO Young Experts Program (YEP) 2027 (Funded)",
+      "url": "https://opportunitydesk.org/2026/12/07/wipo-young-experts-program-2027/",
       "source": "Opportunity Desk",
       "source_tier": 3,
       "language": "en",
-      "published": "2026-10-21",
-      "first_seen": "2026-10-22",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
       "status": "NEW",
-      "score": 55,
+      "score": 53,
       "flags": [],
-      "last_seen": "2026-10-22"
+      "also_seen_in": [
+        "Opportunities for Africans"
+      ]
     },
     {
-      "id": "6d526c7c54a6",
-      "title": "LPI Summer Internship 2027 in United States (Fully Funded)",
-      "url": "https://opportunitiescorners.com/lpi-summer-internship-2027/",
-      "source": "Opportunities Corners",
+      "id": "a411cb5592fd",
+      "title": "Inscrivez-vous pour participer gratuitement au webinaire sur le Programme des Volontaires des Nations Unies (VNU) et les formations en ligne",
+      "url": "https://www.lesopportunites.com/opportunite/afrique/formation/communication/inscrivez-vous-pour-participer-gratuitement-au-webinaire-sur-le-programme-des-volontaires-des-nations-unies-vnu-et-les-formations-en-ligne/",
+      "source": "Opportunites du Monde",
       "source_tier": 3,
-      "language": "en",
-      "published": "2026-10-22",
-      "first_seen": "2026-10-22",
+      "language": "fr",
+      "published": "2026-12-07",
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-07",
       "status": "NEW",
-      "score": 55,
-      "flags": [],
-      "last_seen": "2026-10-22"
+      "score": 53,
+      "flags": []
     },
     {
       "id": "c4b59c3e2e24",
@@ -3320,7 +3237,7 @@
       "language": "en",
       "published": "2026-12-05",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -3334,10 +3251,13 @@
       "language": "en",
       "published": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 53,
-      "flags": []
+      "flags": [],
+      "also_seen_in": [
+        "Opportunity Desk"
+      ]
     },
     {
       "id": "64509a8fa416",
@@ -3348,7 +3268,7 @@
       "language": "en",
       "published": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -3535,7 +3455,7 @@
       "language": "en",
       "published": "2026-12-03",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 53,
       "flags": [],
@@ -3718,23 +3638,6 @@
       "status": "NEW",
       "score": 53,
       "flags": []
-    },
-    {
-      "id": "080bc27d836e",
-      "title": "Hoffmann Leaders for Planetary Futures 2027 | World Economic Forum",
-      "url": "https://oyaop.com/opportunity/conferences/hoffmann-leaders-for-planetary-futures-2027-world-economic-forum/",
-      "source": "OYA Opportunities",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-29",
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-12-03",
-      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
-      "score": 53,
-      "flags": [],
-      "exclusion_reason": "Organiser's page: \"For leaders with 10-15 years of experience who already lead work, people or ideas from research, business, finance, policy, civil society, Indigenous people's and local communities.\" Profile records under one year of internships.",
-      "exclusion_page": "https://initiatives.weforum.org/hoffmann-planetary-futures/home",
-      "reviewed_on": "2026-12-07"
     },
     {
       "id": "b4138327165c",
@@ -4108,23 +4011,6 @@
       "status": "NEW",
       "score": 53,
       "flags": []
-    },
-    {
-      "id": "90fa5671da3c",
-      "title": "ESA Student Internship Programme 2027: Apply for Paid International Space Sector Internship Opportunities Across Science, Engineering, IT, Business and More",
-      "url": "https://opportunitiesforyouth.org/2026/11/19/esa-student-internship-programme-2027-apply-for-paid-international-space-sector-internship-opportunities-across-science-engineering-it-business-and-more/",
-      "source": "Opportunities for Youth",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-19",
-      "first_seen": "2026-11-19",
-      "last_seen": "2026-11-19",
-      "status": "EXCLUDED - CONFIRMED INELIGIBLE",
-      "score": 53,
-      "flags": [],
-      "exclusion_reason": "ESA page: 'As long as you are a citizen of an ESA Member State , Associate Member State or Cooperating State and are a student, preferably in your final or second-to-last year of a university course at Master’s level, you are eligible to apply for the ESA Internship Programme.' The profile is DRC national and not recorded as enrolled.",
-      "exclusion_page": "https://www.esa.int/articles/careers/careers/student-internships-frequently-asked-questions",
-      "reviewed_on": "2026-12-07"
     },
     {
       "id": "75a93ab1d438",
@@ -4601,7 +4487,7 @@
       "status": "NEW",
       "score": 48,
       "flags": [],
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "also_seen_in": [
         "Opportunities Corners",
         "OYA Opportunities"
@@ -5128,34 +5014,6 @@
       "last_seen": "2026-10-23"
     },
     {
-      "id": "ceabd19f584c",
-      "title": "Simons Foundation Fellows-to-Faculty Program 2027",
-      "url": "https://opportunitydesk.org/2026/10/21/simons-foundation-fellows-to-faculty-program-2027/",
-      "source": "Opportunity Desk",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-10-21",
-      "first_seen": "2026-10-22",
-      "status": "NEW",
-      "score": 48,
-      "flags": [],
-      "last_seen": "2026-10-22"
-    },
-    {
-      "id": "36abe11574f2",
-      "title": "Appel à candidatures – Programme de Renforcement des capacités de 200 Agents Techniciens Réseaux, Télécommunications et Technologies de l’Information (IT)",
-      "url": "https://www.lesopportunites.com/opportunite/guinee/formation/informatique-electronique/appel-a-candidatures-programme-de-renforcement-des-capacites-de-200-agents-techniciens-reseaux-telecommunications-et-technologies-de-linformation-it/",
-      "source": "Opportunites du Monde",
-      "source_tier": 3,
-      "language": "fr",
-      "published": "2026-10-22",
-      "first_seen": "2026-10-22",
-      "status": "NEW",
-      "score": 48,
-      "flags": [],
-      "last_seen": "2026-10-22"
-    },
-    {
       "id": "cffeff5d0dd4",
       "title": "Final Call : Application for the Opportunity Desk Impact Challenge (ODIC) 2026 is Closing Soon!",
       "url": "https://opportunitydesk.org/2026/12/04/final-call-applications-for-the-opportunity-desk-impact-challenge-odic-2026-are-closing-soon/",
@@ -5164,7 +5022,7 @@
       "language": "en",
       "published": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -5178,7 +5036,7 @@
       "language": "en",
       "published": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -5276,7 +5134,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -5869,11 +5727,14 @@
       "language": "en",
       "published": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 40,
       "flags": [
         "audience:level-only:Researchers"
+      ],
+      "also_seen_in": [
+        "Opportunity Desk"
       ]
     },
     {
@@ -5885,7 +5746,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5899,7 +5760,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5943,7 +5804,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -5957,7 +5818,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -6035,7 +5896,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-25",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -6123,7 +5984,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -6151,7 +6012,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -6165,7 +6026,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -6179,7 +6040,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -6235,7 +6096,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -6291,7 +6152,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -6381,7 +6242,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -6409,7 +6270,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NOT CURRENTLY OPEN",
       "score": 40,
       "flags": [],
@@ -6806,23 +6667,6 @@
       "last_seen": "2026-10-23"
     },
     {
-      "id": "8b9825b55f89",
-      "title": "Call for Proposals: Commonwealth Blue Charter Incubator Round II (up to £50,000)",
-      "url": "https://opportunitydesk.org/2026/10/22/commonwealth-blue-charter-incubator-round-ii/",
-      "source": "Opportunity Desk",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-10-22",
-      "first_seen": "2026-10-22",
-      "status": "NEW",
-      "also_seen_in": [
-        "Opportunities for Africans"
-      ],
-      "score": 40,
-      "flags": [],
-      "last_seen": "2026-10-22"
-    },
-    {
       "id": "55a2aff2ccc0",
       "title": "Stage à l’UNICEF – Section SBC (plusieurs Stagiaires), Yaoundé, Douala, Buea, Maroua, Bertoua et Ngaoundéré au Cameroun, 6 mois (temps plein)",
       "url": "https://www.lesopportunites.com/opportunite/cameroun/stages/anthropologie/stage-a-lunicef-section-sbc-plusieurs-stagiaires-yaounde-douala-buea-maroua-bertoua-et-ngaoundere-au-cameroun-6-mois-temps-plein/",
@@ -7094,7 +6938,7 @@
       "language": "en",
       "published": "2026-12-05",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 25,
       "flags": [
@@ -7193,7 +7037,7 @@
       "language": "en",
       "published": "2026-12-05",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 23,
       "flags": [
@@ -7429,7 +7273,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-06",
+      "last_seen": "2026-12-07",
       "status": "NEW",
       "score": 15,
       "flags": [
