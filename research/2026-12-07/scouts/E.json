@@ -1,0 +1,106 @@
+{
+ "channel": "E",
+ "records": [
+  {
+   "id": "global-leadership-challenge-2026",
+   "evidence": {
+    "criteria": [
+     {
+      "criterion": "education",
+      "requirement": "Enrolled in a Master's or PhD, or a young professional aged 21-30 who has finished undergraduate studies",
+      "applicant": "Bachelor's in business administration, 2024.",
+      "assessment": "MET",
+      "quote": "You have finished your undergraduate studies.",
+      "page": "https://www.leadership-challenge.org/applynow"
+     },
+     {
+      "criterion": "age",
+      "requirement": "Young professionals aged 21 to 30",
+      "applicant": "Recorded only as under 30.",
+      "assessment": "UNKNOWN",
+      "missing": "exact age (21 or older?) and the date the limit is counted on",
+      "quote": "You are a student (currently enrolled in a Masters or a PhD programme ) or a young professional (aged between 21-30 years ).",
+      "page": "https://www.leadership-challenge.org/applynow"
+     },
+     {
+      "criterion": "nationality",
+      "requirement": "Applications welcomed from around the world; no country list read",
+      "applicant": "DR Congo national.",
+      "assessment": "UNKNOWN",
+      "missing": "a sentence naming the DRC or all countries as eligible",
+      "quote": "We welcome applications from around the world and from all academic disciplines.",
+      "page": "https://www.leadership-challenge.org/applynow"
+     }
+    ],
+    "funding": [
+     {
+      "item": "airfare",
+      "arrangement": "Partially covered",
+      "amount": "",
+      "currency": "",
+      "conditions": "Only for the four winning teams invited to the St. Gallen Symposium, April 2027; the December challenge is virtual-capable",
+      "quote": "As Leaders of Tomorrow, their expenses for travel and accommodation will be fully covered.",
+      "page": "https://www.leadership-challenge.org/applynow"
+     }
+    ],
+    "out_of_pocket": "Unknown",
+    "cycles": [
+     {
+      "cycle": "2026",
+      "state": "HISTORICAL CYCLE",
+      "opens_on": "2026-09-29",
+      "deadline": "2026-11-05",
+      "quote": "Application Closes: 5 November 2026",
+      "page": "https://www.leadership-challenge.org/applynow"
+     }
+    ]
+   }
+  },
+  {
+   "id": "nasser-fellowship-international-leadership",
+   "evidence": {
+    "criteria": [
+     {
+      "criterion": "nationality",
+      "requirement": "Open to youth from all countries",
+      "applicant": "DR Congo national.",
+      "assessment": "MET",
+      "quote": "Nationality: The fellowship is open to youth from all countries worldwide.",
+      "page": "https://nasseryouthmovement.net/Criteria"
+     },
+     {
+      "criterion": "age",
+      "requirement": "18 to 40 years",
+      "applicant": "Recorded as under 30.",
+      "assessment": "UNKNOWN",
+      "missing": "exact age (18 or older?) and the date the limit is counted on",
+      "quote": "Age Group: Applicants must be aged between 18 and 40 years.",
+      "page": "https://nasseryouthmovement.net/Criteria"
+     },
+     {
+      "criterion": "residence",
+      "requirement": "Not resident in Egypt",
+      "applicant": "Resident in the DRC.",
+      "assessment": "MET",
+      "quote": "Not resident in Egypt",
+      "page": "https://nasseryouthmovement.net/Criteria"
+     },
+     {
+      "criterion": "language",
+      "requirement": "English proficiency",
+      "applicant": "English is listed among languages; level not recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "English proficiency level",
+      "quote": "Language: Proficiency in English is required, as it is the official language of the fellowship.",
+      "page": "https://nasseryouthmovement.net/Criteria"
+     }
+    ],
+    "cycles": []
+   }
+  }
+ ],
+ "lead_outcomes": [],
+ "blocked": [],
+ "source_proposals": [],
+ "notes": "Evidence: GLC and Nasser patches written from gate-read pages. HSC evidence skipped: the gate-read HSC page (hsc27youth) shows no criteria or funding text; stored sources not readable for quotes. "
+}

@@ -1,1 +1,51 @@
-{"records": [], "lead_outcomes": []}
+{
+  "records": [
+    {
+      "id": "african-union-commission-internship-programme",
+      "decision": "ACCEPT",
+      "reason": "Posting Req 1506 is still live today with End Date December 31, 2026; unpaid/self-funded, AU-member nationality (DR Congo listed) and the 22-32 age range all match the record.",
+      "evidence": [
+        {
+          "url": "https://jobs.au.int/job/Internship-Program/1506-en_US",
+          "quote": "End Date: December 31, 2026"
+        },
+        {
+          "url": "https://jobs.au.int/job/Internship-Program/1506-en_US",
+          "quote": "The AU will have no financial obligation towards interns - travel arrangements and cost of accommodation and living expenses will be the responsibility of the interns."
+        },
+        {
+          "url": "https://jobs.au.int/job/Internship-Program/1506-en_US",
+          "quote": "Be nationals of a Member State of the African Union."
+        },
+        {
+          "url": "https://au.int/en/member_states/countryprofiles2",
+          "quote": "Democratic Republic of Congo"
+        }
+      ]
+    },
+    {
+      "id": "african-union-youth-volunteer-corps",
+      "decision": "ACCEPT",
+      "reason": "No AU-YVC call is open today (careers posting unavailable, programme page only says to watch for a call); last call 26 March-26 April 2026, stipend plus return ticket and the experience requirement match the record.",
+      "evidence": [
+        {
+          "url": "https://jobs.au.int/job/African-Union-Youth-Volunteer-Corps-%28AU-YVC%29/2949-en_US",
+          "quote": "You can't view this job because it's not available at this time."
+        },
+        {
+          "url": "https://au.int/en/volunteer/african-union-youth-volunteer-corps",
+          "quote": "please be on the lookout for an advertised Call for Applications on the AU Careers page and official social media platforms."
+        },
+        {
+          "url": "https://au.int/en/pressreleases/20260326/au-launches-call-applications-13th-cohort-au-youth-volunteer-corps",
+          "quote": "All applications must be submitted by April 26, 2026, at 11:59 p.m. EAT"
+        },
+        {
+          "url": "https://au.int/en/pressreleases/20260326/au-launches-call-applications-13th-cohort-au-youth-volunteer-corps",
+          "quote": "Financial Support: A monthly stipend to cover living expenses and a separation allowance upon successful completion."
+        }
+      ]
+    }
+  ],
+  "lead_outcomes": []
+}
