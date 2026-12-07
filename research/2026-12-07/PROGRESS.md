@@ -86,3 +86,13 @@ December 2026, so the monthly audit (`Audit 2026-12`) is due after the final res
   (20 items, rejected:not_opportunity), from `reports/audit-2026-12-sample.json` (drawn with --today 2026-12-07).
   Audit workers start after J6 and the GLC re-read; their parts go to `audit/verdicts-A1.json` and `audit/verdicts-A2.json`.
 - 14:20 GLC re-read (J5 agent) -> `judge/verdicts-J7.json`: ACCEPT. Audit worker A1 started (J6 still running).
+- 14:35 J6 returned: fortis, kectil, mozilla ACCEPT after correction. Verdicts merged into `judge/verdicts.json` (J1-J7, a
+  later part replaces an earlier verdict for the same id). `judge.py apply`: accepted 21, downgraded 8, returned 1 (ISOC,
+  second round), 0 blocked / quote_failed / refused / evidence_dropped -> `accepted.json` (29 records).
+  `upsert.py`: 1 added (mozilla-foundation-fellowship-2027-2028), 28 updated, 7 evidence files written.
+  `apply-leads`: 51 applied, 0 held. validate 0 errors (4 old warnings), 221 tests OK, `refresh.py --no-network` done.
+  -> checkpoint 1 pushed. Audit workers A1 and A2 returned (verdict files in `audit/`).
+## Next
+- Report `reports/2026-12-07-research.md`, final commit `Research cycle 2026-12-07`.
+- Audit: check A1/A2 items decided without opening the page, merge into `reports/audit-2026-12-verdicts.json`,
+  `audit.py record --month 2026-12`, commit `Audit 2026-12`, then COMPLETE.md.

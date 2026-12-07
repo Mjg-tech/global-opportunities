@@ -1,0 +1,64 @@
+{
+  "id": "kectil-program-2027",
+  "checked_on": "2026-12-07",
+  "criteria": [
+    {
+      "criterion": "nationality",
+      "requirement": "Residents of least developed and developing countries; no country list on the page",
+      "applicant": "DRC resident",
+      "assessment": "UNKNOWN",
+      "missing": "page does not name the DRC as eligible; DRC would need to be read as a developing country",
+      "quote": "Applicants live in least developed and developing countries and intend to serve their communities and countries.",
+      "page": "https://kectil.com/program/who-can-apply"
+    },
+    {
+      "criterion": "age",
+      "requirement": "Aged 17 to 26",
+      "applicant": "Recorded only as under 30.",
+      "assessment": "UNKNOWN",
+      "missing": "exact age (26 or under?)",
+      "quote": "High-potential youth aged 17–26 who have demonstrated a talent and passion for leadership, scholarship, or innovation.",
+      "page": "https://kectil.com/program/who-can-apply"
+    },
+    {
+      "criterion": "language",
+      "requirement": "Proficient in English",
+      "applicant": "English listed among languages; no test recorded",
+      "assessment": "UNKNOWN",
+      "missing": "English proficiency level",
+      "quote": "The program year is in English. Applicants must be proficient in English to join webcasts, write, and collaborate.",
+      "page": "https://kectil.com/program/who-can-apply"
+    }
+  ],
+  "funding": [
+    {
+      "item": "tuition",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "Programme is free to accepted applicants; web-based, so no travel",
+      "quote": "It is fully supported by the Malmar Knowles Family Foundation.",
+      "page": "https://kectil.com/program/who-can-apply"
+    },
+    {
+      "item": "participation_fee",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "No fee: the 2027 programme is free to accepted applicants; web-based, no travel",
+      "quote": "The 2027 Program is provided free to accepted applicants.",
+      "page": "https://kectil.com/"
+    }
+  ],
+  "out_of_pocket": "None stated; a computer and internet access are required.",
+  "cycles": [
+    {
+      "cycle": "2027",
+      "state": "HISTORICAL CYCLE",
+      "opens_on": "",
+      "deadline": "",
+      "quote": "The 2027 application portal is closed",
+      "page": "https://kectil.com/apply"
+    }
+  ]
+}

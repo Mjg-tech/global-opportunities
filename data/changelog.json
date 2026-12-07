@@ -2,6 +2,438 @@
   "schema_version": 1,
   "entries": [
     {
+      "date": "2026-12-07",
+      "id": "fortis-fellowship-2027",
+      "title": "Fortis Fellowship 2027",
+      "field": "evidence:nationality",
+      "old": null,
+      "new": "MET"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "fortis-fellowship-2027",
+      "title": "Fortis Fellowship 2027",
+      "field": "evidence:education",
+      "old": null,
+      "new": "MET"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "fortis-fellowship-2027",
+      "title": "Fortis Fellowship 2027",
+      "field": "evidence:other",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "fortis-fellowship-2027",
+      "title": "Fortis Fellowship 2027",
+      "field": "evidence:funding:other_support",
+      "old": null,
+      "new": "Paid directly by organiser"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "fortis-fellowship-2027",
+      "title": "Fortis Fellowship 2027",
+      "field": "evidence:funding:participation_fee",
+      "old": null,
+      "new": "Paid directly by organiser"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "fortis-fellowship-2027",
+      "title": "Fortis Fellowship 2027",
+      "field": "evidence:cycle:2027 cohort",
+      "old": null,
+      "new": "HISTORICAL CYCLE"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "kectil-program-2027",
+      "title": "The Kectil Program 2027",
+      "field": "eligibility_for_me",
+      "old": "POSSIBLY ELIGIBLE",
+      "new": "INSUFFICIENT INFORMATION"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "kectil-program-2027",
+      "title": "The Kectil Program 2027",
+      "field": "evidence:nationality",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "kectil-program-2027",
+      "title": "The Kectil Program 2027",
+      "field": "evidence:age",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "kectil-program-2027",
+      "title": "The Kectil Program 2027",
+      "field": "evidence:language",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "kectil-program-2027",
+      "title": "The Kectil Program 2027",
+      "field": "evidence:funding:tuition",
+      "old": null,
+      "new": "Paid directly by organiser"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "kectil-program-2027",
+      "title": "The Kectil Program 2027",
+      "field": "evidence:funding:participation_fee",
+      "old": null,
+      "new": "Paid directly by organiser"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "kectil-program-2027",
+      "title": "The Kectil Program 2027",
+      "field": "evidence:cycle:2027",
+      "old": null,
+      "new": "HISTORICAL CYCLE"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "mozilla-foundation-fellowship-2027-2028",
+      "title": "Mozilla Foundation Fellowship 2027-2028",
+      "field": "(new record)",
+      "old": null,
+      "new": "added"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "mozilla-foundation-fellowship-2027-2028",
+      "title": "Mozilla Foundation Fellowship 2027-2028",
+      "field": "evidence:nationality",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "mozilla-foundation-fellowship-2027-2028",
+      "title": "Mozilla Foundation Fellowship 2027-2028",
+      "field": "evidence:employment",
+      "old": null,
+      "new": "MET"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "mozilla-foundation-fellowship-2027-2028",
+      "title": "Mozilla Foundation Fellowship 2027-2028",
+      "field": "evidence:other",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "mozilla-foundation-fellowship-2027-2028",
+      "title": "Mozilla Foundation Fellowship 2027-2028",
+      "field": "evidence:language",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "mozilla-foundation-fellowship-2027-2028",
+      "title": "Mozilla Foundation Fellowship 2027-2028",
+      "field": "evidence:funding:daily_allowance",
+      "old": null,
+      "new": "Covered through an allowance"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "mozilla-foundation-fellowship-2027-2028",
+      "title": "Mozilla Foundation Fellowship 2027-2028",
+      "field": "evidence:funding:other_support",
+      "old": null,
+      "new": "Covered through an allowance"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "mozilla-foundation-fellowship-2027-2028",
+      "title": "Mozilla Foundation Fellowship 2027-2028",
+      "field": "evidence:funding:airfare",
+      "old": null,
+      "new": "Paid directly by organiser"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "mozilla-foundation-fellowship-2027-2028",
+      "title": "Mozilla Foundation Fellowship 2027-2028",
+      "field": "evidence:funding:accommodation",
+      "old": null,
+      "new": "Paid directly by organiser"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "mozilla-foundation-fellowship-2027-2028",
+      "title": "Mozilla Foundation Fellowship 2027-2028",
+      "field": "evidence:cycle:2027-2028",
+      "old": null,
+      "new": "CONFIRMED CURRENT CYCLE"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "humanresponse-erasmus-mundus-humanitarian-2027",
+      "title": "Erasmus Mundus Joint Master on Coordinated Humanitarian Response, Health and Displacement (Human Response) 2027-2029",
+      "field": "eligibility_for_me",
+      "old": "POSSIBLY ELIGIBLE",
+      "new": "INSUFFICIENT INFORMATION"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "humanresponse-erasmus-mundus-humanitarian-2027",
+      "title": "Erasmus Mundus Joint Master on Coordinated Humanitarian Response, Health and Displacement (Human Response) 2027-2029",
+      "field": "evidence:nationality",
+      "old": null,
+      "new": "NOT STATED"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "humanresponse-erasmus-mundus-humanitarian-2027",
+      "title": "Erasmus Mundus Joint Master on Coordinated Humanitarian Response, Health and Displacement (Human Response) 2027-2029",
+      "field": "evidence:education",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "humanresponse-erasmus-mundus-humanitarian-2027",
+      "title": "Erasmus Mundus Joint Master on Coordinated Humanitarian Response, Health and Displacement (Human Response) 2027-2029",
+      "field": "evidence:language_certificate",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "humanresponse-erasmus-mundus-humanitarian-2027",
+      "title": "Erasmus Mundus Joint Master on Coordinated Humanitarian Response, Health and Displacement (Human Response) 2027-2029",
+      "field": "evidence:passport",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "humanresponse-erasmus-mundus-humanitarian-2027",
+      "title": "Erasmus Mundus Joint Master on Coordinated Humanitarian Response, Health and Displacement (Human Response) 2027-2029",
+      "field": "evidence:funding:daily_allowance",
+      "old": null,
+      "new": "Covered through an allowance"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "humanresponse-erasmus-mundus-humanitarian-2027",
+      "title": "Erasmus Mundus Joint Master on Coordinated Humanitarian Response, Health and Displacement (Human Response) 2027-2029",
+      "field": "evidence:funding:tuition",
+      "old": null,
+      "new": "Paid directly by organiser"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "humanresponse-erasmus-mundus-humanitarian-2027",
+      "title": "Erasmus Mundus Joint Master on Coordinated Humanitarian Response, Health and Displacement (Human Response) 2027-2029",
+      "field": "evidence:funding:insurance",
+      "old": null,
+      "new": "Paid directly by organiser"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "humanresponse-erasmus-mundus-humanitarian-2027",
+      "title": "Erasmus Mundus Joint Master on Coordinated Humanitarian Response, Health and Displacement (Human Response) 2027-2029",
+      "field": "evidence:funding:visa_fees",
+      "old": null,
+      "new": "Not covered"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "humanresponse-erasmus-mundus-humanitarian-2027",
+      "title": "Erasmus Mundus Joint Master on Coordinated Humanitarian Response, Health and Displacement (Human Response) 2027-2029",
+      "field": "evidence:cycle:2027/2029",
+      "old": null,
+      "new": "CONFIRMED CURRENT CYCLE"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "mastercard-foundation-associates-program",
+      "title": "Mastercard Foundation Associates Program (12-month paid work placements across Africa)",
+      "field": "eligibility_for_me",
+      "old": "POSSIBLY ELIGIBLE",
+      "new": "INSUFFICIENT INFORMATION"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "mastercard-foundation-associates-program",
+      "title": "Mastercard Foundation Associates Program (12-month paid work placements across Africa)",
+      "field": "evidence:nationality",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "mastercard-foundation-associates-program",
+      "title": "Mastercard Foundation Associates Program (12-month paid work placements across Africa)",
+      "field": "evidence:residence",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "mastercard-foundation-associates-program",
+      "title": "Mastercard Foundation Associates Program (12-month paid work placements across Africa)",
+      "field": "evidence:funding:daily_allowance",
+      "old": null,
+      "new": "Covered through an allowance"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "global-leadership-challenge-2026",
+      "title": "Global Leadership Challenge 2026",
+      "field": "evidence:education",
+      "old": null,
+      "new": "MET"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "global-leadership-challenge-2026",
+      "title": "Global Leadership Challenge 2026",
+      "field": "evidence:other",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "global-leadership-challenge-2026",
+      "title": "Global Leadership Challenge 2026",
+      "field": "evidence:age",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "global-leadership-challenge-2026",
+      "title": "Global Leadership Challenge 2026",
+      "field": "evidence:nationality",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "global-leadership-challenge-2026",
+      "title": "Global Leadership Challenge 2026",
+      "field": "evidence:cycle:2026",
+      "old": null,
+      "new": "HISTORICAL CYCLE"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "nasser-fellowship-international-leadership",
+      "title": "Nasser Fellowship for International Leadership",
+      "field": "evidence:nationality",
+      "old": null,
+      "new": "MET"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "nasser-fellowship-international-leadership",
+      "title": "Nasser Fellowship for International Leadership",
+      "field": "evidence:age",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "nasser-fellowship-international-leadership",
+      "title": "Nasser Fellowship for International Leadership",
+      "field": "evidence:residence",
+      "old": null,
+      "new": "MET"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "nasser-fellowship-international-leadership",
+      "title": "Nasser Fellowship for International Leadership",
+      "field": "evidence:language",
+      "old": null,
+      "new": "UNKNOWN"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "jim-leech-mastercard-foundation-fellowship-2027",
+      "title": "Jim Leech Mastercard Foundation Fellowship on Entrepreneurship",
+      "field": "deadline_text",
+      "old": "Apply By December 1, 2026",
+      "new": "Apply By December 1, 2026 (programme page, read 19 November 2026). Re-read 7 December 2026: the page now says 'Applications for 2027 cohort are closed'."
+    },
+    {
+      "date": "2026-12-07",
+      "id": "mcw-global-young-leaders-fellowship-2027",
+      "title": "MCW Global Young Leaders Fellowship 2027 (New York and Vermont)",
+      "field": "deadline_text",
+      "old": "'Submit a completed application on or before Thursday, December 3, 2026, 11:59 PM (NYC EST time)'. Timeline: application opens 5 November 2026; first-round decisions and second-round application 21 December 2026; second round closes 8 January 2027; interviews with alumni 3-16 February 2027; acceptances 23 February 2027; confirmation 2 March 2027; U.S. visa interview date and deposit by 16 March 2027.",
+      "new": "'Submit a completed application on or before Thursday, December 3, 2026, 11:59 PM (NYC EST time)'. Timeline: application opens 5 November 2026; first-round decisions and second-round application 21 December 2026; second round closes 8 January 2027; interviews with alumni 3-16 February 2027; acceptances 23 February 2027; confirmation 2 March 2027; U.S. visa interview date and deposit by 16 March 2027. Re-read 7 December 2026: the page is now titled '2027 YOUNG LEADERS FELLOWSHIP — APPLICATIONS ARE CLOSED!'."
+    },
+    {
+      "date": "2026-12-07",
+      "id": "obama-foundation-leaders",
+      "title": "Obama Foundation Leaders programme",
+      "field": "deadline_text",
+      "old": "Leaders Africa FAQ and the Submittable application page (read 21 November 2026): 'Applications open November 9, 2026, and close December 4, 2026, at 12:00 PM United States Central Time (GMT-6). Applicants are strongly encouraged to apply by the priority deadline of November 23, 2026. Applications submitted after the priority deadline will continue to be reviewed based on available space.' The Leaders page says: 'Submit your application by the priority deadline on November 23, 2026, to be considered for the 2027-2028 cohort.' Late or incomplete applications will not be considered.",
+      "new": "Closed. Leaders Africa FAQ (re-read 7 December 2026): 'Applications for the 2027-2028 Leaders Africa Program are now closed. Late or incomplete applications will not be considered. Applications for the 2028-2029 Leaders Africa Program will open in Fall 2027.' When read on 21 November 2026 the FAQ said: 'Applications open November 9, 2026, and close December 4, 2026, at 12:00 PM United States Central Time (GMT-6).'"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "pan-african-university-scholarships",
+      "title": "Pan African University scholarships (master's and PhD)",
+      "field": "deadline_text",
+      "old": "No 2027-2028 call published on 19 November 2026: au-pau.org/submission still states 'Applications closed on 15/12/2025', the au.int announcements list still shows the 2026-2027 call (dated 15 November 2025) as the latest PAU item, and pau-au.africa shows no new call. The previous call said 'The Call will be launched on November 15th, 2025 and will close on December 15th, 2025.'",
+      "new": "No 2027-2028 call published on 7 December 2026: au-pau.org/submission still states 'Applications closed on 15/12/2025', the au.int announcements list still shows the 2026-2027 call (dated 15 November 2025) as the latest PAU item, and pau-au.africa shows no new call. The previous call said 'The Call will be launched on November 15th, 2025 and will close on December 15th, 2025.'"
+    },
+    {
+      "date": "2026-12-07",
+      "id": "turkiye-burslari-2027",
+      "title": "Turkiye Scholarships (Turkiye Burslari) 2027",
+      "field": "deadline_text",
+      "old": "Official application calendar (re-read 19 November 2026): 'General Application Period: January 10 – February 20' (no year given); evaluation March to April; interviews April to June; results early August. The official 2026 announcement gave 10 January to 20 February 2026. No 2027 announcement is published yet.",
+      "new": "Official application calendar (re-read 7 December 2026): 'General Application Period: January 10 – February 20' (no year given); evaluation March to April; interviews April to June; results early August. The official 2026 announcement gave 10 January to 20 February 2026. No 2027 announcement is published yet."
+    },
+    {
+      "date": "2026-12-07",
+      "id": "yali-network-online-courses",
+      "title": "YALI Network Online Courses (free, self-paced, with certificates)",
+      "field": "deadline_text",
+      "old": "No deadline: the courses page (read 19 November 2026) says 'Take online courses at your own pace and earn completion certificates'. No enrolment period is stated.",
+      "new": "No deadline: the courses page (re-read 7 December 2026) says 'Take online courses at your own pace and earn certificates in the courses below.' No enrolment period is stated."
+    },
+    {
+      "date": "2026-12-07",
+      "id": "orange-corners-rdc-incubation-programme",
+      "title": "Orange Corners RDC: free 10-month support programme for young Congolese entrepreneurs in Kinshasa (call expected December to January)",
+      "field": "deadline_text",
+      "old": "No call announced on 21 November 2026. Organiser's yearly rule: 'Les applications au programme sont ouvertes entre décembre et janvier chaque année.' The page's APPLY NOW button points to a 2026 short link; the 8th cohort's call was announced on 12 February 2026 (ACP news agency), without a stated deadline.",
+      "new": "No call announced on 7 December 2026. Organiser's yearly rule: 'Les applications au programme sont ouvertes entre décembre et janvier chaque année.' The page's APPLY NOW button points to a 2026 short link; the 8th cohort's call was announced on 12 February 2026 (ACP news agency), without a stated deadline."
+    },
+    {
+      "date": "2026-12-07",
+      "id": "stipendium-hungaricum-2027",
+      "title": "Stipendium Hungaricum scholarship (2027/2028)",
+      "field": "deadline_text",
+      "old": "No 2027/2028 call is published yet (30 November 2026). Home page: 'Application for the 2027/28 academic year' 'will open soon.' and 'Application is closed for the 2026/27 academic year.' News item of 26 November 2026: 'Applications for the 2027/2028 Stipendium Hungaricum Scholarship Programme will open soon. Stay tuned!' The Apply page still shows the 2026/2027 timeline (application deadline 2026-01-15).",
+      "new": "No 2027/2028 call is published yet (7 December 2026). Home page: 'Application for the 2027/28 academic year' 'will open soon.' and 'Application is closed for the 2026/27 academic year.' News item of 26 November 2026: 'Applications for the 2027/2028 Stipendium Hungaricum Scholarship Programme will open soon. Stay tuned!' The Apply page still shows the 2026/2027 timeline (application deadline 2026-01-15)."
+    },
+    {
       "date": "2026-12-04",
       "id": "afs-youth-assembly-sir-cyril-taylor-young-african-leaders-2027",
       "title": "Sir Cyril Taylor Young African Leaders Program 2027 (AFS Youth Assembly, Geneva)",
@@ -3698,536 +4130,6 @@
       "field": "deadline_text",
       "old": "No training calendar or registration dates on the pages read.",
       "new": "No training calendar or registration dates on the pages read (21 November 2026)."
-    },
-    {
-      "date": "2026-11-24",
-      "id": "orange-digital-center-drc",
-      "title": "Orange Digital Center (DRC): free digital training",
-      "field": "coverage",
-      "old": {
-        "tuition": "Covered",
-        "stipend": "Not applicable",
-        "flight": "Not applicable",
-        "accommodation": "Not applicable",
-        "meals": "Not specified",
-        "visa": "Not applicable",
-        "insurance": "Not applicable",
-        "local_transport": "Not covered"
-      },
-      "new": {
-        "tuition": "Covered",
-        "stipend": "Not applicable",
-        "flight": "Not applicable",
-        "accommodation": "Not applicable",
-        "meals": "Not specified",
-        "visa": "Not applicable",
-        "insurance": "Not applicable",
-        "local_transport": "Not specified"
-      }
-    },
-    {
-      "date": "2026-11-24",
-      "id": "orange-digital-center-drc",
-      "title": "Orange Digital Center (DRC): free digital training",
-      "field": "eligibility",
-      "old": [
-        "Students and young people who want to build digital skills and prepare for the job market"
-      ],
-      "new": [
-        "ODC Clubs DRC page: the centres are 'aimed at students and young people in the region' to complement their academic training, enhance their digital skills and prepare them for the job market",
-        "Orange news page (Kinshasa centre): 'young Congolese will be able to benefit from free training'",
-        "No age range, education level, selection test or registration route is published on the pages read"
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "id": "orange-digital-center-drc",
-      "title": "Orange Digital Center (DRC): free digital training",
-      "field": "nationality_requirements",
-      "old": [
-        "Local programme in the DRC"
-      ],
-      "new": [
-        "Orange's news page says 'young Congolese will be able to benefit from free training' (Kinshasa centre, DRC); no nationality or residence rule is published for the ODC Clubs, which serve 'students and young people in the region'"
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "id": "orange-digital-center-drc",
-      "title": "Orange Digital Center (DRC): free digital training",
-      "field": "eligibility_for_me",
-      "old": "LIKELY ELIGIBLE",
-      "new": "POSSIBLY ELIGIBLE"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "orange-digital-center-drc",
-      "title": "Orange Digital Center (DRC): free digital training",
-      "field": "evidence:nationality",
-      "old": null,
-      "new": "MET"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "orange-digital-center-drc",
-      "title": "Orange Digital Center (DRC): free digital training",
-      "field": "evidence:residence",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "orange-digital-center-drc",
-      "title": "Orange Digital Center (DRC): free digital training",
-      "field": "evidence:age",
-      "old": null,
-      "new": "NOT STATED"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "orange-digital-center-drc",
-      "title": "Orange Digital Center (DRC): free digital training",
-      "field": "evidence:funding:tuition",
-      "old": null,
-      "new": "Paid directly by organiser"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "orange-digital-center-drc",
-      "title": "Orange Digital Center (DRC): free digital training",
-      "field": "evidence:funding:local_transport",
-      "old": null,
-      "new": "Unknown"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mckinsey-forward-fall-2026",
-      "title": "McKinsey.org Forward learning programme (Fall 2026)",
-      "field": "deadline_text",
-      "old": "Official FAQ, 9 November 2026: 'Applications are not open at the moment. However, you can still register your interest through this online form to stay informed ... when a new application cycle opens in your country.' The previous cycle closed on 2026-10-05 (earlier reading).",
-      "new": "Official FAQ, 21 November 2026: 'Applications are not open at the moment. However, you can still register your interest through this online form to stay informed about program updates and be the first to receive email notifications when a new application cycle opens in your country.' The overview page says 'Stay connected and be the first to get notified when applications reopen in your country'. The previous cycle closed on 2026-10-05 (earlier reading; no page read on 21 November 2026 states that date)."
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mckinsey-forward-fall-2026",
-      "title": "McKinsey.org Forward learning programme (Fall 2026)",
-      "field": "program_dates",
-      "old": "Multi-week programme following the application window",
-      "new": "10-week Core Skills level (about 2 hours a week), then an ongoing Network level; the dates of the next cohort are not announced."
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mckinsey-forward-fall-2026",
-      "title": "McKinsey.org Forward learning programme (Fall 2026)",
-      "field": "eligibility",
-      "old": [
-        "Live in a country where Forward is available; the FAQ's Africa list includes the Democratic Republic of the Congo",
-        "Working or with prior work experience (including internships or apprenticeships), or preparing to start work in the next 12 months",
-        "Less than 5 years of total work experience (exceptions stated for nonprofit, non-corporate or non-managerial roles)",
-        "At least a high school education or equivalent",
-        "Command of English, French, Brazilian Portuguese, Latin American Spanish or Arabic"
-      ],
-      "new": [
-        "Live in a country where Forward is available: the FAQ says the programme is available 'to eligible individuals residing in the following locations', and its Africa list includes the Democratic Republic of the Congo",
-        "Be working or have prior work experience (including internships or apprenticeships), or be preparing to start work sometime in the next 12 months",
-        "Have less than 5 years of total work experience; applicants with more than 5 years may still be eligible if they work in the nonprofit/NGO sector, a non-corporate setting, or in non-managerial roles",
-        "Have completed at least a high school education or equivalent (e.g., GED)",
-        "Have a good command of English, French, Brazilian Portuguese, Latin American Spanish or Arabic",
-        "Participants may be required to verify their eligibility; applicants must submit accurate employer information as part of the verification process, and eligibility is reviewed again prior to graduation"
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mckinsey-forward-fall-2026",
-      "title": "McKinsey.org Forward learning programme (Fall 2026)",
-      "field": "nationality_requirements",
-      "old": [
-        "Available in more than 130 countries"
-      ],
-      "new": [
-        "No nationality rule is stated: the rule is residence-based, the programme being available 'to eligible individuals residing in the following locations' (FAQ)",
-        "The FAQ's Africa list ('currently, ...') names both the Democratic Republic of the Congo and the Republic of the Congo",
-        "Overview: available in more than 130 countries globally"
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mckinsey-forward-fall-2026",
-      "title": "McKinsey.org Forward learning programme (Fall 2026)",
-      "field": "verification",
-      "old": "VERIFIED",
-      "new": "PARTIALLY VERIFIED"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mckinsey-forward-fall-2026",
-      "title": "McKinsey.org Forward learning programme (Fall 2026)",
-      "field": "eligibility_for_me",
-      "old": "LIKELY ELIGIBLE",
-      "new": "POSSIBLY ELIGIBLE"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mckinsey-forward-fall-2026",
-      "title": "McKinsey.org Forward learning programme (Fall 2026)",
-      "field": "evidence:funding:tuition",
-      "old": null,
-      "new": "Paid directly by organiser"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mckinsey-forward-fall-2026",
-      "title": "McKinsey.org Forward learning programme (Fall 2026)",
-      "field": "evidence:cycle:next cycle",
-      "old": null,
-      "new": "NOT YET ANNOUNCED"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "objectif-2030-ifdd-free-moocs",
-      "title": "Objectif 2030: free certified online courses on environment and sustainable development (IFDD / OIF)",
-      "field": "program_dates",
-      "old": "Sessions listed on the MOOC page: Technologies de l'environnement 5 Oct - 29 Nov 2026 (in progress); Économie de l'environnement et gestion des ressources naturelles 30 Nov - 27 Dec 2026; Comprendre et analyser les enjeux et les actions du développement durable 4 - 31 Jan 2027; Introduction à la finance climat et biodiversité 1 Feb - 14 Mar 2027; Droit et protection de l'environnement 15 Mar - 11 Apr 2027; Pratiques d'agriculture durable et opportunités d'emplois pour les jeunes 19 Apr - 23 May 2027; Métiers de l'environnement 24 May - 18 Jul 2027; Évaluation environnementale: no session dates listed.",
-      "new": "Sessions listed on the MOOC page (21 November 2026): Technologies de l'environnement 5 Oct - 29 Nov 2026 (in progress); Économie de l'environnement et gestion des ressources naturelles 30 Nov - 27 Dec 2026; Comprendre et analyser les enjeux et les actions du développement durable 4 - 31 Jan 2027; Introduction à la finance climat et biodiversité 1 Feb - 14 Mar 2027; Droit et protection de l'environnement 15 Mar - 11 Apr 2027; Pratiques d'agriculture durable et opportunités d'emplois pour les jeunes 19 Apr - 23 May 2027 (its course page says 19 Apr - 24 May 2027); Métiers de l'environnement 24 May - 18 Jul 2027; Évaluation environnementale: no upcoming session listed (its course page still shows 31 Aug - 4 Oct 2026, now past). The course pages of Développement durable (5 Jan - 1 Feb 2026), Droit (16 Mar - 12 Apr 2026) and Finance (2 Feb - 15 Mar 2026) still show the 2026 sessions."
-    },
-    {
-      "date": "2026-11-24",
-      "id": "objectif-2030-ifdd-free-moocs",
-      "title": "Objectif 2030: free certified online courses on environment and sustainable development (IFDD / OIF)",
-      "field": "eligibility",
-      "old": [
-        "'Il n'y a pas de prérequis pour vous inscrire' (Technologies de l'environnement page); the site says the training is 'accessible à tous'",
-        "Interest in the environment and an internet connection"
-      ],
-      "new": [
-        "No prerequisite on the course pages read: 'À tous ! Il n'ya pas de prérequis pour vous inscrire' (Technologies de l'environnement; the same sentence, with an interest in sustainable development and an internet connection, on Économie de l'environnement, Développement durable, Droit and Évaluation environnementale); Agriculture 's'adresse à toutes et à tous sans prérequis'",
-        "The home page calls the training 'Formations gratuites et accessibles à tous'; the Finance course is aimed at professionals, young people (in particular students) and anyone wishing to improve their knowledge of climate and biodiversity finance",
-        "Interest in the subject and an internet connection; a free account on objectif2030.org is needed to register"
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "id": "objectif-2030-ifdd-free-moocs",
-      "title": "Objectif 2030: free certified online courses on environment and sustainable development (IFDD / OIF)",
-      "field": "nationality_requirements",
-      "old": [
-        "No nationality restriction stated"
-      ],
-      "new": [
-        "No nationality or residence restriction stated: the training is 'accessible à tous' and the course pages count learners 'du monde entier'"
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "id": "objectif-2030-ifdd-free-moocs",
-      "title": "Objectif 2030: free certified online courses on environment and sustainable development (IFDD / OIF)",
-      "field": "evidence:nationality",
-      "old": null,
-      "new": "MET"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "objectif-2030-ifdd-free-moocs",
-      "title": "Objectif 2030: free certified online courses on environment and sustainable development (IFDD / OIF)",
-      "field": "evidence:residence",
-      "old": null,
-      "new": "NOT STATED"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "objectif-2030-ifdd-free-moocs",
-      "title": "Objectif 2030: free certified online courses on environment and sustainable development (IFDD / OIF)",
-      "field": "evidence:age",
-      "old": null,
-      "new": "NOT STATED"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "objectif-2030-ifdd-free-moocs",
-      "title": "Objectif 2030: free certified online courses on environment and sustainable development (IFDD / OIF)",
-      "field": "evidence:education",
-      "old": null,
-      "new": "MET"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "objectif-2030-ifdd-free-moocs",
-      "title": "Objectif 2030: free certified online courses on environment and sustainable development (IFDD / OIF)",
-      "field": "evidence:language",
-      "old": null,
-      "new": "MET"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "objectif-2030-ifdd-free-moocs",
-      "title": "Objectif 2030: free certified online courses on environment and sustainable development (IFDD / OIF)",
-      "field": "evidence:funding:tuition",
-      "old": null,
-      "new": "Paid directly by organiser"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "objectif-2030-ifdd-free-moocs",
-      "title": "Objectif 2030: free certified online courses on environment and sustainable development (IFDD / OIF)",
-      "field": "evidence:cycle:Technologies de l'environnement, session 2026",
-      "old": null,
-      "new": "CONFIRMED CURRENT CYCLE"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "objectif-2030-ifdd-free-moocs",
-      "title": "Objectif 2030: free certified online courses on environment and sustainable development (IFDD / OIF)",
-      "field": "evidence:cycle:Économie de l'environnement, session 2026",
-      "old": null,
-      "new": "CONFIRMED CURRENT CYCLE"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mcw-global-young-leaders-fellowship-2027",
-      "title": "MCW Global Young Leaders Fellowship 2027 (New York and Vermont)",
-      "field": "eligibility",
-      "old": [
-        "Aged 18 to 26 at the start of the programme (1 June 2027)",
-        "Open to young people 'from all over the world'",
-        "Demonstrate commitment to their community and identify an issue in it in education, health or economic security",
-        "Strong motivation to create positive change and interest in social projects (original ideas are valued over AI-generated responses)",
-        "Fluent in written and spoken English",
-        "Commit to the Community Needs Assessment in June, the 10-day in-person programme in July and a year carrying out the community project",
-        "Access to email and the internet throughout the year-long programme",
-        "Eligible for appropriate visa and travel documentation"
-      ],
-      "new": [
-        "Aged 18 to 26 at the start of the programme (1 June 2027); no exceptions",
-        "Open to applicants from all countries and regions worldwide, with no geographic restrictions",
-        "Demonstrate commitment to their community and identify an issue in it in education, health or economic security",
-        "Strong motivation to create positive change and interest in social projects (original ideas are valued over AI-generated responses)",
-        "Fluent in written and spoken English",
-        "Commit to the Community Needs Assessment in June, the 10-day in-person programme in July and a year carrying out the community project",
-        "Access to email and the internet throughout the year-long programme",
-        "Eligible for appropriate visa and travel documentation"
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mcw-global-young-leaders-fellowship-2027",
-      "title": "MCW Global Young Leaders Fellowship 2027 (New York and Vermont)",
-      "field": "nationality_requirements",
-      "old": [
-        "Open to young people 'from all over the world'; no country list"
-      ],
-      "new": [
-        "Open to applicants from all countries and regions worldwide: 'There are no geographic restrictions on eligibility' (official page, updated 10 November 2026). The DRC is not excluded."
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mcw-global-young-leaders-fellowship-2027",
-      "title": "MCW Global Young Leaders Fellowship 2027 (New York and Vermont)",
-      "field": "evidence:nationality",
-      "old": null,
-      "new": "MET"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mcw-global-young-leaders-fellowship-2027",
-      "title": "MCW Global Young Leaders Fellowship 2027 (New York and Vermont)",
-      "field": "evidence:age",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mcw-global-young-leaders-fellowship-2027",
-      "title": "MCW Global Young Leaders Fellowship 2027 (New York and Vermont)",
-      "field": "evidence:language",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mcw-global-young-leaders-fellowship-2027",
-      "title": "MCW Global Young Leaders Fellowship 2027 (New York and Vermont)",
-      "field": "evidence:passport",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mcw-global-young-leaders-fellowship-2027",
-      "title": "MCW Global Young Leaders Fellowship 2027 (New York and Vermont)",
-      "field": "evidence:other",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mcw-global-young-leaders-fellowship-2027",
-      "title": "MCW Global Young Leaders Fellowship 2027 (New York and Vermont)",
-      "field": "evidence:education",
-      "old": null,
-      "new": "NOT STATED"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mcw-global-young-leaders-fellowship-2027",
-      "title": "MCW Global Young Leaders Fellowship 2027 (New York and Vermont)",
-      "field": "evidence:funding:airfare",
-      "old": null,
-      "new": "Paid directly by organiser"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mcw-global-young-leaders-fellowship-2027",
-      "title": "MCW Global Young Leaders Fellowship 2027 (New York and Vermont)",
-      "field": "evidence:funding:accommodation",
-      "old": null,
-      "new": "Paid directly by organiser"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mcw-global-young-leaders-fellowship-2027",
-      "title": "MCW Global Young Leaders Fellowship 2027 (New York and Vermont)",
-      "field": "evidence:funding:meals",
-      "old": null,
-      "new": "Paid directly by organiser"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mcw-global-young-leaders-fellowship-2027",
-      "title": "MCW Global Young Leaders Fellowship 2027 (New York and Vermont)",
-      "field": "evidence:funding:local_transport",
-      "old": null,
-      "new": "Paid directly by organiser"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mcw-global-young-leaders-fellowship-2027",
-      "title": "MCW Global Young Leaders Fellowship 2027 (New York and Vermont)",
-      "field": "evidence:funding:airport_transfers",
-      "old": null,
-      "new": "Paid directly by organiser"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mcw-global-young-leaders-fellowship-2027",
-      "title": "MCW Global Young Leaders Fellowship 2027 (New York and Vermont)",
-      "field": "evidence:funding:visa_fees",
-      "old": null,
-      "new": "Not covered"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mcw-global-young-leaders-fellowship-2027",
-      "title": "MCW Global Young Leaders Fellowship 2027 (New York and Vermont)",
-      "field": "evidence:funding:participation_fee",
-      "old": null,
-      "new": "Reimbursed after purchase"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mcw-global-young-leaders-fellowship-2027",
-      "title": "MCW Global Young Leaders Fellowship 2027 (New York and Vermont)",
-      "field": "evidence:funding:other_support",
-      "old": null,
-      "new": "Not covered"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "mcw-global-young-leaders-fellowship-2027",
-      "title": "MCW Global Young Leaders Fellowship 2027 (New York and Vermont)",
-      "field": "evidence:cycle:2027",
-      "old": null,
-      "new": "CONFIRMED CURRENT CYCLE"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "internet-society-fellowship-2027",
-      "title": "Internet Society Fellowship Program 2027",
-      "field": "deadline_text",
-      "old": "'To become eligible to apply for the fellowship program, participants must enroll in the required Pre-Fellowship Training modules before 22 November 2026.' Once the modules are completed the application link is emailed within 24 hours; applications are rolling and must be submitted 'no later than 18 December 2026' (the Timeline also says '18 December 2026 Fellowship applications close'). The page's Applicant Journey graphic says 'By 22 December 2026' instead; the earlier date is recorded. Open enrolment for the self-paced training: 23 September - 22 November 2026.",
-      "new": "'To become eligible to apply for the fellowship program, participants must enroll in the required Pre-Fellowship Training modules before 22 November 2026.' Once the modules are completed the application link is emailed within 24 hours; applications are rolling and must be submitted 'no later than 18 December 2026' (the Applicant Journey now also says 'By 18 December 2026', and the Timeline says '18 December 2026 Fellowship applications close'). Open enrolment for the self-paced training: 23 September - 22 November 2026."
-    },
-    {
-      "date": "2026-11-24",
-      "id": "internet-society-fellowship-2027",
-      "title": "Internet Society Fellowship Program 2027",
-      "field": "funding_type",
-      "old": "Substantially Funded",
-      "new": "Partially Funded"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "internet-society-fellowship-2027",
-      "title": "Internet Society Fellowship Program 2027",
-      "field": "coverage",
-      "old": {
-        "tuition": "Not specified",
-        "stipend": "Covered",
-        "flight": "Covered",
-        "accommodation": "Not specified",
-        "meals": "Not specified",
-        "visa": "Not specified",
-        "insurance": "Not specified",
-        "local_transport": "Not specified"
-      },
-      "new": {
-        "tuition": "Not specified",
-        "stipend": "Not specified",
-        "flight": "Not specified",
-        "accommodation": "Not specified",
-        "meals": "Not specified",
-        "visa": "Not specified",
-        "insurance": "Not specified",
-        "local_transport": "Not specified"
-      }
-    },
-    {
-      "date": "2026-11-24",
-      "id": "internet-society-fellowship-2027",
-      "title": "Internet Society Fellowship Program 2027",
-      "field": "evidence:nationality",
-      "old": null,
-      "new": "MET"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "internet-society-fellowship-2027",
-      "title": "Internet Society Fellowship Program 2027",
-      "field": "evidence:language",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "internet-society-fellowship-2027",
-      "title": "Internet Society Fellowship Program 2027",
-      "field": "evidence:passport",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "internet-society-fellowship-2027",
-      "title": "Internet Society Fellowship Program 2027",
-      "field": "evidence:other",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "internet-society-fellowship-2027",
-      "title": "Internet Society Fellowship Program 2027",
-      "field": "evidence:other",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "internet-society-fellowship-2027",
-      "title": "Internet Society Fellowship Program 2027",
-      "field": "evidence:education",
-      "old": null,
-      "new": "NOT STATED"
     }
   ]
 }

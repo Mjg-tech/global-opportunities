@@ -1,0 +1,36 @@
+{
+  "id": "mastercard-foundation-associates-program",
+  "checked_on": "2026-12-07",
+  "criteria": [
+    {
+      "criterion": "nationality",
+      "requirement": "Open to young people across Africa; no country list on the page",
+      "applicant": "Nationality recorded: Democratic Republic of the Congo.",
+      "assessment": "UNKNOWN",
+      "missing": "A sentence or list naming the DRC (or all African nationalities) for the roles open to a DRC resident",
+      "quote": "Applications are currently open to Mastercard Foundation Alumni and young people across Africa .",
+      "page": "https://mastercardfdn.org/en/mastercard-foundation-associates-program-for-associates/"
+    },
+    {
+      "criterion": "residence",
+      "requirement": "Apply only for roles based in the applicant's country of residence, or for remote roles",
+      "applicant": "Resident in the Democratic Republic of the Congo.",
+      "assessment": "UNKNOWN",
+      "missing": "Whether any role based in the DRC, or any remote role open to DRC residents, is currently posted",
+      "quote": "Please apply for roles based only in your country of residence or remote roles.",
+      "page": "https://mastercardfdn.org/en/mastercard-foundation-associates-program-for-associates/"
+    }
+  ],
+  "funding": [
+    {
+      "item": "daily_allowance",
+      "arrangement": "Covered through an allowance",
+      "amount": "",
+      "currency": "",
+      "conditions": "Stipend for the duration of the internship; no amount stated on this page",
+      "quote": "A stipend is provided for the duration of the internship.",
+      "page": "https://mastercardfdn.org/en/mastercard-foundation-associates-program-for-associates/"
+    }
+  ],
+  "out_of_pocket": "Unknown / Not specified"
+}

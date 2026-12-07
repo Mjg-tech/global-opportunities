@@ -1,0 +1,40 @@
+{
+  "id": "nasser-fellowship-international-leadership",
+  "checked_on": "2026-12-07",
+  "criteria": [
+    {
+      "criterion": "nationality",
+      "requirement": "Open to youth from all countries",
+      "applicant": "DR Congo national.",
+      "assessment": "MET",
+      "quote": "Nationality: The fellowship is open to youth from all countries worldwide.",
+      "page": "https://nasseryouthmovement.net/Criteria"
+    },
+    {
+      "criterion": "age",
+      "requirement": "18 to 40 years",
+      "applicant": "Recorded as under 30.",
+      "assessment": "UNKNOWN",
+      "missing": "exact age (18 or older?) and the date the limit is counted on",
+      "quote": "Age Group: Applicants must be aged between 18 and 40 years.",
+      "page": "https://nasseryouthmovement.net/Criteria"
+    },
+    {
+      "criterion": "residence",
+      "requirement": "Not resident in Egypt",
+      "applicant": "Resident in the DRC.",
+      "assessment": "MET",
+      "quote": "Not resident in Egypt",
+      "page": "https://nasseryouthmovement.net/Criteria"
+    },
+    {
+      "criterion": "language",
+      "requirement": "English proficiency",
+      "applicant": "English is listed among languages; level not recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "English proficiency level",
+      "quote": "Language: Proficiency in English is required, as it is the official language of the fellowship.",
+      "page": "https://nasseryouthmovement.net/Criteria"
+    }
+  ]
+}

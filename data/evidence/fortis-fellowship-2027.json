@@ -1,0 +1,62 @@
+{
+  "id": "fortis-fellowship-2027",
+  "checked_on": "2026-12-07",
+  "criteria": [
+    {
+      "criterion": "nationality",
+      "requirement": "Open to applicants worldwide",
+      "applicant": "DRC national",
+      "assessment": "MET",
+      "quote": "We're open to applicants everywhere and expect this class to span many regions.",
+      "page": "https://fortissociety.org/fellowship"
+    },
+    {
+      "criterion": "education",
+      "requirement": "No degree required",
+      "applicant": "Licence in Business Administration (2024)",
+      "assessment": "MET",
+      "quote": "No. There is no education requirement.",
+      "page": "https://fortissociety.org/fellowship"
+    },
+    {
+      "criterion": "other",
+      "requirement": "Humble beginnings: low-income background and first in the family on the path",
+      "applicant": "Family background is not recorded in the profile",
+      "assessment": "UNKNOWN",
+      "missing": "applicant's family income background and whether first in family on this path",
+      "quote": "Anyone from humble beginnings with the ambition to have a significant, positive impact can apply.",
+      "page": "https://fortissociety.org/fellowship"
+    }
+  ],
+  "funding": [
+    {
+      "item": "other_support",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "Cohort programming and the Summit are funded for fellows; the page does not itemise airfare, accommodation or visa",
+      "quote": "Cohort programming and the Summit are funded for fellows.",
+      "page": "https://fortissociety.org/fellowship"
+    },
+    {
+      "item": "participation_fee",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "No fee: nothing to pay to apply or to take part",
+      "quote": "Nothing to apply, and nothing for the fellowship. Your cohort days and the Summit are funded.",
+      "page": "https://fortissociety.org/fellowship"
+    }
+  ],
+  "out_of_pocket": "Unknown; travel to Medellin is not itemised on the page.",
+  "cycles": [
+    {
+      "cycle": "2027 cohort",
+      "state": "HISTORICAL CYCLE",
+      "opens_on": "",
+      "deadline": "2026-11-08",
+      "quote": "Applications close November 8th. Shortlisted candidates are invited to interview in November and December.",
+      "page": "https://fortissociety.org/fellowship"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+ "items": [
+  {
+   "id": "92a087918246",
+   "verdict": "CORRECT",
+   "note": "Travel information page for visitors to the SADC region, no programme or call.",
+   "page": "https://www.sadc.int/pages/travel-sadc-region"
+  },
+  {
+   "id": "2434b55057ba",
+   "verdict": "CORRECT",
+   "note": "Aggregator roundup of 207 regular UNICEF job vacancies (not an internship or young-professional scheme); regular paid jobs are out of scope.",
+   "page": "https://www.lesopportunites.com/opportunite/afrique/avis-de-recrutement/droit/207-postes-vacants-a-pourvoir-au-sein-du-fonds-des-nations-unies-pour-lenfance-unicef/"
+  },
+  {
+   "id": "52bcfb522661",
+   "verdict": "CORRECT",
+   "note": "SEO article on online French courses (free to 15 USD/month), no specific programme, deadline or certificate offer; applicant already speaks French.",
+   "page": "https://www.lesopportunites.com/opportunite/france/formation/langue-litterature/cours-de-francais-en-ligne-ouverts-aux-personnes-agees-de-18-a-65-ans-et-plus/"
+  },
+  {
+   "id": "e35e7ca850c6",
+   "verdict": "CORRECT",
+   "note": "Co-creation residence for francophone Canada/Belgium/France film producer-writer duos with a produced feature or series, fee 275 CAD/175 EUR per duo, deadline 8 Dec 2026; profile cannot enter.",
+   "page": "https://www.wbi.be/fr/actualites/appel-candidatures-residence-cocreation-canada-france-belgique"
+  },
+  {
+   "id": "6da0cfc51ba0",
+   "verdict": "CORRECT",
+   "note": "SADC news item about partners reaffirming commitment, not a call.",
+   "page": "https://www.sadc.int/latest-news/sadc-development-partners-reaffirm-commitment-regional-integration-and-sustainable"
+  },
+  {
+   "id": "a86a331e7cc7",
+   "verdict": "CORRECT",
+   "note": "SADC pillar topic page on standards and quality infrastructure, no call.",
+   "page": "https://www.sadc.int/pillars/standards-quality-infrastructure"
+  },
+  {
+   "id": "e036c76500f7",
+   "verdict": "CORRECT",
+   "note": "EAC press release about ambassadors presenting credentials, not an opportunity (by title/type; page not read in full).",
+   "page": "https://www.eac.int/press-releases/151-international-relations/3640-eac-secretary-general-receives-credentials-from-three-ambassadors,-reaffirms-commitment-to-stronger-partnerships"
+  },
+  {
+   "id": "521763e587ce",
+   "verdict": "CORRECT",
+   "note": "OIF news item on two new observer members, no call.",
+   "page": "https://www.francophonie.org/deux-nouveaux-membres-observateurs-rejoignent-loif-8780"
+  },
+  {
+   "id": "323c7b39a7ea",
+   "verdict": "CORRECT",
+   "note": "SADC news item on anti-money-laundering cooperation, not a call.",
+   "page": "https://www.sadc.int/latest-news/sadc-strengthens-regional-cooperation-combat-money-laundering-terrorist-and"
+  },
+  {
+   "id": "232861547fa1",
+   "verdict": "CORRECT",
+   "note": "EAC press release on the EACJ 25th anniversary, not an opportunity.",
+   "page": "https://www.eac.int/press-releases/3616-a-quarter-century-of-regional-justice-eacj-turns-25-and-charts-its-next-chapter"
+  },
+  {
+   "id": "3cab634bfea4",
+   "verdict": "CORRECT",
+   "note": "COMESA regular General Service GS6 secretary job vacancy (posted 19/11/2026), not an internship or young-professional scheme.",
+   "page": "https://www.comesa.int/secretary-gs6/"
+  },
+  {
+   "id": "2dad89e731f0",
+   "verdict": "CORRECT",
+   "note": "SADC youth pillar topic page, no application call found on it.",
+   "page": "https://www.sadc.int/pillars/youth-development-empowerment"
+  },
+  {
+   "id": "8d634c7e4e19",
+   "verdict": "FALSE_EXCLUSION",
+   "note": "Free UNICEF Agora online courses with free certificate, open to anyone worldwide with no prerequisite, self-paced and ongoing (open now); in scope as free training with certificate.",
+   "page": "https://www.lesopportunites.com/opportunite/afrique/formation/achat-transport/cours-en-ligne-gratuits-de-lunicef-agora-avec-certificats-2026/"
+  },
+  {
+   "id": "372f40b12b02",
+   "verdict": "CORRECT",
+   "note": "FAO Chad call for expressions of interest to select an NGO/national institution for a service contract (tender), not for individuals.",
+   "page": "https://www.lesopportunites.com/opportunite/tchad/appel-doffres/prestation-de-service/fao-tchad-lance-un-appel-a-manifestation-dinteret-pour-la-selection-dune-ong-ou-institution-nationale-chargee-devaluer-la-qualite-sanitaire-et-nutritionnelle-de-la-spiruline/"
+  },
+  {
+   "id": "e744c1d7ffb8",
+   "verdict": "CORRECT",
+   "note": "YALI blog profile of a Ugandan entrepreneur, a story not a call (by title/type; page not read in full).",
+   "page": "https://yali.state.gov/shes-helping-mothers-access-affordable-mobile-ultrasounds/"
+  },
+  {
+   "id": "1c05452eda54",
+   "verdict": "CORRECT",
+   "note": "UN Youth Office Spanish home page (language switch link), general page with no call.",
+   "page": "https://www.un.org/youthaffairs/es"
+  },
+  {
+   "id": "0aea7f04c1b0",
+   "verdict": "CORRECT",
+   "note": "OIF call funding artists' mobility and cultural goods circulation (initiatives 1 Mar-30 Jun 2027, deadline 18 Dec 2026) targets artists/cultural projects, not this profile (business graduate, no arts practice).",
+   "page": "https://www.francophonie.org/appel-projet-mobilite-des-artistes-et-circulation-des-biens-culturels-8794"
+  },
+  {
+   "id": "d1d5fcafee6e",
+   "verdict": "CORRECT",
+   "note": "COMESA regular General Service GS7 job vacancy, not an internship or young-professional scheme (same call as GS6).",
+   "page": "https://www.comesa.int/senior-secretary-gs7/"
+  },
+  {
+   "id": "5656cf121f8a",
+   "verdict": "CORRECT",
+   "note": "SADC pillar topic page on environment and climate change, no call.",
+   "page": "https://www.sadc.int/pillars/environment-climate-change"
+  },
+  {
+   "id": "d5dcc013c9ad",
+   "verdict": "CORRECT",
+   "note": "YALI webinar already streamed live on 11 June 2026, before the audit window; event recap.",
+   "page": "https://yali.state.gov/yali-sports-webinar-the-business-of-sport-from-fan-to-professional-2026/"
+  }
+ ]
+}

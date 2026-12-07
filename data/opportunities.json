@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-02",
+  "updated": "2026-12-07",
   "opportunities": [
     {
       "id": "abe-initiative-jica",
@@ -765,7 +765,7 @@
       },
       "upfront_cost_risk": "High: flights, accommodation, living costs, insurance and the visa are all paid by the intern; no amounts are stated",
       "action": "Read the 'Internship Program' posting (Req Id 1506) on the AU Careers portal before 31 December 2026 and decide whether you can finance three months in Ethiopia. If yes, register with the mandatory AU CV template and ask the AU recruitment contact how a graduate who is not enrolled should handle the recommendation letter.",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-07",
       "date_discovered": "2026-11-21",
       "notes": "21 November 2026 (scout A, own phrase in French then English): found through search results for the African Union internship programme. All three pages were read with the repo reader (au.int/en/internships, jobs.au.int posting 1506, au.int member states), none needed WebFetch. The Opportunités du Monde article and a greatyop.com summary (read with WebFetch) agree on the 31 December 2026 deadline and say the AU pays nothing; they are not cited as sources. The posting and the programme page differ on age (22 to 32 versus up to 32) and the posting has one bullet asking for currently enrolled students beside the graduate alternative, so the record is PARTIALLY VERIFIED.",
       "match_keywords": [
@@ -925,7 +925,7 @@
       },
       "upfront_cost_risk": "Unknown / Not specified",
       "action": "No call is open. When the next AU-YVC call appears on au.int or the AU careers site, check its experience requirement first: the 2026 call asked for relevant professional work and verifiable volunteering experience.",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-07",
       "date_discovered": "2026-10-02",
       "notes": "26 October 2026: the volunteer page is unchanged and announces no call. The 13th-cohort press release (26 March 2026) gives the last window (26 March to 26 April 2026, 11:59 p.m. EAT), eligibility and benefits; the careers posting it links to is no longer available. Aggregators (Opportunity Desk) gave a different deadline (10 April 2026) and called the programme fully funded with accommodation; neither claim is on the AU pages read. 21 November 2026 (re-verification, plain reader, all pages HTTP 200): the AU volunteer page, the 13th-cohort press release, the careers posting (still 'You can't view this job because it's not available at this time.'), the AU-YVC login page and the AU careers home page (only a footer link to the programme, no vacancy) were re-read; nothing changed, no new call or cohort is announced. Only the 'read on' dates in overview, deadline_text, expected_next_cycle and the careers source label were refreshed; an evidence block (criteria, funding, cycles) was added from the press release.",
       "match_keywords": [
@@ -1644,7 +1644,7 @@
       },
       "upfront_cost_risk": "Application fee and English test fee",
       "action": "Choose an AUC programme (for example in business, economics or public policy), book a TOEFL/IELTS sitting, apply for admission by 15 December 2026 and submit the fellowship application between 22 December 2026 and 17 January 2027.",
-      "last_verified": "2026-11-19",
+      "last_verified": "2026-12-07",
       "date_discovered": "2026-10-12",
       "notes": "2 November 2026 (rerun): the admissions page now labels 15 December 2026 'Regular admission' and 1 April 2027 'Late admission' (earlier text said early and regular). Fellowship terms re-read unchanged. 19 November 2026: fellowship listing, fellowship deadlines ('Last Updated : Nov 02, 2026') and graduate admissions pages re-read; eligibility, coverage, duties and all dates unchanged. The listing also says the fellowship is 'Open to all disciplines of graduate studies'. The old how-apply address now redirects to aucegypt.edu/admissions/graduate#howtoapply. The deadlines page shows an 'Extended Deadline' label in the Spring 2027 cycle (7 October - 8 November 2026), which does not concern Fall 2027.",
       "match_keywords": [
@@ -3448,7 +3448,7 @@
       "eligibility_for_me": "POSSIBLY ELIGIBLE",
       "eligibility_reason": "DRC nationality, the 'under 30' age band (the range is 18 to 30) and French fit. Not recorded: whether a Business Administration degree counts as a field relevant to Ebuteli's research, the required research concept note, and full-time availability from November 2026.",
       "potential_issues": [
-        "The deadline is Friday 30 October 2026, 23:59 Kinshasa time, and the call was published on 19 October: the cover letter and the two-page research concept note have to be written immediately",
+        "The sixth edition closed on Friday 30 October 2026, 23:59 Kinshasa time (the call is dated 19 October 2026); no seventh call is published on ebuteli.org (7 December 2026), so the next window may again be short",
         "Whether a Business Administration degree counts as 'a field of study relevant to Ebuteli's research' is not stated; the research pillars are national politics, economic governance and armed violence",
         "The concept note must be original and distinct from any work done for studies",
         "Full-time availability from November 2026 is required; the profile does not record current commitments",
@@ -3470,7 +3470,7 @@
         "accessibility": "High",
         "profile_fit": "High"
       },
-      "relevance_reason": "A domestic research fellowship that matches the stated interest in research and public-sector or policy analysis, with mentoring, publication and an allowance, and no travel or visa to arrange. The obstacles are the one-day turnaround, the two-page concept note and the unclear match between a business degree and the research fields.",
+      "relevance_reason": "A domestic research fellowship that matches the stated interest in research and public-sector or policy analysis, with mentoring, publication and an allowance, and no travel or visa to arrange. The obstacles are the short call window (the sixth call ran from 19 to 30 October 2026), the two-page concept note and the unclear match between a business degree and the research fields.",
       "travel_value": "Low",
       "career_value": "High",
       "academic_value": "High",
@@ -3481,7 +3481,7 @@
       },
       "upfront_cost_risk": "None identified: no fee is mentioned",
       "action": "The sixth edition closed on 30 October 2026. Watch the Ebuteli website for the next call (the sixth asked for a cover letter, a detailed CV, a copy of ID and a research concept note of two pages maximum) and draft the concept note in advance.",
-      "last_verified": "2026-10-29",
+      "last_verified": "2026-12-07",
       "date_discovered": "2026-10-29",
       "notes": "Found on 29 October 2026 on the Ebuteli home page; it is not in any feed. According to the call, the programme has trained 16 fellows since February 2023. The fifth edition (PDF) asked for applications by Thursday 15 January 2026 and the same four documents. [auto 2026-11-14] Cycle closed. The details below describe the previous cycle and must be re-verified when the next call opens.",
       "match_keywords": [
@@ -4238,7 +4238,8 @@
         "The preferred degree fields (political science, international relations, humanities, information and communication) do not name business administration; the 2025 call made these fields a requirement",
         "The subsistence grant amount is not stated on the call page; travel, visa, insurance and accommodation are at the intern's expense",
         "The general eligibility criteria are in Article 8 of Decision ADMIN(2017)28, which was not read (for example any limit on the time since graduation)",
-        "The internship is in Kinshasa; only candidates currently living in the DRC or near Kinshasa are considered"
+        "The internship is in Kinshasa; only candidates currently living in the DRC or near Kinshasa are considered",
+        "On 7 December 2026 the EEAS vacancies list could not be read with the DR Congo (Kinshasa) filter (automated readers receive the unfiltered first page of all vacancies, where no Kinshasa call appears), so the absence of a call newer than January 2026 is not confirmed for today"
       ],
       "benefits": [
         "Experience inside an EU Delegation (politics, press and information)",
@@ -4264,8 +4265,8 @@
         "support": "Not applicable"
       },
       "upfront_cost_risk": "Low: no fee is mentioned; living costs beyond the monthly grant are at the intern's expense",
-      "action": "Check the EEAS vacancies list of the EU Delegation in Kinshasa every week (past calls were published in January-April or September). Prepare a Europass CV and a motivation letter in advance so you can apply within the 7 to 16 days a call stays open.",
-      "last_verified": "2026-11-19",
+      "action": "Open the EEAS vacancies list filtered to DR Congo (Kinshasa) in a browser now and then every week (past calls were published in January-April or September): automated readers could not confirm on 7 December 2026 that no newer call is open. Prepare a Europass CV and a motivation letter in advance so you can apply within the 7 to 16 days a call stays open.",
+      "last_verified": "2026-12-07",
       "date_discovered": "2026-10-29",
       "notes": "Pages read on 29 October 2026: the 2023, 2024 and 2026 calls. The recruitment mailbox changed between calls: Delegation-Dem-Rep-Of-Congo-HOA@eeas.europa.eu in 2023, DELEGATION-DEM-REP-OF-CONGO-RECRUTEMENT@eeas.europa.eu in 2024 and 2026. Use the address printed on the new call. 19 November 2026 (source_changed flag): the 2026 call page is unchanged apart from an 'Expired' label; its 'Related Vacancies' sidebar now shows posts dated 18-19.11.2026, which is the likely cause of the flag. No new traineeship call: the EEAS vacancies list filtered to the Kinshasa Delegation shows nothing after the call that closed on 25.01.2026 (its only open item is an IT Support Assistant local-agent post closing 19.11.2026). That list shows four earlier calls the record did not have (deadlines 24/02/2022, 09/10/2022, 2 February 2024, 18.04.2025); all four pages were read and added to sources. Corrections from the 2026 call text: residence is 'en République démocratique du Congo ou à proximité de Kinshasa' (DRC residents anywhere qualify, not only Kinshasa); a language rule exists ('Excellente maitrise du français et bonne connaissance de l’anglais'); only event experience is marked as an asset; the pandemic/repatriation cover and visa lines apply to 'Citoyens des États membres de l'UE'. The 2025 call asked for a degree 'validé' in the listed fields rather than 'de préférence'. Grant, cost and application wording unchanged.",
       "match_keywords": [
@@ -4748,7 +4749,7 @@
       },
       "upfront_cost_risk": "Medium: flights and accommodation to Medellín are not confirmed as paid",
       "action": "Closed on 8 November 2026 (not extended when re-read on 9 November). If you applied, expect interviews in November-December 2026 and a decision by the end of January 2027.",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-12-07",
       "date_discovered": "2026-10-26",
       "notes": "Organiser identified on its About page: the Future Leaders Foundation (registered 501(c)(3), August 2014) launched the Fortis Society in 2018; the Society is member-governed. Members' testimonials and past summit cities (Paris, Seattle, Marrakesh, Sitges, Athens, Medellín) are on the site. No fee anywhere. 9 November 2026: fellowship page re-read; the deadline was not extended. [auto 2026-11-23] Cycle closed. The details below describe the previous cycle and must be re-verified when the next call opens.",
       "match_keywords": [
@@ -4893,7 +4894,7 @@
       },
       "upfront_cost_risk": "Tuition and registration fees stay with the student.",
       "action": "The 2027 call is open: apply now for admission to two or three French master's programmes and ask each international office for its internal Eiffel deadline, which will fall before 6 January 2027.",
-      "last_verified": "2026-10-29",
+      "last_verified": "2026-12-07",
       "date_discovered": "2026-10-02",
       "notes": "26 October 2026: the English programme page now carries the 2027 campaign ('Call for application 2027 is open'; applications to Campus France by 6 January 2027; results from 12 April 2027), so the English and French pages agree. The French page is still dated 2 October 2026 and still lists the institutions' webinar as 'mercredi 4 novembre 2027', probably a typo for 2026. Implementation page unchanged: EUR 1,200 (master's) and EUR 2,000 (doctorate) monthly 'from January 2026'; links 'Regulations Eiffel 2027'.",
       "match_keywords": [
@@ -5030,7 +5031,7 @@
       },
       "upfront_cost_risk": "Unknown / Not specified",
       "action": "Not eligible now: the 2027 call (deadline 16 December 2026, 15:00 GMT) requires at least five years of professional experience and an age of 28 to 40. Revisit in a later edition once you have five years of experience.",
-      "last_verified": "2026-11-19",
+      "last_verified": "2026-12-07",
       "date_discovered": "2026-10-02",
       "notes": "9 November 2026: Young Leaders page re-read. It lists criteria the record lacked (five years of professional experience, bilingual English) and shows 'EDITION 2025 - Candidatures clôturées !'. Label changed from POSSIBLY ELIGIBLE to NOT ELIGIBLE. 19 November 2026 (source_changed flag and 'seen again' in Opportunity Desk and Opportunities for Africans feeds): the French and English Young Leaders pages now announce the 2027 edition: 'Candidatez avant le 16 décembre 2026 à 15H GMT' / 'Apply before December 16, 2026 at 3:00 PM GMT'. The apply link goes to a Typeform form (form.typeform.com/to/IG4sh2v4; not opened). Criteria re-read: age 28-40, five years of professional experience, building bridges, African or French nationality unchanged; the language line is now only 'Parler couramment anglais' (French no longer listed as an asset). The page gives no 2027 dates or host country and says nothing about funding; one feed title calls the programme 'Fully Funded to France', which the organiser's pages do not state, so the funding label stays Funding Unclear. The 2025 edition drew 'plus de 8 000 candidatures en un mois'.",
       "match_keywords": [
@@ -5192,7 +5193,7 @@
       },
       "upfront_cost_risk": "Low",
       "action": "Look at one-year MPhil courses that fit public policy or development and check their grade and English requirements. Apply only if both can be met before the course deadline.",
-      "last_verified": "2026-11-19",
+      "last_verified": "2026-12-07",
       "date_discovered": "2026-10-05",
       "notes": "9 November 2026: timeline page re-read; 8 December 2026 / 6 January 2027 (by course), results by 8 March 2027 and interviews 22-23 March 2027 unchanged. 19 November 2026: timeline, eligibility, how-to-apply and scholarship pages and the Cambridge application-fee and fee-waiver pages re-read. Main round 'usually either Tuesday 8th December 2026 or Wednesday 6th January 2027' (11:59pm UK time), results by 8 March 2027, interviews 22-23 March 2027 and offers by early April 2027 unchanged; maintenance GBP 23,152 (2026-27 rate), airfares, visa costs and the Immigration Health Surcharge unchanged. The fee-waiver list ('last updated September 2026') still names 'Congo (DRC)', with the fee waived automatically for nationals who have lived there since birth.",
       "match_keywords": [
@@ -6070,8 +6071,8 @@
           "type": "Institutional"
         }
       ],
-      "eligibility_for_me": "POSSIBLY ELIGIBLE",
-      "eligibility_reason": "The Licence meets the degree rule if it is recognised as 180 ECTS, and no nationality or field restriction is stated. The profile records no English test score, which is mandatory unless the Licence was taught entirely in English.",
+      "eligibility_for_me": "INSUFFICIENT INFORMATION",
+      "eligibility_reason": "The applications page states no nationality rule, so the DRC position is not settled. The Licence's ECTS equivalence, an accepted English test score (none recorded, mandatory unless exempt) and a valid passport (not recorded) are also unknown.",
       "potential_issues": [
         "An English test certificate (e.g. IELTS 6.5 or Duolingo 135) is needed before 7 January 2027 unless an exemption applies",
         "Only 15 scholarships per edition",
@@ -6726,7 +6727,7 @@
       "program_dates": "Eight-month programme. Timeline on the page (no year stated): Explore January-February, Ignite March-April, Launch and Fellowship May-August, graduation at the end of August",
       "application_deadline": "2026-12-01",
       "deadline_utc": "",
-      "deadline_text": "Apply By December 1, 2026",
+      "deadline_text": "Apply By December 1, 2026 (programme page, read 19 November 2026). Re-read 7 December 2026: the page now says 'Applications for 2027 cohort are closed'.",
       "deadline_timezone": "Unknown / Not specified",
       "opens_on": "",
       "open_now": false,
@@ -6833,8 +6834,8 @@
         "support": "Not applicable (online)"
       },
       "upfront_cost_risk": "None stated.",
-      "action": "Apply before 1 December 2026 if a structured, online entrepreneurship course appeals to you, and you can give 10 hours a week for eight months. Expect a funnel: 1000+ candidates start, about 180 reach the second phase and up to 60 become Fellows with a small stipend.",
-      "last_verified": "2026-11-19",
+      "action": "Applications for the 2027 cohort are closed (deadline 1 December 2026). Nothing to do now; look for the next cohort's call on the Queen's Innovation Centre page in late 2027.",
+      "last_verified": "2026-12-07",
       "date_discovered": "2026-10-02",
       "notes": "2 November 2026 (rerun, plain-curl read): label lowered from Fully Funded to Participation Funded because the organiser's page never says 'fully funded' and the stipend goes only to the final 60 Fellows; eligibility lowered from LIKELY to POSSIBLY ELIGIBLE because 'recent graduate' is undefined. 9 November 2026: page re-read; deadline (1 December 2026), funnel, stipend wording (CAD 500 and USD 350) unchanged. The page also says the programme offers downloadable content and language support for French-speaking learners. 19 November 2026 (scout D, evidence backlog): programme page and official FAQ re-read and every tracked field compared; nothing changed. The FAQ adds that accepted applicants get free access to the courses, coaches and micro-credentials, that the CAD 500 Launch-phase stipend is a seed fund for the venture, and that results come out in late December. The page still shows 'Sign up to be notified when applications launch!' next to the 'Apply By December 1, 2026' button; the button links to a Queen's Qualtrics application form, which was not opened.",
       "match_keywords": [
@@ -6939,8 +6940,8 @@
           "type": "Official"
         }
       ],
-      "eligibility_for_me": "POSSIBLY ELIGIBLE",
-      "eligibility_reason": "Country and language fit. The upper age limit is 26, so 'under 30' does not settle it: the exact age decides.",
+      "eligibility_for_me": "INSUFFICIENT INFORMATION",
+      "eligibility_reason": "No criterion can be settled from the profile: applicants must live in least developed and developing countries (no country list, the DRC is not named), be aged 17-26 (the profile records only 'under 30') and be proficient in English (no level or test recorded). The 2027 application portal is closed.",
       "potential_issues": [
         "Age limit of 26",
         "Requires a computer and internet access for webcasts",
@@ -6971,7 +6972,7 @@
       },
       "upfront_cost_risk": "None stated.",
       "action": "The 2027 application portal is closed (stored deadline 15 November 2026; the official site announces no new call). Check kectil.com again before the next programme year.",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-07",
       "date_discovered": "2026-10-02",
       "notes": "9 November 2026: who-can-apply and home pages re-read; deadline (15 November 2026), ages 17-26 and 'provided free to accepted applicants' unchanged. 21 November 2026: home, who-can-apply, apply, program and news pages re-read. The 2027 portal is closed ('2027 applications closed', 'The 2027 application portal is closed'); no 2028 cycle or reopening date is stated anywhere on the site; the closing date 15 November 2026 is no longer written on the pages; ages 17-26, developing and least developed countries, English, computer and internet, and 'provided free to accepted applicants' ('fully supported by the Malmar Knowles Family Foundation') are unchanged. The apply page lists 'Congo - Kinshasa' among the countries 'that have already applied' (an applicant list, not an eligibility list). [auto 2026-11-30] Cycle closed. The details below describe the previous cycle and must be re-verified when the next call opens.",
       "match_keywords": [
@@ -7156,7 +7157,7 @@
       "open_now": false,
       "rolling": false,
       "recurring": true,
-      "expected_next_cycle": "",
+      "expected_next_cycle": "Organiser states: 'For participating programmes for academic year 2028-2029 you can apply from 1 October 2027 onwards.'",
       "last_cycle_deadline": "",
       "status": "CLOSING SOON",
       "funding_type": "Fully Funded",
@@ -7263,7 +7264,7 @@
       },
       "upfront_cost_risk": "Medium: the flight to the Netherlands is paid by the student",
       "action": "Convert your Licence grade to a percentage. If it is 75% or higher, choose a participating MSc, check its English requirement, and complete the Studielink application before 10 December 2026.",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-12-07",
       "date_discovered": "2026-10-05",
       "notes": "9 November 2026: page re-read; 18 scholarships, 10 December 2026 Studielink deadline, 1 February 2027 scholarship deadline and GPA 7.5/10 (75%) unchanged.",
       "match_keywords": [
@@ -7445,7 +7446,7 @@
       "open_now": false,
       "rolling": false,
       "recurring": true,
-      "expected_next_cycle": "Applications for the 2027 Fellowship closed on 13 October 2026. No 2028 call is announced on the official site (read 26 October and 21 November 2026).",
+      "expected_next_cycle": "Applications for the 2027 Fellowship closed on 13 October 2026. No 2028 call is announced on the official site (read 26 October, 21 November and 7 December 2026).",
       "last_cycle_deadline": "2026-10-13",
       "status": "UPCOMING",
       "funding_type": "Fully Funded",
@@ -7560,7 +7561,9 @@
         "The track record expected (business, trade, technology, governance or security) is thin on the recorded profile",
         "Nationals of countries under a full or partial U.S. entry or visa suspension can apply, but finalists are selected case by case: check travel.state.gov for the DRC's current status",
         "Finalists need a passport valid through at least 28 February 2028; passport status is not recorded",
-        "'J-1 visa support' and a 'limited accident and sickness benefit plan' are the stated visa and insurance terms; no salary replacement"
+        "'J-1 visa support' and a 'limited accident and sickness benefit plan' are the stated visa and insurance terms; no salary replacement",
+        "The official page https://www.mandelawashingtonfellowship.org/apply/ returned HTTP 404 on 7 December 2026; the home page announces no 2028 call.",
+        "On 7 December 2026 the cited Application FAQs (/apply-faqs/) and 2027 application instructions (/2027-application-instructions/) pages also returned HTTP 404; the no-fee statement and the funding terms rest only on the 2027 instructions PDF, so re-check them in the 2028 call documents when it is published."
       ],
       "benefits": [
         "Six-week institute at a U.S. university",
@@ -7587,7 +7590,7 @@
       },
       "upfront_cost_risk": "Unknown / Not specified",
       "action": "Applications for 2027 are closed. If you applied, semi-finalist interviews at the U.S. Embassy run until January 2027 and notifications come in February/March 2027; otherwise watch mandelawashingtonfellowship.org for the 2028 call.",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-07",
       "date_discovered": "2026-10-02",
       "notes": "26 October 2026: /apply/, /apply-faqs/ and /2027-application-instructions/ now return HTTP 404 (taken down after the deadline). The About page states that 2027 applications are closed; the instructions PDF is still online and unchanged (deadline, eligibility, DRC on the country list, 'the U.S. Government will cover all program costs', no application fee). The application portal apply.mandelawashingtonfellowship.org still loads a login page. The '2027 Reciprocal Exchange Component' news item (deadline November 11, 2026) is for U.S. professionals, not African applicants. [auto 2026-10-28] Cycle closed. The details below describe the previous cycle and must be re-verified when the next call opens. 2 November 2026 (rerun): label lowered from LIKELY to POSSIBLY ELIGIBLE because the exact age and a record of accomplishment are not in the profile. The 2027 cycle is closed. 21 November 2026 (re-verification): About, home and FAQ pages and the application portal re-read; the About page still says 'Applications for the 2027 Mandela Washington Fellowship are now closed.' and no page announces a 2028 call or any new date (no '2028' on any page). /apply/, /apply-faqs/ and /2027-application-instructions/ still return HTTP 404. The instructions PDF is still online (HTTP 200; the repo reader and WebFetch cannot read its compressed text, so the saved file was extracted locally with pdftotext) and matches every stored field: deadline 16:00/4:00 PM GMT on Tuesday, October 13, 2026; ages 25-35 as of the deadline (exceptional 21-24 may be considered); citizens of the listed countries including 'Democratic Republic of the Congo (DRC)'; residents of one of those countries, permanently residing there as of February 1, 2027 and in June 2027; 'There is no fee to apply'; 'the U.S. Government will cover all program costs' with the same list of costs; timeline application opens 22 September 2026, interviews October 2026 - January 2027, notification February/March 2027, visa processing March - May 2027, Fellowship June 2027. New in this patch (from the same PDF): two further eligibility conditions (no U.S. Government employee or family link; not a prior participant) and two other requirements (no dependents; mandatory orientation and visa interview). The portal sign-in page says semi-finalist interviews run 'from November 2026 through January 2027' and, by an evident typo, that applicants will be notified 'in March 2025' (the PDF says February/March 2027); the stored February/March 2027 is kept.",
       "match_keywords": [
@@ -7697,13 +7700,14 @@
           "type": "Institutional"
         }
       ],
-      "eligibility_for_me": "POSSIBLY ELIGIBLE",
-      "eligibility_reason": "The programme is for young Africans after graduation and the profile is a 2024 graduate with under a year of experience. The official page does not state the age or experience rules or name the DRC; whether a DRC resident can use the remote roles, now that the Francophone route is closed, is not confirmed.",
+      "eligibility_for_me": "INSUFFICIENT INFORMATION",
+      "eligibility_reason": "The official page says applications are open to young people across Africa and to apply for roles in the country of residence or remote roles; it does not name the DRC, and it is not confirmed that a DRC-based or remote role is open to a DRC resident.",
       "potential_issues": [
         "The Francophone Africa route (Talent2Africa) is marked 'Closed for Applications' on the official page",
         "Age and experience rules and the stipend amount come from secondary sources only; the official FAQ could not be reached",
         "The DRC is not named on the pages read; applicants must apply for roles in their country of residence or remote roles",
-        "The placement is an internship stipend, not a scholarship: no relocation support is mentioned"
+        "The placement is an internship stipend, not a scholarship: no relocation support is mentioned",
+        "The age range 18 to 35 comes from aggregators; the organiser's applicant FAQ (PDF linked from the official page under 'Read the frequently asked questions') was readable on 7 December 2026 and states 'Be between 18 and 34 years old', 'Hold a minimum of a diploma or its equivalent' and 'Be currently unemployed or underemployed'; check these rules there before applying."
       ],
       "benefits": [
         "12 months of paid work experience",
@@ -7873,7 +7877,8 @@
       "potential_issues": [
         "Two funding deadlines (8 December 2026 or 6 January 2027) depending on the course; references must also be in by then",
         "IELTS 7.0-7.5 needed by 31 July 2027",
-        "The page warns: 'You should not pay anyone for support with your application.'"
+        "The page warns: 'You should not pay anyone for support with your application.'",
+        "The 'Congo (Dem. Rep.)' fee-waiver country list cited in participation_fee and eligibility_reason could not be found on any cited programme page on 7 December 2026; the FAQ says only 'you will receive an application fee waiver for one course'. Confirm in the Applicant Portal that the fee is waived before paying anything."
       ],
       "benefits": [
         "Full cost of a Cambridge master's, including flights and laptop",
@@ -7899,7 +7904,7 @@
       },
       "upfront_cost_risk": "Low",
       "action": "Pick one eligible one-year master's, check on its course page whether its funding deadline is 8 December 2026 or 6 January 2027, confirm your grade meets the 2:1 equivalent, and line up references early.",
-      "last_verified": "2026-11-19",
+      "last_verified": "2026-12-07",
       "date_discovered": "2026-10-05",
       "notes": "9 November 2026: how-to-apply and eligibility pages re-read; funding deadlines unchanged. The DRC is on the list of countries whose application fee is waived automatically; eligibility criterion 5 names sustainability and climate resilience. 19 November 2026: how-to-apply, timeline, what-we-offer, eligibility, FAQ and 2027/2028 news pages and the Cambridge funding and application-deadline pages re-read. Funding deadlines unchanged (8 December 2026 or 6 January 2027, 23:59 GMT, by course); the dated wording now sits on the Cambridge funding page (the old /finance/funding and /applying/application-deadlines addresses redirect to /funding and /apply/application-deadlines), while the programme timeline gives only 'either early December or early January'. 'Congo (Dem. Rep.)' is still on the automatic fee-waiver list. The FAQ, now added to sources, supports the 'no upper age limit' rule, the laptop and the airport transfer already in this record. The eligibility page adds: 'You can apply if you’re temporarily living outside of Africa for study or work.'",
       "match_keywords": [
@@ -9055,7 +9060,7 @@
       "program_dates": "Community Needs Assessment June-July 2027 (virtual); in-person training 20-29 July 2027 in New York and Burlington, Vermont; whole fellowship July 2027 - July 2028",
       "application_deadline": "2026-12-03",
       "deadline_utc": "2026-12-04T04:59:00Z",
-      "deadline_text": "'Submit a completed application on or before Thursday, December 3, 2026, 11:59 PM (NYC EST time)'. Timeline: application opens 5 November 2026; first-round decisions and second-round application 21 December 2026; second round closes 8 January 2027; interviews with alumni 3-16 February 2027; acceptances 23 February 2027; confirmation 2 March 2027; U.S. visa interview date and deposit by 16 March 2027.",
+      "deadline_text": "'Submit a completed application on or before Thursday, December 3, 2026, 11:59 PM (NYC EST time)'. Timeline: application opens 5 November 2026; first-round decisions and second-round application 21 December 2026; second round closes 8 January 2027; interviews with alumni 3-16 February 2027; acceptances 23 February 2027; confirmation 2 March 2027; U.S. visa interview date and deposit by 16 March 2027. Re-read 7 December 2026: the page is now titled '2027 YOUNG LEADERS FELLOWSHIP — APPLICATIONS ARE CLOSED!'.",
       "deadline_timezone": "New York time (EST, UTC-5)",
       "opens_on": "2026-11-05",
       "open_now": false,
@@ -9177,8 +9182,8 @@
         "support": "Not stated; visa fees are not covered"
       },
       "upfront_cost_risk": "Medium: refundable USD 100 deposit, passport and U.S. visa fees, travel to the airport and any medical costs",
-      "action": "If you will be 26 or younger on 1 June 2027, apply by 3 December 2026 (11:59 PM New York time) with the two essays, a one-page resume and two recommendation letters; ask your recommenders now. Budget for the U.S. visa fee and the refundable USD 100 deposit.",
-      "last_verified": "2026-11-19",
+      "action": "Applications for the 2027 fellowship closed on 3 December 2026. If you applied, watch for first-round decisions on 21 December 2026; otherwise look for the 2028 call around November 2027 (if you will still be 26 or younger on 1 June 2028).",
+      "last_verified": "2026-12-07",
       "date_discovered": "2026-11-09",
       "notes": "Seen in the feeds on 6-8 November 2026 (Opportunity Desk, Opportunities for Africans, Opportunities Corners). Official page read on 9 November 2026 (posted 27 October, updated 5 November 2026); MCW Global says it hosted the 29th edition of the fellowship in July 2026. The applicant portal answered HTTP 429 (too many requests) to the plain reader and was not read. 19 November 2026 (evidence backlog, scout A): official page re-read (now dated 10 November 2026) and every tracked field compared. Deadline (3 December 2026, 11:59 PM New York time), timeline, costs covered and not covered, the USD 100 refundable deposit, the age rule and the apply link are unchanged. The page now states geographic eligibility explicitly ('Open to applicants from all countries and regions worldwide. There are no geographic restrictions on eligibility.'), so nationality_requirements and the eligibility line were reworded; no label changed.",
       "match_keywords": [
@@ -9319,6 +9324,152 @@
       "notes": "",
       "match_keywords": [
         "mext"
+      ]
+    },
+    {
+      "id": "mozilla-foundation-fellowship-2027-2028",
+      "title": "Mozilla Foundation Fellowship 2027-2028",
+      "organization": "Mozilla Foundation",
+      "overview": "Twelve-month fellowship for individual technology builders, starting 1 June 2027; Mozilla Foundation plans 10 Fellowships. Embedded Fellows (with a civil society host) receive USD 100,000 and Independent Fellows USD 125,000, each including a USD 25,000 project budget. Applications start with a Letter of Intent due 17 December 2026.",
+      "category": [
+        "Fellowship"
+      ],
+      "subcategory": [
+        "Technology fellowship",
+        "Foundation grant"
+      ],
+      "education_levels": [
+        "Open to all"
+      ],
+      "country": "Not specified",
+      "city": "",
+      "region": "Global",
+      "continent": "Global",
+      "location_type": "Hybrid",
+      "delivery_mode": "Hybrid",
+      "program_dates": "Starts 1 June 2027 and runs for 12 months.",
+      "application_deadline": "2026-12-17",
+      "deadline_utc": "2026-12-18T07:59:00Z",
+      "deadline_text": "Letter of Intent deadline: December 17, 2026 at 11:59 PM Pacific (UTC-8). Invitation to submit full application: February 16, 2027. Full application deadline: March 12, 2027 at 11:59 PM Pacific (UTC-8).",
+      "deadline_timezone": "Pacific (UTC-8)",
+      "opens_on": "",
+      "open_now": true,
+      "rolling": false,
+      "recurring": true,
+      "expected_next_cycle": "",
+      "last_cycle_deadline": "",
+      "status": "CLOSING SOON",
+      "funding_type": "Substantially Funded",
+      "funding_details": [
+        "Embedded track: USD 100,000 in total, as a USD 75,000 stipend and a USD 25,000 project budget",
+        "Independent track: USD 125,000 in total, as a USD 100,000 stipend and a USD 25,000 project budget",
+        "Travel and accommodation for program gatherings are covered by Mozilla Foundation (FAQ); how they are paid (booked or reimbursed) is not stated",
+        "Stipends are paid to individuals into a bank account in the Fellow's own name that can accept U.S. funds; Fellows are responsible for their own taxes"
+      ],
+      "coverage": {
+        "tuition": "Not applicable",
+        "stipend": "Covered",
+        "flight": "Covered",
+        "accommodation": "Covered",
+        "meals": "Not specified",
+        "visa": "Not specified",
+        "insurance": "Not specified",
+        "local_transport": "Not specified"
+      },
+      "travel_funded": true,
+      "flight_funded": true,
+      "accommodation_funded": true,
+      "meals_funded": false,
+      "visa_funded": false,
+      "insurance_funded": false,
+      "local_transport_funded": false,
+      "participation_fee": "None stated",
+      "stipend": "USD 75,000 (Embedded) or USD 100,000 (Independent) stipend, plus a USD 25,000 project budget",
+      "eligibility": [
+        "Individuals only; the person must be able to receive funding from a U.S.-based 501(c)(3) organization",
+        "No U.S. citizenship or permanent residency required",
+        "Builders working on technology projects in the call's focus areas, or a Wildcard project",
+        "Employees and students may apply",
+        "Independent Fellows are generally more senior and working on a fully-fleshed out prototype or project"
+      ],
+      "nationality_requirements": [
+        "No U.S. citizenship, permanent residency or work authorization needed; no country list on the pages read"
+      ],
+      "age_requirement": "Not specified",
+      "education_requirement": "Not specified",
+      "experience_requirement": "Not specified (Independent Fellows are generally more senior)",
+      "language_requirement": "English: 'The Fellowship is run in English, including meetings, emails, and all contracts and agreements.' Native speakers are not required, but Fellows should be comfortable sharing ideas in conversation and reading programme documents in English (FAQ).",
+      "other_requirements": [
+        "Bank account in the Fellow's own name that can accept U.S. funds",
+        "A technology project fitting a focus area or the Wildcard category"
+      ],
+      "documents_required": [
+        "Letter of Intent (first stage)",
+        "Full application for shortlisted applicants"
+      ],
+      "application_process": [
+        "Submit a Letter of Intent by 17 December 2026",
+        "Shortlisted applicants are invited on 16 February 2027 to submit a full application by 12 March 2027",
+        "Final applicants notified 30 April 2027"
+      ],
+      "official_application_url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+      "official_information_url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+      "source_url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+      "source_type": "Official",
+      "source_confidence": "HIGH",
+      "verification": "PARTIALLY VERIFIED",
+      "sources": [
+        {
+          "label": "Mozilla Foundation: 2027 Call for Applications",
+          "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+          "type": "Official"
+        },
+        {
+          "label": "Mozilla Foundation: 2027 call FAQs",
+          "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
+          "type": "Official"
+        }
+      ],
+      "eligibility_for_me": "POSSIBLY ELIGIBLE",
+      "eligibility_reason": "No citizenship requirement is stated and students and employees may apply, but the profile records no technology project and the focus areas are technical. The Fellowship is run in English and the profile records no English level or test. Whether a DRC resident can receive funds in a U.S.-dollar bank account is not recorded.",
+      "potential_issues": [
+        "Focus areas are technology (neurotech, AI, quantum, infrastructure, security); a business administration profile needs a concrete technology project",
+        "Only a small number of Letter of Intent applicants are shortlisted",
+        "The full RFP and the eligibility guidelines (a PDF and a Google document linked from the FAQ) were not read: they may hold country, sanctions or project rules",
+        "Late submissions are not accepted"
+      ],
+      "benefits": [
+        "USD 100,000 to 125,000 total package for 12 months",
+        "Network of over 200 Fellows",
+        "Travel and accommodation to programme gatherings covered"
+      ],
+      "relevance": {
+        "academic": "Low",
+        "career": "Medium",
+        "travel": "Medium",
+        "networking": "High",
+        "funding": "Very High",
+        "accessibility": "Low",
+        "profile_fit": "Low"
+      },
+      "relevance_reason": "Large award, but it funds an ambitious technology project; the recorded profile (business administration, logistics, programme coordination) has no such project.",
+      "travel_value": "Medium",
+      "career_value": "Medium",
+      "academic_value": "Low",
+      "networking_value": "High",
+      "visa": {
+        "required": "Not specified",
+        "support": "Not specified"
+      },
+      "upfront_cost_risk": "Low: nothing to apply is stated on the pages read.",
+      "action": "Decide by 17 December 2026 whether you have a concrete technology project that fits a focus area; if so, read the full RFP and submit the Letter of Intent on the Mozilla Foundation page. Skip if you have no such project.",
+      "last_verified": "2026-12-07",
+      "date_discovered": "2026-12-07",
+      "notes": "Found through a web search for foundation fellowships; the first-stage deadline is 10 days away.",
+      "match_keywords": [
+        "mozilla foundation fellowship",
+        "mozilla foundation fellowships 2027",
+        "mozilla fellows 2027"
       ]
     },
     {
@@ -9575,7 +9726,8 @@
       "potential_issues": [
         "No open call",
         "Cost coverage not verified",
-        "Selection favours established youth leaders: the criteria page lists decision-makers, programme alumni, civil society activists and heads of youth councils, and scores international experience and a social-impact project"
+        "Selection favours established youth leaders: the criteria page lists decision-makers, programme alumni, civil society activists and heads of youth councils, and scores international experience and a social-impact project",
+        "Age and English are not settled: the page requires ages 18 to 40 and English proficiency, while the profile records only an under-30 band and no English level or test (both UNKNOWN in the criteria), so 'general conditions are met' is an assumption"
       ],
       "benefits": [
         "Leadership programme in Egypt",
@@ -9754,7 +9906,7 @@
       },
       "upfront_cost_risk": "Low: no fee mentioned; travel, a stipend and health insurance are provided; visa costs not stated",
       "action": "Apply by 7 December 2026 (the page now gives this date instead of 30 November) only if you have concrete experience in youth civic or democracy work and a project idea on a democratic challenge in the DRC; line up recommenders for 11 December 2026.",
-      "last_verified": "2026-11-19",
+      "last_verified": "2026-12-07",
       "date_discovered": "2026-11-09",
       "notes": "Seen in the feeds on 7 November 2026 (Opportunities for Africans, Opportunities Corners, Opportunity Desk). The NED call page and the application system's home page were read on 9 November 2026. 19 November 2026: the NED call page and the application system's home page were re-read (repository plain reader, confirmed with WebFetch) and every tracked field compared. The deadlines changed: applications 7 December 2026 and recommendation letters 11 December 2026 (previously 30 November and 4 December 2026); eligibility, dates (1 May - 31 August 2027) and financial support are unchanged. Evidence block added.",
       "match_keywords": [
@@ -9898,7 +10050,7 @@
       },
       "upfront_cost_risk": "Medium",
       "action": "If your bachelor's was not taught entirely in English, book an IELTS or TOEFL sitting with results before 15 December 2026. Apply on apply.nohanet.org by 23:59 GMT that day, and email NOHA to ask whether scholarship holders pay the EUR 4,000 semester participation costs.",
-      "last_verified": "2026-11-19",
+      "last_verified": "2026-12-07",
       "date_discovered": "2026-10-05",
       "notes": "26 October 2026: the page is now consistent (2027-2029 cohort throughout; the '2026-2028' heading and the 'summer 2025' mention are gone). New on the page: call opened 1 October 2026; TOEFL iBT thresholds on the 0-5 scale; English-test exemption for BAs taught entirely in English; EM scholarship applicants must have graduated before the deadline. The page gives both '2025' and 'July 2026' for NOHA's latest Erasmus Mundus selection. 19 November 2026: nohanet.org/masters re-read in full. Dates unchanged (call opened 1 October 2026; Erasmus Mundus scholarship deadline '15 December 2026, 23.59pm GMT'; 1 April 2027 central deadline; 1 July 2027 for applicants without EU citizenship or residence; Erasmus Mundus results 'by the end of March'). Eligibility, English rules and the 4 + 8 + 4 scholarship split unchanged. Newly recorded from the same page: participation costs include an insurance scheme; at most 10% of scholarships per nationality; ineligible candidates are told at the beginning of January 2027 and may appeal within 7 days. The DRC's place in Region 9 is now cited from the Erasmus+ Programme Guide's eligible-countries page, which the NOHA page links to; the EPOG page still shows the same list.",
       "match_keywords": [
@@ -9931,13 +10083,13 @@
       "program_dates": "Leaders Africa FAQ (2027-2028): scheduled to begin the week of 1 September 2027 and to conclude no later than 1 May 2028, with planned breaks; exact dates are subject to change. Eight-month programme, 8-12 hours a month: weekly virtual sessions mainly on Wednesdays from 18:00 Central Africa Time, one to two hours of coaching a month and community groups. Decisions are scheduled for July 2027.",
       "application_deadline": "2026-12-04",
       "deadline_utc": "2026-12-04T18:00:00Z",
-      "deadline_text": "Leaders Africa FAQ and the Submittable application page (read 21 November 2026): 'Applications open November 9, 2026, and close December 4, 2026, at 12:00 PM United States Central Time (GMT-6). Applicants are strongly encouraged to apply by the priority deadline of November 23, 2026. Applications submitted after the priority deadline will continue to be reviewed based on available space.' The Leaders page says: 'Submit your application by the priority deadline on November 23, 2026, to be considered for the 2027-2028 cohort.' Late or incomplete applications will not be considered.",
+      "deadline_text": "Closed. Leaders Africa FAQ (re-read 7 December 2026): 'Applications for the 2027-2028 Leaders Africa Program are now closed. Late or incomplete applications will not be considered. Applications for the 2028-2029 Leaders Africa Program will open in Fall 2027.' When read on 21 November 2026 the FAQ said: 'Applications open November 9, 2026, and close December 4, 2026, at 12:00 PM United States Central Time (GMT-6).'",
       "deadline_timezone": "US Central Time (GMT-6)",
       "opens_on": "2026-11-09",
       "open_now": false,
       "rolling": false,
       "recurring": true,
-      "expected_next_cycle": "",
+      "expected_next_cycle": "Organiser states: 'Applications for the 2028-2029 Leaders Africa Program will open in Fall 2027.' No date is given.",
       "last_cycle_deadline": "",
       "status": "DEADLINE PASSED",
       "funding_type": "Participation Funded",
@@ -10042,7 +10194,8 @@
         "Two deadlines: priority 23 November 2026 (2 days away) and final 4 December 2026, 12:00 PM US Central Time (GMT-6). The Leaders page says to apply by the priority deadline 'to be considered', while the FAQ says later applications are still reviewed as space allows",
         "The official pages disagree on format: the FAQ says the 2027-2028 programme 'will be delivered virtually' and only explores an in-person graduation; the Leaders Africa page calls it an eight-month 'hybrid' journey for 35 leaders; the Leaders page summary still calls Leaders Africa 'six-month, virtual'",
         "No stipend and no grants; a computer with a camera and a reliable internet connection are required",
-        "The application is substantial: CV, five or six written answers, two 2-minute videos and two references, through a free Submittable account"
+        "The application is substantial: CV, five or six written answers, two 2-minute videos and two references, through a free Submittable account",
+        "As of 7 December 2026 the 2027-2028 call is closed: the priority (23 November 2026) and final (4 December 2026) deadlines mentioned above have passed, and the '2 days away' wording dates from 21 November 2026. The FAQ states the age rule as 'between 24 and 45 years of age during your tenure in the program'; the 1 September 2027 reference date is inferred from the programme start, not stated as the date on which age is counted."
       ],
       "benefits": [
         "Virtual group sessions, peer-led spaces and individual coaching",
@@ -10067,8 +10220,8 @@
         "support": "Not applicable"
       },
       "upfront_cost_risk": "Low: no fees are charged; a computer with a camera and a reliable internet connection are the applicant's own",
-      "action": "Only if you will be 24 or older on 1 September 2027 and can show about three years of relevant experience and a leadership role in changemaking work (volunteer counts), apply with 'Apply Now' on the Obama Foundation Leaders page by the priority deadline of 23 November 2026, or at the latest by 4 December 2026, 12:00 PM US Central Time. Prepare two references, two 2-minute videos and your written answers first.",
-      "last_verified": "2026-11-21",
+      "action": "Applications for the 2027-2028 Leaders Africa cohort are closed. The 2028-2029 call opens in fall 2027 (no date yet): if you will be 24 or older by then, use the time to build the leadership and changemaking record the programme asks for.",
+      "last_verified": "2026-12-07",
       "date_discovered": "2026-10-02",
       "notes": "29 October 2026: the page now reads 'Applications live on November 9!'. On 12 October 2026 it still gave no exact dates for the next application window. 9 November 2026: the Leaders and Leaders Africa pages re-read at 07:31 UTC (call not yet live); the Leaders Africa FAQ (2026-2027 cohort) read for the first time: no fees, no stipend, entirely virtual, three years of relevant experience, professional English. Funding label set to Participation Funded on that wording. 21 November 2026 (re-verification): the call is OPEN. The Leaders page (repo reader) now says 'Applications for the Obama Leaders Program are currently open!' with a priority deadline of November 23, 2026; the Leaders Africa page says 'Applications for 2027-2028 Leaders Africa are now open!'; the Leaders Africa FAQ now describes the 2027-2028 cohort (start the week of 1 September 2027, end no later than 1 May 2028, applications 9 November to 4 December 2026 at 12:00 PM US Central Time (GMT-6), decisions July 2027, age 24-45 on 1 September 2027, 3 years of relevant experience, professional English, no education requirement, no fees, no stipend, 'All nations and territories on/in the continent'). The Apply link (Submittable, linked from both Obama.org pages) was read as a public page only; no account was created and nothing was submitted. Previous stored fields were from the 2026-2027 FAQ; the 9 November 'applications live on November 9' wording is replaced by the open call. The Africa page lists a Leader from the Democratic Republic of the Congo (Bakadi Patient Beya) in the 2026-2027 cohort.",
       "match_keywords": [
@@ -10744,7 +10897,7 @@
       "program_dates": "10 months, starting mid-February (organiser's yearly rule). In-person in Kinshasa; online for entrepreneurs living elsewhere in the DRC.",
       "application_deadline": "",
       "deadline_utc": "",
-      "deadline_text": "No call announced on 21 November 2026. Organiser's yearly rule: 'Les applications au programme sont ouvertes entre décembre et janvier chaque année.' The page's APPLY NOW button points to a 2026 short link; the 8th cohort's call was announced on 12 February 2026 (ACP news agency), without a stated deadline.",
+      "deadline_text": "No call announced on 7 December 2026. Organiser's yearly rule: 'Les applications au programme sont ouvertes entre décembre et janvier chaque année.' The page's APPLY NOW button points to a 2026 short link; the 8th cohort's call was announced on 12 February 2026 (ACP news agency), without a stated deadline.",
       "deadline_timezone": "Not specified",
       "opens_on": "",
       "open_now": false,
@@ -10856,7 +11009,7 @@
       },
       "upfront_cost_risk": "None: the page states there are no participation costs or fees.",
       "action": "Watch the Orange Corners RDC page and its social media from December 2026 (the yearly window is December to January). If you have an innovative business idea in one of the six sectors, prepare a short project description and check that you can commit full time; apply only through the official form linked on the page.",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-07",
       "date_discovered": "2026-11-21",
       "notes": "21 November 2026 (scout D): found through the DRC-specific French phrase. The official hub page was read with the repo reader. Its APPLY NOW button links to a bit.ly short link (bit.ly/OCRDC2026), which was not opened. The ACP news article (WebFetch for the summary, repo reader for the quote) says the 8th cohort's call was open in February 2026 with no dates. Orange Digital Center DRC is a separate stored record (reserved id orange-digital-center-drc). Other DRC items seen in the same search and not recorded: Debout Bilenge (EU-funded, young leaders aged 18 to 29 in Kinshasa, 2nd cohort 2026-2028, applications closed 5 April 2026), COPA Digital business-plan competition (PTN and Transforme projects, partnership signed 20 September 2026, no call or criteria published, aimed at start-ups, digital SMEs and incubators).",
       "match_keywords": [
@@ -11031,7 +11184,7 @@
       "program_dates": "Unknown / Not specified",
       "application_deadline": "",
       "deadline_utc": "",
-      "deadline_text": "No 2027-2028 call published on 19 November 2026: au-pau.org/submission still states 'Applications closed on 15/12/2025', the au.int announcements list still shows the 2026-2027 call (dated 15 November 2025) as the latest PAU item, and pau-au.africa shows no new call. The previous call said 'The Call will be launched on November 15th, 2025 and will close on December 15th, 2025.'",
+      "deadline_text": "No 2027-2028 call published on 7 December 2026: au-pau.org/submission still states 'Applications closed on 15/12/2025', the au.int announcements list still shows the 2026-2027 call (dated 15 November 2025) as the latest PAU item, and pau-au.africa shows no new call. The previous call said 'The Call will be launched on November 15th, 2025 and will close on December 15th, 2025.'",
       "deadline_timezone": "Unknown / Not specified",
       "opens_on": "",
       "open_now": false,
@@ -11152,7 +11305,7 @@
       },
       "upfront_cost_risk": "Unknown / Not specified",
       "action": "Check your exact age against the limit first (master's: 25 for men, 28 for women). If you are within it, check au.int/en/announcements and au-pau.org/submission every few days: the previous call opened on 15 November and closed one month later.",
-      "last_verified": "2026-11-19",
+      "last_verified": "2026-12-07",
       "date_discovered": "2026-10-02",
       "notes": "2 November 2026, after a source_changed flag: the 2026-2027 announcement page was re-read and still gives only the 15 November - 15 December 2025 window; the au.int announcements list (latest item 1 August 2026) and au-pau.org/submission show no new call. Master's age limit 25 (men) / 28 (women); second-class upper degree required. The PAU scholarships page states that the scholarship covers tuition and living expenses, that insurance is paid from the stipend, and that holders must serve an AU Member State afterwards. 9 November 2026 (source_changed flag): the watched au.int announcement page was re-read; only its sidebar news items changed. No new call on au.int, au-pau.org or pau-au.africa. 19 November 2026 (source_changed flag): the watched au.int 2026-2027 announcement was re-read; its call text is unchanged ('The Call will be launched on 15 November and will close on 15 December 2025.'). The au.int announcements list (latest PAU item still the 15 November 2025 call), au-pau.org/submission ('Applications closed on 15/12/2025'), pau-au.africa and its scholarships, how-to-apply and prerequisites pages show no 2027-2028 call. The pau-au.africa admissions menu links only to older items (a 2020-2021 deadline postponement, and a special call for refugees and displaced people that ran from 23 December 2024 to 22 January 2025). Web searches, including one limited to au.int, pau-au.africa and au-pau.org, found no 2027-2028 call. Funding and eligibility wording unchanged.",
       "match_keywords": [
@@ -12388,7 +12541,8 @@
         "Scholarship page gives deadline dates without a year; the 29 November 2026 date is matched from the deadlines page",
         "Results date differs between pages (before 2 March on the scholarship page, 11 February 2027 on the admissions page)",
         "The Mastercard Foundation Scholars Program at Sciences Po (separate record) offers fuller funding for African applicants",
-        "Sciences Po's minimum academic result for DRC degrees is 14/20 or 70%; below it the application is automatically ineligible"
+        "Sciences Po's minimum academic result for DRC degrees is 14/20 or 70%; below it the application is automatically ineligible",
+        "Application fee wording not confirmed on 7 December 2026: the sentence quoted in participation_fee ('It is mandatory to pay the application fees') is not on the cited pages, and those pages mention exemptions only for language tests and tuition, not for the application fee. The graduate FAQ says the application fee is not refundable and states a reduced fee of 100 euros for current Sciences Po students; the standard amount for other applicants is not stated."
       ],
       "benefits": [
         "EUR 37,000 of tuition exemption over two years",
@@ -12414,7 +12568,7 @@
       },
       "upfront_cost_risk": "Application fee, possible language test, then living costs in Paris and the remaining tuition",
       "action": "The 2027 Boutmy deadline (29 November 2026) has passed. If you applied, watch for the committee result before 2 March 2027. Next cycle's dates are not announced (this cycle's committees closed on 18 October and 29 November); check them when published, and check your Licence average against the 14/20 minimum for DRC degrees beforehand.",
-      "last_verified": "2026-11-09",
+      "last_verified": "2026-12-07",
       "date_discovered": "2026-10-19",
       "notes": "9 November 2026: Boutmy page and deadlines page re-read; amounts (EUR 18,500 a year for two years) and the 18 October / 29 November committees unchanged. The Sciences Po minimum-results table gives '14/20 or 70%' for DRC degrees.",
       "match_keywords": [
@@ -12602,7 +12756,7 @@
       "program_dates": "2027/2028 academic year for the next call",
       "application_deadline": "",
       "deadline_utc": "",
-      "deadline_text": "No 2027/2028 call is published yet (30 November 2026). Home page: 'Application for the 2027/28 academic year' 'will open soon.' and 'Application is closed for the 2026/27 academic year.' News item of 26 November 2026: 'Applications for the 2027/2028 Stipendium Hungaricum Scholarship Programme will open soon. Stay tuned!' The Apply page still shows the 2026/2027 timeline (application deadline 2026-01-15).",
+      "deadline_text": "No 2027/2028 call is published yet (7 December 2026). Home page: 'Application for the 2027/28 academic year' 'will open soon.' and 'Application is closed for the 2026/27 academic year.' News item of 26 November 2026: 'Applications for the 2027/2028 Stipendium Hungaricum Scholarship Programme will open soon. Stay tuned!' The Apply page still shows the 2026/2027 timeline (application deadline 2026-01-15).",
       "deadline_timezone": "Central European Time (CET)",
       "opens_on": "",
       "open_now": false,
@@ -12708,7 +12862,8 @@
         "Travel is not mentioned as covered",
         "Nomination by the DRC sending partner: procedure not verified",
         "The host institution sets the language criteria; no language test score is recorded",
-        "The 2027/2028 call is not published: eligibility, nomination, age and funding details come from the 2026/27 call and general programme pages and may change"
+        "The 2027/2028 call is not published: eligibility, nomination, age and funding details come from the 2026/27 call and general programme pages and may change",
+        "The DRC's place on the Sending Partners list could not be re-read on 7 December 2026: the partners page shows its countries only through a script and the 2026/27 call PDF is the only cited source that names the DRC. Confirm that the DRC is listed when the 2027/28 call is published."
       ],
       "benefits": [
         "Tuition-free degree",
@@ -12735,7 +12890,7 @@
       },
       "upfront_cost_risk": "Flight and first months of living costs are likely to be self-funded.",
       "action": "Check stipendiumhungaricum.hu every few days: the 2027/2028 call is announced as opening soon. When it opens, read the call for the deadline and find out which DRC authority handles nominations.",
-      "last_verified": "2026-11-21",
+      "last_verified": "2026-12-07",
       "date_discovered": "2026-10-02",
       "notes": "2 November 2026: the Apply page still shows only the 2026/2027 round (deadline 15 January 2026, 2 pm CET) and says there is one application deadline each year. No 2027/2028 call yet; the previous call opened on 17 November 2025. 2 November 2026 (rerun, Apply page re-read): FAQ confirms nomination by the sending country is required and that the online application and admission exams are free of charge; no 2027/2028 call yet. Label lowered from LIKELY to POSSIBLY ELIGIBLE. 9 November 2026 (source_changed flag): Apply, News and home pages re-read; no 2027/2028 call. The Apply page now lists Operational Regulations effective 31 August 2026. 21 November 2026 (re-verification): the plain reader returned HTTP 0 for stipendiumhungaricum.hu, so the Apply, About, News and home pages and the 2026/27 Call for Applications PDF were read with WebFetch (for the PDF, WebFetch's saved bytes were converted with pdftotext). No 2027/2028 call is announced: the home page still says the application is closed for 2026/27, the Apply page still shows the 2026/27 timeline (2026-01-15) and the Operational Regulations effective 31 August 2026, and the News page's newest item is dated 29 September 2026 (the home page shows that same story as 11 November 2026). The country list on the Sending partners page is a JavaScript selector that no reader could show; the DRC is named in the Sending Partners list on page 7 of the 2026/27 call (full-time programmes) and page 8 (partial studies). Funding and fee wording unchanged; coverage.accommodation lowered from Covered to Partially covered because the call makes the dormitory depend on capacity and says the HUF 40,000 contribution would not cover full rent in bigger cities. Added from the call: minimum age 18 on 31 August of the application year, bachelor's certificate for master's applicants, host-institution language criteria, nomination wording.",
       "match_keywords": [
@@ -12912,7 +13067,7 @@
       "program_dates": "Unknown / Not specified",
       "application_deadline": "",
       "deadline_utc": "",
-      "deadline_text": "Official application calendar (re-read 19 November 2026): 'General Application Period: January 10 – February 20' (no year given); evaluation March to April; interviews April to June; results early August. The official 2026 announcement gave 10 January to 20 February 2026. No 2027 announcement is published yet.",
+      "deadline_text": "Official application calendar (re-read 7 December 2026): 'General Application Period: January 10 – February 20' (no year given); evaluation March to April; interviews April to June; results early August. The official 2026 announcement gave 10 January to 20 February 2026. No 2027 announcement is published yet.",
       "deadline_timezone": "Unknown / Not specified",
       "opens_on": "",
       "open_now": false,
@@ -13045,7 +13200,7 @@
       },
       "upfront_cost_risk": "Unknown / Not specified",
       "action": "Check the official site in December 2026 for the 2027 announcement; the general window has been 10 January to 20 February.",
-      "last_verified": "2026-11-19",
+      "last_verified": "2026-12-07",
       "date_discovered": "2026-10-02",
       "notes": "2 November 2026 (rerun): criteria, benefits, calendar and application-steps pages were opened directly (earlier cycles had read the criteria only as search snippets). The organiser's own words are 'fully funded'; label confirmed and itemised; record upgraded to VERIFIED. 9 November 2026 (source_changed flag): home page and calendar re-read; no 2027 announcement. The news list shows the YTB-IsDB Joint Scholarship Program 2026 notice (10 January - 20 February 2026, for IsDB member countries and Muslim communities elsewhere, applied for through the same Türkiye Scholarships form). 19 November 2026 (source_changed flag): home page, calendar, criteria, benefits, application-steps and 2026 announcement pages re-read. No 2027 announcement; the news list now includes a 'YTB–IsDB Joint Scholarship Program Meeting' item. The calendar (10 January - 20 February, no year), the age and grade criteria, 'Citizens of all countries', the stipends (6.500 / 9.500 / 13.000 TL), the housing allowance (6.000 / 5.000 TL), the flight, the insurance and the one-year Turkish course are unchanged. The home page states the online application is free of charge.",
       "match_keywords": [
@@ -14816,7 +14971,7 @@
       "program_dates": "Self-paced; no session dates",
       "application_deadline": "",
       "deadline_utc": "",
-      "deadline_text": "No deadline: the courses page (read 19 November 2026) says 'Take online courses at your own pace and earn completion certificates'. No enrolment period is stated.",
+      "deadline_text": "No deadline: the courses page (re-read 7 December 2026) says 'Take online courses at your own pace and earn certificates in the courses below.' No enrolment period is stated.",
       "deadline_timezone": "Not applicable",
       "opens_on": "",
       "open_now": true,
@@ -14932,7 +15087,7 @@
       },
       "upfront_cost_risk": "Low",
       "action": "Open the YALI Network Online Courses page and start with Strengthening Public Sector Service, Basics of Public-Private Partnerships or Management Strategies for People and Resources; complete the quizzes for the certificate.",
-      "last_verified": "2026-11-19",
+      "last_verified": "2026-12-07",
       "date_discovered": "2026-11-19",
       "notes": "19 November 2026 (scout B): one umbrella record for all YALI Network online courses, promoted from the course leads 'Organizational Development for Volunteer-Based Initiatives' (course-5361) and 'Mental Health and Wellness' (course-5417) of the yali-state-gov registry source, so later course titles from that source can be matched to it. Course detail pages are JavaScript-only (repo reader: 'Just a moment, loading...'; WebFetch: HTTP 403; Chrome showed only the course title and lecturer); the courses landing page, the network page and the home page are readable by the repo reader.",
       "match_keywords": [
@@ -15243,5 +15398,5 @@
       ]
     }
   ],
-  "status_computed_on": "2026-12-06"
+  "status_computed_on": "2026-12-07"
 }

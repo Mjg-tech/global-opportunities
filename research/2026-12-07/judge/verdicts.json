@@ -1,0 +1,987 @@
+{
+ "records": [
+  {
+   "id": "african-union-commission-internship-programme",
+   "decision": "ACCEPT",
+   "reason": "Posting Req 1506 is still live today with End Date December 31, 2026; unpaid/self-funded, AU-member nationality (DR Congo listed) and the 22-32 age range all match the record.",
+   "evidence": [
+    {
+     "url": "https://jobs.au.int/job/Internship-Program/1506-en_US",
+     "quote": "End Date: December 31, 2026"
+    },
+    {
+     "url": "https://jobs.au.int/job/Internship-Program/1506-en_US",
+     "quote": "The AU will have no financial obligation towards interns - travel arrangements and cost of accommodation and living expenses will be the responsibility of the interns."
+    },
+    {
+     "url": "https://jobs.au.int/job/Internship-Program/1506-en_US",
+     "quote": "Be nationals of a Member State of the African Union."
+    },
+    {
+     "url": "https://au.int/en/member_states/countryprofiles2",
+     "quote": "Democratic Republic of Congo"
+    }
+   ],
+   "part": "J1"
+  },
+  {
+   "id": "african-union-youth-volunteer-corps",
+   "decision": "ACCEPT",
+   "reason": "No AU-YVC call is open today (careers posting unavailable, programme page only says to watch for a call); last call 26 March-26 April 2026, stipend plus return ticket and the experience requirement match the record.",
+   "evidence": [
+    {
+     "url": "https://jobs.au.int/job/African-Union-Youth-Volunteer-Corps-%28AU-YVC%29/2949-en_US",
+     "quote": "You can't view this job because it's not available at this time."
+    },
+    {
+     "url": "https://au.int/en/volunteer/african-union-youth-volunteer-corps",
+     "quote": "please be on the lookout for an advertised Call for Applications on the AU Careers page and official social media platforms."
+    },
+    {
+     "url": "https://au.int/en/pressreleases/20260326/au-launches-call-applications-13th-cohort-au-youth-volunteer-corps",
+     "quote": "All applications must be submitted by April 26, 2026, at 11:59 p.m. EAT"
+    },
+    {
+     "url": "https://au.int/en/pressreleases/20260326/au-launches-call-applications-13th-cohort-au-youth-volunteer-corps",
+     "quote": "Financial Support: A monthly stipend to cover living expenses and a separation allowance upon successful completion."
+    }
+   ],
+   "part": "J1"
+  },
+  {
+   "id": "eu-delegation-drc-subsidised-internship",
+   "decision": "DOWNGRADE",
+   "reason": "The latest call page still matches the record (published 15.01.2026, deadline 25 January 2026, residence rule, monthly subsistence grant, other costs at the intern's expense), but the claim that no newer call is open could not be re-checked today: the cited Kinshasa-filtered vacancies list is served unfiltered (and unpaged) to both readers, and no page states that no call is open.",
+   "evidence": [
+    {
+     "url": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en",
+     "quote": "Délai pour l'envoi des candidatures : 25 janvier 2026."
+    },
+    {
+     "url": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en",
+     "quote": "seuls les candidats résidant actuellement en République démocratique du Congo ou à proximité de Kinshasa seront pris en compte."
+    },
+    {
+     "url": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en",
+     "quote": "Chaque stagiaire sélectionné(e) recevra une subvention mensuelle destinée à couvrir ses frais de subsistance."
+    },
+    {
+     "url": "https://www.eeas.europa.eu/eeas/stage-subventionn%C3%A9-pour-jeunes-dipl%C3%B4m%C3%A9s-au-sein-de-la-d%C3%A9l%C3%A9gation-de-l%E2%80%99union-europ%C3%A9enne-en-r%C3%A9publique_und-1_en",
+     "quote": "Tous les coûts liés aux voyages, à l'obtention du visa, aux assurances et au logement seront à la charge du (de la) stagiaire."
+    }
+   ],
+   "changes": {
+    "potential_issues": "On 7 December 2026 the EEAS vacancies list could not be read with the DR Congo (Kinshasa) filter (automated readers receive the unfiltered first page of all vacancies, where no Kinshasa call appears), so the absence of a call newer than January 2026 is not confirmed for today",
+    "action": "Open the EEAS vacancies list filtered to DR Congo (Kinshasa) in a browser now and then every week (past calls were published in January-April or September): automated readers could not confirm on 7 December 2026 that no newer call is open. Prepare a Europass CV and a motivation letter in advance so you can apply within the 7 to 16 days a call stays open."
+   },
+   "part": "J1"
+  },
+  {
+   "id": "jim-leech-mastercard-foundation-fellowship-2027",
+   "decision": "ACCEPT",
+   "reason": "Programme page now states the 2027 cohort is closed, matching DEADLINE PASSED and the new deadline_text/action (the 1 December 2026 date is no longer printed, which deadline_text says); stipend wording (CAD 500 and USD 350), Africa-wide eligibility without a country list and late-December results all still match.",
+   "evidence": [
+    {
+     "url": "https://www.queensu.ca/innovationcentre/programs/jim-leech-mastercard-foundation-fellowship-entrepreneurship",
+     "quote": "Applications for 2027 cohort are closed"
+    },
+    {
+     "url": "https://www.queensu.ca/innovationcentre/programs/jim-leech-mastercard-foundation-fellowship-entrepreneurship",
+     "quote": "Up to 60 Fellows will be selected in the final phase to receive a stipend of $500 CAD"
+    },
+    {
+     "url": "https://www.queensu.ca/innovationcentre/programs/jim-leech-mastercard-foundation-fellowship-entrepreneurship",
+     "quote": "Fellows will receive a USD 350 stipend"
+    },
+    {
+     "url": "https://www.queensu.ca/innovationcentre/programs/jim-leech-mastercard-foundation-fellowship-entrepreneurship",
+     "quote": "We welcome students and recent graduates from all academic disciplines and any post-secondary institution in Africa."
+    }
+   ],
+   "part": "J1"
+  },
+  {
+   "id": "mcw-global-young-leaders-fellowship-2027",
+   "decision": "ACCEPT",
+   "reason": "Page is now titled 'applications are closed'; the 3 December 2026 11:59 PM EST deadline, the 2027 timeline (21 Dec decisions, 8 Jan second round, 16 Mar deposit), all-countries eligibility, age 18-26 on 1 June 2027, the USD 100 refundable deposit and flights/housing/meals covered with visa fees excluded all match the record.",
+   "evidence": [
+    {
+     "url": "https://mcwglobal.org/young-leaders-fellowship-2027/",
+     "quote": "2027 YOUNG LEADERS FELLOWSHIP — APPLICATIONS ARE CLOSED!"
+    },
+    {
+     "url": "https://mcwglobal.org/young-leaders-fellowship-2027/",
+     "quote": "Submit a completed application on or before Thursday, December 3, 2026, 11:59 PM (NYC EST time)"
+    },
+    {
+     "url": "https://mcwglobal.org/young-leaders-fellowship-2027/",
+     "quote": "Geographic Eligibility: Open to applicants from all countries and regions worldwide."
+    },
+    {
+     "url": "https://mcwglobal.org/young-leaders-fellowship-2027/",
+     "quote": "MCW requires all accepted participants to pay a $100 deposit fee by March 16, 2027."
+    }
+   ],
+   "part": "J1"
+  },
+  {
+   "id": "noha-erasmus-mundus-humanitarian-action-2027",
+   "decision": "ACCEPT",
+   "reason": "Erasmus Mundus scholarship deadline 15 December 2026 23:59 GMT, the 2027 dates, 16 scholarships with the 10% nationality cap, EUR 1,400 x 24 and the discipline list all match. Fee review: the EUR 4,000 per semester is the consortium's own stated participation cost (tuition, library and similar), quoted below and stated accurately in the record. The page does not say whether scholarship holders pay it, and the record flags that as unclear and keeps funding_type Funding Unclear. The page mentions no application fee. This is a cost risk, not a scam signal.",
+   "evidence": [
+    {
+     "url": "https://www.nohanet.org/masters",
+     "quote": "15 December 2026, 23.59pm GMT : Deadline for Erasmus Mundus scholarship applications"
+    },
+    {
+     "url": "https://www.nohanet.org/masters",
+     "quote": "Participation cost are 4.000€ per semester (4 semester)."
+    },
+    {
+     "url": "https://www.nohanet.org/masters",
+     "quote": "The scholarship is calculated as 1.400€ per month x 24"
+    },
+    {
+     "url": "https://www.nohanet.org/masters",
+     "quote": "in a discipline of relevance to humanitarian action (medical sciences, foods sciences, economics and management, engineering, law, social sciences, education sciences, humanities)"
+    }
+   ],
+   "part": "J1"
+  },
+  {
+   "id": "obama-foundation-leaders",
+   "decision": "DOWNGRADE",
+   "reason": "The FAQ now says the 2027-2028 Leaders Africa call is closed and the 2028-2029 call opens in fall 2027, which matches the new deadline_text, expected_next_cycle and action. No fees, the 3-year experience rule and Africa-wide eligibility also match. The untouched potential_issues still call the passed priority deadline '2 days away', and the age rule is stated as 'during your tenure', not 'on 1 September 2027', so I add a clarifying issue.",
+   "evidence": [
+    {
+     "url": "https://www.obama.org/programs/leaders/africa/faq/",
+     "quote": "Applications for the 2027-2028 Leaders Africa Program are now closed."
+    },
+    {
+     "url": "https://www.obama.org/programs/leaders/africa/faq/",
+     "quote": "Applications for the 2028-2029 Leaders Africa Program will open in Fall 2027."
+    },
+    {
+     "url": "https://www.obama.org/programs/leaders/africa/faq/",
+     "quote": "Participants selected for the Obama Foundation Leaders program incur no fees."
+    },
+    {
+     "url": "https://www.obama.org/programs/leaders/africa/faq/",
+     "quote": "You will be between 24 and 45 years of age during your tenure in the program."
+    }
+   ],
+   "changes": {
+    "potential_issues": "As of 7 December 2026 the 2027-2028 call is closed: the priority (23 November 2026) and final (4 December 2026) deadlines mentioned above have passed, and the '2 days away' wording dates from 21 November 2026. The FAQ states the age rule as 'between 24 and 45 years of age during your tenure in the program'; the 1 September 2027 reference date is inferred from the programme start, not stated as the date on which age is counted."
+   },
+   "part": "J1"
+  },
+  {
+   "id": "pan-african-university-scholarships",
+   "decision": "ACCEPT",
+   "reason": "No 2027-2028 call today: au-pau.org/submission still says applications closed on 15/12/2025 (call ran 15 November-15 December 2025), the newest au.int announcement is dated 1 Aug 2026 and the latest PAU item there is the 2026-2027 call, and pau-au.africa shows only old calls (2020-2021 postponement, refugee special call); full-scholarship wording is the organiser's own.",
+   "evidence": [
+    {
+     "url": "https://www.au-pau.org/submission/",
+     "quote": "Applications closed on 15/12/2025"
+    },
+    {
+     "url": "https://www.au-pau.org/submission/",
+     "quote": "The Call will be launched on November 15th, 2025 and will close on December 15th, 2025."
+    },
+    {
+     "url": "https://au.int/en/announcements",
+     "quote": "Pan African University Call for Scholarships Applications Academic Year 2026-2027"
+    },
+    {
+     "url": "https://pau-au.africa/admissions/scholarships",
+     "quote": "The PAU offers full scholarships (covering tuition and living expenses) for all successful applicants in all its institutes."
+    }
+   ],
+   "part": "J1"
+  },
+  {
+   "id": "sciences-po-emile-boutmy-masters-2027",
+   "decision": "DOWNGRADE",
+   "reason": "Deadline (29 November 2026, second committee, now passed), results dates, the non-EU eligibility rule and the EUR 18,500 a year exemption (tuition EUR 20,640, so about EUR 2,140 left) all match. Fee review: the application fee is Sciences Po's own; the FAQ confirms a non-refundable fee and a reduced 100-euro fee for current Sciences Po students. It is not a scam signal. But the record's quoted sentence 'It is mandatory to pay the application fees' is not on any cited page today, and no cited page mentions exemption from the application fee, so I add an issue. The DRC-grade Google sheet could not be parsed by the gate reader.",
+   "evidence": [
+    {
+     "url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+     "quote": "Deadline for master programme : 18 October (1st committee, results before January 20) or 29 November (2nd committee, results before March 2)."
+    },
+    {
+     "url": "https://www.sciencespo.fr/admissions/en/graduate/international-admissions/deadlines/",
+     "quote": "29 November 2026 , you will receive our decision before 11 February 2027"
+    },
+    {
+     "url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+     "quote": "The Émile Boutmy scholarship entitles the recipient to a €18,500 exemption from tuition fees for each of the two years of the Master's programme."
+    },
+    {
+     "url": "https://www.sciencespo.fr/admissions/en/graduate/faq/",
+     "quote": "It is important to indicate your status as a Sciences Po student in order to benefit from the reduced application fee of 100 euros."
+    }
+   ],
+   "changes": {
+    "potential_issues": "Application fee wording not confirmed on 7 December 2026: the sentence quoted in participation_fee ('It is mandatory to pay the application fees') is not on the cited pages, and those pages mention exemptions only for language tests and tuition, not for the application fee. The graduate FAQ says the application fee is not refundable and states a reduced fee of 100 euros for current Sciences Po students; the standard amount for other applicants is not stated."
+   },
+   "part": "J1"
+  },
+  {
+   "id": "turkiye-burslari-2027",
+   "decision": "ACCEPT",
+   "reason": "The official calendar gives the general application period as January 10 – February 20 with no year, then evaluation March–April, interviews April–June and results in early August. The 2026 announcement (posted 29/12/2025) gave 10 January–20 February 2026 for all countries. The home page lists no 2027 announcement and says applications are free of charge. The organiser itself says 'fully funded'. All of this matches the record, which writes no future date.",
+   "evidence": [
+    {
+     "url": "https://www.turkiyeburslari.gov.tr/calendar",
+     "quote": "General Application Period Application Period January 10 – February 20"
+    },
+    {
+     "url": "https://www.turkiyeburslari.gov.tr/announcements/turkiye-scholarships-2026-applications-121",
+     "quote": "applications will be open between 10th January- 20th February 2026 for international students from all countries."
+    },
+    {
+     "url": "https://www.turkiyeburslari.gov.tr/",
+     "quote": "Applications are received online through the online application system, free of charge."
+    },
+    {
+     "url": "https://www.turkiyeburslari.gov.tr/whyturkiyescholarships",
+     "quote": "Apply now to get a fully funded and,"
+    }
+   ],
+   "part": "J1"
+  },
+  {
+   "id": "auc-african-graduate-fellowship-2027",
+   "decision": "ACCEPT",
+   "reason": "Fall 2027 regular graduate admission deadline is still December 15, 2026 (late admission April 1, 2027). The Fall 2027 fellowship cycles in the deadlines page HTML are 22 Dec-17 Jan and 6 Apr-6 May; the gate text drops the day numbers, so they are not quoted. Non-Egyptian African nationals are eligible, with no country list, so POSSIBLY ELIGIBLE is right. The mandatory TOEFL/IELTS score, the application fee with no stated amount, and tuition (max nine credits), stipend and housing all match the record.",
+   "evidence": [
+    {
+     "url": "https://www.aucegypt.edu/admissions/graduate/how-apply",
+     "quote": "December 15, 2026 (Regular admission)"
+    },
+    {
+     "url": "https://aucegypt.edu/admissions/fellowships/listings/african-graduate",
+     "quote": "Non-Egyptian African nationals."
+    },
+    {
+     "url": "https://aucegypt.edu/admissions/fellowships/listings/african-graduate",
+     "quote": "Submit an International TOEFL iBT exam score or an academic IELTS exam score as per the cut-off scores for AUC graduate admissions"
+    },
+    {
+     "url": "https://aucegypt.edu/admissions/fellowships/listings/african-graduate",
+     "quote": "Tuition fees, for a maximum of nine credits per semester"
+    }
+   ],
+   "part": "J1"
+  },
+  {
+   "id": "french-african-foundation-young-leaders",
+   "decision": "ACCEPT",
+   "reason": "2027 edition still open with 'apply before 16 December 2026 at 15:00 GMT' (FR and EN pages). The criteria are age 28-40, fluent English and at least 5 years of professional experience. The profile records under one year of experience, so NOT ELIGIBLE is right. The page states no funding or costs (Funding Unclear), and 8,000+ applications in 2025 matches the record.",
+   "evidence": [
+    {
+     "url": "https://french-african.org/young-leaders/",
+     "quote": "Candidatez avant le 16 décembre 2026 à 15H GMT"
+    },
+    {
+     "url": "https://french-african.org/en/young-leaders/",
+     "quote": "Apply before December 16, 2026 at 3:00 PM GMT"
+    },
+    {
+     "url": "https://french-african.org/young-leaders/",
+     "quote": "Avoir entre 28 et 40 ans."
+    },
+    {
+     "url": "https://french-african.org/young-leaders/",
+     "quote": "Justifier d’au moins 5 années d’expérience professionnelle"
+    }
+   ],
+   "part": "J1"
+  },
+  {
+   "id": "ned-hurford-youth-fellows-2027",
+   "decision": "ACCEPT",
+   "reason": "Official NED page read today states the 7 December 2026 application deadline and 11 December recommendation-letter deadline, the 30-or-younger age rule with the youth-democracy experience requirement (left UNKNOWN in the record, so POSSIBLY ELIGIBLE is right), the 1 May-31 August 2027 dates and the stipend, health insurance and round-trip travel; no nationality restriction or fee is stated.",
+   "evidence": [
+    {
+     "url": "https://www.ned.org/fellowships/hurford-youth-fellows-program/",
+     "quote": "Applications: December 7, 2026"
+    },
+    {
+     "url": "https://www.ned.org/fellowships/hurford-youth-fellows-program/",
+     "quote": "Recommendation Letters: December 11, 2026"
+    },
+    {
+     "url": "https://www.ned.org/fellowships/hurford-youth-fellows-program/",
+     "quote": "Applicants must be 30 years of age or younger and demonstrate a commitment to"
+    },
+    {
+     "url": "https://www.ned.org/fellowships/hurford-youth-fellows-program/",
+     "quote": "Each fellow receives a monthly stipend for living expenses, basic health insurance coverage, and roundtrip economy-class travel to and from Washington, D.C., at the beginning and end of the fellowship."
+    }
+   ],
+   "part": "J2"
+  },
+  {
+   "id": "gates-cambridge-2027",
+   "decision": "ACCEPT",
+   "reason": "Official timeline read today still gives the course-dependent main-round deadline of 8 December 2026 or 6 January 2027 at 11:59pm UK time (results 8 March, interviews 22-23 March, offers early April 2027); eligibility is any non-UK citizen; 'covers the full cost' backs Fully Funded. Fee finding answered: the GBP 85 is the University of Cambridge's own stated application fee for non-doctoral courses (doctoral GBP 20), not a third-party or scam fee, and the record states it accurately, including the automatic waiver for nationals of listed countries ('Congo (DRC)' is listed) who have lived there since birth.",
+   "evidence": [
+    {
+     "url": "https://www.gatescambridge.org/apply/timeline/",
+     "quote": "usually either Tuesday 8th December 2026 or Wednesday 6th January 2027"
+    },
+    {
+     "url": "https://www.gatescambridge.org/apply/eligibility/",
+     "quote": "a citizen of any country outside the United Kingdom"
+    },
+    {
+     "url": "https://www.gatescambridge.org/programme/the-scholarship/",
+     "quote": "A Gates Cambridge Scholarship covers the full cost of studying at Cambridge."
+    },
+    {
+     "url": "https://www.postgraduate.study.cam.ac.uk/apply/how/application-fee",
+     "quote": "£85 per application"
+    },
+    {
+     "url": "https://www.postgraduate.study.cam.ac.uk/apply/how/application-fee-waiver",
+     "quote": "You do not need to pay an application fee if you are a national of an eligible country listed below and have lived there since birth."
+    }
+   ],
+   "part": "J2"
+  },
+  {
+   "id": "mastercard-foundation-scholars-cambridge-2027",
+   "decision": "DOWNGRADE",
+   "reason": "Deadlines (8 December 2026 or 6 January 2027, 23:59 GMT, references included), the 'Be from, and live in, an African country' rule, the cover list and the offer-letter timing all match the official pages read today. But the 'Congo (Dem. Rep.)' fee-waiver country list that participation_fee and eligibility_reason rely on is not on any of the eight cited pages today (not in the visible text or the HTML); the FAQ only says the waiver covers one course. Facts are kept; a potential issue is added.",
+   "evidence": [
+    {
+     "url": "https://www.postgraduate.study.cam.ac.uk/finance/funding",
+     "quote": "Tuesday 8 December 2026"
+    },
+    {
+     "url": "https://www.postgraduate.study.cam.ac.uk/finance/funding",
+     "quote": "To be considered for funding, you must submit your complete application, including references, by 23:59 GMT on the relevant deadline."
+    },
+    {
+     "url": "https://www.mastercardfoundation.fund.cam.ac.uk/apply/eligibility",
+     "quote": "Be from, and live in, an African country."
+    },
+    {
+     "url": "https://www.mastercardfoundation.fund.cam.ac.uk/faq",
+     "quote": "No, you will receive an application fee waiver for one course."
+    },
+    {
+     "url": "https://www.mastercardfoundation.fund.cam.ac.uk/about-us/what-we-offer",
+     "quote": "In addition to course fees, a monthly living allowance and a return flight, the programme covers other expenses including the student visa and Immigration Health Surcharge (IHS)."
+    }
+   ],
+   "changes": {
+    "potential_issues": "The 'Congo (Dem. Rep.)' fee-waiver country list cited in participation_fee and eligibility_reason could not be found on any cited programme page on 7 December 2026; the FAQ says only 'you will receive an application fee waiver for one course'. Confirm in the Applicant Portal that the fee is waived before paying anything."
+   },
+   "part": "J2"
+  },
+  {
+   "id": "internet-society-fellowship-2027",
+   "decision": "RETURN",
+   "reason": "The patched fields match the page read today (HTTP 200): enrol 'before 22 November 2026', apply 'no later than 18 December 2026', Applicant Journey 'Opens 23 September 2026' / 'By 18 December 2026', review and notification '21 December 2026–19 February 2027', the selected-fellows dates (24 February 2027; 1 March–28 May; 1 June–30 November; 29 November–13 December 2027), passport and English requirements. But the merged record, stamped last_verified 2026-12-07, still carries two facts the page contradicts, plus one unsupported fee claim: (1) application_process step 4 says 'Review and selection 21 December 2026 - 29 January 2027'; the page says 'Review, ranking, and shortlist checks. 21 December 2026–19 February 2027' (the record's own notes say the 29 January date is gone). (2) overview says 'Anyone who completes the free pre-fellowship training by 22 November 2026 receives the application link'; the page says participants 'must enroll in the required Pre-Fellowship Training modules before 22 November 2026' and complete them 'By 18 December 2026', after which the link is emailed within 24 hours; enrolment, not completion, was due by 22 November. (3) overview and the patched eligibility_reason call the training 'free'; neither cited page says so (the only 'free' on either is the generic menu link 'Take a free online course'): drop 'free' or cite the page that states it. Fix these two fields and the word, and the record can be accepted.",
+   "evidence": [
+    {
+     "url": "https://www.internetsociety.org/fellowship/",
+     "quote": "To become eligible to apply for the fellowship program, participants must enroll in the required Pre-Fellowship Training modules before 22 November 2026"
+    },
+    {
+     "url": "https://www.internetsociety.org/fellowship/",
+     "quote": "Eligible participants may submit their application as soon as they receive the application link and no later than 18 December 2026"
+    },
+    {
+     "url": "https://www.internetsociety.org/fellowship/",
+     "quote": "Review, ranking, and shortlist checks. 21 December 2026–19 February 2027"
+    },
+    {
+     "url": "https://www.internetsociety.org/fellowship/",
+     "quote": "Complete the modules and prepare your project proposal 2–20 hours max By 18 December 2026"
+    }
+   ],
+   "part": "J5"
+  },
+  {
+   "id": "maastricht-nl-high-potential-2027",
+   "decision": "ACCEPT",
+   "reason": "Official UM page read today states the 10 December 2026 master's-file deadline, the 1 October 2026-1 February 2027 23:59 CET scholarship window, and the new expected_next_cycle sentence word for word; the nationality rule (outside EU/EEA, Switzerland, Surinam), the 35-or-younger age limit and the 75% grade rule (left unknown, so POSSIBLY ELIGIBLE is right) match; 'full scholarships, including tuition fee waiver and monthly stipend' backs the funding; the handling fee is correctly described as not covered by UM.",
+   "evidence": [
+    {
+     "url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+     "quote": "have submitted your application file in full, meeting all admission requirements as stated on the website, before 10 December 2026"
+    },
+    {
+     "url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+     "quote": "Applications are open from 1 October 2026 until 1 February 2027 23:59 CET."
+    },
+    {
+     "url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+     "quote": "For participating programmes for academic year 2028-2029 you can apply from 1 October 2027 onwards."
+    },
+    {
+     "url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+     "quote": "You hold a nationality in a country outside the EU/EEA, Switzerland or Surinam"
+    },
+    {
+     "url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+     "quote": "We only accept applications with a GPA of 7.5 out of 10 or higher."
+    }
+   ],
+   "part": "J2"
+  },
+  {
+   "id": "france-excellence-eiffel-2027",
+   "decision": "ACCEPT",
+   "reason": "Campus France pages read today: the 2027 call is open (FR page updated 2 October 2026), with institutions' deadline 6 January 2027 and results in the week of 12 April 2027; the age limit of 29 at master's level matches; the implementation rules back the EUR 1,200 monthly allowance, tuition exemption only for national diplomas at public institutions and airfare reimbursement capped at 50%, so 'Substantially Funded' and the listed issues are accurate.",
+   "evidence": [
+    {
+     "url": "https://www.campusfrance.org/fr/le-programme-de-bourses-d-excellence-eiffel",
+     "quote": "Date limite de dépôt par les établissements des dossiers de candidatures auprès de Campus France : mercredi 6 janvier 2027 inclus"
+    },
+    {
+     "url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
+     "quote": "Call for application 2027 is open."
+    },
+    {
+     "url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
+     "quote": "encourages applicants from foreign countries up to 29 years old at master’s level"
+    },
+    {
+     "url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-implementation",
+     "quote": "Master level: Eiffel scholarship recipients receive a monthly allowance of €1,200 (from January 2026) in addition to certain direct services, as explained previously."
+    },
+    {
+     "url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-implementation",
+     "quote": "in an amount not to exceed 50% of the maximum rate set by the Ministry for Europe and Foreign Affairs for travel from the country concerned."
+    }
+   ],
+   "part": "J2"
+  },
+  {
+   "id": "mandela-washington-fellowship-2027",
+   "decision": "DOWNGRADE",
+   "reason": "The closed status and the patch's new text hold: the About page and the application portal say the 2027 applications are closed, /apply/ returns HTTP 404, the home page shows no 2028 call (only an alumni award), and the 25-35 age band is restated. But the fee ('There is no fee to apply...') and the funding terms cannot be re-read today: the FAQ page no longer carries them, the cited 'Application FAQs' and '2027 application instructions' pages also return HTTP 404, and the instructions PDF does not decode to text for the checker. Labels are kept (already PARTIALLY VERIFIED); a potential issue is added.",
+   "evidence": [
+    {
+     "url": "https://www.mandelawashingtonfellowship.org/about/",
+     "quote": "Applications for the 2027 Mandela Washington Fellowship are now closed."
+    },
+    {
+     "url": "https://apply.mandelawashingtonfellowship.org",
+     "quote": "The application for the 2027 Mandela Washington Fellowship is now closed."
+    },
+    {
+     "url": "https://apply.mandelawashingtonfellowship.org",
+     "quote": "will be contacted by their local U.S. embassy or consulate for interviews from November 2026 through January 2027"
+    },
+    {
+     "url": "https://www.mandelawashingtonfellowship.org/about/",
+     "quote": "The Fellows, between the ages of 25 and 35, are accomplished leaders"
+    }
+   ],
+   "changes": {
+    "potential_issues": "On 7 December 2026 the cited Application FAQs (/apply-faqs/) and 2027 application instructions (/2027-application-instructions/) pages also returned HTTP 404; the no-fee statement and the funding terms rest only on the 2027 instructions PDF, so re-check them in the 2028 call documents when it is published."
+   },
+   "part": "J2"
+  },
+  {
+   "id": "yali-network-online-courses",
+   "decision": "ACCEPT",
+   "reason": "Official YALI pages read today: the courses page carries the new deadline_text sentence word for word, states no enrolment period, lists the three courses named in the action and gives English, French and Portuguese as course languages; the Network page presents them as 'Free Online Courses and Videos' with a certificate. No country list is published, so POSSIBLY ELIGIBLE and PARTIALLY VERIFIED stay appropriate.",
+   "evidence": [
+    {
+     "url": "https://yali.state.gov/courses/",
+     "quote": "Take online courses at your own pace and earn certificates in the courses below."
+    },
+    {
+     "url": "https://yali.state.gov/courses/",
+     "quote": "YALI Network Online Courses are currently offered in English, French, and Portuguese."
+    },
+    {
+     "url": "https://yali.state.gov/network/",
+     "quote": "Free Online Courses and Videos"
+    },
+    {
+     "url": "https://yali.state.gov/network/",
+     "quote": "The Online Courses also include discussion guides to spark conversations, quizzes to test your knowledge, and an opportunity to earn a YALI Network Certificate."
+    }
+   ],
+   "part": "J2"
+  },
+  {
+   "id": "orange-corners-rdc-incubation-programme",
+   "decision": "ACCEPT",
+   "reason": "Official hub page read today: no call is announced (the latest news, 17 November 2026, is an alumni trip; the APPLY NOW button still points to https://bit.ly/OCRDC2026), and the page carries the quoted yearly December-January rule, the mid-February start, the no-fee sentence and the 18-35 Congolese criterion, so UPCOMING, Participation Funded and POSSIBLY ELIGIBLE stand.",
+   "evidence": [
+    {
+     "url": "https://www.orangecorners.com/country/republique-democratique-du-congo/",
+     "quote": "Les applications au programme sont ouvertes entre décembre et janvier chaque année."
+    },
+    {
+     "url": "https://www.orangecorners.com/country/republique-democratique-du-congo/",
+     "quote": "Le programme commence mi-février."
+    },
+    {
+     "url": "https://www.orangecorners.com/country/republique-democratique-du-congo/",
+     "quote": "Il n’y a pas de coûts ou de frais de participation au programme."
+    },
+    {
+     "url": "https://www.orangecorners.com/country/republique-democratique-du-congo/",
+     "quote": "Avoir entre 18 à 35 ans et être un homme/ une femme congolais(e)"
+    }
+   ],
+   "part": "J2"
+  },
+  {
+   "id": "stipendium-hungaricum-2027",
+   "decision": "DOWNGRADE",
+   "reason": "The new deadline_text matches the official pages read today (home page: 2027/28 application 'will open soon', 2026/27 closed; news of 26 November 2026; the Apply page still shows the 2026 timeline), and the free application, the nomination rule and the HUF 43,700 (about EUR 110) stipend are confirmed. But the DRC position cannot be re-read: the Sending Partners page loads its country list by script (no country names in its text) and the 2026/27 call PDF does not decode to text for the checker, so the claim that the DRC is a sending partner rests on an earlier reading. Labels are kept; a potential issue is added.",
+   "evidence": [
+    {
+     "url": "https://stipendiumhungaricum.hu/",
+     "quote": "Application is closed for the 2026/27 academic year."
+    },
+    {
+     "url": "https://stipendiumhungaricum.hu/news/stipendium-hungaricum-scholarship-applications-opening-soon/",
+     "quote": "Applications for the 2027/2028 Stipendium Hungaricum Scholarship Programme will open soon. Stay tuned!"
+    },
+    {
+     "url": "https://stipendiumhungaricum.hu/apply/",
+     "quote": "No, the online application (registration) and the participation in the admission examinations is free of charge."
+    },
+    {
+     "url": "https://stipendiumhungaricum.hu/apply/",
+     "quote": "Yes, only the nominated applicants can proceed with their applications."
+    },
+    {
+     "url": "https://stipendiumhungaricum.hu/about/",
+     "quote": "monthly amount of HUF 43,700 (cca EUR 110) contribution to the living expenses in Hungary"
+    }
+   ],
+   "changes": {
+    "potential_issues": "The DRC's place on the Sending Partners list could not be re-read on 7 December 2026: the partners page shows its countries only through a script and the 2026/27 call PDF is the only cited source that names the DRC. Confirm that the DRC is listed when the 2027/28 call is published."
+   },
+   "part": "J2"
+  },
+  {
+   "id": "ebuteli-fellowship",
+   "decision": "ACCEPT",
+   "reason": "The official sixth-edition call (dated 19 October 2026) read today supports every changed line: deadline Friday 30 October 2026 at 23:59 Kinshasa time, the three research pillars, the original concept note distinct from study work, full-time availability from November 2026, an allowance with no amount, six fellows a year, and a written test then an interview; DRC nationals aged 18-30 with a relevant degree are the target. The ebuteli.org home page (latest items 27 November and 3 December 2026) shows no seventh call, so UPCOMING with an empty deadline stands.",
+   "evidence": [
+    {
+     "url": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises",
+     "quote": "jusqu’au vendredi 30 octobre 2026 à 23h59’ (heure de Kinshasa)"
+    },
+    {
+     "url": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises",
+     "quote": "Couvrir, autant que possible, des thématiques en rapport avec les trois piliers de recherche d’Ebuteli : politique nationale, gouvernance économique et violence armée."
+    },
+    {
+     "url": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises",
+     "quote": "Être disponible à temps plein pour commencer la sixième édition du programme, prévue en novembre 2026."
+    },
+    {
+     "url": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises",
+     "quote": "Allocation financière : chaque fellow reçoit une allocation financière pour couvrir les frais liés à la participation au programme."
+    },
+    {
+     "url": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises",
+     "quote": "Ce programme accueille six jeunes chercheuses et chercheurs chaque année, à raison de trois fellows par semestre."
+    },
+    {
+     "url": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises",
+     "quote": "Seules les personnes présélectionnées seront contactées pour la suite du processus, qui comprend un test écrit puis un entretien."
+    }
+   ],
+   "part": "J2"
+  },
+  {
+   "id": "fortis-fellowship-2027",
+   "decision": "ACCEPT",
+   "reason": "Re-read 2026-12-07: the fellowship page still gives 'Application deadline November 8th, 2026' (its 'now open' banner is stale), so closed cycle, last_cycle_deadline and action hold; 'open to applicants everywhere' supports nationality MET, no education rule, UNKNOWN humble-beginnings caps it at POSSIBLY ELIGIBLE; participation_fee line is now 'Paid directly by organiser' with 'No fee' in conditions, matching its quote; other_support conditions say travel is not itemised, coverage stays Not specified; organiser (Future Leaders Foundation, 501(c)(3)) confirmed on About page; all 6 evidence-block quotes found by the gate reader.",
+   "evidence": [
+    {
+     "url": "https://fortissociety.org/fellowship",
+     "quote": "Application deadline November 8th, 2026"
+    },
+    {
+     "url": "https://fortissociety.org/fellowship",
+     "quote": "We're open to applicants everywhere and expect this class to span many regions."
+    },
+    {
+     "url": "https://fortissociety.org/fellowship",
+     "quote": "Nothing to apply, and nothing for the fellowship. Your cohort days and the Summit are funded."
+    },
+    {
+     "url": "https://fortissociety.org/fellowship",
+     "quote": "Anyone from humble beginnings with the ambition to have a significant, positive impact can apply."
+    }
+   ],
+   "part": "J6"
+  },
+  {
+   "id": "kectil-program-2027",
+   "decision": "ACCEPT",
+   "reason": "Re-read 2026-12-07: who-can-apply, home and apply pages say 'The 2027 application portal is closed' with no next-call date; ages 17-26, 'live in least developed and developing countries' (no country list), English proficiency and 'provided free to accepted applicants' / 'fully supported by the Malmar Knowles Family Foundation' match the record; participation_fee line now 'Paid directly by organiser' with 'No fee' in conditions; eligibility_reason now names the three missing facts and agrees with the three UNKNOWN criteria, and the lowered INSUFFICIENT INFORMATION is allowed by rule 5; all 6 evidence-block quotes found. Minor, not a wrong fact: the criterion labelled 'nationality' is a residence rule ('Applicants live in'), same DRC fact and same UNKNOWN.",
+   "evidence": [
+    {
+     "url": "https://kectil.com/program/who-can-apply",
+     "quote": "Parents and donors can read the program without applying. The 2027 application portal is closed."
+    },
+    {
+     "url": "https://kectil.com/program/who-can-apply",
+     "quote": "High-potential youth aged 17–26 who have demonstrated a talent and passion for leadership, scholarship, or innovation."
+    },
+    {
+     "url": "https://kectil.com/program/who-can-apply",
+     "quote": "Applicants live in least developed and developing countries and intend to serve their communities and countries."
+    },
+    {
+     "url": "https://kectil.com/program/who-can-apply",
+     "quote": "The 2027 Program is provided free to accepted applicants."
+    }
+   ],
+   "part": "J6"
+  },
+  {
+   "id": "mozilla-foundation-fellowship-2027-2028",
+   "decision": "ACCEPT",
+   "reason": "Call page and FAQ re-read 2026-12-07: title (10 Fellowships for 2027-2028), organiser, Letter of Intent deadline 17 Dec 2026 11:59 PM Pacific (deadline_utc 2026-12-18T07:59Z is right), 16 Feb / 12 Mar / 30 Apr 2027 stages, 1 June 2027 start for 12 months, USD 100,000 / 125,000 packages (75,000 / 100,000 stipend plus 25,000 project budget), individuals only via a U.S. 501(c)(3), no U.S. citizenship needed, bank account accepting U.S. funds, run in English: all match; employment MET now rests on the FAQ 'can be employed or be a student' sentence (neither is required), language_requirement now quotes the FAQ, airfare/accommodation conditions state gatherings only and that the FAQ says only 'covered' without the mechanism; UNKNOWN nationality, project and language keep it at POSSIBLY ELIGIBLE and PARTIALLY VERIFIED (RFP and eligibility guidelines unread, flagged); all 9 evidence-block quotes found. Minor paraphrases only: out_of_pocket says 'US-dollar bank account' and 'taxable' for 'can accept U.S. funds' and 'paying any taxes owed'.",
+   "evidence": [
+    {
+     "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+     "quote": "Letter of Intent deadline: December 17, 2026 at 11:59 PM Pacific (UTC-8)"
+    },
+    {
+     "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
+     "quote": "Embedded Fellows receive a total package of $100,000 ($75,000 stipend and $25,000 project budget) while Independent Fellows receive a total package of $125,000 ($100,000 stipend and $25,000 project budget)."
+    },
+    {
+     "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
+     "quote": "Travel and accommodation for program gatherings are covered by Mozilla Foundation."
+    },
+    {
+     "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
+     "quote": "No. Fellows do not need U.S. citizenship, permanent residency, or independent work authorization to receive funding."
+    }
+   ],
+   "part": "J6"
+  },
+  {
+   "id": "humanresponse-erasmus-mundus-humanitarian-2027",
+   "decision": "ACCEPT",
+   "reason": "Evidence-only patch (last_verified correctly left at 2026-10-26); the judge re-read the applications, programme, about and home pages today (2026-12-07): the 2027/2029 round is open until 7 January 2027, EUR 1,400/month plus tuition waiver and insurance for scholarship holders, no application fee, Bachelor (180 ECTS) and an English test required; no nationality rule on the page, so nationality NOT STATED and INSUFFICIENT INFORMATION (a lowering) are supported. All 8 evidence-block quotes found by the gate reader; the allowance line's conditions omit that it is for scholarship holders and is first paid 3-4 weeks after arrival, which the record's funding_details and potential_issues already state.",
+   "evidence": [
+    {
+     "url": "https://humanresponse.eu/applications1/",
+     "quote": "Scholarship round of Applications end 7 January 2027"
+    },
+    {
+     "url": "https://humanresponse.eu/applications1/",
+     "quote": "Each student will be allocated 1400 Euros per month. No additional payments are made ."
+    },
+    {
+     "url": "https://humanresponse.eu/applications1/",
+     "quote": "Erasmus Mundus Human Response applicants do not need to pay application fees."
+    },
+    {
+     "url": "https://humanresponse.eu/applications1/",
+     "quote": "Only candidates with a Bachelor degree (180 ECTS) can be admitted."
+    }
+   ],
+   "part": "J4"
+  },
+  {
+   "id": "mastercard-foundation-associates-program",
+   "decision": "DOWNGRADE",
+   "reason": "Evidence-only patch (last_verified correctly left at 2026-11-09); the judge re-read both official pages today (2026-12-07): roles posted on an ongoing basis, stipend with no amount, 'young people across Africa' (no country list, so nationality and residence UNKNOWN and INSUFFICIENT INFORMATION are supported), Francophone Africa route (Academy4Africa by Talent2Africa) still 'Closed for Applications'. All 3 evidence-block quotes found by the gate reader. Not ACCEPT because the record's age rule '18 to 35' (aggregators) cannot be found on a cited page and the organiser's own applicant FAQ PDF linked from the official page (https://cdn.buttercms.com/42BaxyNfRkmbppZDS73B, readable only as a PDF, so not quotable through the gate) states 'Be between 18 and 34 years old', 'Hold a minimum of a diploma or its equivalent' and 'Be currently unemployed or underemployed'; the scout should add that FAQ to sources and correct age_requirement/eligibility next cycle. For the orchestrator: academy4africa.com/careers currently lists 'Programme Associés Mastercard Foundation – Candidature Spontanée'.",
+   "evidence": [
+    {
+     "url": "https://mastercardfdn.org/en/mastercard-foundation-associates-program-for-associates/",
+     "quote": "Applications are currently open to Mastercard Foundation Alumni and young people across Africa ."
+    },
+    {
+     "url": "https://mastercardfdn.org/en/mastercard-foundation-associates-program-for-associates/",
+     "quote": "Roles will be posted on an ongoing basis."
+    },
+    {
+     "url": "https://mastercardfdn.org/en/mastercard-foundation-associates-program-for-associates/",
+     "quote": "A stipend is provided for the duration of the internship."
+    },
+    {
+     "url": "https://mastercardfdn.org/en/mastercard-foundation-associates-program-for-associates/",
+     "quote": "Please apply for roles based only in your country of residence or remote roles."
+    }
+   ],
+   "changes": {
+    "potential_issues": "The age range 18 to 35 comes from aggregators; the organiser's applicant FAQ (PDF linked from the official page under 'Read the frequently asked questions') was readable on 7 December 2026 and states 'Be between 18 and 34 years old', 'Hold a minimum of a diploma or its equivalent' and 'Be currently unemployed or underemployed'; check these rules there before applying."
+   },
+   "part": "J4"
+  },
+  {
+   "id": "global-leadership-challenge-2026",
+   "decision": "ACCEPT",
+   "reason": "Correction round: the evidence block now matches the apply page (read today, HTTP 200) and the profile. education 'Undergraduate studies finished' MET is supported by 'You have finished your undergraduate studies.' (bachelor's 2024); the new 'other' criterion (student in a Master's/PhD or young professional aged 21-30) is UNKNOWN with the missing facts named, which fits a profile with no enrolment, internships only and an under-30 band; age UNKNOWN and nationality UNKNOWN ('around the world' names no country list) are right; the 2026 HISTORICAL CYCLE matches 'Application Opens: 29 September 2026' and 'Application Closes: 5 November 2026'. All five evidence-block quotes are found by the gate reader; every page is in sources[]; POSSIBLY ELIGIBLE is consistent with the UNKNOWNs. not-re-read-today is expected for an evidence-only patch: the page is readable and says 'Applications are Closed', matching the stored closed-cycle status.",
+   "evidence": [
+    {
+     "url": "https://www.leadership-challenge.org/applynow",
+     "quote": "You have finished your undergraduate studies."
+    },
+    {
+     "url": "https://www.leadership-challenge.org/applynow",
+     "quote": "You are a student (currently enrolled in a Masters or a PhD programme ) or a young professional (aged between 21-30 years )."
+    },
+    {
+     "url": "https://www.leadership-challenge.org/applynow",
+     "quote": "Application Closes: 5 November 2026"
+    },
+    {
+     "url": "https://www.leadership-challenge.org/applynow",
+     "quote": "Applications are Closed"
+    }
+   ],
+   "part": "J7"
+  },
+  {
+   "id": "nasser-fellowship-international-leadership",
+   "decision": "DOWNGRADE",
+   "reason": "Evidence block is right: the four quotes are found on the criteria page today (HTTP 200); nationality MET rests on 'open to youth from all countries worldwide', residence MET on 'Not resident in Egypt' (profile: resident in the DRC), age and English correctly UNKNOWN; cycles empty. not-re-read-today is expected for an evidence-only patch: the criteria page and the home page are readable today, and the home page still shows no launch of a new batch (latest fellowship items: the fifth edition concluding, alumni news), so the stored 'next batch not announced' status holds. One issue added: the stored eligibility_reason says 'The general conditions are met: age 18 to 40 ... English', which assumes the exact age and the English level the profile does not record (rule 5) and contradicts the UNKNOWN assessments; the label POSSIBLY ELIGIBLE is already consistent.",
+   "evidence": [
+    {
+     "url": "https://nasseryouthmovement.net/Criteria",
+     "quote": "Nationality: The fellowship is open to youth from all countries worldwide."
+    },
+    {
+     "url": "https://nasseryouthmovement.net/Criteria",
+     "quote": "Age Group: Applicants must be aged between 18 and 40 years."
+    },
+    {
+     "url": "https://nasseryouthmovement.net/Criteria",
+     "quote": "Language: Proficiency in English is required, as it is the official language of the fellowship."
+    },
+    {
+     "url": "https://nasseryouthmovement.net/",
+     "quote": "Nasser Fellowship for International Leadership closes the submissions and publishes the statistics of applicants for the fellowship"
+    }
+   ],
+   "changes": {
+    "potential_issues": "Age and English are not settled: the page requires ages 18 to 40 and English proficiency, while the profile records only an under-30 band and no English level or test (both UNKNOWN in the criteria), so 'general conditions are met' is an assumption"
+   },
+   "part": "J5"
+  }
+ ],
+ "lead_outcomes": [
+  {
+   "lead_id": "55d71c33d423",
+   "decision": "CONFIRM",
+   "reason": "The scout cited the 2026 edition page (deadline 31 March 2026), but the current 2027 call page (published 19 November 2026, deadline 15 March 2027) states the same rule: 'Must hold a PhD in the field of life sciences.' The profile holds a bachelor's degree in business administration (2024), so the degree requirement is unmet. Applications also come only through governments of African Member States; that alone would not exclude a DRC national, but the PhD rule does.",
+   "evidence": [
+    {
+     "url": "https://www.unesco.org/en/articles/2027-call-applications-unesco-equatorial-guinea-fellowship-programme-young-women-scientists-africa",
+     "quote": "Must hold a PhD in the field of life sciences."
+    },
+    {
+     "url": "https://www.unesco.org/en/articles/2027-call-applications-unesco-equatorial-guinea-fellowship-programme-young-women-scientists-africa",
+     "quote": "Deadline for applications: 15 March 2027"
+    }
+   ],
+   "part": "J3"
+  },
+  {
+   "lead_id": "ad341943162f",
+   "decision": "CONFIRM",
+   "reason": "The current page for the 2027 Switzer Fellowships (closes 14 December 2026) requires U.S. citizenship, permanent residence, DACA, refugee or asylee status, and enrolment at an accredited graduate institution in the United States or U.S. territories; 'International students are not eligible.' The profile records a DRC national resident in the DRC who is not enrolled, so both rules are unmet.",
+   "evidence": [
+    {
+     "url": "https://switzernetwork.org/become-fellow/",
+     "quote": "Applicants must be a U.S. citizen, permanent resident, Deferred Action for Childhood Arrivals (DACA) recipient, or a refugee or asylee"
+    },
+    {
+     "url": "https://switzernetwork.org/become-fellow/",
+     "quote": "Applicants must be enrolled in an accredited graduate institution in the United States or U.S. territories."
+    },
+    {
+     "url": "https://switzernetwork.org/become-fellow/",
+     "quote": "International students are not eligible."
+    }
+   ],
+   "part": "J3"
+  },
+  {
+   "lead_id": "6a028a9d1d33",
+   "decision": "CONFIRM",
+   "reason": "The current page for the 2027 UK Summer Institutes (applications opened 12 November 2026, close 2 February 2027) requires U.S. citizenship and a U.S. passport; the profile records DRC nationality. A second unmet rule: applicants must still have two years of undergraduate study to complete, while the profile already holds a bachelor's degree (2024).",
+   "evidence": [
+    {
+     "url": "https://fulbright.org.uk/our-programmes/undergraduate-and-pre-university-programmes/uk-summer-institutes/",
+     "quote": "We require all applicants for our UK Summer Institutes Programme to be U.S. citizens."
+    },
+    {
+     "url": "https://fulbright.org.uk/our-programmes/undergraduate-and-pre-university-programmes/uk-summer-institutes/",
+     "quote": "Be a US citizen and possess a US passport"
+    },
+    {
+     "url": "https://fulbright.org.uk/our-programmes/undergraduate-and-pre-university-programmes/uk-summer-institutes/",
+     "quote": "applicants must have two years of undergraduate study left to complete to participate in this programme."
+    }
+   ],
+   "part": "J3"
+  },
+  {
+   "lead_id": "f22d8bda4926",
+   "decision": "CONFIRM",
+   "reason": "The Blavatnik School's current MPP fees and funding page (fees for entry in 2027–28) lists the FirstRand scholarship with the rule 'Those ordinarily resident in South Africa will be considered.' The profile records residence in the DRC, so the residence rule is unmet. The rule is stated in words, not inferred from geography.",
+   "evidence": [
+    {
+     "url": "https://www.bsg.ox.ac.uk/study/mpp/mpp-fees-and-funding",
+     "quote": "The FirstRand Oxford Blavatnik School of Government Scholarship for a Master of Public Policy"
+    },
+    {
+     "url": "https://www.bsg.ox.ac.uk/study/mpp/mpp-fees-and-funding",
+     "quote": "Eligibility : Those ordinarily resident in South Africa will be considered."
+    },
+    {
+     "url": "https://www.bsg.ox.ac.uk/study/mpp/mpp-fees-and-funding",
+     "quote": "Annual fees for entry in 2027–28"
+    }
+   ],
+   "part": "J3"
+  },
+  {
+   "lead_id": "8a6193dc7b44",
+   "decision": "CONFIRM",
+   "reason": "The current page (next window opens 1 December 2026, closes 12 February 2027) limits the scholarships to nationals and permanent residents of Zambia, Zimbabwe or Malawi; the profile is a DRC national and resident.",
+   "evidence": [
+    {
+     "url": "https://beittrust.org.uk/scholarships/",
+     "quote": "By Act of Parliament, the Beit Trust supports only applicants who:"
+    },
+    {
+     "url": "https://beittrust.org.uk/scholarships/",
+     "quote": "Are nationals of Zambia, Zimbabwe, or Malawi."
+    },
+    {
+     "url": "https://beittrust.org.uk/scholarships/",
+     "quote": "Close: 12 February 2027. No applications can be processed after this date."
+    }
+   ],
+   "part": "J4"
+  },
+  {
+   "lead_id": "1aa877064f32",
+   "decision": "CONFIRM",
+   "reason": "The WBI notice dated 03/12/2026 (stage at DG GROW, 1 February to 30 June 2027, applications due 9 December 2026) requires Belgian residence and a degree from a Wallonia-Brussels Federation institution; the profile is a DRC resident with a DRC Licence.",
+   "evidence": [
+    {
+     "url": "https://www.wbi.be/fr/actualites/stage-wbi-cherche-candidates-stage-commission-europeenne",
+     "quote": "Le.la candidat.e doit être résident.e belge."
+    },
+    {
+     "url": "https://www.wbi.be/fr/actualites/stage-wbi-cherche-candidates-stage-commission-europeenne",
+     "quote": "le diplôme de Bachelier ou de Master doit être délivré par une université ou une haute école financée ou organisée par la Fédération Wallonie-Bruxelles de Belgique"
+    }
+   ],
+   "part": "J4"
+  },
+  {
+   "lead_id": "54b9fc8ffbcd",
+   "decision": "CONFIRM",
+   "reason": "The page (dated 01 December 2026) is a news item reporting an award already received by a network member; it contains no call for applications, nominations, deadline or eligibility. This confirms only that this news item is not an opportunity; the scout's side remark about the Ibrahim Leadership Fellowships was not judged here.",
+   "evidence": [
+    {
+     "url": "https://mo.ibrahim.foundation/news/2026/ngn-member-emmanuel-adegboye-named-early-stage-investor-year-aesis-2026",
+     "quote": "NGN member Emmanuel Adegboye has received the Early-Stage Investor of the Year Award at the 2026 Africa Early Stage Investor Summit (AESIS)"
+    }
+   ],
+   "part": "J4"
+  },
+  {
+   "lead_id": "90fa5671da3c",
+   "decision": "CONFIRM",
+   "reason": "ESA's standing internship rules require citizenship of an ESA Member State, Associate Member or Cooperating State (and current student enrolment); ESA's member-states page lists 23 European Member States, Canada, four Associate Members and three EU cooperating states, none of them the DRC, so a DRC national cannot apply.",
+   "evidence": [
+    {
+     "url": "https://www.esa.int/articles/careers/careers/student-internships-frequently-asked-questions",
+     "quote": "you must be a citizen of one of the ESA Member States, Associate Members or (European) Cooperating States"
+    },
+    {
+     "url": "https://www.esa.int/articles/careers/careers/student-internships-frequently-asked-questions",
+     "quote": "To be eligible for an ESA internship, you must be a citizen of one of the countries listed above."
+    },
+    {
+     "url": "https://www.esa.int/about-us/who-we-are/member-states",
+     "quote": "ESA has 23 Member States: Austria, Belgium, Czechia (Czech Republic), Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Luxembourg, Netherlands, Norway, Poland, Portugal, Romania, Slovenia, Spain, Sweden, Switzerland, and the United Kingdom."
+    },
+    {
+     "url": "https://www.esa.int/about-us/who-we-are/member-states",
+     "quote": "Cyprus, Slovakia, Latvia and Lithuania are Associate Members. Three other EU states have Cooperation Agreements with ESA: Bulgaria, Croatia and Malta."
+    }
+   ],
+   "part": "J4"
+  },
+  {
+   "lead_id": "a7090d23bbc0",
+   "decision": "CONFIRM",
+   "reason": "The current Skoll FAQ (admissions stages to 6 January 2027, i.e. the 2027-28 MBA) states a hard minimum of three years building and leading a social venture; the profile records under one year of internships in total and no business, so the rule cannot be met.",
+   "evidence": [
+    {
+     "url": "https://www.skollcentre.org/scholarship-faqs",
+     "quote": "To be eligible for the Skoll Scholarship, candidates must have a minimum of three years of experience building and leading a social venture, with demonstrated evidence of significant social impact."
+    },
+    {
+     "url": "https://www.skollcentre.org/scholarship-faqs",
+     "quote": "Stage 4: Wednesday 6 January 2027"
+    }
+   ],
+   "part": "J4"
+  },
+  {
+   "lead_id": "080bc27d836e",
+   "decision": "CONFIRM",
+   "reason": "The organiser's page (read today, HTTP 200) states the audience as leaders with 10-15 years of experience who already lead work, people or ideas, and describes a candidate as someone who 'Leads a team, programme or body of work'; the profile records under one year of internships and field assignments and no full-time employment, so the experience requirement cannot be met. The FAQ answers are collapsed and add nothing readable.",
+   "evidence": [
+    {
+     "url": "https://initiatives.weforum.org/hoffmann-planetary-futures/home",
+     "quote": "For leaders with 10-15 years of experience who already lead work, people or ideas from research, business, finance, policy, civil society, Indigenous people's and local communities."
+    },
+    {
+     "url": "https://initiatives.weforum.org/hoffmann-planetary-futures/home",
+     "quote": "Leads a team, programme or body of work"
+    }
+   ],
+   "part": "J5"
+  },
+  {
+   "lead_id": "16624a3cd069",
+   "decision": "CONFIRM",
+   "reason": "The organiser's page (read today, HTTP 200) advertises a 'Fully Funded Youth Conference' but charges a 'Single Universal Evaluation Fee' of USD 17.99 to be considered for the funded seats (the header button says $19.99), sells 200 paid 'guaranteed' passes (USD 799 / 399) and a USD 99 visa-letter package, and shows 'Deadline for funded application seats 25 Feb 2027' beside 'Applications are now closed'; it also says 'all two funded categories' in one place and 'all three funded tiers' in another. A fee to apply for a funded place plus contradictory dates and paid seats under a fully-funded headline: not a legitimate funded opportunity for this profile.",
+   "evidence": [
+    {
+     "url": "https://one-future.org/switzerland2027",
+     "quote": "A single USD 17.99 application automatically considers you for both funded categories."
+    },
+    {
+     "url": "https://one-future.org/switzerland2027",
+     "quote": "Single Universal Evaluation Fee $17.99 USD"
+    },
+    {
+     "url": "https://one-future.org/switzerland2027",
+     "quote": "Apply for Funded Seats ($19.99)"
+    },
+    {
+     "url": "https://one-future.org/switzerland2027",
+     "quote": "Deadline for funded application seats 25 Feb 2027"
+    },
+    {
+     "url": "https://one-future.org/switzerland2027",
+     "quote": "Applications are now closed"
+    }
+   ],
+   "part": "J5"
+  }
+ ]
+}

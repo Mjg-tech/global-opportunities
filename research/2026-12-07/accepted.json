@@ -1,0 +1,768 @@
+[
+  {
+    "id": "fortis-fellowship-2027",
+    "evidence": {
+      "criteria": [
+        {
+          "criterion": "nationality",
+          "requirement": "Open to applicants worldwide",
+          "applicant": "DRC national",
+          "assessment": "MET",
+          "quote": "We're open to applicants everywhere and expect this class to span many regions.",
+          "page": "https://fortissociety.org/fellowship"
+        },
+        {
+          "criterion": "education",
+          "requirement": "No degree required",
+          "applicant": "Licence in Business Administration (2024)",
+          "assessment": "MET",
+          "quote": "No. There is no education requirement.",
+          "page": "https://fortissociety.org/fellowship"
+        },
+        {
+          "criterion": "other",
+          "requirement": "Humble beginnings: low-income background and first in the family on the path",
+          "applicant": "Family background is not recorded in the profile",
+          "assessment": "UNKNOWN",
+          "missing": "applicant's family income background and whether first in family on this path",
+          "quote": "Anyone from humble beginnings with the ambition to have a significant, positive impact can apply.",
+          "page": "https://fortissociety.org/fellowship"
+        }
+      ],
+      "funding": [
+        {
+          "item": "other_support",
+          "arrangement": "Paid directly by organiser",
+          "amount": "",
+          "currency": "",
+          "conditions": "Cohort programming and the Summit are funded for fellows; the page does not itemise airfare, accommodation or visa",
+          "quote": "Cohort programming and the Summit are funded for fellows.",
+          "page": "https://fortissociety.org/fellowship"
+        },
+        {
+          "item": "participation_fee",
+          "arrangement": "Paid directly by organiser",
+          "amount": "",
+          "currency": "",
+          "conditions": "No fee: nothing to pay to apply or to take part",
+          "quote": "Nothing to apply, and nothing for the fellowship. Your cohort days and the Summit are funded.",
+          "page": "https://fortissociety.org/fellowship"
+        }
+      ],
+      "out_of_pocket": "Unknown; travel to Medellin is not itemised on the page.",
+      "cycles": [
+        {
+          "cycle": "2027 cohort",
+          "state": "HISTORICAL CYCLE",
+          "opens_on": "",
+          "deadline": "2026-11-08",
+          "quote": "Applications close November 8th. Shortlisted candidates are invited to interview in November and December.",
+          "page": "https://fortissociety.org/fellowship"
+        }
+      ]
+    },
+    "last_verified": "2026-12-07"
+  },
+  {
+    "id": "kectil-program-2027",
+    "evidence": {
+      "criteria": [
+        {
+          "criterion": "nationality",
+          "requirement": "Residents of least developed and developing countries; no country list on the page",
+          "applicant": "DRC resident",
+          "assessment": "UNKNOWN",
+          "missing": "page does not name the DRC as eligible; DRC would need to be read as a developing country",
+          "quote": "Applicants live in least developed and developing countries and intend to serve their communities and countries.",
+          "page": "https://kectil.com/program/who-can-apply"
+        },
+        {
+          "criterion": "age",
+          "requirement": "Aged 17 to 26",
+          "applicant": "Recorded only as under 30.",
+          "assessment": "UNKNOWN",
+          "missing": "exact age (26 or under?)",
+          "quote": "High-potential youth aged 17–26 who have demonstrated a talent and passion for leadership, scholarship, or innovation.",
+          "page": "https://kectil.com/program/who-can-apply"
+        },
+        {
+          "criterion": "language",
+          "requirement": "Proficient in English",
+          "applicant": "English listed among languages; no test recorded",
+          "assessment": "UNKNOWN",
+          "missing": "English proficiency level",
+          "quote": "The program year is in English. Applicants must be proficient in English to join webcasts, write, and collaborate.",
+          "page": "https://kectil.com/program/who-can-apply"
+        }
+      ],
+      "funding": [
+        {
+          "item": "tuition",
+          "arrangement": "Paid directly by organiser",
+          "amount": "",
+          "currency": "",
+          "conditions": "Programme is free to accepted applicants; web-based, so no travel",
+          "quote": "It is fully supported by the Malmar Knowles Family Foundation.",
+          "page": "https://kectil.com/program/who-can-apply"
+        },
+        {
+          "item": "participation_fee",
+          "arrangement": "Paid directly by organiser",
+          "amount": "",
+          "currency": "",
+          "conditions": "No fee: the 2027 programme is free to accepted applicants; web-based, no travel",
+          "quote": "The 2027 Program is provided free to accepted applicants.",
+          "page": "https://kectil.com/"
+        }
+      ],
+      "out_of_pocket": "None stated; a computer and internet access are required.",
+      "cycles": [
+        {
+          "cycle": "2027",
+          "state": "HISTORICAL CYCLE",
+          "opens_on": "",
+          "deadline": "",
+          "quote": "The 2027 application portal is closed",
+          "page": "https://kectil.com/apply"
+        }
+      ]
+    },
+    "last_verified": "2026-12-07",
+    "eligibility_for_me": "INSUFFICIENT INFORMATION",
+    "eligibility_reason": "No criterion can be settled from the profile: applicants must live in least developed and developing countries (no country list, the DRC is not named), be aged 17-26 (the profile records only 'under 30') and be proficient in English (no level or test recorded). The 2027 application portal is closed."
+  },
+  {
+    "id": "mozilla-foundation-fellowship-2027-2028",
+    "title": "Mozilla Foundation Fellowship 2027-2028",
+    "organization": "Mozilla Foundation",
+    "overview": "Twelve-month fellowship for individual technology builders, starting 1 June 2027; Mozilla Foundation plans 10 Fellowships. Embedded Fellows (with a civil society host) receive USD 100,000 and Independent Fellows USD 125,000, each including a USD 25,000 project budget. Applications start with a Letter of Intent due 17 December 2026.",
+    "category": [
+      "Fellowship"
+    ],
+    "subcategory": [
+      "Technology fellowship",
+      "Foundation grant"
+    ],
+    "education_levels": [
+      "Open to all"
+    ],
+    "country": "Not specified",
+    "city": "",
+    "region": "Global",
+    "continent": "Global",
+    "location_type": "Hybrid",
+    "delivery_mode": "Hybrid",
+    "program_dates": "Starts 1 June 2027 and runs for 12 months.",
+    "application_deadline": "2026-12-17",
+    "deadline_utc": "2026-12-18T07:59:00Z",
+    "deadline_text": "Letter of Intent deadline: December 17, 2026 at 11:59 PM Pacific (UTC-8). Invitation to submit full application: February 16, 2027. Full application deadline: March 12, 2027 at 11:59 PM Pacific (UTC-8).",
+    "deadline_timezone": "Pacific (UTC-8)",
+    "opens_on": "",
+    "open_now": true,
+    "rolling": false,
+    "recurring": true,
+    "expected_next_cycle": "",
+    "last_cycle_deadline": "",
+    "status": "CLOSING SOON",
+    "funding_type": "Substantially Funded",
+    "funding_details": [
+      "Embedded track: USD 100,000 in total, as a USD 75,000 stipend and a USD 25,000 project budget",
+      "Independent track: USD 125,000 in total, as a USD 100,000 stipend and a USD 25,000 project budget",
+      "Travel and accommodation for program gatherings are covered by Mozilla Foundation (FAQ); how they are paid (booked or reimbursed) is not stated",
+      "Stipends are paid to individuals into a bank account in the Fellow's own name that can accept U.S. funds; Fellows are responsible for their own taxes"
+    ],
+    "coverage": {
+      "tuition": "Not applicable",
+      "stipend": "Covered",
+      "flight": "Covered",
+      "accommodation": "Covered",
+      "meals": "Not specified",
+      "visa": "Not specified",
+      "insurance": "Not specified",
+      "local_transport": "Not specified"
+    },
+    "travel_funded": true,
+    "flight_funded": true,
+    "accommodation_funded": true,
+    "meals_funded": false,
+    "visa_funded": false,
+    "insurance_funded": false,
+    "local_transport_funded": false,
+    "participation_fee": "None stated",
+    "stipend": "USD 75,000 (Embedded) or USD 100,000 (Independent) stipend, plus a USD 25,000 project budget",
+    "eligibility": [
+      "Individuals only; the person must be able to receive funding from a U.S.-based 501(c)(3) organization",
+      "No U.S. citizenship or permanent residency required",
+      "Builders working on technology projects in the call's focus areas, or a Wildcard project",
+      "Employees and students may apply",
+      "Independent Fellows are generally more senior and working on a fully-fleshed out prototype or project"
+    ],
+    "nationality_requirements": [
+      "No U.S. citizenship, permanent residency or work authorization needed; no country list on the pages read"
+    ],
+    "age_requirement": "Not specified",
+    "education_requirement": "Not specified",
+    "experience_requirement": "Not specified (Independent Fellows are generally more senior)",
+    "language_requirement": "English: 'The Fellowship is run in English, including meetings, emails, and all contracts and agreements.' Native speakers are not required, but Fellows should be comfortable sharing ideas in conversation and reading programme documents in English (FAQ).",
+    "other_requirements": [
+      "Bank account in the Fellow's own name that can accept U.S. funds",
+      "A technology project fitting a focus area or the Wildcard category"
+    ],
+    "documents_required": [
+      "Letter of Intent (first stage)",
+      "Full application for shortlisted applicants"
+    ],
+    "application_process": [
+      "Submit a Letter of Intent by 17 December 2026",
+      "Shortlisted applicants are invited on 16 February 2027 to submit a full application by 12 March 2027",
+      "Final applicants notified 30 April 2027"
+    ],
+    "official_application_url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+    "official_information_url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+    "source_url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+    "source_type": "Official",
+    "source_confidence": "HIGH",
+    "verification": "PARTIALLY VERIFIED",
+    "sources": [
+      {
+        "label": "Mozilla Foundation: 2027 Call for Applications",
+        "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+        "type": "Official"
+      },
+      {
+        "label": "Mozilla Foundation: 2027 call FAQs",
+        "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
+        "type": "Official"
+      }
+    ],
+    "eligibility_for_me": "POSSIBLY ELIGIBLE",
+    "eligibility_reason": "No citizenship requirement is stated and students and employees may apply, but the profile records no technology project and the focus areas are technical. The Fellowship is run in English and the profile records no English level or test. Whether a DRC resident can receive funds in a U.S.-dollar bank account is not recorded.",
+    "potential_issues": [
+      "Focus areas are technology (neurotech, AI, quantum, infrastructure, security); a business administration profile needs a concrete technology project",
+      "Only a small number of Letter of Intent applicants are shortlisted",
+      "The full RFP and the eligibility guidelines (a PDF and a Google document linked from the FAQ) were not read: they may hold country, sanctions or project rules",
+      "Late submissions are not accepted"
+    ],
+    "benefits": [
+      "USD 100,000 to 125,000 total package for 12 months",
+      "Network of over 200 Fellows",
+      "Travel and accommodation to programme gatherings covered"
+    ],
+    "relevance": {
+      "academic": "Low",
+      "career": "Medium",
+      "travel": "Medium",
+      "networking": "High",
+      "funding": "Very High",
+      "accessibility": "Low",
+      "profile_fit": "Low"
+    },
+    "relevance_reason": "Large award, but it funds an ambitious technology project; the recorded profile (business administration, logistics, programme coordination) has no such project.",
+    "travel_value": "Medium",
+    "career_value": "Medium",
+    "academic_value": "Low",
+    "networking_value": "High",
+    "visa": {
+      "required": "Not specified",
+      "support": "Not specified"
+    },
+    "upfront_cost_risk": "Low: nothing to apply is stated on the pages read.",
+    "action": "Decide by 17 December 2026 whether you have a concrete technology project that fits a focus area; if so, read the full RFP and submit the Letter of Intent on the Mozilla Foundation page. Skip if you have no such project.",
+    "last_verified": "2026-12-07",
+    "date_discovered": "2026-12-07",
+    "notes": "Found through a web search for foundation fellowships; the first-stage deadline is 10 days away.",
+    "match_keywords": [
+      "mozilla foundation fellowship",
+      "mozilla foundation fellowships 2027",
+      "mozilla fellows 2027"
+    ],
+    "evidence": {
+      "criteria": [
+        {
+          "criterion": "nationality",
+          "requirement": "No U.S. citizenship or residency required; no country list",
+          "applicant": "DRC national and resident",
+          "assessment": "UNKNOWN",
+          "missing": "page names no country list, so the DRC position is not settled by a quote",
+          "quote": "No. Fellows do not need U.S. citizenship, permanent residency, or independent work authorization to receive funding.",
+          "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/"
+        },
+        {
+          "criterion": "employment",
+          "requirement": "Fellows may be employed or students during the Fellowship if they can complete the project and take part in gatherings and meetings",
+          "applicant": "No full-time employment and no enrolment recorded; neither is required",
+          "assessment": "MET",
+          "quote": "Fellows can be employed or be a student during the Fellowship period as long as they are able to complete the project outlined in their proposal and reasonably participate in gatherings, virtual meetings, and community events.",
+          "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/"
+        },
+        {
+          "criterion": "other",
+          "requirement": "A technology project in a focus area, or Wildcard",
+          "applicant": "No technology project recorded in the profile",
+          "assessment": "UNKNOWN",
+          "missing": "whether the applicant has a technology project fitting the call",
+          "quote": "If your work doesn't fit any of these, apply as a Wildcard .",
+          "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/"
+        },
+        {
+          "criterion": "language",
+          "requirement": "The Fellowship is run in English; Fellows need not be native speakers but should be comfortable discussing ideas and reading programme documents in English",
+          "applicant": "English is listed among the profile's languages; no level or test is recorded",
+          "assessment": "UNKNOWN",
+          "missing": "English level",
+          "quote": "The Fellowship is run in English, including meetings, emails, and all contracts and agreements.",
+          "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/"
+        }
+      ],
+      "funding": [
+        {
+          "item": "daily_allowance",
+          "arrangement": "Covered through an allowance",
+          "amount": "75000",
+          "currency": "USD",
+          "conditions": "Embedded track, total USD 100,000 including a USD 25,000 project budget",
+          "quote": "What Mozilla provides: $100,000 USD in total, as a $75,000 stipend and a $25,000 project budget.",
+          "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/"
+        },
+        {
+          "item": "other_support",
+          "arrangement": "Covered through an allowance",
+          "amount": "100000",
+          "currency": "USD",
+          "conditions": "Independent track stipend, total USD 125,000 including a USD 25,000 project budget",
+          "quote": "What Mozilla provides: $125,000 USD in total, as a $100,000 stipend and a $25,000 project budget.",
+          "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/"
+        },
+        {
+          "item": "airfare",
+          "arrangement": "Paid directly by organiser",
+          "amount": "",
+          "currency": "",
+          "conditions": "Programme gatherings only. The FAQ says only that travel and accommodation 'are covered by Mozilla Foundation': whether tickets and rooms are booked for the Fellow or reimbursed is not stated. In-person attendance is preferred, not mandatory.",
+          "quote": "Travel and accommodation for program gatherings are covered by Mozilla Foundation.",
+          "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/"
+        },
+        {
+          "item": "accommodation",
+          "arrangement": "Paid directly by organiser",
+          "amount": "",
+          "currency": "",
+          "conditions": "Programme gatherings only. The FAQ says only that travel and accommodation 'are covered by Mozilla Foundation': whether tickets and rooms are booked for the Fellow or reimbursed is not stated. In-person attendance is preferred, not mandatory.",
+          "quote": "Travel and accommodation for program gatherings are covered by Mozilla Foundation.",
+          "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/"
+        }
+      ],
+      "out_of_pocket": "Unknown; the stipend is taxable at the Fellow's own expense and a US-dollar bank account is needed.",
+      "cycles": [
+        {
+          "cycle": "2027-2028",
+          "state": "CONFIRMED CURRENT CYCLE",
+          "opens_on": "",
+          "deadline": "2026-12-17",
+          "quote": "Letter of Intent deadline: December 17, 2026 at 11:59 PM Pacific (UTC-8)",
+          "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/"
+        }
+      ]
+    }
+  },
+  {
+    "id": "humanresponse-erasmus-mundus-humanitarian-2027",
+    "evidence": {
+      "criteria": [
+        {
+          "criterion": "nationality",
+          "requirement": "No nationality restriction found on the applications page.",
+          "applicant": "Nationality: Democratic Republic of the Congo.",
+          "assessment": "NOT STATED"
+        },
+        {
+          "criterion": "education",
+          "requirement": "A bachelor's degree of 180 ECTS.",
+          "applicant": "Bachelor's (Licence) in Business Administration, 2024; ECTS equivalence not recorded.",
+          "assessment": "UNKNOWN",
+          "missing": "whether the Licence is recognised as 180 ECTS",
+          "quote": "Only candidates with a Bachelor degree (180 ECTS) can be admitted.",
+          "page": "https://humanresponse.eu/applications1/"
+        },
+        {
+          "criterion": "language_certificate",
+          "requirement": "English proficiency test certificate is mandatory unless exempt.",
+          "applicant": "No IELTS, TOEFL or similar score recorded.",
+          "assessment": "UNKNOWN",
+          "missing": "an accepted English test score, or proof the bachelor's was taught entirely in English",
+          "quote": "Proof of English proficiency is mandatory.",
+          "page": "https://humanresponse.eu/applications1/"
+        },
+        {
+          "criterion": "passport",
+          "requirement": "A valid passport must be uploaded.",
+          "applicant": "Passport not recorded.",
+          "assessment": "UNKNOWN",
+          "missing": "whether a valid passport is held",
+          "quote": "Valid Passport",
+          "page": "https://humanresponse.eu/applications1/"
+        }
+      ],
+      "funding": [
+        {
+          "item": "daily_allowance",
+          "arrangement": "Covered through an allowance",
+          "amount": "1400",
+          "currency": "EUR",
+          "conditions": "per month, no additional payments",
+          "quote": "Each student will be allocated 1400 Euros per month. No additional payments are made .",
+          "page": "https://humanresponse.eu/applications1/"
+        },
+        {
+          "item": "tuition",
+          "arrangement": "Paid directly by organiser",
+          "amount": "",
+          "currency": "",
+          "conditions": "scholarship holders",
+          "quote": "Students with scholarship do not pay fees.",
+          "page": "https://humanresponse.eu/applications1/"
+        },
+        {
+          "item": "insurance",
+          "arrangement": "Paid directly by organiser",
+          "amount": "",
+          "currency": "",
+          "conditions": "24 months",
+          "quote": "24 months insurance is provided to all students.",
+          "page": "https://humanresponse.eu/applications1/"
+        },
+        {
+          "item": "visa_fees",
+          "arrangement": "Not covered",
+          "amount": "",
+          "currency": "",
+          "conditions": "listed as a typical student cost; visa application is the student's responsibility",
+          "quote": "Applying for VISA is a student’s responsibility exclusively .",
+          "page": "https://humanresponse.eu/applications1/"
+        }
+      ],
+      "out_of_pocket": "Travel, housing and visa costs are listed as typical student costs paid from the monthly allowance; no amounts are confirmed.",
+      "cycles": [
+        {
+          "cycle": "2027/2029",
+          "state": "CONFIRMED CURRENT CYCLE",
+          "opens_on": "",
+          "deadline": "2027-01-07",
+          "quote": "Scholarship round of Applications end 7 January 2027",
+          "page": "https://humanresponse.eu/applications1/"
+        }
+      ]
+    },
+    "eligibility_for_me": "INSUFFICIENT INFORMATION",
+    "eligibility_reason": "The applications page states no nationality rule, so the DRC position is not settled. The Licence's ECTS equivalence, an accepted English test score (none recorded, mandatory unless exempt) and a valid passport (not recorded) are also unknown."
+  },
+  {
+    "id": "mastercard-foundation-associates-program",
+    "evidence": {
+      "criteria": [
+        {
+          "criterion": "nationality",
+          "requirement": "Open to young people across Africa; no country list on the page",
+          "applicant": "Nationality recorded: Democratic Republic of the Congo.",
+          "assessment": "UNKNOWN",
+          "missing": "A sentence or list naming the DRC (or all African nationalities) for the roles open to a DRC resident",
+          "quote": "Applications are currently open to Mastercard Foundation Alumni and young people across Africa .",
+          "page": "https://mastercardfdn.org/en/mastercard-foundation-associates-program-for-associates/"
+        },
+        {
+          "criterion": "residence",
+          "requirement": "Apply only for roles based in the applicant's country of residence, or for remote roles",
+          "applicant": "Resident in the Democratic Republic of the Congo.",
+          "assessment": "UNKNOWN",
+          "missing": "Whether any role based in the DRC, or any remote role open to DRC residents, is currently posted",
+          "quote": "Please apply for roles based only in your country of residence or remote roles.",
+          "page": "https://mastercardfdn.org/en/mastercard-foundation-associates-program-for-associates/"
+        }
+      ],
+      "funding": [
+        {
+          "item": "daily_allowance",
+          "arrangement": "Covered through an allowance",
+          "amount": "",
+          "currency": "",
+          "conditions": "Stipend for the duration of the internship; no amount stated on this page",
+          "quote": "A stipend is provided for the duration of the internship.",
+          "page": "https://mastercardfdn.org/en/mastercard-foundation-associates-program-for-associates/"
+        }
+      ],
+      "out_of_pocket": "Unknown / Not specified",
+      "cycles": []
+    },
+    "eligibility_for_me": "INSUFFICIENT INFORMATION",
+    "eligibility_reason": "The official page says applications are open to young people across Africa and to apply for roles in the country of residence or remote roles; it does not name the DRC, and it is not confirmed that a DRC-based or remote role is open to a DRC resident.",
+    "potential_issues": [
+      "The Francophone Africa route (Talent2Africa) is marked 'Closed for Applications' on the official page",
+      "Age and experience rules and the stipend amount come from secondary sources only; the official FAQ could not be reached",
+      "The DRC is not named on the pages read; applicants must apply for roles in their country of residence or remote roles",
+      "The placement is an internship stipend, not a scholarship: no relocation support is mentioned",
+      "The age range 18 to 35 comes from aggregators; the organiser's applicant FAQ (PDF linked from the official page under 'Read the frequently asked questions') was readable on 7 December 2026 and states 'Be between 18 and 34 years old', 'Hold a minimum of a diploma or its equivalent' and 'Be currently unemployed or underemployed'; check these rules there before applying."
+    ]
+  },
+  {
+    "id": "global-leadership-challenge-2026",
+    "evidence": {
+      "criteria": [
+        {
+          "criterion": "education",
+          "requirement": "Undergraduate studies finished",
+          "applicant": "Bachelor's in business administration, 2024.",
+          "assessment": "MET",
+          "quote": "You have finished your undergraduate studies.",
+          "page": "https://www.leadership-challenge.org/applynow"
+        },
+        {
+          "criterion": "other",
+          "requirement": "Either a student enrolled in a Master's or PhD programme, or a young professional aged 21-30",
+          "applicant": "Not recorded as enrolled in any degree programme; three short internships (under one year), no full-time employment recorded; age recorded only as under 30.",
+          "assessment": "UNKNOWN",
+          "missing": "whether the applicant counts as a 'young professional' in the organiser's sense, and the exact age",
+          "quote": "You are a student (currently enrolled in a Masters or a PhD programme ) or a young professional (aged between 21-30 years ).",
+          "page": "https://www.leadership-challenge.org/applynow"
+        },
+        {
+          "criterion": "age",
+          "requirement": "Young professionals aged 21 to 30",
+          "applicant": "Recorded only as under 30.",
+          "assessment": "UNKNOWN",
+          "missing": "exact age (21 or older?) and the date the limit is counted on",
+          "quote": "You are a student (currently enrolled in a Masters or a PhD programme ) or a young professional (aged between 21-30 years ).",
+          "page": "https://www.leadership-challenge.org/applynow"
+        },
+        {
+          "criterion": "nationality",
+          "requirement": "Applications welcomed from around the world; no country list read",
+          "applicant": "DR Congo national.",
+          "assessment": "UNKNOWN",
+          "missing": "a sentence naming the DRC or all countries as eligible",
+          "quote": "We welcome applications from around the world and from all academic disciplines.",
+          "page": "https://www.leadership-challenge.org/applynow"
+        }
+      ],
+      "cycles": [
+        {
+          "cycle": "2026",
+          "state": "HISTORICAL CYCLE",
+          "opens_on": "2026-09-29",
+          "deadline": "2026-11-05",
+          "quote": "Application Closes: 5 November 2026",
+          "page": "https://www.leadership-challenge.org/applynow"
+        }
+      ]
+    }
+  },
+  {
+    "id": "nasser-fellowship-international-leadership",
+    "evidence": {
+      "criteria": [
+        {
+          "criterion": "nationality",
+          "requirement": "Open to youth from all countries",
+          "applicant": "DR Congo national.",
+          "assessment": "MET",
+          "quote": "Nationality: The fellowship is open to youth from all countries worldwide.",
+          "page": "https://nasseryouthmovement.net/Criteria"
+        },
+        {
+          "criterion": "age",
+          "requirement": "18 to 40 years",
+          "applicant": "Recorded as under 30.",
+          "assessment": "UNKNOWN",
+          "missing": "exact age (18 or older?) and the date the limit is counted on",
+          "quote": "Age Group: Applicants must be aged between 18 and 40 years.",
+          "page": "https://nasseryouthmovement.net/Criteria"
+        },
+        {
+          "criterion": "residence",
+          "requirement": "Not resident in Egypt",
+          "applicant": "Resident in the DRC.",
+          "assessment": "MET",
+          "quote": "Not resident in Egypt",
+          "page": "https://nasseryouthmovement.net/Criteria"
+        },
+        {
+          "criterion": "language",
+          "requirement": "English proficiency",
+          "applicant": "English is listed among languages; level not recorded.",
+          "assessment": "UNKNOWN",
+          "missing": "English proficiency level",
+          "quote": "Language: Proficiency in English is required, as it is the official language of the fellowship.",
+          "page": "https://nasseryouthmovement.net/Criteria"
+        }
+      ],
+      "cycles": []
+    },
+    "potential_issues": [
+      "No open call",
+      "Cost coverage not verified",
+      "Selection favours established youth leaders: the criteria page lists decision-makers, programme alumni, civil society activists and heads of youth councils, and scores international experience and a social-impact project",
+      "Age and English are not settled: the page requires ages 18 to 40 and English proficiency, while the profile records only an under-30 band and no English level or test (both UNKNOWN in the criteria), so 'general conditions are met' is an assumption"
+    ]
+  },
+  {
+    "id": "african-union-commission-internship-programme",
+    "last_verified": "2026-12-07"
+  },
+  {
+    "id": "african-union-youth-volunteer-corps",
+    "last_verified": "2026-12-07"
+  },
+  {
+    "id": "eu-delegation-drc-subsidised-internship",
+    "last_verified": "2026-12-07",
+    "potential_issues": [
+      "No call is open and none is announced; calls appear without warning and stay open only 7 to 16 days",
+      "The preferred degree fields (political science, international relations, humanities, information and communication) do not name business administration; the 2025 call made these fields a requirement",
+      "The subsistence grant amount is not stated on the call page; travel, visa, insurance and accommodation are at the intern's expense",
+      "The general eligibility criteria are in Article 8 of Decision ADMIN(2017)28, which was not read (for example any limit on the time since graduation)",
+      "The internship is in Kinshasa; only candidates currently living in the DRC or near Kinshasa are considered",
+      "On 7 December 2026 the EEAS vacancies list could not be read with the DR Congo (Kinshasa) filter (automated readers receive the unfiltered first page of all vacancies, where no Kinshasa call appears), so the absence of a call newer than January 2026 is not confirmed for today"
+    ],
+    "action": "Open the EEAS vacancies list filtered to DR Congo (Kinshasa) in a browser now and then every week (past calls were published in January-April or September): automated readers could not confirm on 7 December 2026 that no newer call is open. Prepare a Europass CV and a motivation letter in advance so you can apply within the 7 to 16 days a call stays open."
+  },
+  {
+    "id": "jim-leech-mastercard-foundation-fellowship-2027",
+    "deadline_text": "Apply By December 1, 2026 (programme page, read 19 November 2026). Re-read 7 December 2026: the page now says 'Applications for 2027 cohort are closed'.",
+    "action": "Applications for the 2027 cohort are closed (deadline 1 December 2026). Nothing to do now; look for the next cohort's call on the Queen's Innovation Centre page in late 2027.",
+    "last_verified": "2026-12-07"
+  },
+  {
+    "id": "mcw-global-young-leaders-fellowship-2027",
+    "deadline_text": "'Submit a completed application on or before Thursday, December 3, 2026, 11:59 PM (NYC EST time)'. Timeline: application opens 5 November 2026; first-round decisions and second-round application 21 December 2026; second round closes 8 January 2027; interviews with alumni 3-16 February 2027; acceptances 23 February 2027; confirmation 2 March 2027; U.S. visa interview date and deposit by 16 March 2027. Re-read 7 December 2026: the page is now titled '2027 YOUNG LEADERS FELLOWSHIP — APPLICATIONS ARE CLOSED!'.",
+    "action": "Applications for the 2027 fellowship closed on 3 December 2026. If you applied, watch for first-round decisions on 21 December 2026; otherwise look for the 2028 call around November 2027 (if you will still be 26 or younger on 1 June 2028).",
+    "last_verified": "2026-12-07"
+  },
+  {
+    "id": "noha-erasmus-mundus-humanitarian-action-2027",
+    "last_verified": "2026-12-07"
+  },
+  {
+    "id": "obama-foundation-leaders",
+    "deadline_text": "Closed. Leaders Africa FAQ (re-read 7 December 2026): 'Applications for the 2027-2028 Leaders Africa Program are now closed. Late or incomplete applications will not be considered. Applications for the 2028-2029 Leaders Africa Program will open in Fall 2027.' When read on 21 November 2026 the FAQ said: 'Applications open November 9, 2026, and close December 4, 2026, at 12:00 PM United States Central Time (GMT-6).'",
+    "expected_next_cycle": "Organiser states: 'Applications for the 2028-2029 Leaders Africa Program will open in Fall 2027.' No date is given.",
+    "action": "Applications for the 2027-2028 Leaders Africa cohort are closed. The 2028-2029 call opens in fall 2027 (no date yet): if you will be 24 or older by then, use the time to build the leadership and changemaking record the programme asks for.",
+    "last_verified": "2026-12-07",
+    "potential_issues": [
+      "Minimum age 24 on 1 September 2027; the profile records only an under-30 band, so the exact age decides",
+      "Main gap: at least 3 years of relevant experience in an issue area and a leadership position in changemaking work (full-time or volunteer); the profile records under one year of internships and field assignments and no volunteer or changemaking role, and the Submittable page says no exceptions are made to the eligibility criteria",
+      "English must be 'professional'; the profile records English as a language but no level or test",
+      "Two deadlines: priority 23 November 2026 (2 days away) and final 4 December 2026, 12:00 PM US Central Time (GMT-6). The Leaders page says to apply by the priority deadline 'to be considered', while the FAQ says later applications are still reviewed as space allows",
+      "The official pages disagree on format: the FAQ says the 2027-2028 programme 'will be delivered virtually' and only explores an in-person graduation; the Leaders Africa page calls it an eight-month 'hybrid' journey for 35 leaders; the Leaders page summary still calls Leaders Africa 'six-month, virtual'",
+      "No stipend and no grants; a computer with a camera and a reliable internet connection are required",
+      "The application is substantial: CV, five or six written answers, two 2-minute videos and two references, through a free Submittable account",
+      "As of 7 December 2026 the 2027-2028 call is closed: the priority (23 November 2026) and final (4 December 2026) deadlines mentioned above have passed, and the '2 days away' wording dates from 21 November 2026. The FAQ states the age rule as 'between 24 and 45 years of age during your tenure in the program'; the 1 September 2027 reference date is inferred from the programme start, not stated as the date on which age is counted."
+    ]
+  },
+  {
+    "id": "pan-african-university-scholarships",
+    "deadline_text": "No 2027-2028 call published on 7 December 2026: au-pau.org/submission still states 'Applications closed on 15/12/2025', the au.int announcements list still shows the 2026-2027 call (dated 15 November 2025) as the latest PAU item, and pau-au.africa shows no new call. The previous call said 'The Call will be launched on November 15th, 2025 and will close on December 15th, 2025.'",
+    "last_verified": "2026-12-07"
+  },
+  {
+    "id": "sciences-po-emile-boutmy-masters-2027",
+    "last_verified": "2026-12-07",
+    "potential_issues": [
+      "Covers tuition only: about EUR 2,140 a year of tuition plus all Paris living costs, travel and visa remain at the applicant's expense",
+      "Application fee amount not stated",
+      "Scholarship page gives deadline dates without a year; the 29 November 2026 date is matched from the deadlines page",
+      "Results date differs between pages (before 2 March on the scholarship page, 11 February 2027 on the admissions page)",
+      "The Mastercard Foundation Scholars Program at Sciences Po (separate record) offers fuller funding for African applicants",
+      "Sciences Po's minimum academic result for DRC degrees is 14/20 or 70%; below it the application is automatically ineligible",
+      "Application fee wording not confirmed on 7 December 2026: the sentence quoted in participation_fee ('It is mandatory to pay the application fees') is not on the cited pages, and those pages mention exemptions only for language tests and tuition, not for the application fee. The graduate FAQ says the application fee is not refundable and states a reduced fee of 100 euros for current Sciences Po students; the standard amount for other applicants is not stated."
+    ]
+  },
+  {
+    "id": "turkiye-burslari-2027",
+    "deadline_text": "Official application calendar (re-read 7 December 2026): 'General Application Period: January 10 – February 20' (no year given); evaluation March to April; interviews April to June; results early August. The official 2026 announcement gave 10 January to 20 February 2026. No 2027 announcement is published yet.",
+    "last_verified": "2026-12-07"
+  },
+  {
+    "id": "auc-african-graduate-fellowship-2027",
+    "last_verified": "2026-12-07"
+  },
+  {
+    "id": "french-african-foundation-young-leaders",
+    "last_verified": "2026-12-07"
+  },
+  {
+    "id": "ned-hurford-youth-fellows-2027",
+    "last_verified": "2026-12-07"
+  },
+  {
+    "id": "gates-cambridge-2027",
+    "last_verified": "2026-12-07"
+  },
+  {
+    "id": "mastercard-foundation-scholars-cambridge-2027",
+    "last_verified": "2026-12-07",
+    "potential_issues": [
+      "Two funding deadlines (8 December 2026 or 6 January 2027) depending on the course; references must also be in by then",
+      "IELTS 7.0-7.5 needed by 31 July 2027",
+      "The page warns: 'You should not pay anyone for support with your application.'",
+      "The 'Congo (Dem. Rep.)' fee-waiver country list cited in participation_fee and eligibility_reason could not be found on any cited programme page on 7 December 2026; the FAQ says only 'you will receive an application fee waiver for one course'. Confirm in the Applicant Portal that the fee is waived before paying anything."
+    ]
+  },
+  {
+    "id": "maastricht-nl-high-potential-2027",
+    "expected_next_cycle": "Organiser states: 'For participating programmes for academic year 2028-2029 you can apply from 1 October 2027 onwards.'",
+    "last_verified": "2026-12-07"
+  },
+  {
+    "id": "france-excellence-eiffel-2027",
+    "last_verified": "2026-12-07"
+  },
+  {
+    "id": "mandela-washington-fellowship-2027",
+    "expected_next_cycle": "Applications for the 2027 Fellowship closed on 13 October 2026. No 2028 call is announced on the official site (read 26 October, 21 November and 7 December 2026).",
+    "potential_issues": [
+      "Applications closed on 13 October 2026",
+      "The track record expected (business, trade, technology, governance or security) is thin on the recorded profile",
+      "Nationals of countries under a full or partial U.S. entry or visa suspension can apply, but finalists are selected case by case: check travel.state.gov for the DRC's current status",
+      "Finalists need a passport valid through at least 28 February 2028; passport status is not recorded",
+      "'J-1 visa support' and a 'limited accident and sickness benefit plan' are the stated visa and insurance terms; no salary replacement",
+      "The official page https://www.mandelawashingtonfellowship.org/apply/ returned HTTP 404 on 7 December 2026; the home page announces no 2028 call.",
+      "On 7 December 2026 the cited Application FAQs (/apply-faqs/) and 2027 application instructions (/2027-application-instructions/) pages also returned HTTP 404; the no-fee statement and the funding terms rest only on the 2027 instructions PDF, so re-check them in the 2028 call documents when it is published."
+    ],
+    "last_verified": "2026-12-07"
+  },
+  {
+    "id": "yali-network-online-courses",
+    "deadline_text": "No deadline: the courses page (re-read 7 December 2026) says 'Take online courses at your own pace and earn certificates in the courses below.' No enrolment period is stated.",
+    "last_verified": "2026-12-07"
+  },
+  {
+    "id": "orange-corners-rdc-incubation-programme",
+    "deadline_text": "No call announced on 7 December 2026. Organiser's yearly rule: 'Les applications au programme sont ouvertes entre décembre et janvier chaque année.' The page's APPLY NOW button points to a 2026 short link; the 8th cohort's call was announced on 12 February 2026 (ACP news agency), without a stated deadline.",
+    "last_verified": "2026-12-07"
+  },
+  {
+    "id": "stipendium-hungaricum-2027",
+    "deadline_text": "No 2027/2028 call is published yet (7 December 2026). Home page: 'Application for the 2027/28 academic year' 'will open soon.' and 'Application is closed for the 2026/27 academic year.' News item of 26 November 2026: 'Applications for the 2027/2028 Stipendium Hungaricum Scholarship Programme will open soon. Stay tuned!' The Apply page still shows the 2026/2027 timeline (application deadline 2026-01-15).",
+    "last_verified": "2026-12-07",
+    "potential_issues": [
+      "The stipend is about EUR 110 per month, so living costs need other funds",
+      "Travel is not mentioned as covered",
+      "Nomination by the DRC sending partner: procedure not verified",
+      "The host institution sets the language criteria; no language test score is recorded",
+      "The 2027/2028 call is not published: eligibility, nomination, age and funding details come from the 2026/27 call and general programme pages and may change",
+      "The DRC's place on the Sending Partners list could not be re-read on 7 December 2026: the partners page shows its countries only through a script and the 2026/27 call PDF is the only cited source that names the DRC. Confirm that the DRC is listed when the 2027/28 call is published."
+    ]
+  },
+  {
+    "id": "ebuteli-fellowship",
+    "potential_issues": [
+      "The sixth edition closed on Friday 30 October 2026, 23:59 Kinshasa time (the call is dated 19 October 2026); no seventh call is published on ebuteli.org (7 December 2026), so the next window may again be short",
+      "Whether a Business Administration degree counts as 'a field of study relevant to Ebuteli's research' is not stated; the research pillars are national politics, economic governance and armed violence",
+      "The concept note must be original and distinct from any work done for studies",
+      "Full-time availability from November 2026 is required; the profile does not record current commitments",
+      "The allowance amount is not stated",
+      "Only six fellows are taken each year; selection includes a written test and an interview"
+    ],
+    "relevance_reason": "A domestic research fellowship that matches the stated interest in research and public-sector or policy analysis, with mentoring, publication and an allowance, and no travel or visa to arrange. The obstacles are the short call window (the sixth call ran from 19 to 30 October 2026), the two-page concept note and the unclear match between a business degree and the research fields.",
+    "last_verified": "2026-12-07"
+  }
+]

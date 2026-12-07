@@ -1,0 +1,124 @@
+{
+ "items": [
+  {
+   "id": "3c9506dca913",
+   "verdict": "CORRECT",
+   "note": "Regular paid job vacancy with a Chad/Niger-based employer (not an internship or young-professional scheme); listing page shows no scheme details.",
+   "page": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/sciences-de-leducation/world-vision-tchad-recrute-un-ip-education-child-protection-facilitator-h-f-base-a-benoye-moundou/"
+  },
+  {
+   "id": "52f9a97f037e",
+   "verdict": "CORRECT",
+   "note": "Consultancy RFP (procurement), submission deadline 19 November 2026.",
+   "page": "https://www.comesa.int/csm-rfp-2026-047-consultancy-services-to-develop-the-comesa-communications-strategy/"
+  },
+  {
+   "id": "d678f9d999b9",
+   "verdict": "CORRECT",
+   "note": "Regular paid job vacancy with a Chad/Niger-based employer (not an internship or young-professional scheme); listing page shows no scheme details. Page body not rendered by the reader.",
+   "page": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/logistique/catholic-relief-services-programme-du-tchad-recrute-un-charge-de-transport-base-a-adre/"
+  },
+  {
+   "id": "464082aaaebb",
+   "verdict": "CORRECT",
+   "note": "National UN Volunteer post requiring Beninese nationality or legal residence/refugee status in Benin; DRC applicant cannot enter.",
+   "page": "https://www.lesopportunites.com/opportunite/benin/volontaires/commerce/le-programme-des-volontaires-des-nations-unies-vnu-recrute-une-assistante-a-lengagement-client-au-benin/"
+  },
+  {
+   "id": "8d72198e3630",
+   "verdict": "CORRECT",
+   "note": "Regular paid job vacancy with a Chad/Niger-based employer (not an internship or young-professional scheme); listing page shows no scheme details.",
+   "page": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/economie/world-vision-tchad-recrute-un-dmeal-officer-h-f-base-a-benoye-moundou/"
+  },
+  {
+   "id": "fa575b22502e",
+   "verdict": "CORRECT",
+   "note": "Individual consultant RFP (procurement), submission deadline 8 December 2026.",
+   "page": "https://www.comesa.int/rfp-individual-consultant-end-term-review-of-the-raeresa-strategic-plan-2017-2026/"
+  },
+  {
+   "id": "91db3ebfd3da",
+   "verdict": "CORRECT",
+   "note": "Local private-company gardener job in N'Djamena, not an opportunity in scope.",
+   "page": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/agriculture/une-entreprise-de-la-place-basee-a-ndjamena-lance-un-recrutement-pour-le-poste-de-jardinier-paysagiste-h-f/"
+  },
+  {
+   "id": "30eb190f4d36",
+   "verdict": "CORRECT",
+   "note": "Roundup of paid job listings (e.g. EBRD, deadlines Dec 9-10), not a single opportunity; aggregator list.",
+   "page": "https://opportunitydesk.org/2026/12/03/23-job-opportunities-across-various-sectors/"
+  },
+  {
+   "id": "577ff240cc7d",
+   "verdict": "CORRECT",
+   "note": "Promotional article about a CV generator, not an opportunity.",
+   "page": "https://afri-carrieres.com/creer-un-cv-avec-kleva/"
+  },
+  {
+   "id": "d4fcba740a9f",
+   "verdict": "CORRECT",
+   "note": "Regular paid job vacancy with a Chad/Niger-based employer (not an internship or young-professional scheme); listing page shows no scheme details.",
+   "page": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/administration/catholic-relief-services-programme-du-tchad-recrute-02-charges-de-ladministration-bases-a-adre-et-abeche/"
+  },
+  {
+   "id": "0861922f0bcf",
+   "verdict": "CORRECT",
+   "note": "Same fellowship as the Opportunity Desk post: reserved for recent PhD graduates of UT Austin (deadline 15 Jan 2027); profile has no doctorate. Own page returned 403.",
+   "page": "https://opportunitiesforyouth.org/2026/11/20/clements-archer-national-security-policy-postdoctoral-fellowship-2027-2029-earn-an-80000-stipend-through-a-fully-funded-two-year-policy-fellowship-in-washington-d-c/"
+  },
+  {
+   "id": "03281d46b321",
+   "verdict": "CORRECT",
+   "note": "Call for expressions of interest to road-haulage companies (procurement), not a scheme for individuals.",
+   "page": "https://www.lesopportunites.com/opportunite/tchad/appel-doffres/chauffeur/le-ciaud-lance-un-avis-dappel-a-manifestation-dinteret-au-tchad-pour-selectionner-des-transporteurs-routiers-charges-de-lacheminement-de-marchandises-par-camions-gros-porteu/"
+  },
+  {
+   "id": "1e4dde09d79e",
+   "verdict": "CORRECT",
+   "note": "Page states 'you must have completed your doctorate at UT Austin by August 2027'; profile has a bachelor's only (deadline 15 Jan 2027).",
+   "page": "https://opportunitydesk.org/2026/11/21/clements-archer-national-security-policy-postdoctoral-fellowship-2027-2028/"
+  },
+  {
+   "id": "6f87b3da4d80",
+   "verdict": "UNCLEAR",
+   "note": "Procurement internship in N'Djamena, but the reader returned no article body, so requirements (likely Chadian residents/recent graduates) and deadline could not be read.",
+   "page": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/achat-transport/catholic-relief-services-programme-du-tchad-recrute-une-stagiaire-aux-achats-basee-a-ndjamena/"
+  },
+  {
+   "id": "54533ba8c47b",
+   "verdict": "CORRECT",
+   "note": "Answers to bidders' questions on a construction tender (procurement).",
+   "page": "https://www.lesopportunites.com/opportunite/tchad/appel-doffres/construction/consultez-les-reponses-aux-questions-des-soumissionnaires-concernant-lappel-doffres-national-de-catholic-relief-services-crs-pour-la-realisation-dinfrastructures-dans-la-p/"
+  },
+  {
+   "id": "559240bfcb18",
+   "verdict": "CORRECT",
+   "note": "Regular paid job vacancy with a Chad/Niger-based employer (not an internship or young-professional scheme); listing page shows no scheme details.",
+   "page": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/administration/catholic-relief-services-programme-du-tchad-recrute-une-assistante-administratifve-basee-a-amzoer/"
+  },
+  {
+   "id": "9efde73b0fe2",
+   "verdict": "CORRECT",
+   "note": "Regular UNICEF staff vacancy (child protection specialist, Niamey), senior paid job not entry-level scheme.",
+   "page": "https://www.lesopportunites.com/opportunite/niger/avis-de-recrutement/developpement-international/lunicef-recrute-une-responsable-de-la-protection-de-lenfance-pour-son-bureau-base-a-niamey-au-niger/"
+  },
+  {
+   "id": "b367f436d8b3",
+   "verdict": "UNCLEAR",
+   "note": "Title says 2-year postdoctoral fellowship (profile has no doctorate) but opportunitiesforyouth.org and cdc.gov both returned 403 to every reader, so criteria could not be read.",
+   "page": "https://opportunitiesforyouth.org/2026/12/01/cdc-prevention-effectiveness-fellowship-2027-fully-funded-2-year-postdoctoral-fellowship-in-the-united-states/"
+  },
+  {
+   "id": "614a0dbf017e",
+   "verdict": "CORRECT",
+   "note": "Eugen Ionescu scholarship is for doctoral students and teacher-researchers of AUF member institutions; profile is not a doctoral student or researcher (deadline 15 Dec 2026).",
+   "page": "https://jeunesse.francophonie.org/opportunites-jeunesse/item/bourses-de-recherche-doctorale-et-postdoctorale-eugen-ionescu-2026-2027"
+  },
+  {
+   "id": "76d08c4d948e",
+   "verdict": "UNCLEAR",
+   "note": "Canada Summer Jobs page returned 403 to all readers; the programme is a Canadian wage subsidy for employers and could not be checked for non-resident youth eligibility.",
+   "page": "https://opportunitiesforyouth.org/2026/12/01/canada-summer-jobs-program-paid-summer-work-experience-for-youth-aged-15-30-across-canada/"
+  }
+ ]
+}

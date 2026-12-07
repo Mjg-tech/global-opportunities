@@ -1,0 +1,51 @@
+{
+  "id": "global-leadership-challenge-2026",
+  "checked_on": "2026-12-07",
+  "criteria": [
+    {
+      "criterion": "education",
+      "requirement": "Undergraduate studies finished",
+      "applicant": "Bachelor's in business administration, 2024.",
+      "assessment": "MET",
+      "quote": "You have finished your undergraduate studies.",
+      "page": "https://www.leadership-challenge.org/applynow"
+    },
+    {
+      "criterion": "other",
+      "requirement": "Either a student enrolled in a Master's or PhD programme, or a young professional aged 21-30",
+      "applicant": "Not recorded as enrolled in any degree programme; three short internships (under one year), no full-time employment recorded; age recorded only as under 30.",
+      "assessment": "UNKNOWN",
+      "missing": "whether the applicant counts as a 'young professional' in the organiser's sense, and the exact age",
+      "quote": "You are a student (currently enrolled in a Masters or a PhD programme ) or a young professional (aged between 21-30 years ).",
+      "page": "https://www.leadership-challenge.org/applynow"
+    },
+    {
+      "criterion": "age",
+      "requirement": "Young professionals aged 21 to 30",
+      "applicant": "Recorded only as under 30.",
+      "assessment": "UNKNOWN",
+      "missing": "exact age (21 or older?) and the date the limit is counted on",
+      "quote": "You are a student (currently enrolled in a Masters or a PhD programme ) or a young professional (aged between 21-30 years ).",
+      "page": "https://www.leadership-challenge.org/applynow"
+    },
+    {
+      "criterion": "nationality",
+      "requirement": "Applications welcomed from around the world; no country list read",
+      "applicant": "DR Congo national.",
+      "assessment": "UNKNOWN",
+      "missing": "a sentence naming the DRC or all countries as eligible",
+      "quote": "We welcome applications from around the world and from all academic disciplines.",
+      "page": "https://www.leadership-challenge.org/applynow"
+    }
+  ],
+  "cycles": [
+    {
+      "cycle": "2026",
+      "state": "HISTORICAL CYCLE",
+      "opens_on": "2026-09-29",
+      "deadline": "2026-11-05",
+      "quote": "Application Closes: 5 November 2026",
+      "page": "https://www.leadership-challenge.org/applynow"
+    }
+  ]
+}

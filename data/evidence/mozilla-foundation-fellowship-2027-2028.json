@@ -1,0 +1,90 @@
+{
+  "id": "mozilla-foundation-fellowship-2027-2028",
+  "checked_on": "2026-12-07",
+  "criteria": [
+    {
+      "criterion": "nationality",
+      "requirement": "No U.S. citizenship or residency required; no country list",
+      "applicant": "DRC national and resident",
+      "assessment": "UNKNOWN",
+      "missing": "page names no country list, so the DRC position is not settled by a quote",
+      "quote": "No. Fellows do not need U.S. citizenship, permanent residency, or independent work authorization to receive funding.",
+      "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/"
+    },
+    {
+      "criterion": "employment",
+      "requirement": "Fellows may be employed or students during the Fellowship if they can complete the project and take part in gatherings and meetings",
+      "applicant": "No full-time employment and no enrolment recorded; neither is required",
+      "assessment": "MET",
+      "quote": "Fellows can be employed or be a student during the Fellowship period as long as they are able to complete the project outlined in their proposal and reasonably participate in gatherings, virtual meetings, and community events.",
+      "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/"
+    },
+    {
+      "criterion": "other",
+      "requirement": "A technology project in a focus area, or Wildcard",
+      "applicant": "No technology project recorded in the profile",
+      "assessment": "UNKNOWN",
+      "missing": "whether the applicant has a technology project fitting the call",
+      "quote": "If your work doesn't fit any of these, apply as a Wildcard .",
+      "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/"
+    },
+    {
+      "criterion": "language",
+      "requirement": "The Fellowship is run in English; Fellows need not be native speakers but should be comfortable discussing ideas and reading programme documents in English",
+      "applicant": "English is listed among the profile's languages; no level or test is recorded",
+      "assessment": "UNKNOWN",
+      "missing": "English level",
+      "quote": "The Fellowship is run in English, including meetings, emails, and all contracts and agreements.",
+      "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/"
+    }
+  ],
+  "funding": [
+    {
+      "item": "daily_allowance",
+      "arrangement": "Covered through an allowance",
+      "amount": "75000",
+      "currency": "USD",
+      "conditions": "Embedded track, total USD 100,000 including a USD 25,000 project budget",
+      "quote": "What Mozilla provides: $100,000 USD in total, as a $75,000 stipend and a $25,000 project budget.",
+      "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/"
+    },
+    {
+      "item": "other_support",
+      "arrangement": "Covered through an allowance",
+      "amount": "100000",
+      "currency": "USD",
+      "conditions": "Independent track stipend, total USD 125,000 including a USD 25,000 project budget",
+      "quote": "What Mozilla provides: $125,000 USD in total, as a $100,000 stipend and a $25,000 project budget.",
+      "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/"
+    },
+    {
+      "item": "airfare",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "Programme gatherings only. The FAQ says only that travel and accommodation 'are covered by Mozilla Foundation': whether tickets and rooms are booked for the Fellow or reimbursed is not stated. In-person attendance is preferred, not mandatory.",
+      "quote": "Travel and accommodation for program gatherings are covered by Mozilla Foundation.",
+      "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/"
+    },
+    {
+      "item": "accommodation",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "Programme gatherings only. The FAQ says only that travel and accommodation 'are covered by Mozilla Foundation': whether tickets and rooms are booked for the Fellow or reimbursed is not stated. In-person attendance is preferred, not mandatory.",
+      "quote": "Travel and accommodation for program gatherings are covered by Mozilla Foundation.",
+      "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/"
+    }
+  ],
+  "out_of_pocket": "Unknown; the stipend is taxable at the Fellow's own expense and a US-dollar bank account is needed.",
+  "cycles": [
+    {
+      "cycle": "2027-2028",
+      "state": "CONFIRMED CURRENT CYCLE",
+      "opens_on": "",
+      "deadline": "2026-12-17",
+      "quote": "Letter of Intent deadline: December 17, 2026 at 11:59 PM Pacific (UTC-8)",
+      "page": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/"
+    }
+  ]
+}
