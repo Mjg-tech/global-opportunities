@@ -1,0 +1,477 @@
+{
+ "part": "J5",
+ "records": [
+  {
+   "id": "global-leadership-challenge-2026",
+   "evidence": {
+    "criteria": [
+     {
+      "criterion": "education",
+      "requirement": "Enrolled in a Master's or PhD, or a young professional aged 21-30 who has finished undergraduate studies",
+      "applicant": "Bachelor's in business administration, 2024.",
+      "assessment": "MET",
+      "quote": "You have finished your undergraduate studies.",
+      "page": "https://www.leadership-challenge.org/applynow"
+     },
+     {
+      "criterion": "age",
+      "requirement": "Young professionals aged 21 to 30",
+      "applicant": "Recorded only as under 30.",
+      "assessment": "UNKNOWN",
+      "missing": "exact age (21 or older?) and the date the limit is counted on",
+      "quote": "You are a student (currently enrolled in a Masters or a PhD programme ) or a young professional (aged between 21-30 years ).",
+      "page": "https://www.leadership-challenge.org/applynow"
+     },
+     {
+      "criterion": "nationality",
+      "requirement": "Applications welcomed from around the world; no country list read",
+      "applicant": "DR Congo national.",
+      "assessment": "UNKNOWN",
+      "missing": "a sentence naming the DRC or all countries as eligible",
+      "quote": "We welcome applications from around the world and from all academic disciplines.",
+      "page": "https://www.leadership-challenge.org/applynow"
+     }
+    ],
+    "cycles": [
+     {
+      "cycle": "2026",
+      "state": "HISTORICAL CYCLE",
+      "opens_on": "2026-09-29",
+      "deadline": "2026-11-05",
+      "quote": "Application Closes: 5 November 2026",
+      "page": "https://www.leadership-challenge.org/applynow"
+     }
+    ]
+   }
+  },
+  {
+   "id": "nasser-fellowship-international-leadership",
+   "evidence": {
+    "criteria": [
+     {
+      "criterion": "nationality",
+      "requirement": "Open to youth from all countries",
+      "applicant": "DR Congo national.",
+      "assessment": "MET",
+      "quote": "Nationality: The fellowship is open to youth from all countries worldwide.",
+      "page": "https://nasseryouthmovement.net/Criteria"
+     },
+     {
+      "criterion": "age",
+      "requirement": "18 to 40 years",
+      "applicant": "Recorded as under 30.",
+      "assessment": "UNKNOWN",
+      "missing": "exact age (18 or older?) and the date the limit is counted on",
+      "quote": "Age Group: Applicants must be aged between 18 and 40 years.",
+      "page": "https://nasseryouthmovement.net/Criteria"
+     },
+     {
+      "criterion": "residence",
+      "requirement": "Not resident in Egypt",
+      "applicant": "Resident in the DRC.",
+      "assessment": "MET",
+      "quote": "Not resident in Egypt",
+      "page": "https://nasseryouthmovement.net/Criteria"
+     },
+     {
+      "criterion": "language",
+      "requirement": "English proficiency",
+      "applicant": "English is listed among languages; level not recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "English proficiency level",
+      "quote": "Language: Proficiency in English is required, as it is the official language of the fellowship.",
+      "page": "https://nasseryouthmovement.net/Criteria"
+     }
+    ],
+    "cycles": []
+   }
+  }
+ ],
+ "merged": {
+  "global-leadership-challenge-2026": {
+   "id": "global-leadership-challenge-2026",
+   "title": "Global Leadership Challenge 2026",
+   "organization": "Global Leadership Challenge (with the St. Gallen Symposium)",
+   "overview": "Five half-days in December 2026 in which 100 selected young leaders work in teams on real challenges set by partner organisations. The three best teams are invited to the St. Gallen Symposium in Switzerland in April 2027, all expenses covered.",
+   "category": [
+    "Leadership",
+    "Conference",
+    "Travel"
+   ],
+   "subcategory": [
+    "Challenge",
+    "Young leaders"
+   ],
+   "education_levels": [
+    "Master's",
+    "PhD",
+    "Professional"
+   ],
+   "country": "Switzerland",
+   "city": "St. Gallen (for the winning teams)",
+   "region": "Western Europe",
+   "continent": "Europe",
+   "location_type": "Hybrid",
+   "delivery_mode": "Hybrid",
+   "program_dates": "Challenge: 10-14 December 2026 (around five half-days). Winners: 56th St. Gallen Symposium, April 2027.",
+   "application_deadline": "",
+   "deadline_utc": "",
+   "deadline_text": "Last cycle closed on 2026-11-05. Next cycle not announced yet.",
+   "deadline_timezone": "Unknown / Not specified",
+   "opens_on": "",
+   "open_now": false,
+   "rolling": false,
+   "recurring": true,
+   "expected_next_cycle": "Recurring programme; previous cycle closed on 2026-11-05.",
+   "last_cycle_deadline": "2026-11-05",
+   "status": "UPCOMING",
+   "funding_type": "Travel Funded",
+   "funding_details": [
+    "The four winning teams are offered a place at the 56th St. Gallen Symposium in April 2027 as Leaders of Tomorrow: 'their expenses for travel and accommodation will be fully covered'",
+    "The same page lists the prize as an invitation 'all expenses covered ... if your teams pitch is chosen as the best solution for your challenge'",
+    "Nothing on the pages read mentions a fee for taking part in the challenge itself"
+   ],
+   "coverage": {
+    "tuition": "Not specified",
+    "stipend": "Not specified",
+    "flight": "Covered",
+    "accommodation": "Covered",
+    "meals": "Not specified",
+    "visa": "Not specified",
+    "insurance": "Not specified",
+    "local_transport": "Not specified"
+   },
+   "travel_funded": true,
+   "flight_funded": true,
+   "accommodation_funded": true,
+   "meals_funded": false,
+   "visa_funded": false,
+   "insurance_funded": false,
+   "local_transport_funded": false,
+   "participation_fee": "Unknown / Not specified",
+   "stipend": "Unknown / Not specified",
+   "eligibility": [
+    "A student currently enrolled in a Master's or PhD programme, or a young professional aged between 21 and 30",
+    "'You have finished your undergraduate studies.'",
+    "Demonstrated commitment to responsible leadership through extra-curricular activities and/or work experience",
+    "Available for around five half-days from 10 to 14 December 2026; active participation in all sessions is required for the certificate"
+   ],
+   "nationality_requirements": [
+    "No nationality restriction stated; the 2025 edition had participants from more than 80 countries"
+   ],
+   "age_requirement": "21 to 30 for young professionals",
+   "education_requirement": "Undergraduate studies completed",
+   "experience_requirement": "Unknown / Not specified",
+   "language_requirement": "Unknown / Not specified",
+   "other_requirements": [],
+   "documents_required": [],
+   "application_process": [
+    "Apply on the official site before 5 November 2026 (rolling review)",
+    "Upload the documents requested in the form"
+   ],
+   "official_application_url": "https://www.leadership-challenge.org/applynow",
+   "official_information_url": "https://www.leadership-challenge.org/",
+   "source_url": "https://www.leadership-challenge.org/applynow",
+   "source_type": "Official",
+   "source_confidence": "HIGH",
+   "verification": "PARTIALLY VERIFIED",
+   "sources": [
+    {
+     "label": "Apply now",
+     "url": "https://www.leadership-challenge.org/applynow",
+     "type": "Official"
+    },
+    {
+     "label": "About GLC",
+     "url": "https://www.leadership-challenge.org/about-glc",
+     "type": "Official"
+    }
+   ],
+   "eligibility_for_me": "POSSIBLY ELIGIBLE",
+   "eligibility_reason": "Nationality is open and a 2024 bachelor's degree meets 'you have finished your undergraduate studies'. Three stated criteria are not settled by the profile: whether the applicant counts as a 'young professional' (the profile records internships, no full-time job), the exact age against the 21-30 range (only an under-30 band is recorded), and the 'already demonstrated commitment to responsible leadership' the page requires.",
+   "potential_issues": [
+    "Only the four winning teams travel to St. Gallen; the other participants (about 100 are selected) take part in the virtual challenge without a funded trip",
+    "A Schengen visa would be needed for Switzerland if selected for the Symposium",
+    "The apply page still carries a stale 'Application opens soon' banner above a timeline that says applications opened 29 September 2026; the About page says 'Applications are Open!'",
+    "Eligibility turns on facts the profile does not record: young-professional status, exact age (21-30) and a leadership record"
+   ],
+   "benefits": [
+    "Work on real challenges from partner organisations",
+    "Senior advisers and a 100-person international cohort",
+    "Chance of a funded trip to the St. Gallen Symposium"
+   ],
+   "relevance": {
+    "academic": "Medium",
+    "career": "High",
+    "travel": "High",
+    "networking": "Very High",
+    "funding": "Medium",
+    "accessibility": "High",
+    "profile_fit": "High"
+   },
+   "relevance_reason": "The age rule and the 'young professional' category fit without any degree-enrolment condition, and team problem-solving on business challenges suits a business graduate.",
+   "travel_value": "High",
+   "career_value": "High",
+   "academic_value": "Medium",
+   "networking_value": "Very High",
+   "visa": {
+    "required": "Only for winners travelling to Switzerland",
+    "support": "Unknown / Not specified"
+   },
+   "upfront_cost_risk": "Unknown / Not specified",
+   "action": "Closed on 5 November 2026. If you applied, look for the result email (due by 9 November 2026) and keep 10 to 14 December free. Otherwise watch leadership-challenge.org for the next edition (the 2026 call opened on 29 September 2026).",
+   "last_verified": "2026-11-09",
+   "date_discovered": "2026-10-02",
+   "notes": "12 October 2026: the About page calls it 'the fully virtual five-day challenge'; members 'can participate virtually from around the world'. All active participants receive a Certificate of Achievement from the University of Oxford and the St. Gallen Symposium; mentoring is by the Oxford Character Project. Challenge partners listed: Swiss Re, Schwarzman Scholars, one to be announced. 2 November 2026 (rerun, plain-curl read of the apply page): the page says 'four winning teams'; the record had said three. Eligibility lowered from LIKELY to POSSIBLY ELIGIBLE because three criteria depend on facts the profile does not record. 9 November 2026 (source_changed flag): apply page re-read; it now says 'Applications are Closed' and 'Results will be communicated via Email by 9 November 2026'. Eligibility, dates and the four funded winning-team trips are unchanged. [auto 2026-11-20] Cycle closed. The details below describe the previous cycle and must be re-verified when the next call opens.",
+   "match_keywords": [
+    "global leadership challenge"
+   ],
+   "evidence": {
+    "criteria": [
+     {
+      "criterion": "education",
+      "requirement": "Enrolled in a Master's or PhD, or a young professional aged 21-30 who has finished undergraduate studies",
+      "applicant": "Bachelor's in business administration, 2024.",
+      "assessment": "MET",
+      "quote": "You have finished your undergraduate studies.",
+      "page": "https://www.leadership-challenge.org/applynow"
+     },
+     {
+      "criterion": "age",
+      "requirement": "Young professionals aged 21 to 30",
+      "applicant": "Recorded only as under 30.",
+      "assessment": "UNKNOWN",
+      "missing": "exact age (21 or older?) and the date the limit is counted on",
+      "quote": "You are a student (currently enrolled in a Masters or a PhD programme ) or a young professional (aged between 21-30 years ).",
+      "page": "https://www.leadership-challenge.org/applynow"
+     },
+     {
+      "criterion": "nationality",
+      "requirement": "Applications welcomed from around the world; no country list read",
+      "applicant": "DR Congo national.",
+      "assessment": "UNKNOWN",
+      "missing": "a sentence naming the DRC or all countries as eligible",
+      "quote": "We welcome applications from around the world and from all academic disciplines.",
+      "page": "https://www.leadership-challenge.org/applynow"
+     }
+    ],
+    "cycles": [
+     {
+      "cycle": "2026",
+      "state": "HISTORICAL CYCLE",
+      "opens_on": "2026-09-29",
+      "deadline": "2026-11-05",
+      "quote": "Application Closes: 5 November 2026",
+      "page": "https://www.leadership-challenge.org/applynow"
+     }
+    ]
+   }
+  },
+  "nasser-fellowship-international-leadership": {
+   "id": "nasser-fellowship-international-leadership",
+   "title": "Nasser Fellowship for International Leadership",
+   "organization": "Egyptian Ministry of Youth and Sports (Nasser Youth Movement)",
+   "overview": "Leadership fellowship held in Egypt for young leaders from all countries. The 2026 batch has closed its submissions and the next batch has not been announced.",
+   "category": [
+    "Fellowship",
+    "Leadership",
+    "Travel"
+   ],
+   "subcategory": [
+    "Government-funded",
+    "Young leaders"
+   ],
+   "education_levels": [
+    "Open to all",
+    "Professional"
+   ],
+   "country": "Egypt",
+   "city": "Unknown / Not specified",
+   "region": "North Africa",
+   "continent": "Africa",
+   "location_type": "International travel",
+   "delivery_mode": "In-person",
+   "program_dates": "Unknown / Not specified",
+   "application_deadline": "",
+   "deadline_utc": "",
+   "deadline_text": "Next batch not announced on 12 October 2026. The home page's news (latest items dated October 2026) concerns alumni; no application form for a new batch is shown.",
+   "deadline_timezone": "Unknown / Not specified",
+   "opens_on": "",
+   "open_now": false,
+   "rolling": false,
+   "recurring": true,
+   "expected_next_cycle": "Next batch expected in 2027 if the yearly pattern holds; the 2026 batch closed its submissions by late March 2026.",
+   "last_cycle_deadline": "",
+   "status": "UPCOMING",
+   "funding_type": "Funding Unclear",
+   "funding_details": [
+    "The criteria page read does not state which costs are covered."
+   ],
+   "coverage": {
+    "tuition": "Not specified",
+    "stipend": "Not specified",
+    "flight": "Not specified",
+    "accommodation": "Not specified",
+    "meals": "Not specified",
+    "visa": "Not specified",
+    "insurance": "Not specified",
+    "local_transport": "Not specified"
+   },
+   "travel_funded": false,
+   "flight_funded": false,
+   "accommodation_funded": false,
+   "meals_funded": false,
+   "visa_funded": false,
+   "insurance_funded": false,
+   "local_transport_funded": false,
+   "participation_fee": "Unknown / Not specified",
+   "stipend": "Unknown / Not specified",
+   "eligibility": [
+    "Aged between 18 and 40",
+    "Open to youth from all countries worldwide",
+    "Proficiency in English, the official language of the fellowship",
+    "Targets decision-makers, civil society activists, youth council leaders and similar profiles; international experience is one of the evaluation criteria"
+   ],
+   "nationality_requirements": [
+    "All countries"
+   ],
+   "age_requirement": "18 to 40",
+   "education_requirement": "Unknown / Not specified",
+   "experience_requirement": "Unknown / Not specified",
+   "language_requirement": "English",
+   "other_requirements": [],
+   "documents_required": [],
+   "application_process": [
+    "Application form published on the Nasser Youth Movement site when a batch opens"
+   ],
+   "official_application_url": "",
+   "official_information_url": "https://nasseryouthmovement.net/Criteria",
+   "source_url": "https://nasseryouthmovement.net/",
+   "source_type": "Official",
+   "source_confidence": "MEDIUM",
+   "verification": "PARTIALLY VERIFIED",
+   "sources": [
+    {
+     "label": "Selection criteria",
+     "url": "https://nasseryouthmovement.net/Criteria",
+     "type": "Official"
+    },
+    {
+     "label": "Nasser Youth Movement",
+     "url": "https://nasseryouthmovement.net/",
+     "type": "Official"
+    }
+   ],
+   "eligibility_for_me": "POSSIBLY ELIGIBLE",
+   "eligibility_reason": "The general conditions are met: age 18 to 40, open to all countries, English, not resident in Egypt. The selection criteria list eligible profiles (decision-makers, alumni of AU and UN programmes, civil society activists, heads of youth councils) and favour applicants with a community project and international experience; the profile records none of these.",
+   "potential_issues": [
+    "No open call",
+    "Cost coverage not verified",
+    "Selection favours established youth leaders: the criteria page lists decision-makers, programme alumni, civil society activists and heads of youth councils, and scores international experience and a social-impact project"
+   ],
+   "benefits": [
+    "Leadership programme in Egypt",
+    "International network of young leaders"
+   ],
+   "relevance": {
+    "academic": "Low",
+    "career": "Medium",
+    "travel": "High",
+    "networking": "High",
+    "funding": "Medium",
+    "accessibility": "Medium",
+    "profile_fit": "Medium"
+   },
+   "relevance_reason": "A travel opportunity with broad eligibility that standard scholarship searches miss.",
+   "travel_value": "High",
+   "career_value": "Medium",
+   "academic_value": "Low",
+   "networking_value": "High",
+   "visa": {
+    "required": "Unknown / Not specified",
+    "support": "Unknown / Not specified"
+   },
+   "upfront_cost_risk": "Unknown / Not specified",
+   "action": "Look at the site again in January 2027 for the next batch.",
+   "last_verified": "2026-11-02",
+   "date_discovered": "2026-10-02",
+   "notes": "2 November 2026 (rerun): criteria page (dated 1 March 2025) re-read; general conditions unchanged. Label lowered from LIKELY to POSSIBLY ELIGIBLE.",
+   "match_keywords": [
+    "nasser fellowship"
+   ],
+   "evidence": {
+    "criteria": [
+     {
+      "criterion": "nationality",
+      "requirement": "Open to youth from all countries",
+      "applicant": "DR Congo national.",
+      "assessment": "MET",
+      "quote": "Nationality: The fellowship is open to youth from all countries worldwide.",
+      "page": "https://nasseryouthmovement.net/Criteria"
+     },
+     {
+      "criterion": "age",
+      "requirement": "18 to 40 years",
+      "applicant": "Recorded as under 30.",
+      "assessment": "UNKNOWN",
+      "missing": "exact age (18 or older?) and the date the limit is counted on",
+      "quote": "Age Group: Applicants must be aged between 18 and 40 years.",
+      "page": "https://nasseryouthmovement.net/Criteria"
+     },
+     {
+      "criterion": "residence",
+      "requirement": "Not resident in Egypt",
+      "applicant": "Resident in the DRC.",
+      "assessment": "MET",
+      "quote": "Not resident in Egypt",
+      "page": "https://nasseryouthmovement.net/Criteria"
+     },
+     {
+      "criterion": "language",
+      "requirement": "English proficiency",
+      "applicant": "English is listed among languages; level not recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "English proficiency level",
+      "quote": "Language: Proficiency in English is required, as it is the official language of the fellowship.",
+      "page": "https://nasseryouthmovement.net/Criteria"
+     }
+    ],
+    "cycles": []
+   }
+  }
+ },
+ "findings": {
+  "global-leadership-challenge-2026": [
+   {
+    "severity": "review",
+    "rule": "not-re-read-today",
+    "message": "last_verified is 2026-11-09: was this page read in this cycle?"
+   }
+  ],
+  "nasser-fellowship-international-leadership": [
+   {
+    "severity": "review",
+    "rule": "not-re-read-today",
+    "message": "last_verified is 2026-11-02: was this page read in this cycle?"
+   }
+  ]
+ },
+ "lead_exclusions": [
+  {
+   "lead_id": "080bc27d836e",
+   "outcome": "EXCLUDED - CONFIRMED INELIGIBLE",
+   "reason": "Organiser's page: \"For leaders with 10-15 years of experience who already lead work, people or ideas from research, business, finance, policy, civil society, Indigenous people's and local communities.\" Profile records under one year of internships.",
+   "page": "https://initiatives.weforum.org/hoffmann-planetary-futures/home",
+   "lead_title": "Hoffmann Leaders for Planetary Futures 2027 | World Economic Forum",
+   "lead_url": "https://oyaop.com/opportunity/conferences/hoffmann-leaders-for-planetary-futures-2027-world-economic-forum/"
+  },
+  {
+   "lead_id": "16624a3cd069",
+   "outcome": "REJECTED - NOT A LEGITIMATE OPPORTUNITY",
+   "reason": "Organiser's page charges an application fee for the funded seats (\"A single USD 17.99 application automatically considers you for both funded categories.\"), the page header says $19.99, shows \"Deadline for funded application seats 25 Feb 2027\" next to \"Applications are now closed\", and also sells paid guaranteed passes.",
+   "page": "https://one-future.org/switzerland2027",
+   "lead_title": "One Future Conference Switzerland 2027 (Fully Funded)",
+   "lead_url": "https://opportunitiescorners.com/one-future-conference-switzerland-2027/"
+  }
+ ]
+}

@@ -57,3 +57,5 @@ December 2026, so the monthly audit (`Audit 2026-12`) is due after the final res
 - 12:55 Scout E returned (first pass): 0 new records, evidence-only patches global-leadership-challenge-2026 and
   nasser-fellowship-international-leadership, 12 lead outcomes (1 exclusion, 1 rejection). Only 2 of 8 phrases run and
   Global Shapers not tried: scout E sent back to finish them (appending to the same E.json).
+- 13:10 Scout E second pass returned: all 8 phrases run, still 0 new records (everything found was closed, stored,
+  reserved, or for other audiences). `judge/input-J5.json` built (2 evidence patches, 2 lead exclusions). J2 started.

@@ -69,11 +69,55 @@
         }
       ],
       "changes": {
-        "potential_issues": [
-          "On 7 December 2026 the EEAS vacancies list could not be read with the DR Congo (Kinshasa) filter (automated readers receive the unfiltered first page of all vacancies, where no Kinshasa call appears), so the absence of a call newer than January 2026 is not confirmed for today"
-        ],
+        "potential_issues": "On 7 December 2026 the EEAS vacancies list could not be read with the DR Congo (Kinshasa) filter (automated readers receive the unfiltered first page of all vacancies, where no Kinshasa call appears), so the absence of a call newer than January 2026 is not confirmed for today",
         "action": "Open the EEAS vacancies list filtered to DR Congo (Kinshasa) in a browser now and then every week (past calls were published in January-April or September): automated readers could not confirm on 7 December 2026 that no newer call is open. Prepare a Europass CV and a motivation letter in advance so you can apply within the 7 to 16 days a call stays open."
       }
+    },
+    {
+      "id": "jim-leech-mastercard-foundation-fellowship-2027",
+      "decision": "ACCEPT",
+      "reason": "Programme page now states the 2027 cohort is closed, matching DEADLINE PASSED and the new deadline_text/action (the 1 December 2026 date is no longer printed, which deadline_text says); stipend wording (CAD 500 and USD 350), Africa-wide eligibility without a country list and late-December results all still match.",
+      "evidence": [
+        {
+          "url": "https://www.queensu.ca/innovationcentre/programs/jim-leech-mastercard-foundation-fellowship-entrepreneurship",
+          "quote": "Applications for 2027 cohort are closed"
+        },
+        {
+          "url": "https://www.queensu.ca/innovationcentre/programs/jim-leech-mastercard-foundation-fellowship-entrepreneurship",
+          "quote": "Up to 60 Fellows will be selected in the final phase to receive a stipend of $500 CAD"
+        },
+        {
+          "url": "https://www.queensu.ca/innovationcentre/programs/jim-leech-mastercard-foundation-fellowship-entrepreneurship",
+          "quote": "Fellows will receive a USD 350 stipend"
+        },
+        {
+          "url": "https://www.queensu.ca/innovationcentre/programs/jim-leech-mastercard-foundation-fellowship-entrepreneurship",
+          "quote": "We welcome students and recent graduates from all academic disciplines and any post-secondary institution in Africa."
+        }
+      ]
+    },
+    {
+      "id": "mcw-global-young-leaders-fellowship-2027",
+      "decision": "ACCEPT",
+      "reason": "Page is now titled 'applications are closed'; the 3 December 2026 11:59 PM EST deadline, the 2027 timeline (21 Dec decisions, 8 Jan second round, 16 Mar deposit), all-countries eligibility, age 18-26 on 1 June 2027, the USD 100 refundable deposit and flights/housing/meals covered with visa fees excluded all match the record.",
+      "evidence": [
+        {
+          "url": "https://mcwglobal.org/young-leaders-fellowship-2027/",
+          "quote": "2027 YOUNG LEADERS FELLOWSHIP — APPLICATIONS ARE CLOSED!"
+        },
+        {
+          "url": "https://mcwglobal.org/young-leaders-fellowship-2027/",
+          "quote": "Submit a completed application on or before Thursday, December 3, 2026, 11:59 PM (NYC EST time)"
+        },
+        {
+          "url": "https://mcwglobal.org/young-leaders-fellowship-2027/",
+          "quote": "Geographic Eligibility: Open to applicants from all countries and regions worldwide."
+        },
+        {
+          "url": "https://mcwglobal.org/young-leaders-fellowship-2027/",
+          "quote": "MCW requires all accepted participants to pay a $100 deposit fee by March 16, 2027."
+        }
+      ]
     }
   ],
   "lead_outcomes": []
