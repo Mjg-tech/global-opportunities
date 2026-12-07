@@ -36,6 +36,9 @@ December 2026, so the monthly audit (`Audit 2026-12`) is due after the final res
   kectil-program-2027, 9 lead outcomes (3 leads left without outcome: Tsinghua Amgen, RC Trust, Summer Programs in Europe).
 - Scout C started 07:47.
 
+- 08:10 `scouts/orchestrator.json` written: 23 patches (steps 2-3), `judge.py check` 0 blocked, 3 review (fee-present on
+  NOHA, Sciences Po, Gates: stored fees, unchanged). Scout D started 08:02.
+
 ## Next
-- Scout C running; scout D next; then D, E. Finish re-verification (gates, isoc, maastricht, mcf-cambridge, eiffel,
+- Scouts C and D running; then E and an evidence helper (NOHA and AUC evidence blocks -> merged into orchestrator.json); then D, E. Finish re-verification (gates, isoc, maastricht, mcf-cambridge, eiffel,
   MWF, YALI, UN YPP, orange corners, stipendium hungaricum) and write scouts/orchestrator.json.
