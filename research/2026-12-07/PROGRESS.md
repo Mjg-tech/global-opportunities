@@ -46,3 +46,11 @@ December 2026, so the monthly audit (`Audit 2026-12`) is due after the final res
 ## Next
 - Scout E; J1 running. Then judges for A-E; then D, E. Finish re-verification (gates, isoc, maastricht, mcf-cambridge, eiffel,
   MWF, YALI, UN YPP, orange corners, stipendium hungaricum) and write scouts/orchestrator.json.
+
+## Resume run (started 12:38 UTC)
+- Found pushed: plan, `scouts/orchestrator.json` (23 patches; the "Next" list above was already done in it), scouts A-D.
+  Not found: scout E, any verdict (`judge/verdicts-J1.json` is empty: J1 never wrote a verdict).
+- Judge split re-cut into parts with fresh inputs: J1 = orchestrator patches 1-12, J2 = orchestrator patches 13-23,
+  J3 = scouts A+B (3 records, 4 lead exclusions), J4 = scouts C+D (2 records, 5 lead exclusions), J5 = scout E.
+- Order: scout E + J1, then J2 + J3, then J4 + J5 (two subagents at a time). Judges read pages with the gate's own
+  reader (`oplib.fetch` + `visible_lines`), so their quotes pass `judge.py apply`.

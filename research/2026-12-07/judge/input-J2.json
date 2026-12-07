@@ -1,0 +1,1819 @@
+{
+ "part": "J2",
+ "records": [
+  {
+   "id": "ned-hurford-youth-fellows-2027",
+   "last_verified": "2026-12-07"
+  },
+  {
+   "id": "gates-cambridge-2027",
+   "last_verified": "2026-12-07"
+  },
+  {
+   "id": "mastercard-foundation-scholars-cambridge-2027",
+   "last_verified": "2026-12-07"
+  },
+  {
+   "id": "internet-society-fellowship-2027",
+   "last_verified": "2026-12-07"
+  },
+  {
+   "id": "maastricht-nl-high-potential-2027",
+   "expected_next_cycle": "Organiser states: 'For participating programmes for academic year 2028-2029 you can apply from 1 October 2027 onwards.'",
+   "last_verified": "2026-12-07"
+  },
+  {
+   "id": "france-excellence-eiffel-2027",
+   "last_verified": "2026-12-07"
+  },
+  {
+   "id": "mandela-washington-fellowship-2027",
+   "expected_next_cycle": "Applications for the 2027 Fellowship closed on 13 October 2026. No 2028 call is announced on the official site (read 26 October, 21 November and 7 December 2026).",
+   "potential_issues": [
+    "Applications closed on 13 October 2026",
+    "The track record expected (business, trade, technology, governance or security) is thin on the recorded profile",
+    "Nationals of countries under a full or partial U.S. entry or visa suspension can apply, but finalists are selected case by case: check travel.state.gov for the DRC's current status",
+    "Finalists need a passport valid through at least 28 February 2028; passport status is not recorded",
+    "'J-1 visa support' and a 'limited accident and sickness benefit plan' are the stated visa and insurance terms; no salary replacement",
+    "The official page https://www.mandelawashingtonfellowship.org/apply/ returned HTTP 404 on 7 December 2026; the home page announces no 2028 call."
+   ],
+   "last_verified": "2026-12-07"
+  },
+  {
+   "id": "yali-network-online-courses",
+   "deadline_text": "No deadline: the courses page (re-read 7 December 2026) says 'Take online courses at your own pace and earn certificates in the courses below.' No enrolment period is stated.",
+   "last_verified": "2026-12-07"
+  },
+  {
+   "id": "orange-corners-rdc-incubation-programme",
+   "deadline_text": "No call announced on 7 December 2026. Organiser's yearly rule: 'Les applications au programme sont ouvertes entre décembre et janvier chaque année.' The page's APPLY NOW button points to a 2026 short link; the 8th cohort's call was announced on 12 February 2026 (ACP news agency), without a stated deadline.",
+   "last_verified": "2026-12-07"
+  },
+  {
+   "id": "stipendium-hungaricum-2027",
+   "deadline_text": "No 2027/2028 call is published yet (7 December 2026). Home page: 'Application for the 2027/28 academic year' 'will open soon.' and 'Application is closed for the 2026/27 academic year.' News item of 26 November 2026: 'Applications for the 2027/2028 Stipendium Hungaricum Scholarship Programme will open soon. Stay tuned!' The Apply page still shows the 2026/2027 timeline (application deadline 2026-01-15).",
+   "last_verified": "2026-12-07"
+  },
+  {
+   "id": "ebuteli-fellowship",
+   "potential_issues": [
+    "The sixth edition closed on Friday 30 October 2026, 23:59 Kinshasa time (the call is dated 19 October 2026); no seventh call is published on ebuteli.org (7 December 2026), so the next window may again be short",
+    "Whether a Business Administration degree counts as 'a field of study relevant to Ebuteli's research' is not stated; the research pillars are national politics, economic governance and armed violence",
+    "The concept note must be original and distinct from any work done for studies",
+    "Full-time availability from November 2026 is required; the profile does not record current commitments",
+    "The allowance amount is not stated",
+    "Only six fellows are taken each year; selection includes a written test and an interview"
+   ],
+   "relevance_reason": "A domestic research fellowship that matches the stated interest in research and public-sector or policy analysis, with mentoring, publication and an allowance, and no travel or visa to arrange. The obstacles are the short call window (the sixth call ran from 19 to 30 October 2026), the two-page concept note and the unclear match between a business degree and the research fields.",
+   "last_verified": "2026-12-07"
+  }
+ ],
+ "merged": {
+  "ned-hurford-youth-fellows-2027": {
+   "id": "ned-hurford-youth-fellows-2027",
+   "title": "Hurford Youth Fellows Program 2027 (National Endowment for Democracy, Washington DC)",
+   "organization": "International Forum for Democratic Studies, National Endowment for Democracy (NED), with the Hurford Foundation",
+   "overview": "A four-month residential fellowship in Washington, DC (1 May - 31 August 2027) for emerging democracy leaders aged 30 or younger. Up to three fellows work on a project about a democratic challenge in their country or region and its implications for young people, produce at least one product (article, toolkit, podcast, video or similar) and join seminars with NED and its core institutes.",
+   "category": [
+    "Fellowship",
+    "Leadership",
+    "Research"
+   ],
+   "subcategory": [
+    "Democracy and governance",
+    "Youth participation",
+    "United States"
+   ],
+   "education_levels": [
+    "Open to all"
+   ],
+   "country": "United States",
+   "city": "Washington, DC",
+   "region": "North America",
+   "continent": "North America",
+   "location_type": "International travel",
+   "delivery_mode": "In-person",
+   "program_dates": "1 May - 31 August 2027 (four months in Washington, DC)",
+   "application_deadline": "2026-12-07",
+   "deadline_utc": "",
+   "deadline_text": "'Deadlines: Applications: December 7, 2026. Recommendation Letters: December 11, 2026.' No time of day or time zone is given. When the page was read on 9 November 2026 it gave 30 November and 4 December 2026; the page does not mention an extension.",
+   "deadline_timezone": "Unknown / Not specified",
+   "opens_on": "",
+   "open_now": false,
+   "rolling": false,
+   "recurring": true,
+   "expected_next_cycle": "",
+   "last_cycle_deadline": "",
+   "status": "CLOSING SOON",
+   "funding_type": "Substantially Funded",
+   "funding_details": [
+    "'Each fellow receives a monthly stipend for living expenses, basic health insurance coverage, and roundtrip economy-class travel to and from Washington, D.C., at the beginning and end of the fellowship.'",
+    "'Stipends are calculated to cover a short-term furnished rental apartment, food, local transportation, and other necessities.' The amount is not stated",
+    "Fellows who bring family members pay their dependents' travel and living costs",
+    "Visa costs are not mentioned; the page does not use the words 'fully funded'"
+   ],
+   "coverage": {
+    "tuition": "Not applicable",
+    "stipend": "Covered",
+    "flight": "Covered",
+    "accommodation": "Covered",
+    "meals": "Covered",
+    "visa": "Not specified",
+    "insurance": "Covered",
+    "local_transport": "Covered"
+   },
+   "travel_funded": true,
+   "flight_funded": true,
+   "accommodation_funded": true,
+   "meals_funded": true,
+   "visa_funded": false,
+   "insurance_funded": true,
+   "local_transport_funded": true,
+   "participation_fee": "No fee mentioned",
+   "stipend": "Monthly stipend for living expenses, calculated to cover a furnished rental, food and local transport (amount not stated)",
+   "eligibility": [
+    "30 years of age or younger",
+    "Demonstrated commitment to, and experience in, advancing youth participation in democracy",
+    "Applications especially encouraged from leaders affiliated with civic organizations, human rights groups and initiatives working to strengthen democracy",
+    "A project on a democratic challenge in your country or region and its implications for young people (a study of U.S. democracy is not expected)",
+    "Open to 'emerging youth leaders from around the world'"
+   ],
+   "nationality_requirements": [
+    "'Emerging youth leaders from around the world'; no country list"
+   ],
+   "age_requirement": "30 or younger",
+   "education_requirement": "Not stated",
+   "experience_requirement": "Experience in advancing youth participation in democracy",
+   "language_requirement": "Not stated; products may be created in English or another language",
+   "other_requirements": [
+    "Four months' residence in Washington, DC (1 May - 31 August 2027)",
+    "Complete at least one product (article, handbook, toolkit, podcast, tech tool or video)"
+   ],
+   "documents_required": [
+    "Online application with a project proposal",
+    "Recommendation letters, due 11 December 2026 (number not stated on the page)"
+   ],
+   "application_process": [
+    "Create an account on the NED Fellowships Online Application System and choose the Hurford Youth Fellowship; submit by 7 December 2026",
+    "Recommendation letters due 11 December 2026",
+    "Questions: fellowships@ned.org",
+    "AI: limited use for ideas, editing and translation is acceptable; copy-pasting AI-generated answers is prohibited"
+   ],
+   "official_application_url": "https://hurford.nedfellowships.org/",
+   "official_information_url": "https://www.ned.org/fellowships/hurford-youth-fellows-program/",
+   "source_url": "https://www.ned.org/fellowships/hurford-youth-fellows-program/",
+   "source_type": "Official",
+   "source_confidence": "HIGH",
+   "verification": "VERIFIED",
+   "sources": [
+    {
+     "label": "NED: Hurford Youth Fellows Program (2027 call, eligibility, financial support, deadlines)",
+     "url": "https://www.ned.org/fellowships/hurford-youth-fellows-program/",
+     "type": "Official"
+    },
+    {
+     "label": "NED Fellowships Online Application System ('intended for early-career candidates who are 30 years old or younger')",
+     "url": "https://hurford.nedfellowships.org/",
+     "type": "Official"
+    },
+    {
+     "label": "Opportunities for Africans listing (feed lead)",
+     "url": "https://www.opportunitiesforafricans.com/the-hurford-youth-fellows-program-2027/",
+     "type": "Aggregator"
+    }
+   ],
+   "eligibility_for_me": "POSSIBLY ELIGIBLE",
+   "eligibility_reason": "The under-30 age band fits the limit of 30 or younger, and no degree or nationality condition applies. The deciding criterion, demonstrated experience in advancing youth participation in democracy, is not recorded in the profile, whose experience is internships in logistics, public-sector research and health-campaign monitoring.",
+   "potential_issues": [
+    "Up to three fellows worldwide: extremely competitive",
+    "Requires a record in youth civic or democracy work, which the profile does not show",
+    "A U.S. visa is needed (general requirement); the page does not mention visas or their cost",
+    "Stipend amount not stated"
+   ],
+   "benefits": [
+    "Four months in Washington, DC with a monthly stipend, basic health insurance and round-trip economy travel",
+    "Work with NED and its core institutes; seminars, roundtables and field trips",
+    "A published product such as an article, toolkit, podcast or video"
+   ],
+   "relevance": {
+    "academic": "Medium",
+    "career": "Medium",
+    "travel": "Very High",
+    "networking": "Very High",
+    "funding": "Very High",
+    "accessibility": "Low",
+    "profile_fit": "Low"
+   },
+   "relevance_reason": "A well-funded four-month residency in Washington, but built for young democracy activists with a track record, and only three are chosen. Worth applying only with real civic or youth-participation work to show.",
+   "travel_value": "Very High",
+   "career_value": "Medium",
+   "academic_value": "Medium",
+   "networking_value": "Very High",
+   "visa": {
+    "required": "Yes, for the United States (general requirement; not stated on the page)",
+    "support": "Unknown / Not specified"
+   },
+   "upfront_cost_risk": "Low: no fee mentioned; travel, a stipend and health insurance are provided; visa costs not stated",
+   "action": "Apply by 7 December 2026 (the page now gives this date instead of 30 November) only if you have concrete experience in youth civic or democracy work and a project idea on a democratic challenge in the DRC; line up recommenders for 11 December 2026.",
+   "last_verified": "2026-12-07",
+   "date_discovered": "2026-11-09",
+   "notes": "Seen in the feeds on 7 November 2026 (Opportunities for Africans, Opportunities Corners, Opportunity Desk). The NED call page and the application system's home page were read on 9 November 2026. 19 November 2026: the NED call page and the application system's home page were re-read (repository plain reader, confirmed with WebFetch) and every tracked field compared. The deadlines changed: applications 7 December 2026 and recommendation letters 11 December 2026 (previously 30 November and 4 December 2026); eligibility, dates (1 May - 31 August 2027) and financial support are unchanged. Evidence block added.",
+   "match_keywords": [
+    "hurford"
+   ]
+  },
+  "gates-cambridge-2027": {
+   "id": "gates-cambridge-2027",
+   "title": "Gates Cambridge Scholarship (2027-28 entry)",
+   "organization": "Gates Cambridge Trust, University of Cambridge",
+   "overview": "Full-cost scholarships for outstanding applicants from outside the UK to pursue a PhD, MLitt or one-year postgraduate course (such as an MPhil) at the University of Cambridge.",
+   "category": [
+    "Scholarship"
+   ],
+   "subcategory": [
+    "Master's degree",
+    "PhD"
+   ],
+   "education_levels": [
+    "Master's",
+    "PhD"
+   ],
+   "country": "United Kingdom",
+   "city": "Cambridge",
+   "region": "Northern Europe",
+   "continent": "Europe",
+   "location_type": "International travel",
+   "delivery_mode": "In-person",
+   "program_dates": "Courses starting in the 2027-28 academic year",
+   "application_deadline": "2026-12-08",
+   "deadline_utc": "2026-12-08T23:59:00Z",
+   "deadline_text": "Main round: 'Tuesday 8th December 2026 or Wednesday 6th January 2027', depending on the course, at 11:59pm UK time. Results by 8 March 2027; interviews 22-23 March 2027; offers by early April 2027.",
+   "deadline_timezone": "UK time (GMT in December)",
+   "opens_on": "2026-09-11",
+   "open_now": false,
+   "rolling": false,
+   "recurring": true,
+   "expected_next_cycle": "",
+   "last_cycle_deadline": "",
+   "status": "CLOSING SOON",
+   "funding_type": "Fully Funded",
+   "funding_details": [
+    "'A Gates Cambridge Scholarship covers the full cost of studying at Cambridge'",
+    "University Composition Fee at the appropriate rate",
+    "Maintenance GBP 23,152 for 12 months (2026-27 rate), pro rata for shorter courses",
+    "One economy single airfare at the beginning and the end of the course",
+    "Inbound visa costs and the Immigration Health Surcharge",
+    "Discretionary academic development funding GBP 750-4,000; child allowance where applicable"
+   ],
+   "coverage": {
+    "tuition": "Covered",
+    "stipend": "Covered",
+    "flight": "Covered",
+    "accommodation": "Partially covered",
+    "meals": "Not specified",
+    "visa": "Covered",
+    "insurance": "Covered",
+    "local_transport": "Not specified"
+   },
+   "travel_funded": true,
+   "flight_funded": true,
+   "accommodation_funded": false,
+   "meals_funded": false,
+   "visa_funded": true,
+   "insurance_funded": true,
+   "local_transport_funded": false,
+   "participation_fee": "Cambridge charges GBP 85 per non-doctoral application; the fee waiver page lists 'Congo (DRC)' and waives it automatically for nationals who have lived there since birth.",
+   "stipend": "GBP 23,152 for 12 months (2026-27 rate)",
+   "eligibility": [
+    "A citizen of any country outside the United Kingdom",
+    "Applying to a full-time PhD, MLitt or one-year postgraduate course at Cambridge (with some exceptions)",
+    "Admission requirements (grade class, English test) are set by each Cambridge course",
+    "Selection on outstanding intellectual ability, leadership potential, commitment to improving the lives of others and fit with the chosen course"
+   ],
+   "nationality_requirements": [
+    "Any nationality except UK"
+   ],
+   "age_requirement": "No age limit stated",
+   "education_requirement": "Course-specific (not read)",
+   "experience_requirement": "Unknown / Not specified",
+   "language_requirement": "Course-specific (not read)",
+   "other_requirements": [],
+   "documents_required": [
+    "Cambridge graduate application with the Gates Cambridge funding section (four selection questions)",
+    "Two academic references",
+    "One Gates Cambridge reference"
+   ],
+   "application_process": [
+    "Choose an eligible course and its deadline (8 December 2026 or 6 January 2027)",
+    "Apply through the Cambridge Graduate Application Portal and complete the Gates Cambridge section"
+   ],
+   "official_application_url": "https://www.gatescambridge.org/apply/how-to-apply/",
+   "official_information_url": "https://www.gatescambridge.org/apply/eligibility/",
+   "source_url": "https://www.gatescambridge.org/apply/timeline/",
+   "source_type": "Official",
+   "source_confidence": "HIGH",
+   "verification": "VERIFIED",
+   "sources": [
+    {
+     "label": "How to apply",
+     "url": "https://www.gatescambridge.org/apply/how-to-apply/",
+     "type": "Official"
+    },
+    {
+     "label": "Timeline",
+     "url": "https://www.gatescambridge.org/apply/timeline/",
+     "type": "Official"
+    },
+    {
+     "label": "Eligibility",
+     "url": "https://www.gatescambridge.org/apply/eligibility/",
+     "type": "Official"
+    },
+    {
+     "label": "The scholarship (coverage)",
+     "url": "https://www.gatescambridge.org/programme/the-scholarship/",
+     "type": "Official"
+    },
+    {
+     "label": "Cambridge application fee",
+     "url": "https://www.postgraduate.study.cam.ac.uk/apply/how/application-fee",
+     "type": "Institutional"
+    },
+    {
+     "label": "Cambridge application fee waiver (lists Congo DRC)",
+     "url": "https://www.postgraduate.study.cam.ac.uk/apply/how/application-fee-waiver",
+     "type": "Institutional"
+    }
+   ],
+   "eligibility_for_me": "POSSIBLY ELIGIBLE",
+   "eligibility_reason": "DRC position: the rule is 'a citizen of any country outside the United Kingdom', so DRC citizens may apply, including for a one-year master's. Admission depends on the course's grade and English-test requirements, and neither the grade nor a test score is recorded.",
+   "potential_issues": [
+    "Extremely competitive",
+    "Course deadlines differ (8 December 2026 or 6 January 2027): check the chosen course",
+    "Cambridge courses usually require an English test, and none is recorded"
+   ],
+   "benefits": [
+    "Full cost of study including flights and visa",
+    "Lifelong Gates Cambridge community"
+   ],
+   "relevance": {
+    "academic": "Very High",
+    "career": "Very High",
+    "travel": "High",
+    "networking": "Very High",
+    "funding": "Very High",
+    "accessibility": "Low",
+    "profile_fit": "Medium"
+   },
+   "relevance_reason": "One of the best-funded scholarships open to DRC citizens, but admission to Cambridge needs a strong grade and an English test, which makes it a long shot this cycle.",
+   "travel_value": "High",
+   "career_value": "Very High",
+   "academic_value": "Very High",
+   "networking_value": "Very High",
+   "visa": {
+    "required": "Yes (UK Student visa)",
+    "support": "Inbound visa costs and Immigration Health Surcharge covered"
+   },
+   "upfront_cost_risk": "Low",
+   "action": "Look at one-year MPhil courses that fit public policy or development and check their grade and English requirements. Apply only if both can be met before the course deadline.",
+   "last_verified": "2026-12-07",
+   "date_discovered": "2026-10-05",
+   "notes": "9 November 2026: timeline page re-read; 8 December 2026 / 6 January 2027 (by course), results by 8 March 2027 and interviews 22-23 March 2027 unchanged. 19 November 2026: timeline, eligibility, how-to-apply and scholarship pages and the Cambridge application-fee and fee-waiver pages re-read. Main round 'usually either Tuesday 8th December 2026 or Wednesday 6th January 2027' (11:59pm UK time), results by 8 March 2027, interviews 22-23 March 2027 and offers by early April 2027 unchanged; maintenance GBP 23,152 (2026-27 rate), airfares, visa costs and the Immigration Health Surcharge unchanged. The fee-waiver list ('last updated September 2026') still names 'Congo (DRC)', with the fee waived automatically for nationals who have lived there since birth.",
+   "match_keywords": [
+    "gates cambridge"
+   ]
+  },
+  "mastercard-foundation-scholars-cambridge-2027": {
+   "id": "mastercard-foundation-scholars-cambridge-2027",
+   "title": "Mastercard Foundation Scholars Program at the University of Cambridge (2027/28 master's)",
+   "organization": "University of Cambridge, with the Mastercard Foundation",
+   "overview": "Full scholarships for people from and living in Africa to take a full-time master's at Cambridge, covering fees, living costs, visa and travel.",
+   "category": [
+    "Scholarship"
+   ],
+   "subcategory": [
+    "Master's degree"
+   ],
+   "education_levels": [
+    "Master's"
+   ],
+   "country": "United Kingdom",
+   "city": "Cambridge",
+   "region": "Northern Europe",
+   "continent": "Europe",
+   "location_type": "International travel",
+   "delivery_mode": "In-person",
+   "program_dates": "Master's courses starting in the 2027/28 academic year",
+   "application_deadline": "2026-12-08",
+   "deadline_utc": "2026-12-08T23:59:00Z",
+   "deadline_text": "Funding deadline depends on the course. Cambridge postgraduate funding page: 'For 2027/28 entry, the main University funding deadlines are:' Tuesday 8 December 2026 and Wednesday 6 January 2027; 'To be considered for funding, you must submit your complete application, including references, by 23:59 GMT on the relevant deadline.' Check the chosen course page. Programme pages: offer letters are sent 'in late March or early April' (how to apply); 'Scholarship offer letters are sent in April.' (FAQ).",
+   "deadline_timezone": "UK time (GMT)",
+   "opens_on": "2026-09-11",
+   "open_now": false,
+   "rolling": false,
+   "recurring": true,
+   "expected_next_cycle": "",
+   "last_cycle_deadline": "",
+   "status": "CLOSING SOON",
+   "funding_type": "Fully Funded",
+   "funding_details": [
+    "'In addition to course fees, a monthly living allowance and a return flight, the programme covers other expenses including the student visa and Immigration Health Surcharge (IHS).'",
+    "FAQ: 'We aim to cover everything you need to pursue your master’s and get the most out of your time in Cambridge, including:' course fee, maintenance / living allowance, visa and health surcharge, travel including flights and a taxi into Cambridge, and a laptop; 'We arrange transport from the airport to Cambridge'",
+    "Application fee waived automatically for listed countries, including 'Congo (Dem. Rep.)'; other countries must file the fee-waiver form by 20 November 2026"
+   ],
+   "coverage": {
+    "tuition": "Covered",
+    "stipend": "Covered",
+    "flight": "Covered",
+    "accommodation": "Partially covered",
+    "meals": "Not specified",
+    "visa": "Covered",
+    "insurance": "Covered",
+    "local_transport": "Partially covered"
+   },
+   "travel_funded": true,
+   "flight_funded": true,
+   "accommodation_funded": false,
+   "meals_funded": false,
+   "visa_funded": true,
+   "insurance_funded": true,
+   "local_transport_funded": false,
+   "participation_fee": "None for DRC applicants: the application fee is waived automatically ('Congo (Dem. Rep.)' is listed).",
+   "stipend": "Unknown / Not specified",
+   "eligibility": [
+    "Have a bachelor's degree",
+    "Meet the course's academic entry requirements: 'Some courses require the equivalent of a UK first-class honours degree and others an upper second-class degree'",
+    "'Be from, and live in, an African country'",
+    "Any full-time master's except MACC, MBA, MCL and MFIN",
+    "'There is no upper age limit'",
+    "IELTS not needed to apply ('conditional offer'); the required score is 'either 7.0 or 7.5 overall'",
+    "Demonstrate a commitment to giving back to your community, home country or Africa more generally, and to the themes of sustainability and climate resilience"
+   ],
+   "nationality_requirements": [
+    "From and living in an African country"
+   ],
+   "age_requirement": "No upper age limit",
+   "education_requirement": "Bachelor's at UK 2:1 or first equivalent (course-dependent)",
+   "experience_requirement": "Unknown / Not specified",
+   "language_requirement": "IELTS 7.0 or 7.5 overall, can be met after a conditional offer",
+   "other_requirements": [],
+   "documents_required": [],
+   "application_process": [
+    "Choose an eligible full-time master's on postgraduate.study.cam.ac.uk/courses and check whether its funding deadline is 8 December 2026 or 6 January 2027",
+    "Opt in for funding, select the Mastercard Foundation Scholars Program and write the scholarship statement; submit with references by 23:59 GMT on the funding deadline",
+    "Departmental offers December to February; scholarship offers late March or early April",
+    "Outstanding documents (such as IELTS) due by 31 July 2027",
+    "Application fee: waived automatically at submission for applicants from Congo (Dem. Rep.) and the other listed countries; the fee-waiver form (deadline 20 November 2026) is only for countries not on that list"
+   ],
+   "official_application_url": "https://www.mastercardfoundation.fund.cam.ac.uk/apply/how-apply",
+   "official_information_url": "https://www.mastercardfoundation.fund.cam.ac.uk/apply/eligibility",
+   "source_url": "https://www.mastercardfoundation.fund.cam.ac.uk/news/2027-applications-now-open",
+   "source_type": "Official",
+   "source_confidence": "HIGH",
+   "verification": "VERIFIED",
+   "sources": [
+    {
+     "label": "How to apply",
+     "url": "https://www.mastercardfoundation.fund.cam.ac.uk/apply/how-apply",
+     "type": "Official"
+    },
+    {
+     "label": "Application process timeline",
+     "url": "https://www.mastercardfoundation.fund.cam.ac.uk/apply/application-process-timeline",
+     "type": "Official"
+    },
+    {
+     "label": "What we offer",
+     "url": "https://www.mastercardfoundation.fund.cam.ac.uk/about-us/what-we-offer",
+     "type": "Official"
+    },
+    {
+     "label": "Eligibility",
+     "url": "https://www.mastercardfoundation.fund.cam.ac.uk/apply/eligibility",
+     "type": "Official"
+    },
+    {
+     "label": "2027 applications now open (11 September 2026)",
+     "url": "https://www.mastercardfoundation.fund.cam.ac.uk/news/2027-applications-now-open",
+     "type": "Official"
+    },
+    {
+     "label": "Cambridge postgraduate funding (2027/28 funding deadlines)",
+     "url": "https://www.postgraduate.study.cam.ac.uk/finance/funding",
+     "type": "Official"
+    },
+    {
+     "label": "Cambridge postgraduate application deadlines",
+     "url": "https://www.postgraduate.study.cam.ac.uk/applying/application-deadlines",
+     "type": "Official"
+    },
+    {
+     "label": "FAQ (no upper age limit; what the scholarship covers, including a laptop and the airport transfer)",
+     "url": "https://www.mastercardfoundation.fund.cam.ac.uk/faq",
+     "type": "Official"
+    }
+   ],
+   "eligibility_for_me": "POSSIBLY ELIGIBLE",
+   "eligibility_reason": "DRC position: the rule is 'Be from, and live in, an African country' with no eligibility country list, and 'Congo (Dem. Rep.)' is named on the programme's list of countries whose application fee is waived automatically. A DRC citizen living in the DRC with a bachelor's meets the nationality, residence and degree rules, and IELTS can follow an offer; the deciding unknown is the degree grade (a UK 2:1 or first equivalent, depending on the course).",
+   "potential_issues": [
+    "Two funding deadlines (8 December 2026 or 6 January 2027) depending on the course; references must also be in by then",
+    "IELTS 7.0-7.5 needed by 31 July 2027",
+    "The page warns: 'You should not pay anyone for support with your application.'"
+   ],
+   "benefits": [
+    "Full cost of a Cambridge master's, including flights and laptop",
+    "Application fee waived for DRC applicants"
+   ],
+   "relevance": {
+    "academic": "Very High",
+    "career": "Very High",
+    "travel": "High",
+    "networking": "Very High",
+    "funding": "Very High",
+    "accessibility": "Medium",
+    "profile_fit": "High"
+   },
+   "relevance_reason": "Targeted at Africans, fully funded, no IELTS needed to apply and no fee for DRC applicants; the grade threshold is the main question.",
+   "travel_value": "High",
+   "career_value": "Very High",
+   "academic_value": "Very High",
+   "networking_value": "Very High",
+   "visa": {
+    "required": "Yes (UK Student visa)",
+    "support": "Visa and health surcharge covered"
+   },
+   "upfront_cost_risk": "Low",
+   "action": "Pick one eligible one-year master's, check on its course page whether its funding deadline is 8 December 2026 or 6 January 2027, confirm your grade meets the 2:1 equivalent, and line up references early.",
+   "last_verified": "2026-12-07",
+   "date_discovered": "2026-10-05",
+   "notes": "9 November 2026: how-to-apply and eligibility pages re-read; funding deadlines unchanged. The DRC is on the list of countries whose application fee is waived automatically; eligibility criterion 5 names sustainability and climate resilience. 19 November 2026: how-to-apply, timeline, what-we-offer, eligibility, FAQ and 2027/2028 news pages and the Cambridge funding and application-deadline pages re-read. Funding deadlines unchanged (8 December 2026 or 6 January 2027, 23:59 GMT, by course); the dated wording now sits on the Cambridge funding page (the old /finance/funding and /applying/application-deadlines addresses redirect to /funding and /apply/application-deadlines), while the programme timeline gives only 'either early December or early January'. 'Congo (Dem. Rep.)' is still on the automatic fee-waiver list. The FAQ, now added to sources, supports the 'no upper age limit' rule, the laptop and the airport transfer already in this record. The eligibility page adds: 'You can apply if you’re temporarily living outside of Africa for study or work.'",
+   "match_keywords": [
+    "mastercard foundation scholars program at the university of cambridge",
+    "mastercard foundation cambridge"
+   ]
+  },
+  "internet-society-fellowship-2027": {
+   "id": "internet-society-fellowship-2027",
+   "title": "Internet Society Fellowship Program 2027",
+   "organization": "Internet Society",
+   "overview": "Structured fellowship combining training, mentorship and a funded project, plus travel support to attend a global or regional Internet event. Anyone who completes the free pre-fellowship training by 22 November 2026 receives the application link.",
+   "category": [
+    "Fellowship",
+    "Technology",
+    "Travel"
+   ],
+   "subcategory": [
+    "Internet policy",
+    "Project fellowship"
+   ],
+   "education_levels": [
+    "Open to all",
+    "Professional"
+   ],
+   "country": "Online, with travel to an Internet event",
+   "city": "Varies by event",
+   "region": "Global",
+   "continent": "Global",
+   "location_type": "Hybrid",
+   "delivery_mode": "Hybrid",
+   "program_dates": "Timeline: application review and selection 21 December 2026 - 29 January 2027, further dates on 19 and 22 February 2027. Selected-fellows section: kick-off (1.5-hour onboarding call) 24 February 2027; leadership sessions 1 March - 28 May 2027; project execution 1 June - 30 November 2027; reporting and graduation 29 November - 13 December 2027.",
+   "application_deadline": "2026-12-18",
+   "deadline_utc": "",
+   "deadline_text": "'To become eligible to apply for the fellowship program, participants must enroll in the required Pre-Fellowship Training modules before 22 November 2026.' Once the modules are completed the application link is emailed within 24 hours; applications are rolling and must be submitted 'no later than 18 December 2026' (the Applicant Journey now also says 'By 18 December 2026', and the Timeline says '18 December 2026 Fellowship applications close'). Open enrolment for the self-paced training: 23 September - 22 November 2026.",
+   "deadline_timezone": "Unknown / Not specified",
+   "opens_on": "2026-09-23",
+   "open_now": false,
+   "rolling": false,
+   "recurring": true,
+   "expected_next_cycle": "",
+   "last_cycle_deadline": "",
+   "status": "CLOSING SOON",
+   "funding_type": "Partially Funded",
+   "funding_details": [
+    "A project stipend of up to USD 5,000 for justified direct project costs (for example workshop expenses, printing, local transport, minor equipment hire), subject to approval of the project budget; the FAQ says project stipends 'are not designed to provide personal compensation'",
+    "Travel support to attend a global or regional Internet event (for example IGF, AfPIF or the NDSS Symposium); the page and the brochure do not say what it pays (flight, accommodation, visa)",
+    "A dedicated mentor and expert sessions",
+    "Benefits apply only to applicants offered a place; enrolling in the Pre-Fellowship Training does not by itself give access to them"
+   ],
+   "coverage": {
+    "tuition": "Not specified",
+    "stipend": "Not specified",
+    "flight": "Not specified",
+    "accommodation": "Not specified",
+    "meals": "Not specified",
+    "visa": "Not specified",
+    "insurance": "Not specified",
+    "local_transport": "Not specified"
+   },
+   "travel_funded": false,
+   "flight_funded": false,
+   "accommodation_funded": false,
+   "meals_funded": false,
+   "visa_funded": false,
+   "insurance_funded": false,
+   "local_transport_funded": false,
+   "participation_fee": "Unknown / Not specified",
+   "stipend": "No personal stipend is stated; a project stipend of up to USD 5,000 for direct project costs, subject to budget approval",
+   "eligibility": [
+    "Enrol in the required Pre-Fellowship Training before 22 November 2026 and complete it before applying",
+    "Choose a track and sub-track: Internet Policy and Mobilization, Internet Connectivity, or Internet Safety and Security",
+    "High level of reading, speaking and writing skills in English",
+    "Reliable Internet access and equipment to join virtual sessions",
+    "At least four hours a week, with weekly sessions, during the 10-month programme",
+    "A valid passport that remains valid for at least six months beyond anticipated fellowship-related travel dates",
+    "Not currently taking part in a 2026 Internet Society fellowship"
+   ],
+   "nationality_requirements": [
+    "No nationality restriction stated on the page read"
+   ],
+   "age_requirement": "Unknown / Not specified",
+   "education_requirement": "Unknown / Not specified",
+   "experience_requirement": "Unknown / Not specified",
+   "language_requirement": "English",
+   "other_requirements": [],
+   "documents_required": [],
+   "application_process": [
+    "By 22 November 2026: enrol in the self-paced pre-fellowship training (short form, choose a track and sub-track)",
+    "Complete the modules; the application link is emailed within 24 hours",
+    "Apply no later than 18 December 2026 (rolling review)",
+    "Review and selection 21 December 2026 - 29 January 2027; kick-off 24 February 2027 for selected fellows"
+   ],
+   "official_application_url": "https://www.internetsociety.org/fellowship/",
+   "official_information_url": "https://www.internetsociety.org/fellowship/",
+   "source_url": "https://www.internetsociety.org/fellowship/",
+   "source_type": "Official",
+   "source_confidence": "HIGH",
+   "verification": "VERIFIED",
+   "sources": [
+    {
+     "label": "Internet Society Fellowship Program",
+     "url": "https://www.internetsociety.org/fellowship/",
+     "type": "Official"
+    },
+    {
+     "label": "Internet Society Fellowship Program: FAQ (project stipend rules)",
+     "url": "https://www.internetsociety.org/fellowship/faq/",
+     "type": "Official"
+    }
+   ],
+   "eligibility_for_me": "POSSIBLY ELIGIBLE",
+   "eligibility_reason": "Anyone who completes the free pre-fellowship training can apply, but the page also requires a valid passport (six months beyond fellowship travel) and a high level of written and spoken English. The profile lists English among its languages without a level or test and does not record a passport.",
+   "potential_issues": [
+    "Enrolment in the pre-fellowship training closes on 22 November 2026, and the modules must be finished before applying",
+    "A concrete Internet-related project is needed",
+    "The subject is far from the recorded experience",
+    "A passport valid six months beyond 2027 travel is required and is not recorded",
+    "The USD 5,000 project stipend pays direct project costs only, not personal compensation (FAQ)",
+    "'Travel support' to an Internet event is not itemised: flight, accommodation and visa costs are not specified"
+   ],
+   "benefits": [
+    "Funded project",
+    "Mentor",
+    "Travel to an international Internet event"
+   ],
+   "relevance": {
+    "academic": "Medium",
+    "career": "Medium",
+    "travel": "High",
+    "networking": "High",
+    "funding": "High",
+    "accessibility": "High",
+    "profile_fit": "Medium"
+   },
+   "relevance_reason": "The policy track is the natural entry for someone with public-sector research experience, and the open training route makes it unusually accessible.",
+   "travel_value": "High",
+   "career_value": "Medium",
+   "academic_value": "Medium",
+   "networking_value": "High",
+   "visa": {
+    "required": "Depends on the event location",
+    "support": "Unknown / Not specified"
+   },
+   "upfront_cost_risk": "Unknown / Not specified",
+   "action": "Enrol in the pre-fellowship training before 22 November 2026, finish the modules, then submit the application from the emailed link before 18 December 2026. Check that your passport will be valid for travel in 2027.",
+   "last_verified": "2026-12-07",
+   "date_discovered": "2026-10-02",
+   "notes": "9 November 2026 (source_changed flag): page re-read. It now says participants must 'enroll' (not complete) before 22 November 2026, adds a 'By 22 December 2026' date in one graphic, moves the kick-off to 24 February 2027 in the selected-fellows section, and lists a passport, four hours a week, reliable Internet and not being a current 2026 fellow among the requirements. Label lowered from LIKELY to POSSIBLY ELIGIBLE because the passport and English level are not recorded in the profile. 19 November 2026 (evidence backlog, scout A): page, FAQ and brochure re-read and every tracked field compared. The 'By 22 December 2026' graphic now reads 'By 18 December 2026', so deadline_text was updated. The FAQ says the USD 5,000 project stipend covers 'justified direct project costs' and is 'not designed to provide personal compensation', and 'Travel support' is not itemised on the page or in the brochure, so coverage.stipend and coverage.flight were lowered from Covered to Not specified and funding_type from Substantially Funded to Partially Funded.",
+   "match_keywords": [
+    "internet society fellowship"
+   ]
+  },
+  "maastricht-nl-high-potential-2027": {
+   "id": "maastricht-nl-high-potential-2027",
+   "title": "Maastricht University NL-High Potential Scholarship (2027-2028)",
+   "organization": "Maastricht University (UM Scholarship Fund) with the Dutch Ministry of Education, Culture and Science",
+   "overview": "18 scholarships a year for highly talented non-EU students admitted to a Maastricht University master's programme: tuition fee waiver, a monthly stipend, insurance and visa costs.",
+   "category": [
+    "Scholarship"
+   ],
+   "subcategory": [
+    "Master's degree"
+   ],
+   "education_levels": [
+    "Master's"
+   ],
+   "country": "Netherlands",
+   "city": "Maastricht",
+   "region": "Western Europe",
+   "continent": "Europe",
+   "location_type": "International travel",
+   "delivery_mode": "In-person",
+   "program_dates": "Master's programmes starting September 2027 (13 or 25 months of living allowance, by programme length)",
+   "application_deadline": "2026-12-10",
+   "deadline_utc": "",
+   "deadline_text": "Master's application file complete through Studielink 'before 10 December 2026'. Scholarship: 'Applications are open from 1 October 2026 until 1 February 2027 23:59 CET.'",
+   "deadline_timezone": "CET (scholarship deadline)",
+   "opens_on": "2026-10-01",
+   "open_now": false,
+   "rolling": false,
+   "recurring": true,
+   "expected_next_cycle": "Organiser states: 'For participating programmes for academic year 2028-2029 you can apply from 1 October 2027 onwards.'",
+   "last_cycle_deadline": "",
+   "status": "CLOSING SOON",
+   "funding_type": "Fully Funded",
+   "funding_details": [
+    "'offers 18 full scholarships, including tuition fee waiver and monthly stipend'",
+    "Living expenses EUR 1,550 per month: EUR 20,150 (13 months) or EUR 38,750 (25 months)",
+    "Health and liability insurance EUR 700; visa application costs, tuition fees and Pre-Academic Training 'At cost'",
+    "'air tickets are not included and must be paid by the candidate'; a mandatory UM room must be rented from the stipend; cleaning fee (about EUR 75) not included"
+   ],
+   "coverage": {
+    "tuition": "Covered",
+    "stipend": "Covered",
+    "flight": "Not covered",
+    "accommodation": "Partially covered",
+    "meals": "Not specified",
+    "visa": "Covered",
+    "insurance": "Covered",
+    "local_transport": "Not specified"
+   },
+   "travel_funded": false,
+   "flight_funded": false,
+   "accommodation_funded": false,
+   "meals_funded": false,
+   "visa_funded": true,
+   "insurance_funded": true,
+   "local_transport_funded": false,
+   "participation_fee": "No scholarship fee stated; UM does not cover a programme 'handling fee' where one applies.",
+   "stipend": "EUR 1,550 per month",
+   "eligibility": [
+    "'You hold a nationality in a country outside the EU/EEA, Switzerland or Surinam and meet the requirements for obtaining an entry visa and residence permit for the Netherlands'",
+    "Not older than 35 on 1 September 2027",
+    "GPA of 7.5 out of 10 or higher, 'equivalent to a minimum of 75% out of 100% or 3 out of 4'",
+    "Never participated in a degree-seeking higher education programme in the Netherlands",
+    "'Preference will be given to candidates who have not yet obtained a Master's degree'",
+    "Meets the admission requirements of a participating UM master's programme (English requirements set per programme)"
+   ],
+   "nationality_requirements": [
+    "Any nationality outside the EU/EEA, Switzerland or Surinam"
+   ],
+   "age_requirement": "35 or younger on 1 September 2027",
+   "education_requirement": "Bachelor's degree with GPA of at least 7.5/10 (75%)",
+   "experience_requirement": "Unknown / Not specified",
+   "language_requirement": "Set by the chosen master's programme (not read)",
+   "other_requirements": [],
+   "documents_required": [
+    "CV (max. two A4 pages)",
+    "Motivation letter on the UM template",
+    "Transcript showing GPA of 7.5 or higher, with an explanation of the grading system",
+    "Personal statement of financial need",
+    "One reference letter dated no earlier than February 2026, with the referee's work email and phone"
+   ],
+   "application_process": [
+    "Apply to a participating master's through Studielink and complete the file before 10 December 2026",
+    "Log in with the UM student account and submit the scholarship form by 1 February 2027 (one submission only)"
+   ],
+   "official_application_url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+   "official_information_url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+   "source_url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+   "source_type": "Official",
+   "source_confidence": "HIGH",
+   "verification": "VERIFIED",
+   "sources": [
+    {
+     "label": "NL-High Potential Scholarship page",
+     "url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+     "type": "Official"
+    },
+    {
+     "label": "Participating programmes 2027-2028 (PDF, version 1, 31-08-2026)",
+     "url": "https://www.maastrichtuniversity.nl/file/um-hhpstudieprogrammas-2027-2028pdf-1",
+     "type": "Official"
+    }
+   ],
+   "eligibility_for_me": "POSSIBLY ELIGIBLE",
+   "eligibility_reason": "Nationality, age and degree level fit. The decisive unknowns are the degree grade (75% or higher is required and none is recorded) and the chosen programme's English requirement (no test score is recorded).",
+   "potential_issues": [
+    "Two deadlines: the master's file must be complete before 10 December 2026, long before the 1 February scholarship deadline",
+    "Only about 2% of applicants are awarded",
+    "Flights are not covered; accommodation is paid from the stipend",
+    "No Master of Public Policy or logistics MSc among participating programmes; business options include MSc International Business, Financial Economics and Learning and Development in Organisations"
+   ],
+   "benefits": [
+    "Tuition waiver and EUR 1,550 monthly stipend",
+    "Insurance and visa costs covered",
+    "Degree from a highly ranked European university"
+   ],
+   "relevance": {
+    "academic": "Very High",
+    "career": "High",
+    "travel": "High",
+    "networking": "High",
+    "funding": "Very High",
+    "accessibility": "Medium",
+    "profile_fit": "High"
+   },
+   "relevance_reason": "A business graduate fits the MSc International Business tracks; the GPA threshold and English requirement are the obstacles.",
+   "travel_value": "High",
+   "career_value": "High",
+   "academic_value": "Very High",
+   "networking_value": "High",
+   "visa": {
+    "required": "Yes (Dutch entry visa and residence permit)",
+    "support": "Visa application costs covered at cost"
+   },
+   "upfront_cost_risk": "Medium: the flight to the Netherlands is paid by the student",
+   "action": "Convert your Licence grade to a percentage. If it is 75% or higher, choose a participating MSc, check its English requirement, and complete the Studielink application before 10 December 2026.",
+   "last_verified": "2026-12-07",
+   "date_discovered": "2026-10-05",
+   "notes": "9 November 2026: page re-read; 18 scholarships, 10 December 2026 Studielink deadline, 1 February 2027 scholarship deadline and GPA 7.5/10 (75%) unchanged.",
+   "match_keywords": [
+    "maastricht university",
+    "nl-high potential",
+    "maastricht university scholarship"
+   ]
+  },
+  "france-excellence-eiffel-2027": {
+   "id": "france-excellence-eiffel-2027",
+   "title": "France Excellence Eiffel scholarship programme",
+   "organization": "French Ministry for Europe and Foreign Affairs (managed by Campus France)",
+   "overview": "French government scholarship for master's and PhD study in France. Students cannot apply themselves: a French university nominates candidates it has admitted.",
+   "category": [
+    "Scholarship"
+   ],
+   "subcategory": [
+    "Master's scholarship",
+    "Government-funded"
+   ],
+   "education_levels": [
+    "Master's",
+    "PhD"
+   ],
+   "country": "France",
+   "city": "Any French higher-education institution",
+   "region": "Western Europe",
+   "continent": "Europe",
+   "location_type": "International travel",
+   "delivery_mode": "In-person",
+   "program_dates": "Study period must begin between 1 September and 30 November of the award year; up to 12 months (Master 2), 24 months (Master 1) or 36 months (engineering degree)",
+   "application_deadline": "2027-01-06",
+   "deadline_utc": "",
+   "deadline_text": "Session 2027 (official French page, 'Mise à jour le 02 octobre 2026'): 'Ouverture de l'appel à candidature : 2 octobre 2026'; 'Date limite de dépôt par les établissements des dossiers de candidatures auprès de Campus France : mercredi 6 janvier 2027 inclus'; results 'courant de la semaine du 12 avril 2027'. The English page now says 'Call for application 2027 is open' with the same 6 January 2027 deadline. This deadline applies to French institutions; students must meet each institution's earlier internal deadline ('ce calendrier ne concerne pas les étudiants qui doivent se rapprocher des établissements français pour connaître leur date limite').",
+   "deadline_timezone": "Unknown / Not specified",
+   "opens_on": "2026-10-02",
+   "open_now": true,
+   "rolling": false,
+   "recurring": true,
+   "expected_next_cycle": "",
+   "last_cycle_deadline": "2026-01-08",
+   "status": "OPEN",
+   "funding_type": "Substantially Funded",
+   "funding_details": [
+    "Master's level: monthly allowance of EUR 1,200 (from January 2026)",
+    "Doctoral level: EUR 2,000 per month on the implementation page",
+    "Tuition: recipients of French government scholarships are exempt from tuition charges for national diplomas (master, doctorate) or accredited engineering degrees in public institutions; 'Except as set forth above, program costs are not covered'",
+    "Airfare in the least-expensive class, reimbursed on receipts up to 50% of the Ministry's maximum rate for the country; return flight depends on academic results",
+    "Domestic travel to the academic location can be reimbursed; health insurance and housing assistance are provided"
+   ],
+   "coverage": {
+    "tuition": "Partially covered",
+    "stipend": "Covered",
+    "flight": "Partially covered",
+    "accommodation": "Not specified",
+    "meals": "Not specified",
+    "visa": "Not specified",
+    "insurance": "Covered",
+    "local_transport": "Partially covered"
+   },
+   "travel_funded": true,
+   "flight_funded": false,
+   "accommodation_funded": false,
+   "meals_funded": false,
+   "visa_funded": false,
+   "insurance_funded": true,
+   "local_transport_funded": false,
+   "participation_fee": "Unknown / Not specified",
+   "stipend": "EUR 1,200 per month at master's level",
+   "eligibility": [
+    "Applications are submitted exclusively by French higher-education institutions",
+    "Encourages applicants up to 29 years old at master's level and up to 35 at PhD level",
+    "Applications sent directly by students or by foreign institutions are ineligible"
+   ],
+   "nationality_requirements": [
+    "Foreign (non-French) applicants"
+   ],
+   "age_requirement": "Up to 29 years old at master's level",
+   "education_requirement": "Admission to a French master's or doctoral programme in a priority field",
+   "experience_requirement": "Unknown / Not specified",
+   "language_requirement": "Unknown / Not specified",
+   "other_requirements": [],
+   "documents_required": [],
+   "application_process": [
+    "Apply for admission to a French master's programme",
+    "Ask that institution's international relations office about its Eiffel nomination and internal deadline",
+    "The institution submits the file to Campus France"
+   ],
+   "official_application_url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
+   "official_information_url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
+   "source_url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
+   "source_type": "Official",
+   "source_confidence": "HIGH",
+   "verification": "VERIFIED",
+   "sources": [
+    {
+     "label": "Programme Eiffel, session 2027 calendar (Campus France, French)",
+     "url": "https://www.campusfrance.org/fr/le-programme-de-bourses-d-excellence-eiffel",
+     "type": "Official"
+    },
+    {
+     "label": "Eiffel programme (Campus France, English): 'Call for application 2027 is open'",
+     "url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
+     "type": "Official"
+    },
+    {
+     "label": "Eiffel implementation rules",
+     "url": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-implementation",
+     "type": "Official"
+    }
+   ],
+   "eligibility_for_me": "POSSIBLY ELIGIBLE",
+   "eligibility_reason": "The age limit of 29 at master's level fits an applicant under 30. Everything else depends on being admitted to a French master's programme whose university agrees to nominate the candidate.",
+   "potential_issues": [
+    "The university applies, not the student",
+    "Internal university deadlines fall well before the 6 January 2027 Campus France deadline",
+    "Tuition is waived only for national diplomas at public institutions; other programme costs are not covered",
+    "Airfare reimbursement is capped at 50% of the Ministry's maximum rate"
+   ],
+   "benefits": [
+    "Monthly allowance",
+    "International and national transport",
+    "Insurance",
+    "French-taught options suit a French speaker"
+   ],
+   "relevance": {
+    "academic": "High",
+    "career": "High",
+    "travel": "Very High",
+    "networking": "Medium",
+    "funding": "High",
+    "accessibility": "Medium",
+    "profile_fit": "High"
+   },
+   "relevance_reason": "French-language study removes the English-test barrier, and management is among the fields French universities nominate for.",
+   "travel_value": "Very High",
+   "career_value": "High",
+   "academic_value": "High",
+   "networking_value": "Medium",
+   "visa": {
+    "required": "Yes",
+    "support": "Unknown / Not specified"
+   },
+   "upfront_cost_risk": "Tuition and registration fees stay with the student.",
+   "action": "The 2027 call is open: apply now for admission to two or three French master's programmes and ask each international office for its internal Eiffel deadline, which will fall before 6 January 2027.",
+   "last_verified": "2026-12-07",
+   "date_discovered": "2026-10-02",
+   "notes": "26 October 2026: the English programme page now carries the 2027 campaign ('Call for application 2027 is open'; applications to Campus France by 6 January 2027; results from 12 April 2027), so the English and French pages agree. The French page is still dated 2 October 2026 and still lists the institutions' webinar as 'mercredi 4 novembre 2027', probably a typo for 2026. Implementation page unchanged: EUR 1,200 (master's) and EUR 2,000 (doctorate) monthly 'from January 2026'; links 'Regulations Eiffel 2027'.",
+   "match_keywords": [
+    "eiffel",
+    "eiffel excellence",
+    "france excellence eiffel"
+   ]
+  },
+  "mandela-washington-fellowship-2027": {
+   "id": "mandela-washington-fellowship-2027",
+   "title": "Mandela Washington Fellowship for Young African Leaders 2027",
+   "organization": "U.S. Department of State (administered by IREX)",
+   "overview": "Six-week executive-style Leadership Institute at a U.S. college or university in summer 2027 for about 550 young African leaders. Applications are open until 13 October 2026 and there is no application fee.",
+   "category": [
+    "Fellowship",
+    "Leadership",
+    "Exchange",
+    "Travel"
+   ],
+   "subcategory": [
+    "Government-funded",
+    "Young leaders"
+   ],
+   "education_levels": [
+    "Professional",
+    "Open to all"
+   ],
+   "country": "United States",
+   "city": "U.S. colleges and universities",
+   "region": "North America",
+   "continent": "North America",
+   "location_type": "International travel",
+   "delivery_mode": "In-person",
+   "program_dates": "Fellowship begins in the United States in June 2027 (six-week institute)",
+   "application_deadline": "",
+   "deadline_utc": "",
+   "deadline_text": "Last cycle closed on 2026-10-13. Next cycle not announced yet.",
+   "deadline_timezone": "GMT",
+   "opens_on": "",
+   "open_now": false,
+   "rolling": false,
+   "recurring": true,
+   "expected_next_cycle": "Applications for the 2027 Fellowship closed on 13 October 2026. No 2028 call is announced on the official site (read 26 October, 21 November and 7 December 2026).",
+   "last_cycle_deadline": "2026-10-13",
+   "status": "UPCOMING",
+   "funding_type": "Fully Funded",
+   "funding_details": [
+    "'If you are selected for the Fellowship, the U.S. Government will cover all program costs' (2027 application instructions)",
+    "Listed costs: J-1 visa support; round-trip travel from the Fellow's home city to the United States and domestic U.S. travel as required by the program; a six-week institute; a limited accident and sickness benefit plan; housing and meals during the program; an optional four-week Professional Development Experience (for up to 50 Fellows)",
+    "Not covered: salaries while away from work and personal purchases",
+    "'There is no fee to apply for the Mandela Washington Fellowship.'"
+   ],
+   "coverage": {
+    "tuition": "Covered",
+    "stipend": "Not specified",
+    "flight": "Covered",
+    "accommodation": "Covered",
+    "meals": "Covered",
+    "visa": "Partially covered",
+    "insurance": "Partially covered",
+    "local_transport": "Covered"
+   },
+   "travel_funded": true,
+   "flight_funded": true,
+   "accommodation_funded": true,
+   "meals_funded": true,
+   "visa_funded": false,
+   "insurance_funded": false,
+   "local_transport_funded": true,
+   "participation_fee": "None: 'There is no fee to apply for the Mandela Washington Fellowship.'",
+   "stipend": "Unknown / Not specified",
+   "eligibility": [
+    "Between the ages of 25 and 35 on or before the application deadline, 'although exceptional applicants ages 21-24 may be considered'",
+    "Citizen of an eligible country; the list includes the Democratic Republic of the Congo (DRC)",
+    "Resident of an eligible Sub-Saharan African country, permanently residing there as of 1 February 2027 and in June 2027",
+    "Not a U.S. citizen or permanent resident; eligible to receive a U.S. J-1 visa",
+    "Proficient in reading, writing and speaking English",
+    "Selection criteria include a proven record of accomplishment in business, trade, emerging technologies, governance and/or security, and a commitment to return to Sub-Saharan Africa",
+    "Not an employee, or an immediate family member (spouse, parent, child or sibling) of an employee, of the U.S. Government (including a U.S. embassy or consulate)",
+    "Not an alumnus or prior participant of the Mandela Washington Fellowship"
+   ],
+   "nationality_requirements": [
+    "Democratic Republic of the Congo is on the list of eligible countries"
+   ],
+   "age_requirement": "25 to 35 at the deadline; exceptional applicants aged 21 to 24 may be considered",
+   "education_requirement": "Unknown / Not specified",
+   "experience_requirement": "Unknown / Not specified",
+   "language_requirement": "Proficient English (reading, writing, speaking)",
+   "other_requirements": [
+    "Fellows may not be accompanied by dependents, including spouses and children, during the Fellowship (2027 application instructions)",
+    "Selected finalists must take part in mandatory Pre-Fellowship Orientation activities and a visa interview within Sub-Saharan Africa (2027 application instructions)"
+   ],
+   "documents_required": [
+    "Semi-finalists: international passport if available, or other government-issued photo ID, at the Embassy interview"
+   ],
+   "application_process": [
+    "Apply online before 13 October 2026, 16:00 GMT (closed)",
+    "October 2026 to January 2027 (instructions PDF; the closed-application notice on the application portal says 'from November 2026 through January 2027'): semi-finalists interviewed by U.S. embassies and consulates",
+    "February/March 2027: applicants notified of their status",
+    "March to May 2027: visa processing and pre-Fellowship activities for finalists",
+    "June 2027: Fellowship begins in the United States"
+   ],
+   "official_application_url": "https://apply.mandelawashingtonfellowship.org",
+   "official_information_url": "https://www.mandelawashingtonfellowship.org/about/",
+   "source_url": "https://www.mandelawashingtonfellowship.org/about/",
+   "source_type": "Official",
+   "source_confidence": "HIGH",
+   "verification": "PARTIALLY VERIFIED",
+   "sources": [
+    {
+     "label": "About the Fellowship ('Applications for the 2027 Mandela Washington Fellowship are now closed.')",
+     "url": "https://www.mandelawashingtonfellowship.org/about/",
+     "type": "Official"
+    },
+    {
+     "label": "2027 application instructions (PDF: deadline, eligibility incl. DRC, financial provisions, timeline)",
+     "url": "https://www.mandelawashingtonfellowship.org/wp-content/uploads/2026/09/2027-Mandela-Washington-Fellowship-Application-Instructions_Final_9.17.2026-1.pdf",
+     "type": "Official"
+    },
+    {
+     "label": "Mandela Washington Fellowship home page",
+     "url": "https://www.mandelawashingtonfellowship.org/",
+     "type": "Official"
+    },
+    {
+     "label": "Frequently asked questions",
+     "url": "https://www.mandelawashingtonfellowship.org/frequently-asked-questions/",
+     "type": "Official"
+    },
+    {
+     "label": "Application and eligibility information",
+     "url": "https://www.mandelawashingtonfellowship.org/apply/",
+     "type": "Official"
+    },
+    {
+     "label": "Application FAQs",
+     "url": "https://www.mandelawashingtonfellowship.org/apply-faqs/",
+     "type": "Official"
+    },
+    {
+     "label": "2027 application instructions",
+     "url": "https://www.mandelawashingtonfellowship.org/2027-application-instructions/",
+     "type": "Official"
+    },
+    {
+     "label": "Application portal sign-in page (closed-application notice with the semi-finalist interview months)",
+     "url": "https://apply.mandelawashingtonfellowship.org",
+     "type": "Official"
+    }
+   ],
+   "eligibility_for_me": "POSSIBLY ELIGIBLE",
+   "eligibility_reason": "DRC citizens living in the DRC can apply and English is at professional level. The age rule is 25 to 35, with only exceptional applicants of 21 to 24 considered, and the profile records only an under-30 band. Selection turns on a proven record of accomplishment in business, trade, technology, governance or security, which the profile does not record.",
+   "potential_issues": [
+    "Applications closed on 13 October 2026",
+    "The track record expected (business, trade, technology, governance or security) is thin on the recorded profile",
+    "Nationals of countries under a full or partial U.S. entry or visa suspension can apply, but finalists are selected case by case: check travel.state.gov for the DRC's current status",
+    "Finalists need a passport valid through at least 28 February 2028; passport status is not recorded",
+    "'J-1 visa support' and a 'limited accident and sickness benefit plan' are the stated visa and insurance terms; no salary replacement",
+    "The official page https://www.mandelawashingtonfellowship.org/apply/ returned HTTP 404 on 7 December 2026; the home page announces no 2028 call."
+   ],
+   "benefits": [
+    "Six-week institute at a U.S. university",
+    "Network of African and American leaders",
+    "Possible six-week Professional Development Experience afterwards"
+   ],
+   "relevance": {
+    "academic": "Medium",
+    "career": "High",
+    "travel": "Very High",
+    "networking": "Very High",
+    "funding": "High",
+    "accessibility": "Medium",
+    "profile_fit": "Medium"
+   },
+   "relevance_reason": "The business and governance focus matches the degree and the Ministry internship. The weak point is the leadership record, which the application essays would have to carry.",
+   "travel_value": "Very High",
+   "career_value": "High",
+   "academic_value": "Medium",
+   "networking_value": "Very High",
+   "visa": {
+    "required": "Yes",
+    "support": "J-1 visa; processing takes place March to May 2027 for finalists."
+   },
+   "upfront_cost_risk": "Unknown / Not specified",
+   "action": "Applications for 2027 are closed. If you applied, semi-finalist interviews at the U.S. Embassy run until January 2027 and notifications come in February/March 2027; otherwise watch mandelawashingtonfellowship.org for the 2028 call.",
+   "last_verified": "2026-12-07",
+   "date_discovered": "2026-10-02",
+   "notes": "26 October 2026: /apply/, /apply-faqs/ and /2027-application-instructions/ now return HTTP 404 (taken down after the deadline). The About page states that 2027 applications are closed; the instructions PDF is still online and unchanged (deadline, eligibility, DRC on the country list, 'the U.S. Government will cover all program costs', no application fee). The application portal apply.mandelawashingtonfellowship.org still loads a login page. The '2027 Reciprocal Exchange Component' news item (deadline November 11, 2026) is for U.S. professionals, not African applicants. [auto 2026-10-28] Cycle closed. The details below describe the previous cycle and must be re-verified when the next call opens. 2 November 2026 (rerun): label lowered from LIKELY to POSSIBLY ELIGIBLE because the exact age and a record of accomplishment are not in the profile. The 2027 cycle is closed. 21 November 2026 (re-verification): About, home and FAQ pages and the application portal re-read; the About page still says 'Applications for the 2027 Mandela Washington Fellowship are now closed.' and no page announces a 2028 call or any new date (no '2028' on any page). /apply/, /apply-faqs/ and /2027-application-instructions/ still return HTTP 404. The instructions PDF is still online (HTTP 200; the repo reader and WebFetch cannot read its compressed text, so the saved file was extracted locally with pdftotext) and matches every stored field: deadline 16:00/4:00 PM GMT on Tuesday, October 13, 2026; ages 25-35 as of the deadline (exceptional 21-24 may be considered); citizens of the listed countries including 'Democratic Republic of the Congo (DRC)'; residents of one of those countries, permanently residing there as of February 1, 2027 and in June 2027; 'There is no fee to apply'; 'the U.S. Government will cover all program costs' with the same list of costs; timeline application opens 22 September 2026, interviews October 2026 - January 2027, notification February/March 2027, visa processing March - May 2027, Fellowship June 2027. New in this patch (from the same PDF): two further eligibility conditions (no U.S. Government employee or family link; not a prior participant) and two other requirements (no dependents; mandatory orientation and visa interview). The portal sign-in page says semi-finalist interviews run 'from November 2026 through January 2027' and, by an evident typo, that applicants will be notified 'in March 2025' (the PDF says February/March 2027); the stored February/March 2027 is kept.",
+   "match_keywords": [
+    "mandela washington"
+   ]
+  },
+  "yali-network-online-courses": {
+   "id": "yali-network-online-courses",
+   "title": "YALI Network Online Courses (free, self-paced, with certificates)",
+   "organization": "Young African Leaders Initiative (YALI) Network, U.S. Department of State",
+   "overview": "Free self-paced online courses from the U.S. Department of State's YALI Network, in English, French and Portuguese, with video, audio and text transcripts and a YALI Network certificate. Topics include leadership, business and entrepreneurship, civic leadership and public management.",
+   "category": [
+    "Training"
+   ],
+   "subcategory": [
+    "Online course",
+    "Certificate",
+    "Leadership"
+   ],
+   "education_levels": [
+    "Open to all"
+   ],
+   "country": "Online",
+   "city": "Online",
+   "region": "Global",
+   "continent": "Global",
+   "location_type": "Remote",
+   "delivery_mode": "Online",
+   "program_dates": "Self-paced; no session dates",
+   "application_deadline": "",
+   "deadline_utc": "",
+   "deadline_text": "No deadline: the courses page (re-read 7 December 2026) says 'Take online courses at your own pace and earn certificates in the courses below.' No enrolment period is stated.",
+   "deadline_timezone": "Not applicable",
+   "opens_on": "",
+   "open_now": true,
+   "rolling": false,
+   "recurring": false,
+   "expected_next_cycle": "",
+   "last_cycle_deadline": "",
+   "status": "OPEN",
+   "funding_type": "Participation Funded",
+   "funding_details": [
+    "YALI Network page: section headed 'Free Online Courses and Videos'; members have access to 'over 25 Online Courses and Video Vignette Series'",
+    "The Online Courses include discussion guides, quizzes 'and an opportunity to earn a YALI Network Certificate'"
+   ],
+   "coverage": {
+    "tuition": "Covered",
+    "stipend": "Not applicable",
+    "flight": "Not applicable",
+    "accommodation": "Not applicable",
+    "meals": "Not applicable",
+    "visa": "Not applicable",
+    "insurance": "Not applicable",
+    "local_transport": "Not applicable"
+   },
+   "travel_funded": false,
+   "flight_funded": false,
+   "accommodation_funded": false,
+   "meals_funded": false,
+   "visa_funded": false,
+   "insurance_funded": false,
+   "local_transport_funded": false,
+   "participation_fee": "None: the YALI Network page presents them as 'Free Online Courses and Videos'",
+   "stipend": "Not applicable",
+   "eligibility": [
+    "No admission requirement is stated on the courses page",
+    "The YALI Network describes its members as current and future young leaders of sub-Saharan Africa; joining is through a sign-up form linked on the site (membership conditions not published on the pages read)",
+    "Courses are offered in English, French and Portuguese"
+   ],
+   "nationality_requirements": [
+    "No nationality rule stated; the YALI Network describes its members as 'current and future young leaders of sub-Saharan Africa' without a country list"
+   ],
+   "age_requirement": "Unknown / Not specified",
+   "education_requirement": "Unknown / Not specified",
+   "experience_requirement": "Unknown / Not specified",
+   "language_requirement": "Courses offered in English, French and Portuguese",
+   "other_requirements": [],
+   "documents_required": [],
+   "application_process": [
+    "Open a course on the YALI Network Online Courses page and work through it at your own pace (video, audio or text transcript)",
+    "The courses include quizzes and an opportunity to earn a YALI Network Certificate; YALI Network membership is through the 'Join the Network' sign-up form"
+   ],
+   "official_application_url": "https://yali.state.gov/courses/",
+   "official_information_url": "https://yali.state.gov/courses/",
+   "source_url": "https://yali.state.gov/courses/",
+   "source_type": "Official",
+   "source_confidence": "HIGH",
+   "verification": "PARTIALLY VERIFIED",
+   "sources": [
+    {
+     "label": "YALI Network Online Courses (course list, certificates, languages)",
+     "url": "https://yali.state.gov/courses/",
+     "type": "Official"
+    },
+    {
+     "label": "The YALI Network (free online courses, certificate)",
+     "url": "https://yali.state.gov/network/",
+     "type": "Official"
+    },
+    {
+     "label": "Young African Leaders Initiative home page (YALI Network description)",
+     "url": "https://yali.state.gov/",
+     "type": "Official"
+    },
+    {
+     "label": "Course page: Organizational Development for Volunteer-Based Initiatives (loads with JavaScript)",
+     "url": "https://yali.state.gov/courses/course-5361/",
+     "type": "Official"
+    },
+    {
+     "label": "Course page: Mental Health and Wellness (loads with JavaScript)",
+     "url": "https://yali.state.gov/courses/course-5417/",
+     "type": "Official"
+    }
+   ],
+   "eligibility_for_me": "POSSIBLY ELIGIBLE",
+   "eligibility_reason": "The courses are free and offered in French and English, both recorded languages, and no admission rule is stated. The YALI Network describes its members as young leaders of sub-Saharan Africa but publishes no country list, so the DRC is not named either way.",
+   "potential_issues": [
+    "YALI Network certificates are completion certificates, not accredited qualifications",
+    "YALI Network membership conditions are not published on the pages read",
+    "Individual course pages load only with JavaScript"
+   ],
+   "benefits": [
+    "Free YALI Network certificate on completion",
+    "Courses in French, English and Portuguese with video, audio and transcripts",
+    "Topics close to the profile: Strengthening Public Sector Service, Basics of Public-Private Partnerships, Management Strategies for People and Resources, Fundamentals of Grant Writing"
+   ],
+   "relevance": {
+    "academic": "Low",
+    "career": "Medium",
+    "travel": "Low",
+    "networking": "Medium",
+    "funding": "Medium",
+    "accessibility": "Very High",
+    "profile_fit": "Medium"
+   },
+   "relevance_reason": "Free, self-paced certificates in French or English on public management, partnerships, people management and grant writing, which fit the profile's target roles; they weigh less than a degree or fellowship but help close skill gaps.",
+   "travel_value": "Low",
+   "career_value": "Medium",
+   "academic_value": "Low",
+   "networking_value": "Medium",
+   "visa": {
+    "required": "No",
+    "support": "Not applicable (online)"
+   },
+   "upfront_cost_risk": "Low",
+   "action": "Open the YALI Network Online Courses page and start with Strengthening Public Sector Service, Basics of Public-Private Partnerships or Management Strategies for People and Resources; complete the quizzes for the certificate.",
+   "last_verified": "2026-12-07",
+   "date_discovered": "2026-11-19",
+   "notes": "19 November 2026 (scout B): one umbrella record for all YALI Network online courses, promoted from the course leads 'Organizational Development for Volunteer-Based Initiatives' (course-5361) and 'Mental Health and Wellness' (course-5417) of the yali-state-gov registry source, so later course titles from that source can be matched to it. Course detail pages are JavaScript-only (repo reader: 'Just a moment, loading...'; WebFetch: HTTP 403; Chrome showed only the course title and lecturer); the courses landing page, the network page and the home page are readable by the repo reader.",
+   "match_keywords": [
+    "yali network online course",
+    "yali online course",
+    "yali network certificate",
+    "organizational development for volunteer-based initiatives",
+    "in this five-part course on mental health and wellness"
+   ]
+  },
+  "orange-corners-rdc-incubation-programme": {
+   "id": "orange-corners-rdc-incubation-programme",
+   "title": "Orange Corners RDC: free 10-month support programme for young Congolese entrepreneurs in Kinshasa (call expected December to January)",
+   "organization": "Orange Corners RDC (programme deployed by Ingenious City, Kinshasa)",
+   "overview": "Ten-month support programme for project holders and start-up founders in the DRC, aged 18 to 35 and Congolese, with an innovative business idea, concept or MVP in six target sectors (food security, environment and climate change, water access, green energy, local processing of mineral resources, digitalisation). It offers training, coaching and mentoring every two weeks, networking, free coworking space and help to find funding, at no participation fee; in-person in Kinshasa and online for the rest of the DRC. The organiser's page says applications open between December and January each year and the programme starts in mid-February.",
+   "category": [
+    "Entrepreneurship",
+    "Training"
+   ],
+   "subcategory": [
+    "Incubation",
+    "Mentoring",
+    "Coworking"
+   ],
+   "education_levels": [
+    "Open to all"
+   ],
+   "country": "Democratic Republic of the Congo",
+   "city": "Kinshasa",
+   "region": "Central Africa",
+   "continent": "Africa",
+   "location_type": "Hybrid",
+   "delivery_mode": "Hybrid",
+   "program_dates": "10 months, starting mid-February (organiser's yearly rule). In-person in Kinshasa; online for entrepreneurs living elsewhere in the DRC.",
+   "application_deadline": "",
+   "deadline_utc": "",
+   "deadline_text": "No call announced on 7 December 2026. Organiser's yearly rule: 'Les applications au programme sont ouvertes entre décembre et janvier chaque année.' The page's APPLY NOW button points to a 2026 short link; the 8th cohort's call was announced on 12 February 2026 (ACP news agency), without a stated deadline.",
+   "deadline_timezone": "Not specified",
+   "opens_on": "",
+   "open_now": false,
+   "rolling": false,
+   "recurring": true,
+   "expected_next_cycle": "Organiser states a yearly window of December to January with a start in mid-February; no 2027 call is announced on the pages read (21 November 2026). The 8th cohort's call was announced on 12 February 2026, later than the stated window.",
+   "last_cycle_deadline": "",
+   "status": "UPCOMING",
+   "funding_type": "Participation Funded",
+   "funding_details": [
+    "Official page FAQ: 'Il n'y a pas de coûts ou de frais de participation au programme' (no participation costs or fees)",
+    "Free access to the coworking space during the support period; practical training, workshops, coaching and mentoring every two weeks, networking",
+    "'En tant que programme, Orange Corners ne finance pas directement': the programme does not give cash grants; it connects entrepreneurs to public and private funders"
+   ],
+   "coverage": {
+    "tuition": "Covered",
+    "stipend": "Not covered",
+    "flight": "Not specified",
+    "accommodation": "Not specified",
+    "meals": "Not specified",
+    "visa": "Not applicable",
+    "insurance": "Not specified",
+    "local_transport": "Not specified"
+   },
+   "travel_funded": false,
+   "flight_funded": false,
+   "accommodation_funded": false,
+   "meals_funded": false,
+   "visa_funded": false,
+   "insurance_funded": false,
+   "local_transport_funded": false,
+   "participation_fee": "None: 'Il n'y a pas de coûts ou de frais de participation au programme'",
+   "stipend": "None; the programme does not finance entrepreneurs directly",
+   "eligibility": [
+    "Aged 18 to 35 and Congolese (a man or a woman)",
+    "In Kinshasa (in-person programme) or elsewhere in the DRC (online programme)",
+    "Holder of a secondary-school or higher-education diploma",
+    "An innovative business idea, concept or MVP answering an important challenge or market opportunity in the targeted sectors, and contributing to the Sustainable Development Goals",
+    "Business project at ideation stage or a business operating for 1 year",
+    "Dedicated to the project full time, with the time to take part in all programme activities"
+   ],
+   "nationality_requirements": [
+    "Congolese (DRC): 'être un homme/ une femme congolais(e)', on the Orange Corners hub page for the République démocratique du Congo"
+   ],
+   "age_requirement": "18 to 35",
+   "education_requirement": "Secondary-school or higher-education diploma",
+   "experience_requirement": "No experience requirement stated; a business project at ideation stage or a business operating for 1 year",
+   "language_requirement": "Unknown / Not specified (the page is in French)",
+   "other_requirements": [
+    "Targeted sectors: food security; environment and climate change; water access (including drinking water); green energy; local processing of mineral resources; digitalisation",
+    "A solution that contributes to the Sustainable Development Goals",
+    "Full-time dedication to the project for the 10 months"
+   ],
+   "documents_required": [],
+   "application_process": [
+    "Online application form published on the Orange Corners site and social networks before each cohort",
+    "Pre-selection (applicants check their inbox to see whether they are among the 70 selected), then a pre-incubation period closed by a jury pitch, then a shortlist for the final stages"
+   ],
+   "official_application_url": "https://www.orangecorners.com/country/republique-democratique-du-congo/",
+   "official_information_url": "https://www.orangecorners.com/country/republique-democratique-du-congo/",
+   "source_url": "https://www.orangecorners.com/country/republique-democratique-du-congo/",
+   "source_type": "Official",
+   "source_confidence": "HIGH",
+   "verification": "PARTIALLY VERIFIED",
+   "sources": [
+    {
+     "label": "Orange Corners: hub page for the République démocratique du Congo (programme, criteria, FAQ)",
+     "url": "https://www.orangecorners.com/country/republique-democratique-du-congo/",
+     "type": "Official"
+    },
+    {
+     "label": "ACP (Agence Congolaise de Presse): 8th cohort of Orange Corners RDC announced in Kinshasa (12 February 2026)",
+     "url": "https://acp.cd/business/la-8eme-cohorte-dun-programme-dencadrement-des-jeunes-entrepreneurs-annoncee-a-kinshasa/",
+     "type": "News"
+    }
+   ],
+   "eligibility_for_me": "POSSIBLY ELIGIBLE",
+   "eligibility_reason": "The programme is for Congolese citizens aged 18 to 35 living in the DRC with a secondary or higher diploma, which matches the recorded nationality, residence, under-30 band and Bachelor's degree. Entry also needs an innovative business idea, concept or MVP in one of six sectors and full-time dedication for 10 months, which the profile does not record, and no call is open now.",
+   "potential_issues": [
+    "No call is open on the pages read: the yearly window is December to January, but the 8th cohort's call was announced in February 2026",
+    "Needs an innovative business idea, concept or MVP in one of six target sectors that contributes to the SDGs; the profile records no business idea",
+    "Full-time dedication to the project is required during the 10 months, which conflicts with a full-time job search or job",
+    "The programme gives no cash grant: it only connects entrepreneurs to funders",
+    "The page's APPLY NOW button points to a bit.ly short link for the 2026 call (not opened); apply only through the organiser's own channels"
+   ],
+   "benefits": [
+    "No participation fee; free coworking space during the programme",
+    "Coaching and mentoring every two weeks, practical training, workshops and master classes",
+    "Networking with the Orange Corners alumni and ecosystem actors; introductions to public and private funders",
+    "Programme based in Kinshasa, with an online route for the rest of the DRC"
+   ],
+   "relevance": {
+    "academic": "Low",
+    "career": "Medium",
+    "travel": "Low",
+    "networking": "High",
+    "funding": "Low",
+    "accessibility": "High",
+    "profile_fit": "Medium"
+   },
+   "relevance_reason": "A free, DRC-based programme open to idea-stage projects, with an age band and nationality rule that fit the profile; it only helps if the applicant develops an innovative business idea in one of the six sectors and can commit full time, since it does not lead to the operations, analysis or policy roles in the profile.",
+   "travel_value": "Low",
+   "career_value": "Medium",
+   "academic_value": "Low",
+   "networking_value": "High",
+   "visa": {
+    "required": "No",
+    "support": "Not applicable (programme in the DRC)"
+   },
+   "upfront_cost_risk": "None: the page states there are no participation costs or fees.",
+   "action": "Watch the Orange Corners RDC page and its social media from December 2026 (the yearly window is December to January). If you have an innovative business idea in one of the six sectors, prepare a short project description and check that you can commit full time; apply only through the official form linked on the page.",
+   "last_verified": "2026-12-07",
+   "date_discovered": "2026-11-21",
+   "notes": "21 November 2026 (scout D): found through the DRC-specific French phrase. The official hub page was read with the repo reader. Its APPLY NOW button links to a bit.ly short link (bit.ly/OCRDC2026), which was not opened. The ACP news article (WebFetch for the summary, repo reader for the quote) says the 8th cohort's call was open in February 2026 with no dates. Orange Digital Center DRC is a separate stored record (reserved id orange-digital-center-drc). Other DRC items seen in the same search and not recorded: Debout Bilenge (EU-funded, young leaders aged 18 to 29 in Kinshasa, 2nd cohort 2026-2028, applications closed 5 April 2026), COPA Digital business-plan competition (PTN and Transforme projects, partnership signed 20 September 2026, no call or criteria published, aimed at start-ups, digital SMEs and incubators).",
+   "match_keywords": [
+    "orange corners rdc",
+    "orange corners drc",
+    "orange corners democratic republic of congo",
+    "ingenious city orange corners"
+   ]
+  },
+  "stipendium-hungaricum-2027": {
+   "id": "stipendium-hungaricum-2027",
+   "title": "Stipendium Hungaricum scholarship (2027/2028)",
+   "organization": "Government of Hungary (Tempus Public Foundation)",
+   "overview": "Hungarian government scholarship for bachelor's, master's and doctoral study in Hungary, offered through partner countries. The DRC is listed as a sending partner. The 2027/2028 call was not yet published on 2 October 2026.",
+   "category": [
+    "Scholarship"
+   ],
+   "subcategory": [
+    "Master's scholarship",
+    "Government-funded"
+   ],
+   "education_levels": [
+    "Bachelor's",
+    "Master's",
+    "PhD"
+   ],
+   "country": "Hungary",
+   "city": "Varies by university",
+   "region": "Central Europe",
+   "continent": "Europe",
+   "location_type": "International travel",
+   "delivery_mode": "In-person",
+   "program_dates": "2027/2028 academic year for the next call",
+   "application_deadline": "",
+   "deadline_utc": "",
+   "deadline_text": "No 2027/2028 call is published yet (7 December 2026). Home page: 'Application for the 2027/28 academic year' 'will open soon.' and 'Application is closed for the 2026/27 academic year.' News item of 26 November 2026: 'Applications for the 2027/2028 Stipendium Hungaricum Scholarship Programme will open soon. Stay tuned!' The Apply page still shows the 2026/2027 timeline (application deadline 2026-01-15).",
+   "deadline_timezone": "Central European Time (CET)",
+   "opens_on": "",
+   "open_now": false,
+   "rolling": false,
+   "recurring": true,
+   "expected_next_cycle": "The organiser states that the 2027/2028 application period 'will launch shortly' (news item, 26 November 2026); no opening or closing date is published. The previous call opened on 17 November 2025 and closed on 15 January 2026 (2 pm CET).",
+   "last_cycle_deadline": "2026-01-15",
+   "status": "UPCOMING",
+   "funding_type": "Substantially Funded",
+   "funding_details": [
+    "Tuition-free education",
+    "Monthly stipend at bachelor's and master's level: HUF 43,700 (about EUR 110)",
+    "Free dormitory place (depending on institutional capacity), or HUF 40,000 per month (about EUR 100) toward accommodation; the 2026/27 call notes that this contribution would not cover the full rent in bigger cities",
+    "Health care under Hungarian legislation plus supplementary medical insurance up to HUF 65,000 per year",
+    "Travel costs are not mentioned"
+   ],
+   "coverage": {
+    "tuition": "Covered",
+    "stipend": "Covered",
+    "flight": "Not specified",
+    "accommodation": "Partially covered",
+    "meals": "Not specified",
+    "visa": "Not specified",
+    "insurance": "Covered",
+    "local_transport": "Not specified"
+   },
+   "travel_funded": false,
+   "flight_funded": false,
+   "accommodation_funded": false,
+   "meals_funded": false,
+   "visa_funded": false,
+   "insurance_funded": true,
+   "local_transport_funded": false,
+   "participation_fee": "No application fee",
+   "stipend": "HUF 43,700 per month (about EUR 110) at master's level",
+   "eligibility": [
+    "Citizens of sending partners; 'Democratic Republic of the Congo' appears in the list of eligible Sending Partners of the official 2026/27 Call for Applications (re-read 21 November 2026)"
+   ],
+   "nationality_requirements": [
+    "Democratic Republic of the Congo is listed as an eligible Sending Partner in the official 2026/27 Call for Applications (BA/MA, full-time and partial programmes)",
+    "Applicants can apply only through the sending country of their own citizenship"
+   ],
+   "age_requirement": "Minimum age 18: the 2026/27 call does not consider applicants born after 31 August 2008 (under 18 on 31 August 2026). No upper age limit appears in the 2026/27 call text. The 2027/28 call is not published yet.",
+   "education_requirement": "Master-level full-time programmes (2026/27 call): the applicant uploads the original bachelor's degree certificate or equivalent; an applicant registered for the last semester of a bachelor's programme may apply with a signed declaration and upload the certificate later. The study fields open to each country are fixed by the cooperation agreement with its Sending Partner.",
+   "experience_requirement": "Unknown / Not specified",
+   "language_requirement": "Set per study programme by the chosen host institution (2026/27 call); the exact criteria are shown in the online application system.",
+   "other_requirements": [
+    "Nomination by the responsible authority of the Sending Partner is required: the 2026/27 call says 'Applications will only be considered if the applicant is nominated.' How the DRC authority nominates is not verified.",
+    "Not considered in the 2026/27 call: Hungarian citizens (including dual citizens), stateless persons, refugees, asylum-seekers and people with long-term residence status in Hungary"
+   ],
+   "documents_required": [],
+   "application_process": [
+    "Apply online in the Stipendium Hungaricum system during the call",
+    "Check how the DRC sending partner nominates candidates"
+   ],
+   "official_application_url": "https://apply.stipendiumhungaricum.hu",
+   "official_information_url": "https://stipendiumhungaricum.hu/apply/",
+   "source_url": "https://stipendiumhungaricum.hu/apply/",
+   "source_type": "Official",
+   "source_confidence": "HIGH",
+   "verification": "PARTIALLY VERIFIED",
+   "sources": [
+    {
+     "label": "How to apply",
+     "url": "https://stipendiumhungaricum.hu/apply/",
+     "type": "Official"
+    },
+    {
+     "label": "Sending partners",
+     "url": "https://stipendiumhungaricum.hu/partners",
+     "type": "Official"
+    },
+    {
+     "label": "About the scholarship (amounts)",
+     "url": "https://stipendiumhungaricum.hu/about/",
+     "type": "Official"
+    },
+    {
+     "label": "Stipendium Hungaricum news",
+     "url": "https://stipendiumhungaricum.hu/news/",
+     "type": "Official"
+    },
+    {
+     "label": "Call for Applications 2026/27 - BA/MA (PDF, lists the eligible Sending Partners)",
+     "url": "https://stipendiumhungaricum.hu/wp-content/uploads/2025/10/BA_MA_OTM_Call_for_Applications_2026_27.pdf",
+     "type": "Official"
+    },
+    {
+     "label": "Stipendium Hungaricum news, 26 November 2026: 'Scholarship Applications Opening Soon'",
+     "url": "https://stipendiumhungaricum.hu/news/stipendium-hungaricum-scholarship-applications-opening-soon/",
+     "type": "Official"
+    },
+    {
+     "label": "Stipendium Hungaricum home page ('Application for the 2027/28 academic year will open soon')",
+     "url": "https://stipendiumhungaricum.hu/",
+     "type": "Official"
+    }
+   ],
+   "eligibility_for_me": "POSSIBLY ELIGIBLE",
+   "eligibility_reason": "The DRC is on the official list of sending partners (named in the 2026/27 Call for Applications) and the profile holds the bachelor's degree needed for a master's application. The Apply page's FAQ says 'only the nominated applicants can proceed with their applications'; the DRC authority's nomination step, the study fields agreed for the DRC and the language criteria of the chosen host institution (no IELTS, TOEFL or DELF score is recorded) are not known, so eligibility is unconfirmed.",
+   "potential_issues": [
+    "The stipend is about EUR 110 per month, so living costs need other funds",
+    "Travel is not mentioned as covered",
+    "Nomination by the DRC sending partner: procedure not verified",
+    "The host institution sets the language criteria; no language test score is recorded",
+    "The 2027/2028 call is not published: eligibility, nomination, age and funding details come from the 2026/27 call and general programme pages and may change"
+   ],
+   "benefits": [
+    "Tuition-free degree",
+    "Dormitory place or housing contribution",
+    "Medical insurance"
+   ],
+   "relevance": {
+    "academic": "High",
+    "career": "Medium",
+    "travel": "Very High",
+    "networking": "Medium",
+    "funding": "Medium",
+    "accessibility": "High",
+    "profile_fit": "Medium"
+   },
+   "relevance_reason": "Accessible on paper for a DRC bachelor's graduate, but the small stipend means it is only workable with savings or family support.",
+   "travel_value": "Very High",
+   "career_value": "Medium",
+   "academic_value": "High",
+   "networking_value": "Medium",
+   "visa": {
+    "required": "Yes",
+    "support": "Unknown / Not specified"
+   },
+   "upfront_cost_risk": "Flight and first months of living costs are likely to be self-funded.",
+   "action": "Check stipendiumhungaricum.hu every few days: the 2027/2028 call is announced as opening soon. When it opens, read the call for the deadline and find out which DRC authority handles nominations.",
+   "last_verified": "2026-12-07",
+   "date_discovered": "2026-10-02",
+   "notes": "2 November 2026: the Apply page still shows only the 2026/2027 round (deadline 15 January 2026, 2 pm CET) and says there is one application deadline each year. No 2027/2028 call yet; the previous call opened on 17 November 2025. 2 November 2026 (rerun, Apply page re-read): FAQ confirms nomination by the sending country is required and that the online application and admission exams are free of charge; no 2027/2028 call yet. Label lowered from LIKELY to POSSIBLY ELIGIBLE. 9 November 2026 (source_changed flag): Apply, News and home pages re-read; no 2027/2028 call. The Apply page now lists Operational Regulations effective 31 August 2026. 21 November 2026 (re-verification): the plain reader returned HTTP 0 for stipendiumhungaricum.hu, so the Apply, About, News and home pages and the 2026/27 Call for Applications PDF were read with WebFetch (for the PDF, WebFetch's saved bytes were converted with pdftotext). No 2027/2028 call is announced: the home page still says the application is closed for 2026/27, the Apply page still shows the 2026/27 timeline (2026-01-15) and the Operational Regulations effective 31 August 2026, and the News page's newest item is dated 29 September 2026 (the home page shows that same story as 11 November 2026). The country list on the Sending partners page is a JavaScript selector that no reader could show; the DRC is named in the Sending Partners list on page 7 of the 2026/27 call (full-time programmes) and page 8 (partial studies). Funding and fee wording unchanged; coverage.accommodation lowered from Covered to Partially covered because the call makes the dormitory depend on capacity and says the HUF 40,000 contribution would not cover full rent in bigger cities. Added from the call: minimum age 18 on 31 August of the application year, bachelor's certificate for master's applicants, host-institution language criteria, nomination wording.",
+   "match_keywords": [
+    "stipendium hungaricum"
+   ]
+  },
+  "ebuteli-fellowship": {
+   "id": "ebuteli-fellowship",
+   "title": "Ebuteli Fellowship, sixth edition (Kinshasa research institute)",
+   "organization": "Ebuteli, Congolese research institute on politics, governance and violence (Kinshasa)",
+   "overview": "Six-month research fellowship at Ebuteli, a Kinshasa-based Congolese institute researching politics, governance and violence. Each fellow joins the team, works with a mentor under one of three research pillars (national politics, economic governance, armed violence) and may publish blog posts, analysis notes, reports or podcasts. The institute takes six fellows a year, three per semester. The sixth edition is planned to start in November 2026.",
+   "category": [
+    "Fellowship",
+    "Research"
+   ],
+   "subcategory": [
+    "Policy research",
+    "Think tank",
+    "Governance"
+   ],
+   "education_levels": [
+    "Bachelor's",
+    "Master's"
+   ],
+   "country": "Democratic Republic of the Congo",
+   "city": "Kinshasa",
+   "region": "Africa",
+   "continent": "Africa",
+   "location_type": "Domestic travel",
+   "delivery_mode": "In-person",
+   "program_dates": "Six months, starting in November 2026 (sixth edition). Based mainly in Kinshasa, with possible research missions elsewhere in the country.",
+   "application_deadline": "",
+   "deadline_utc": "",
+   "deadline_text": "Last cycle closed on 2026-10-30. Next cycle not announced yet.",
+   "deadline_timezone": "Africa/Kinshasa (WAT, UTC+1)",
+   "opens_on": "",
+   "open_now": false,
+   "rolling": false,
+   "recurring": true,
+   "expected_next_cycle": "Recurring programme; previous cycle closed on 2026-10-30.",
+   "last_cycle_deadline": "2026-10-30",
+   "status": "UPCOMING",
+   "funding_type": "Partially Funded",
+   "funding_details": [
+    "'Allocation financière : chaque fellow reçoit une allocation financière pour couvrir les frais liés à la participation au programme.' The amount is not stated",
+    "No application fee is mentioned in the call"
+   ],
+   "coverage": {
+    "tuition": "Not applicable",
+    "stipend": "Covered",
+    "flight": "Not specified",
+    "accommodation": "Not specified",
+    "meals": "Not specified",
+    "visa": "Not specified",
+    "insurance": "Not specified",
+    "local_transport": "Not specified"
+   },
+   "travel_funded": false,
+   "flight_funded": false,
+   "accommodation_funded": false,
+   "meals_funded": false,
+   "visa_funded": false,
+   "insurance_funded": false,
+   "local_transport_funded": false,
+   "participation_fee": "None mentioned in the call",
+   "stipend": "Financial allowance for each fellow; amount not stated",
+   "eligibility": [
+    "Citizen of the DRC",
+    "Aged 18 to 30",
+    "At least a university degree in a field of study relevant to Ebuteli's research",
+    "Strong interest in current developments in politics and civil society",
+    "Fluent spoken French and correct written French",
+    "Submit a research-project concept note that is distinct from any work done for studies",
+    "Demonstrated interest in research; analytical skills on the political, economic or security dynamics of the country",
+    "Able to work in a team",
+    "Available full-time to start the sixth edition, planned for November 2026",
+    "Assets (not mandatory): English, intellectual curiosity and creativity, journalism or communication skills"
+   ],
+   "nationality_requirements": [
+    "Citizen of the Democratic Republic of the Congo"
+   ],
+   "age_requirement": "18 to 30",
+   "education_requirement": "At least a university degree in a field of study relevant to Ebuteli's research; recent graduates are the target group",
+   "experience_requirement": "None stated; the programme aims to give a first professional experience",
+   "language_requirement": "Fluent French (spoken and written); English is an asset",
+   "other_requirements": [
+    "Full-time availability from November 2026",
+    "Shortlisted candidates take a written test, then an interview"
+   ],
+   "documents_required": [
+    "Cover letter",
+    "Detailed CV",
+    "Copy of identity document",
+    "Original concept note (two pages maximum) for a research project"
+   ],
+   "application_process": [
+    "Email the application, ideally as one PDF containing the four documents, to fellowship@ebuteli.org by Friday 30 October 2026, 23:59 Kinshasa time",
+    "Use the subject line 'Candidature Fellowship 6e éd.'",
+    "Only shortlisted candidates are contacted; the next steps are a written test and an interview"
+   ],
+   "official_application_url": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises",
+   "official_information_url": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises",
+   "source_url": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises",
+   "source_type": "Official",
+   "source_confidence": "HIGH",
+   "verification": "PARTIALLY VERIFIED",
+   "sources": [
+    {
+     "label": "Ebuteli: Call for applications, sixth edition of Ebuteli Fellowship (dated 19 October 2026)",
+     "url": "https://www.ebuteli.org/publications/notes/appel-a-candidatures-sixieme-edition-d-ebuteli-fellowship-un-programme-destine-aux-jeunes-chercheurs-congolais-et-chercheuses-congolaises",
+     "type": "Official"
+    },
+    {
+     "label": "Ebuteli: fifth edition call (PDF; applications were due 15 January 2026)",
+     "url": "https://www.ebuteli.org/api/files/cbc3f08b-70c3-44aa-9af3-17ab0df7ae88",
+     "type": "Official"
+    }
+   ],
+   "eligibility_for_me": "POSSIBLY ELIGIBLE",
+   "eligibility_reason": "DRC nationality, the 'under 30' age band (the range is 18 to 30) and French fit. Not recorded: whether a Business Administration degree counts as a field relevant to Ebuteli's research, the required research concept note, and full-time availability from November 2026.",
+   "potential_issues": [
+    "The sixth edition closed on Friday 30 October 2026, 23:59 Kinshasa time (the call is dated 19 October 2026); no seventh call is published on ebuteli.org (7 December 2026), so the next window may again be short",
+    "Whether a Business Administration degree counts as 'a field of study relevant to Ebuteli's research' is not stated; the research pillars are national politics, economic governance and armed violence",
+    "The concept note must be original and distinct from any work done for studies",
+    "Full-time availability from November 2026 is required; the profile does not record current commitments",
+    "The allowance amount is not stated",
+    "Only six fellows are taken each year; selection includes a written test and an interview"
+   ],
+   "benefits": [
+    "Six months inside a Congolese research institute with individual mentoring and professional supervision",
+    "Publication opportunities (notes, blogs, reports, podcasts)",
+    "Financial allowance",
+    "Workshops, forums and introductions to researchers and policy actors"
+   ],
+   "relevance": {
+    "academic": "High",
+    "career": "High",
+    "travel": "Low",
+    "networking": "High",
+    "funding": "Medium",
+    "accessibility": "High",
+    "profile_fit": "High"
+   },
+   "relevance_reason": "A domestic research fellowship that matches the stated interest in research and public-sector or policy analysis, with mentoring, publication and an allowance, and no travel or visa to arrange. The obstacles are the short call window (the sixth call ran from 19 to 30 October 2026), the two-page concept note and the unclear match between a business degree and the research fields.",
+   "travel_value": "Low",
+   "career_value": "High",
+   "academic_value": "High",
+   "networking_value": "High",
+   "visa": {
+    "required": "No (programme in Kinshasa for DRC nationals)",
+    "support": "Not applicable"
+   },
+   "upfront_cost_risk": "None identified: no fee is mentioned",
+   "action": "The sixth edition closed on 30 October 2026. Watch the Ebuteli website for the next call (the sixth asked for a cover letter, a detailed CV, a copy of ID and a research concept note of two pages maximum) and draft the concept note in advance.",
+   "last_verified": "2026-12-07",
+   "date_discovered": "2026-10-29",
+   "notes": "Found on 29 October 2026 on the Ebuteli home page; it is not in any feed. According to the call, the programme has trained 16 fellows since February 2023. The fifth edition (PDF) asked for applications by Thursday 15 January 2026 and the same four documents. [auto 2026-11-14] Cycle closed. The details below describe the previous cycle and must be re-verified when the next call opens.",
+   "match_keywords": [
+    "ebuteli fellowship",
+    "ebuteli"
+   ]
+  }
+ },
+ "findings": {
+  "ned-hurford-youth-fellows-2027": [],
+  "gates-cambridge-2027": [
+   {
+    "severity": "review",
+    "rule": "fee-present",
+    "message": "participation_fee 'Cambridge charges GBP 85 per non-doctoral application; the f': check the scam rules and the cost risk"
+   }
+  ],
+  "mastercard-foundation-scholars-cambridge-2027": [],
+  "internet-society-fellowship-2027": [],
+  "maastricht-nl-high-potential-2027": [],
+  "france-excellence-eiffel-2027": [],
+  "mandela-washington-fellowship-2027": [],
+  "yali-network-online-courses": [],
+  "orange-corners-rdc-incubation-programme": [],
+  "stipendium-hungaricum-2027": [],
+  "ebuteli-fellowship": []
+ },
+ "lead_exclusions": []
+}

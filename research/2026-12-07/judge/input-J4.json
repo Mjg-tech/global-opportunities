@@ -1,0 +1,647 @@
+{
+ "part": "J4",
+ "records": [
+  {
+   "id": "humanresponse-erasmus-mundus-humanitarian-2027",
+   "evidence": {
+    "criteria": [
+     {
+      "criterion": "nationality",
+      "requirement": "No nationality restriction found on the applications page.",
+      "applicant": "Nationality: Democratic Republic of the Congo.",
+      "assessment": "NOT STATED"
+     },
+     {
+      "criterion": "education",
+      "requirement": "A bachelor's degree of 180 ECTS.",
+      "applicant": "Bachelor's (Licence) in Business Administration, 2024; ECTS equivalence not recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "whether the Licence is recognised as 180 ECTS",
+      "quote": "Only candidates with a Bachelor degree (180 ECTS) can be admitted.",
+      "page": "https://humanresponse.eu/applications1/"
+     },
+     {
+      "criterion": "language_certificate",
+      "requirement": "English proficiency test certificate is mandatory unless exempt.",
+      "applicant": "No IELTS, TOEFL or similar score recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "an accepted English test score, or proof the bachelor's was taught entirely in English",
+      "quote": "Proof of English proficiency is mandatory.",
+      "page": "https://humanresponse.eu/applications1/"
+     },
+     {
+      "criterion": "passport",
+      "requirement": "A valid passport must be uploaded.",
+      "applicant": "Passport not recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "whether a valid passport is held",
+      "quote": "Valid Passport",
+      "page": "https://humanresponse.eu/applications1/"
+     }
+    ],
+    "funding": [
+     {
+      "item": "daily_allowance",
+      "arrangement": "Covered through an allowance",
+      "amount": "1400",
+      "currency": "EUR",
+      "conditions": "per month, no additional payments",
+      "quote": "Each student will be allocated 1400 Euros per month. No additional payments are made .",
+      "page": "https://humanresponse.eu/applications1/"
+     },
+     {
+      "item": "tuition",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "scholarship holders",
+      "quote": "Students with scholarship do not pay fees.",
+      "page": "https://humanresponse.eu/applications1/"
+     },
+     {
+      "item": "insurance",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "24 months",
+      "quote": "24 months insurance is provided to all students.",
+      "page": "https://humanresponse.eu/applications1/"
+     },
+     {
+      "item": "visa_fees",
+      "arrangement": "Not covered",
+      "amount": "",
+      "currency": "",
+      "conditions": "listed as a typical student cost; visa application is the student's responsibility",
+      "quote": "Applying for VISA is a student’s responsibility exclusively .",
+      "page": "https://humanresponse.eu/applications1/"
+     }
+    ],
+    "out_of_pocket": "Travel, housing and visa costs are listed as typical student costs paid from the monthly allowance; no amounts are confirmed.",
+    "cycles": [
+     {
+      "cycle": "2027/2029",
+      "state": "CONFIRMED CURRENT CYCLE",
+      "opens_on": "",
+      "deadline": "2027-01-07",
+      "quote": "Scholarship round of Applications end 7 January 2027",
+      "page": "https://humanresponse.eu/applications1/"
+     }
+    ]
+   },
+   "eligibility_for_me": "INSUFFICIENT INFORMATION",
+   "eligibility_reason": "The applications page states no nationality rule, so the DRC position is not settled. The Licence's ECTS equivalence, an accepted English test score (none recorded, mandatory unless exempt) and a valid passport (not recorded) are also unknown."
+  },
+  {
+   "id": "mastercard-foundation-associates-program",
+   "evidence": {
+    "criteria": [
+     {
+      "criterion": "nationality",
+      "requirement": "Open to young people across Africa; no country list on the page",
+      "applicant": "Nationality recorded: Democratic Republic of the Congo.",
+      "assessment": "UNKNOWN",
+      "missing": "A sentence or list naming the DRC (or all African nationalities) for the roles open to a DRC resident",
+      "quote": "Applications are currently open to Mastercard Foundation Alumni and young people across Africa .",
+      "page": "https://mastercardfdn.org/en/mastercard-foundation-associates-program-for-associates/"
+     },
+     {
+      "criterion": "residence",
+      "requirement": "Apply only for roles based in the applicant's country of residence, or for remote roles",
+      "applicant": "Resident in the Democratic Republic of the Congo.",
+      "assessment": "UNKNOWN",
+      "missing": "Whether any role based in the DRC, or any remote role open to DRC residents, is currently posted",
+      "quote": "Please apply for roles based only in your country of residence or remote roles.",
+      "page": "https://mastercardfdn.org/en/mastercard-foundation-associates-program-for-associates/"
+     }
+    ],
+    "funding": [
+     {
+      "item": "daily_allowance",
+      "arrangement": "Covered through an allowance",
+      "amount": "",
+      "currency": "",
+      "conditions": "Stipend for the duration of the internship; no amount stated on this page",
+      "quote": "A stipend is provided for the duration of the internship.",
+      "page": "https://mastercardfdn.org/en/mastercard-foundation-associates-program-for-associates/"
+     }
+    ],
+    "out_of_pocket": "Unknown / Not specified",
+    "cycles": []
+   },
+   "eligibility_for_me": "INSUFFICIENT INFORMATION",
+   "eligibility_reason": "The official page says applications are open to young people across Africa and to apply for roles in the country of residence or remote roles; it does not name the DRC, and it is not confirmed that a DRC-based or remote role is open to a DRC resident."
+  }
+ ],
+ "merged": {
+  "humanresponse-erasmus-mundus-humanitarian-2027": {
+   "id": "humanresponse-erasmus-mundus-humanitarian-2027",
+   "title": "Erasmus Mundus Joint Master on Coordinated Humanitarian Response, Health and Displacement (Human Response) 2027-2029",
+   "organization": "Human Response consortium, coordinated by Iscte - University Institute of Lisbon (with NTNU Norway, Makerere University Uganda, and partners in Cape Verde, Greece and Mozambique)",
+   "overview": "Two-year, 120 ECTS Erasmus Mundus joint master in humanitarian action taught in English, with semesters in Portugal (Iscte), Norway (NTNU) and Uganda (Makerere), a summer school and a fourth-semester dissertation with one of 23 associated partners. Courses include management, project management, logistics, public health and evaluation in humanitarian action. 15 Erasmus Mundus scholarships per edition.",
+   "category": [
+    "Scholarship",
+    "Travel"
+   ],
+   "subcategory": [
+    "Master's scholarship",
+    "Erasmus Mundus",
+    "Humanitarian action and programme management"
+   ],
+   "education_levels": [
+    "Master's"
+   ],
+   "country": "Portugal, Norway, Uganda (plus dissertation fieldwork abroad)",
+   "city": "Lisbon; Trondheim; Kampala",
+   "region": "Europe and East Africa",
+   "continent": "Europe / Africa",
+   "location_type": "International travel",
+   "delivery_mode": "In-person",
+   "program_dates": "2027-2029 edition, two years (120 ECTS). Semester 1 at Iscte (Portugal), semester 2 at NTNU (Norway), mandatory two-week summer school (the programme page lists Uganda for intake 3, June 2028), semester 3 at Makerere (Uganda) with an internship, semester 4 dissertation. Exact start date not stated on the pages read.",
+   "application_deadline": "2027-01-07",
+   "deadline_utc": "",
+   "deadline_text": "Applications page: 'Scholarship Applications for the 2027/2029 edition OPEN' and 'Scholarship round of Applications end 7 January 2027'. No time is given.",
+   "deadline_timezone": "Not stated (coordinating university in Lisbon, Portugal)",
+   "opens_on": "",
+   "open_now": true,
+   "rolling": false,
+   "recurring": true,
+   "expected_next_cycle": "",
+   "last_cycle_deadline": "",
+   "status": "OPEN",
+   "funding_type": "Substantially Funded",
+   "funding_details": [
+    "'Student scholarships are allocated as per the Erasmus Mundus guidelines for 15 scholarships per edition.'",
+    "'Each student will be allocated 1400 Euros per month.' Payments start 'only after their arrival for the beginning of activities'.",
+    "'Students with scholarship do not pay fees.'",
+    "'24 months insurance is provided to all students.'",
+    "The page lists travel between the mobility countries, housing, living expenses and visa/residence permit costs as 'Typical costs (every students)', so they are paid out of the monthly allowance rather than covered separately",
+    "Self-funded route: 'Tuition fee is 16.000,00 EUR for the two years of the Master'",
+    "'Erasmus Mundus Human Response applicants do not need to pay application fees.'",
+    "Students who already held an Erasmus Mundus Joint Master scholarship are not eligible for another"
+   ],
+   "coverage": {
+    "tuition": "Covered",
+    "stipend": "Covered",
+    "flight": "Not covered",
+    "accommodation": "Not covered",
+    "meals": "Not covered",
+    "visa": "Not covered",
+    "insurance": "Covered",
+    "local_transport": "Not covered"
+   },
+   "travel_funded": false,
+   "flight_funded": false,
+   "accommodation_funded": false,
+   "meals_funded": false,
+   "visa_funded": false,
+   "insurance_funded": true,
+   "local_transport_funded": false,
+   "participation_fee": "No application fee ('Erasmus Mundus Human Response applicants do not need to pay application fees')",
+   "stipend": "EUR 1,400 per month (scholarship holders), paid from arrival",
+   "eligibility": [
+    "'Only candidates with a Bachelor degree (180 ECTS) can be admitted.'",
+    "'Proof of English proficiency is mandatory': TOEFL iBT 92, IELTS Academic 6.5 (no band below 5.5), PTE Academic 76, Cambridge C1 Advanced or C2 Proficiency 180, or Duolingo 135 (no component below 100); tests valid if taken up to 2 years and 5 months before applying",
+    "Exemption from the English test if the whole bachelor's programme was taught in English (stated on the diploma/transcript or in a registrar's letter), or for certain English-medium secondary education",
+    "Selection weights: level of academic qualification 30%, relevance of academic qualification 15%, research experience 5%, professional experience 20%, statement of purpose 20%, fit with programme goals and cohort 10%"
+   ],
+   "nationality_requirements": [
+    "No nationality restriction stated on the applications page; the programme says it focuses on 'students, professionals and academics from affected countries' and on delivering education in Africa"
+   ],
+   "age_requirement": "Unknown / Not specified",
+   "education_requirement": "Bachelor's degree of 180 ECTS; fields not restricted on the page read (relevance of the degree is scored at 15%)",
+   "experience_requirement": "No minimum stated; relevance and level of professional experience count for 20% of the score",
+   "language_requirement": "English test at the levels listed (TOEFL iBT 92 / IELTS 6.5 / PTE 76 / Cambridge 180 / Duolingo 135), unless exempt",
+   "other_requirements": [
+    "Two signed and dated recommendation letters",
+    "Statement of purpose (PDF)"
+   ],
+   "documents_required": [
+    "Valid passport",
+    "Photograph",
+    "Diplomas",
+    "Transcript of records (diploma supplement)",
+    "English test certificate with validation code",
+    "Curriculum vitae",
+    "Statement of purpose",
+    "2 signed and dated recommendation letters"
+   ],
+   "application_process": [
+    "Read the mandatory information on the applications page",
+    "Apply through the 'APPLY HERE' link on the applications page before 7 January 2027",
+    "Upload all mandatory documents; incomplete applications are not considered",
+    "Candidates may be called to an interview to attest English level"
+   ],
+   "official_application_url": "https://humanresponse.eu/applications1/",
+   "official_information_url": "https://humanresponse.eu/",
+   "source_url": "https://humanresponse.eu/applications1/",
+   "source_type": "Official",
+   "source_confidence": "HIGH",
+   "verification": "VERIFIED",
+   "sources": [
+    {
+     "label": "Applications",
+     "url": "https://humanresponse.eu/applications1/",
+     "type": "Official"
+    },
+    {
+     "label": "About (consortium partners)",
+     "url": "https://humanresponse.eu/about/",
+     "type": "Official"
+    },
+    {
+     "label": "Programme (study plan)",
+     "url": "https://humanresponse.eu/programme/",
+     "type": "Official"
+    },
+    {
+     "label": "Home",
+     "url": "https://humanresponse.eu/",
+     "type": "Official"
+    },
+    {
+     "label": "EACEA Erasmus Mundus Catalogue (programme listed)",
+     "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+     "type": "Institutional"
+    }
+   ],
+   "eligibility_for_me": "INSUFFICIENT INFORMATION",
+   "eligibility_reason": "The applications page states no nationality rule, so the DRC position is not settled. The Licence's ECTS equivalence, an accepted English test score (none recorded, mandatory unless exempt) and a valid passport (not recorded) are also unknown.",
+   "potential_issues": [
+    "An English test certificate (e.g. IELTS 6.5 or Duolingo 135) is needed before 7 January 2027 unless an exemption applies",
+    "Only 15 scholarships per edition",
+    "Travel, housing and visa costs for Portugal, Norway and Uganda come out of the EUR 1,400 monthly allowance, and payments start only after arrival, so the first flight and visa must be paid upfront",
+    "Schengen visas for Portugal and Norway would be needed",
+    "Professional experience counts for 20% of the score and the profile has under one year"
+   ],
+   "benefits": [
+    "Tuition waived and EUR 1,400 per month for scholarship holders",
+    "Courses in management, project management, logistics and evaluation in humanitarian action",
+    "Study in three countries, including a semester and internship in Uganda",
+    "Dissertation fieldwork with one of 23 associated partners (NGOs, ministries, universities)"
+   ],
+   "relevance": {
+    "academic": "Very High",
+    "career": "Very High",
+    "travel": "High",
+    "networking": "High",
+    "funding": "High",
+    "accessibility": "Medium",
+    "profile_fit": "High"
+   },
+   "relevance_reason": "The programme targets candidates from crisis-affected countries and trains managers of humanitarian programmes, matching the profile's logistics, programme-coordination and vaccination-campaign monitoring experience. Access depends mainly on getting an English test score in time.",
+   "travel_value": "High",
+   "career_value": "Very High",
+   "academic_value": "Very High",
+   "networking_value": "High",
+   "visa": {
+    "required": "Yes (Portugal and Norway; Uganda for semester 3)",
+    "support": "Unknown / Not specified"
+   },
+   "upfront_cost_risk": "English test fee; first flight and visa costs before the allowance starts on arrival",
+   "action": "Book an accepted English test now (Duolingo or IELTS) so the result arrives before 7 January 2027, then apply through humanresponse.eu with the statement of purpose and two recommendation letters.",
+   "last_verified": "2026-10-26",
+   "date_discovered": "2026-10-26",
+   "notes": "Programme listed in the EACEA Erasmus Mundus Catalogue as 'Coordinated Humanitarian Response, Health and Displacement'. The home page states '7 universities (3 from Europe and 4 from Africa)' and '100 vacancies in 4 editions'. The applications page gives the summer-school intake date as '3 june 2028' for this edition.",
+   "match_keywords": [
+    "human response",
+    "coordinated humanitarian response, health and displacement",
+    "humanitarian response, health and displacement",
+    "humanresponse"
+   ],
+   "evidence": {
+    "criteria": [
+     {
+      "criterion": "nationality",
+      "requirement": "No nationality restriction found on the applications page.",
+      "applicant": "Nationality: Democratic Republic of the Congo.",
+      "assessment": "NOT STATED"
+     },
+     {
+      "criterion": "education",
+      "requirement": "A bachelor's degree of 180 ECTS.",
+      "applicant": "Bachelor's (Licence) in Business Administration, 2024; ECTS equivalence not recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "whether the Licence is recognised as 180 ECTS",
+      "quote": "Only candidates with a Bachelor degree (180 ECTS) can be admitted.",
+      "page": "https://humanresponse.eu/applications1/"
+     },
+     {
+      "criterion": "language_certificate",
+      "requirement": "English proficiency test certificate is mandatory unless exempt.",
+      "applicant": "No IELTS, TOEFL or similar score recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "an accepted English test score, or proof the bachelor's was taught entirely in English",
+      "quote": "Proof of English proficiency is mandatory.",
+      "page": "https://humanresponse.eu/applications1/"
+     },
+     {
+      "criterion": "passport",
+      "requirement": "A valid passport must be uploaded.",
+      "applicant": "Passport not recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "whether a valid passport is held",
+      "quote": "Valid Passport",
+      "page": "https://humanresponse.eu/applications1/"
+     }
+    ],
+    "funding": [
+     {
+      "item": "daily_allowance",
+      "arrangement": "Covered through an allowance",
+      "amount": "1400",
+      "currency": "EUR",
+      "conditions": "per month, no additional payments",
+      "quote": "Each student will be allocated 1400 Euros per month. No additional payments are made .",
+      "page": "https://humanresponse.eu/applications1/"
+     },
+     {
+      "item": "tuition",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "scholarship holders",
+      "quote": "Students with scholarship do not pay fees.",
+      "page": "https://humanresponse.eu/applications1/"
+     },
+     {
+      "item": "insurance",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "24 months",
+      "quote": "24 months insurance is provided to all students.",
+      "page": "https://humanresponse.eu/applications1/"
+     },
+     {
+      "item": "visa_fees",
+      "arrangement": "Not covered",
+      "amount": "",
+      "currency": "",
+      "conditions": "listed as a typical student cost; visa application is the student's responsibility",
+      "quote": "Applying for VISA is a student’s responsibility exclusively .",
+      "page": "https://humanresponse.eu/applications1/"
+     }
+    ],
+    "out_of_pocket": "Travel, housing and visa costs are listed as typical student costs paid from the monthly allowance; no amounts are confirmed.",
+    "cycles": [
+     {
+      "cycle": "2027/2029",
+      "state": "CONFIRMED CURRENT CYCLE",
+      "opens_on": "",
+      "deadline": "2027-01-07",
+      "quote": "Scholarship round of Applications end 7 January 2027",
+      "page": "https://humanresponse.eu/applications1/"
+     }
+    ]
+   }
+  },
+  "mastercard-foundation-associates-program": {
+   "id": "mastercard-foundation-associates-program",
+   "title": "Mastercard Foundation Associates Program (12-month paid work placements across Africa)",
+   "organization": "Mastercard Foundation, with partner organisations (Talenteum for remote roles; Talent2Africa for Francophone Africa; Youth Employment Service; LEAP Africa and others)",
+   "overview": "A 12-month paid internship placement for young Africans after graduation, with employability training and mentorship, run through partner platforms by region. The official page says applications are open to Mastercard Foundation alumni and young people across Africa, who apply for roles in their country of residence or for remote roles; the Francophone Africa route is marked closed.",
+   "category": [
+    "Internship"
+   ],
+   "subcategory": [
+    "Paid placement",
+    "Career transition"
+   ],
+   "education_levels": [
+    "Open to all"
+   ],
+   "country": "Multiple countries (Africa)",
+   "city": "Unknown / Not specified",
+   "region": "Africa",
+   "continent": "Africa",
+   "location_type": "Hybrid",
+   "delivery_mode": "Hybrid",
+   "program_dates": "12-month placements; roles are posted on an ongoing basis",
+   "application_deadline": "",
+   "deadline_utc": "",
+   "deadline_text": "No closing date on the official page: 'Roles will be posted on an ongoing basis.' The Francophone Africa route shows 'Closed for Applications'.",
+   "deadline_timezone": "Unknown / Not specified",
+   "opens_on": "",
+   "open_now": true,
+   "rolling": true,
+   "recurring": true,
+   "expected_next_cycle": "",
+   "last_cycle_deadline": "",
+   "status": "ROLLING",
+   "funding_type": "Funding Unclear",
+   "funding_details": [
+    "Official page: 'A stipend is provided for the duration of the internship.' No amount is stated on the page read (aggregators quote about USD 300 a month, which varies by location)",
+    "No travel, relocation, visa or accommodation support is mentioned; remote roles need no relocation"
+   ],
+   "coverage": {
+    "tuition": "Not applicable",
+    "stipend": "Covered",
+    "flight": "Not specified",
+    "accommodation": "Not specified",
+    "meals": "Not specified",
+    "visa": "Not specified",
+    "insurance": "Not specified",
+    "local_transport": "Not specified"
+   },
+   "travel_funded": false,
+   "flight_funded": false,
+   "accommodation_funded": false,
+   "meals_funded": false,
+   "visa_funded": false,
+   "insurance_funded": false,
+   "local_transport_funded": false,
+   "participation_fee": "None mentioned on the pages read",
+   "stipend": "Provided for the 12 months; the amount is not stated on the official page",
+   "eligibility": [
+    "'Applications are open to Mastercard Foundation Alumni and young people across Africa'",
+    "Apply for roles based only in your country of residence, or for remote roles",
+    "Reported by secondary sources, not confirmed on the official page: ages 18 to 35 and 0 to 2 years of work experience"
+   ],
+   "nationality_requirements": [
+    "Young people across Africa; the DRC is not named on the page read"
+   ],
+   "age_requirement": "Not stated on the official page read (aggregators report 18 to 35)",
+   "education_requirement": "Post-graduation placement; the level is not stated on the page read",
+   "experience_requirement": "Not stated on the official page read (aggregators report 0 to 2 years)",
+   "language_requirement": "Unknown / Not specified",
+   "other_requirements": [],
+   "documents_required": [],
+   "application_process": [
+    "Choose the regional portal that matches your country of residence, or the remote-roles portal (Talenteum), from the official page",
+    "The Francophone Africa portal (Talent2Africa) shows 'Closed for Applications' on the official page; roles are posted on an ongoing basis"
+   ],
+   "official_application_url": "https://mastercardfdn.org/en/mastercard-foundation-associates-program-for-associates/",
+   "official_information_url": "https://mastercardfdn.org/en/mastercard-foundation-associates-program-for-associates/",
+   "source_url": "https://mastercardfdn.org/en/mastercard-foundation-associates-program-for-associates/",
+   "source_type": "Official",
+   "source_confidence": "MEDIUM",
+   "verification": "PARTIALLY VERIFIED",
+   "sources": [
+    {
+     "label": "Mastercard Foundation: Associates Program for Associates (how to apply, where to apply, stipend, Francophone route closed)",
+     "url": "https://mastercardfdn.org/en/mastercard-foundation-associates-program-for-associates/",
+     "type": "Official"
+    },
+    {
+     "label": "Mastercard Foundation: Associates Program overview (12-month paid placements, 22 countries)",
+     "url": "https://mastercardfdn.org/en/what-we-do/our-programs/mastercard-foundation-associates-program/",
+     "type": "Official"
+    },
+    {
+     "label": "LEAP Africa: Associates Program portal page (partner portals by region)",
+     "url": "https://leapafrica.org/mfassociate/",
+     "type": "Institutional"
+    },
+    {
+     "label": "Talent2Africa home page ('Partenaire Mastercard Foundation'; RD Congo appears among countries with candidate activity)",
+     "url": "https://www.talent2africa.com/",
+     "type": "Institutional"
+    }
+   ],
+   "eligibility_for_me": "INSUFFICIENT INFORMATION",
+   "eligibility_reason": "The official page says applications are open to young people across Africa and to apply for roles in the country of residence or remote roles; it does not name the DRC, and it is not confirmed that a DRC-based or remote role is open to a DRC resident.",
+   "potential_issues": [
+    "The Francophone Africa route (Talent2Africa) is marked 'Closed for Applications' on the official page",
+    "Age and experience rules and the stipend amount come from secondary sources only; the official FAQ could not be reached",
+    "The DRC is not named on the pages read; applicants must apply for roles in their country of residence or remote roles",
+    "The placement is an internship stipend, not a scholarship: no relocation support is mentioned"
+   ],
+   "benefits": [
+    "12 months of paid work experience",
+    "Employability training, mentorship and career transition support"
+   ],
+   "relevance": {
+    "academic": "Low",
+    "career": "High",
+    "travel": "Low",
+    "networking": "Medium",
+    "funding": "Medium",
+    "accessibility": "Medium",
+    "profile_fit": "Medium"
+   },
+   "relevance_reason": "A paid year of work experience would fill the gap that blocks several scholarships in this database (two years of experience), but DRC access and the stipend amount are unconfirmed.",
+   "travel_value": "Low",
+   "career_value": "High",
+   "academic_value": "Low",
+   "networking_value": "Medium",
+   "visa": {
+    "required": "Not applicable for remote roles; unknown for in-country roles elsewhere",
+    "support": "Unknown / Not specified"
+   },
+   "upfront_cost_risk": "Low: no fee mentioned; use only the official partner portals",
+   "action": "Open the official page and the remote-roles portal (Talenteum) to see whether DRC residents can apply, and re-check the Francophone Africa route (Talent2Africa), which shows closed today. A paid year of experience would also count towards the two-year work rules of several scholarships.",
+   "last_verified": "2026-11-09",
+   "date_discovered": "2026-11-02",
+   "notes": "Found through a web search on 2 November 2026; the official Mastercard Foundation pages were read. The Associates programme page lists these partners: Youth Employment Service, Shortlist Futures, Talent 2 Africa, Talenteum, Light for the World, LifeHikes, Leap Africa, KPMG and Coburwas International Youth Organisation to Transform Africa. 9 November 2026: official page re-read; roles still posted on an ongoing basis and the Francophone Africa route still 'Closed for Applications'.",
+   "match_keywords": [
+    "mastercard foundation associates",
+    "associates program",
+    "associates programme"
+   ],
+   "evidence": {
+    "criteria": [
+     {
+      "criterion": "nationality",
+      "requirement": "Open to young people across Africa; no country list on the page",
+      "applicant": "Nationality recorded: Democratic Republic of the Congo.",
+      "assessment": "UNKNOWN",
+      "missing": "A sentence or list naming the DRC (or all African nationalities) for the roles open to a DRC resident",
+      "quote": "Applications are currently open to Mastercard Foundation Alumni and young people across Africa .",
+      "page": "https://mastercardfdn.org/en/mastercard-foundation-associates-program-for-associates/"
+     },
+     {
+      "criterion": "residence",
+      "requirement": "Apply only for roles based in the applicant's country of residence, or for remote roles",
+      "applicant": "Resident in the Democratic Republic of the Congo.",
+      "assessment": "UNKNOWN",
+      "missing": "Whether any role based in the DRC, or any remote role open to DRC residents, is currently posted",
+      "quote": "Please apply for roles based only in your country of residence or remote roles.",
+      "page": "https://mastercardfdn.org/en/mastercard-foundation-associates-program-for-associates/"
+     }
+    ],
+    "funding": [
+     {
+      "item": "daily_allowance",
+      "arrangement": "Covered through an allowance",
+      "amount": "",
+      "currency": "",
+      "conditions": "Stipend for the duration of the internship; no amount stated on this page",
+      "quote": "A stipend is provided for the duration of the internship.",
+      "page": "https://mastercardfdn.org/en/mastercard-foundation-associates-program-for-associates/"
+     }
+    ],
+    "out_of_pocket": "Unknown / Not specified",
+    "cycles": []
+   }
+  }
+ },
+ "findings": {
+  "humanresponse-erasmus-mundus-humanitarian-2027": [
+   {
+    "severity": "review",
+    "rule": "not-re-read-today",
+    "message": "last_verified is 2026-10-26: was this page read in this cycle?"
+   },
+   {
+    "severity": "note",
+    "rule": "lowered:eligibility_for_me",
+    "message": "eligibility_for_me: POSSIBLY ELIGIBLE -> INSUFFICIENT INFORMATION"
+   }
+  ],
+  "mastercard-foundation-associates-program": [
+   {
+    "severity": "review",
+    "rule": "not-re-read-today",
+    "message": "last_verified is 2026-11-09: was this page read in this cycle?"
+   },
+   {
+    "severity": "note",
+    "rule": "lowered:eligibility_for_me",
+    "message": "eligibility_for_me: POSSIBLY ELIGIBLE -> INSUFFICIENT INFORMATION"
+   }
+  ]
+ },
+ "lead_exclusions": [
+  {
+   "lead_id": "8a6193dc7b44",
+   "outcome": "EXCLUDED - CONFIRMED INELIGIBLE",
+   "page": "https://beittrust.org.uk/scholarships/",
+   "reason": "The organiser's page states under Eligibility Requirements: \"Are nationals of Zambia, Zimbabwe, or Malawi.\" The profile is a DRC national. Window: opens 1 December 2026, closes 12 February 2027.",
+   "lead_title": "The Beit Trust Postgraduate Scholarships 2027/2028 for study in South Africa & the United Kingdom (Fully Funded)",
+   "lead_url": "https://www.opportunitiesforafricans.com/beit-trust-postgraduate-scholarships-2027-2028/"
+  },
+  {
+   "lead_id": "1aa877064f32",
+   "outcome": "EXCLUDED - CONFIRMED INELIGIBLE",
+   "page": "https://www.wbi.be/fr/actualites/stage-wbi-cherche-candidates-stage-commission-europeenne",
+   "reason": "The organiser's page states: \"Le.la candidat.e doit être résident.e belge.\" The profile is a DRC resident.",
+   "lead_title": "Stage | WBI cherche des candidat.e.s pour un stage à la Commission européenne",
+   "lead_url": "https://www.wbi.be/fr/actualites/stage-wbi-cherche-candidates-stage-commission-europeenne"
+  },
+  {
+   "lead_id": "54b9fc8ffbcd",
+   "outcome": "REJECTED - NOT A LEGITIMATE OPPORTUNITY",
+   "reason": "The page is a news item about an award to a network member, not a call for applications. 'NGN member Emmanuel Adegboye has received the Early-Stage Investor of the Year Award at the 2026 Africa Early Stage Investor Summit (AESIS)'. Related finding: the Ibrahim Leadership Fellowships need a master's and 7 years of experience (see notes).",
+   "page": "https://mo.ibrahim.foundation/news/2026/ngn-member-emmanuel-adegboye-named-early-stage-investor-year-aesis-2026",
+   "lead_title": "1 December 2026 NGN member Emmanuel Adegboye named Early-Stage Investor of the Year at AESIS 2026",
+   "lead_url": "https://mo.ibrahim.foundation/news/2026/ngn-member-emmanuel-adegboye-named-early-stage-investor-year-aesis-2026"
+  },
+  {
+   "lead_id": "90fa5671da3c",
+   "outcome": "EXCLUDED - CONFIRMED INELIGIBLE",
+   "reason": "ESA page: 'As long as you are a citizen of an ESA Member State , Associate Member State or Cooperating State and are a student, preferably in your final or second-to-last year of a university course at Master’s level, you are eligible to apply for the ESA Internship Programme.' The profile is DRC national and not recorded as enrolled.",
+   "page": "https://www.esa.int/articles/careers/careers/student-internships-frequently-asked-questions",
+   "lead_title": "ESA Student Internship Programme 2027: Apply for Paid International Space Sector Internship Opportunities Across Science, Engineering, IT, Business and More",
+   "lead_url": "https://opportunitiesforyouth.org/2026/11/19/esa-student-internship-programme-2027-apply-for-paid-international-space-sector-internship-opportunities-across-science-engineering-it-business-and-more/"
+  },
+  {
+   "lead_id": "a7090d23bbc0",
+   "outcome": "EXCLUDED - CONFIRMED INELIGIBLE",
+   "reason": "Skoll Centre FAQ: 'candidates must have a minimum of three years of experience building and leading a social venture, with demonstrated evidence of significant social impact.' The profile records under one year of internships and no business.",
+   "page": "https://www.skollcentre.org/scholarship-faqs",
+   "lead_title": "Skoll Scholarship 2027–2028 at the University of Oxford: MBA Scholarship for Social Entrepreneurs, Innovators and Global Changemakers",
+   "lead_url": "https://opportunitiesforyouth.org/2026/11/23/the-skoll-scholarship-empowering-social-entrepreneurs-to-lead-change-at-oxford/"
+  }
+ ]
+}
