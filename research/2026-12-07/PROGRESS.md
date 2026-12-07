@@ -96,3 +96,7 @@ December 2026, so the monthly audit (`Audit 2026-12`) is due after the final res
 - Report `reports/2026-12-07-research.md`, final commit `Research cycle 2026-12-07`.
 - Audit: check A1/A2 items decided without opening the page, merge into `reports/audit-2026-12-verdicts.json`,
   `audit.py record --month 2026-12`, commit `Audit 2026-12`, then COMPLETE.md.
+- 14:50 Report `reports/2026-12-07-research.md` written; final research commit `Research cycle 2026-12-07`.
+## Next
+- Monthly audit: re-check the A1/A2 items decided without opening the page, merge into
+  `reports/audit-2026-12-verdicts.json`, `audit.py record --month 2026-12`, commit `Audit 2026-12`, then COMPLETE.md.
