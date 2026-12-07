@@ -32,6 +32,10 @@ December 2026, so the monthly audit (`Audit 2026-12`) is due after the final res
   not re-readable: raisina (404), afox (403 to both readers), fao job page (JS only). east-africa-biodesign: official page
   still shows the 2025 cycle (no patch).
 
+- Scout A returned 07:58: 1 new record (mozilla-foundation-fellowship-2027-2028), evidence patches fortis-fellowship-2027 and
+  kectil-program-2027, 9 lead outcomes (3 leads left without outcome: Tsinghua Amgen, RC Trust, Summer Programs in Europe).
+- Scout C started 07:47.
+
 ## Next
-- Scout A running; scout C next; then D, E. Finish re-verification (gates, isoc, maastricht, mcf-cambridge, eiffel,
+- Scout C running; scout D next; then D, E. Finish re-verification (gates, isoc, maastricht, mcf-cambridge, eiffel,
   MWF, YALI, UN YPP, orange corners, stipendium hungaricum) and write scouts/orchestrator.json.

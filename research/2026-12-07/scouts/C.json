@@ -1,0 +1,105 @@
+{
+ "channel": "C",
+ "records": [
+  {
+   "id": "humanresponse-erasmus-mundus-humanitarian-2027",
+   "evidence": {
+    "criteria": [
+     {
+      "criterion": "nationality",
+      "requirement": "No nationality restriction found on the applications page.",
+      "applicant": "Nationality: Democratic Republic of the Congo.",
+      "assessment": "NOT STATED"
+     },
+     {
+      "criterion": "education",
+      "requirement": "A bachelor's degree of 180 ECTS.",
+      "applicant": "Bachelor's (Licence) in Business Administration, 2024; ECTS equivalence not recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "whether the Licence is recognised as 180 ECTS",
+      "quote": "Only candidates with a Bachelor degree (180 ECTS) can be admitted.",
+      "page": "https://humanresponse.eu/applications1/"
+     },
+     {
+      "criterion": "language_certificate",
+      "requirement": "English proficiency test certificate is mandatory unless exempt.",
+      "applicant": "No IELTS, TOEFL or similar score recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "an accepted English test score, or proof the bachelor's was taught entirely in English",
+      "quote": "Proof of English proficiency is mandatory.",
+      "page": "https://humanresponse.eu/applications1/"
+     },
+     {
+      "criterion": "passport",
+      "requirement": "A valid passport must be uploaded.",
+      "applicant": "Passport not recorded.",
+      "assessment": "UNKNOWN",
+      "missing": "whether a valid passport is held",
+      "quote": "Valid Passport",
+      "page": "https://humanresponse.eu/applications1/"
+     }
+    ],
+    "funding": [
+     {
+      "item": "daily_allowance",
+      "arrangement": "Covered through an allowance",
+      "amount": "1400",
+      "currency": "EUR",
+      "conditions": "per month, no additional payments",
+      "quote": "Each student will be allocated 1400 Euros per month. No additional payments are made .",
+      "page": "https://humanresponse.eu/applications1/"
+     },
+     {
+      "item": "tuition",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "scholarship holders",
+      "quote": "Students with scholarship do not pay fees.",
+      "page": "https://humanresponse.eu/applications1/"
+     },
+     {
+      "item": "insurance",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "24 months",
+      "quote": "24 months insurance is provided to all students.",
+      "page": "https://humanresponse.eu/applications1/"
+     },
+     {
+      "item": "visa_fees",
+      "arrangement": "Not covered",
+      "amount": "",
+      "currency": "",
+      "conditions": "listed as a typical student cost; visa application is the student's responsibility",
+      "quote": "Applying for VISA is a student’s responsibility exclusively .",
+      "page": "https://humanresponse.eu/applications1/"
+     }
+    ],
+    "out_of_pocket": "Travel, housing and visa costs are listed as typical student costs paid from the monthly allowance; no amounts are confirmed.",
+    "cycles": [
+     {
+      "cycle": "2027/2029",
+      "state": "CONFIRMED CURRENT CYCLE",
+      "opens_on": "",
+      "deadline": "2027-01-07",
+      "quote": "Scholarship round of Applications end 7 January 2027",
+      "page": "https://humanresponse.eu/applications1/"
+     }
+    ]
+   }
+  }
+ ],
+ "lead_outcomes": [
+  {
+   "lead_id": "8a6193dc7b44",
+   "outcome": "EXCLUDED - CONFIRMED INELIGIBLE",
+   "page": "https://beittrust.org.uk/scholarships/",
+   "reason": "The organiser's page states under Eligibility Requirements: \"Are nationals of Zambia, Zimbabwe, or Malawi.\" The profile is a DRC national. Window: opens 1 December 2026, closes 12 February 2027."
+  }
+ ],
+ "blocked": [],
+ "source_proposals": [],
+ "notes": ""
+}
