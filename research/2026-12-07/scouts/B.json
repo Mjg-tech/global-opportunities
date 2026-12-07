@@ -1,0 +1,58 @@
+{
+ "channel": "B",
+ "records": [],
+ "lead_outcomes": [
+  {
+   "lead_id": "6a028a9d1d33",
+   "outcome": "EXCLUDED - CONFIRMED INELIGIBLE",
+   "reason": "Organiser's page states: \"We require all applicants for our UK Summer Institutes Programme to be U.S. citizens.\" The applicant is a DRC national.",
+   "page": "https://fulbright.org.uk/our-programmes/undergraduate-and-pre-university-programmes/uk-summer-institutes/"
+  },
+  {
+   "lead_id": "f22d8bda4926",
+   "outcome": "EXCLUDED - CONFIRMED INELIGIBLE",
+   "reason": "Oxford Blavatnik School of Government funding page states for this award: \"Eligibility : Those ordinarily resident in South Africa will be considered.\" The applicant resides in the DRC.",
+   "page": "https://www.bsg.ox.ac.uk/study/mpp/mpp-fees-and-funding"
+  },
+  {
+   "lead_id": "7eac4a79c03d",
+   "outcome": "VERIFICATION REQUIRED"
+  },
+  {
+   "lead_id": "05b4f59ac961",
+   "outcome": "VERIFICATION REQUIRED"
+  },
+  {
+   "lead_id": "86b033db176d",
+   "outcome": "VERIFICATION REQUIRED"
+  },
+  {
+   "lead_id": "3cefe146c14e",
+   "outcome": "UNDER REVIEW"
+  }
+ ],
+ "blocked": [
+  {
+   "url": "https://www.daad.de/en/studying-in-germany/scholarships/daad-funding-programmes/helmut-schmidt-programme/",
+   "what": "HTTP 403 to the gate reader; WebFetch safety check rate-limited, so unread today"
+  },
+  {
+   "url": "https://www.daad.de/en/information-services-for-higher-education-institutions/further-information-on-daad-programmes/in-countryin-region-programme-in-developing-countries/",
+   "what": "HTTP 403 to the gate reader; WebFetch safety check rate-limited"
+  },
+  {
+   "url": "https://www.rdc.emb-japan.go.jp/itpr_fr/00_000001.html",
+   "what": "HTTP 403 to automated readers"
+  },
+  {
+   "url": "https://www.mfa.gr/missionsabroad/fr/congo-fr/news/",
+   "what": "HTTP 403 to automated readers (Greek embassy Kinshasa scholarship notices; search snippet showed a 2026-2027 call with deadline 27 July 2026, past)"
+  },
+  {
+   "url": "https://opportunitiesforyouth.org/2026/11/23/fulbright-teacher-exchanges-2027-2028-global-professional-development-opportunities-for-educators-and-school-leaders/",
+   "what": "HTTP 403 to automated readers (aggregator)"
+  }
+ ],
+ "source_proposals": [],
+ "notes": "No new records: nothing found that was open, official and checkable today. All 8 search phrases run. Lead 7eac4a79c03d (US roundup, aggregator), 05b4f59ac961 (Fulbright Teacher Exchanges, aggregator unreadable; teacher programmes need teaching experience the profile lacks, unconfirmed), 86b033db176d (private firm training in N'Djamena, fee not read) and 3cefe146c14e (YALI category archive page, not a call) were not resolved. EEAS Kinshasa page (open_in_browser) read via the gate reader: only a Vacancies heading and a general statement, no open scholarship/internship call visible. Evidence backlog: no evidence blocks written. Mauritius: the HTML MASS page lists only document titles; eligibility and funding text is only in PDFs the gate cannot read, so no quotable HTML page exists. DAAD In-Country/In-Region and Helmut-Schmidt pages return 403 to the gate reader and WebFetch was rate-limited, so unread. Seen in search only (not opened as official pages, not recorded): CAPES Move Africa (Brazil, sandwich master's/PhD for students enrolled; official news agenciagov.ebc.com.br 2026-05-25 states 2,600 bursaries with monthly allowance, travel, installation and health insurance, no call dates yet; worth a watch), Chile Nelson Mandela 2027 scholarship (agci.cl PDF not readable as text), Czech Government Scholarships 2027/28 (msmt.gov.cz: applications closed 30 Sep 2026). Chinese Government Scholarship (stored id chinese-government-scholarship-2027-2028): Kinshasa embassy page lists no CGS notice today; Indonesian embassy notice still the only one found. Reserved-id note: none."
+}

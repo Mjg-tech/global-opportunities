@@ -20,5 +20,18 @@ December 2026, so the monthly audit (`Audit 2026-12`) is due after the final res
 - At most two subagents at a time. Scouts on the lighter model; judges on the full model, split in parts
   (`judge/verdicts-<part>.json`, merged into `judge/verdicts.json`).
 
+- Scouts A and B started 07:20 UTC (sonnet). Scout B returned 07:45: no records; 6 lead outcomes (2 exclusions with
+  quotes: Fulbright UK Summer Institutes, FirstRand Blavatnik), evidence backlog skipped (PDF-only / 403 pages).
+- Orchestrator re-verification notes so far (pages re-read today with the gate's reader):
+  unchanged -> last_verified only: african-union-commission-internship-programme, african-union-youth-volunteer-corps,
+  eu-delegation-drc-subsidised-internship, noha-erasmus-mundus-humanitarian-action-2027, pan-african-university-scholarships,
+  sciences-po-emile-boutmy-masters-2027, turkiye-burslari-2027, auc-african-graduate-fellowship-2027,
+  french-african-foundation-young-leaders, ned-hurford-youth-fellows-2027 (deadline today, page unchanged).
+  closed, wording changed: jim-leech (page: 'Applications for 2027 cohort are closed'), mcw-global (title now 'APPLICATIONS
+  ARE CLOSED!'), obama-foundation-leaders ('Applications for the 2028-2029 Leaders Africa Program will open in Fall 2027').
+  not re-readable: raisina (404), afox (403 to both readers), fao job page (JS only). east-africa-biodesign: official page
+  still shows the 2025 cycle (no patch).
+
 ## Next
-- Scouts A and B, orchestrator re-verification (steps 2-3) in parallel.
+- Scout A running; scout C next; then D, E. Finish re-verification (gates, isoc, maastricht, mcf-cambridge, eiffel,
+  MWF, YALI, UN YPP, orange corners, stipendium hungaricum) and write scouts/orchestrator.json.

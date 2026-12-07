@@ -1,0 +1,128 @@
+{
+ "channel": "A",
+ "records": [
+  {
+   "id": "fortis-fellowship-2027",
+   "evidence": {
+    "criteria": [
+     {
+      "criterion": "nationality",
+      "requirement": "Open to applicants worldwide",
+      "applicant": "DRC national",
+      "assessment": "MET",
+      "quote": "We're open to applicants everywhere and expect this class to span many regions.",
+      "page": "https://fortissociety.org/fellowship"
+     },
+     {
+      "criterion": "education",
+      "requirement": "No degree required",
+      "applicant": "Licence in Business Administration (2024)",
+      "assessment": "MET",
+      "quote": "No. There is no education requirement.",
+      "page": "https://fortissociety.org/fellowship"
+     },
+     {
+      "criterion": "other",
+      "requirement": "Humble beginnings: low-income background and first in the family on the path",
+      "applicant": "Family background is not recorded in the profile",
+      "assessment": "UNKNOWN",
+      "missing": "applicant's family income background and whether first in family on this path",
+      "quote": "Anyone from humble beginnings with the ambition to have a significant, positive impact can apply.",
+      "page": "https://fortissociety.org/fellowship"
+     }
+    ],
+    "funding": [
+     {
+      "item": "other_support",
+      "arrangement": "Paid directly by organiser",
+      "amount": "",
+      "currency": "",
+      "conditions": "Cohort programming and the Summit are funded for fellows; the page does not itemise airfare, accommodation or visa",
+      "quote": "Cohort programming and the Summit are funded for fellows.",
+      "page": "https://fortissociety.org/fellowship"
+     },
+     {
+      "item": "participation_fee",
+      "arrangement": "Not covered",
+      "amount": "",
+      "currency": "",
+      "conditions": "No cost to apply or to take part",
+      "quote": "Nothing to apply, and nothing for the fellowship. Your cohort days and the Summit are funded.",
+      "page": "https://fortissociety.org/fellowship"
+     }
+    ],
+    "out_of_pocket": "Unknown; travel to Medellin is not itemised on the page.",
+    "cycles": [
+     {
+      "cycle": "2027 cohort",
+      "state": "HISTORICAL CYCLE",
+      "opens_on": "",
+      "deadline": "2026-11-08",
+      "quote": "Applications close November 8th. Shortlisted candidates are invited to interview in November and December.",
+      "page": "https://fortissociety.org/fellowship"
+     }
+    ]
+   }
+  },
+  {
+   "id": "kectil-program-2027",
+   "evidence": {
+    "criteria": [
+     {
+      "criterion": "nationality",
+      "requirement": "Residents of least developed and developing countries; no country list on the page",
+      "applicant": "DRC resident",
+      "assessment": "UNKNOWN",
+      "missing": "page does not name the DRC as eligible; DRC would need to be read as a developing country",
+      "quote": "Applicants live in least developed and developing countries and intend to serve their communities and countries.",
+      "page": "https://kectil.com/program/who-can-apply"
+     },
+     {
+      "criterion": "age",
+      "requirement": "Aged 17 to 26",
+      "applicant": "Recorded only as under 30.",
+      "assessment": "UNKNOWN",
+      "missing": "exact age (26 or under?)",
+      "quote": "High-potential youth aged 17–26 who have demonstrated a talent and passion for leadership, scholarship, or innovation.",
+      "page": "https://kectil.com/program/who-can-apply"
+     },
+     {
+      "criterion": "language",
+      "requirement": "Proficient in English",
+      "applicant": "English listed among languages; no test recorded",
+      "assessment": "UNKNOWN",
+      "missing": "English proficiency level",
+      "quote": "The program year is in English. Applicants must be proficient in English to join webcasts, write, and collaborate.",
+      "page": "https://kectil.com/program/who-can-apply"
+     }
+    ],
+    "funding": [
+     {
+      "item": "participation_fee",
+      "arrangement": "Not covered",
+      "amount": "",
+      "currency": "",
+      "conditions": "Free to accepted applicants; web-based programme, no travel",
+      "quote": "The 2027 Program is provided free to accepted applicants.",
+      "page": "https://kectil.com/"
+     }
+    ],
+    "out_of_pocket": "None stated; a computer and internet access are required.",
+    "cycles": [
+     {
+      "cycle": "2027",
+      "state": "HISTORICAL CYCLE",
+      "opens_on": "",
+      "deadline": "",
+      "quote": "The 2027 application portal is closed",
+      "page": "https://kectil.com/apply"
+     }
+    ]
+   }
+  }
+ ],
+ "lead_outcomes": [],
+ "blocked": [],
+ "source_proposals": [],
+ "notes": ""
+}
