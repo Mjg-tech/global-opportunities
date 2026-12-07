@@ -85,6 +85,23 @@
     ],
     "cycles": []
    }
+  },
+  {
+   "id": "internet-society-fellowship-2027",
+   "deadline_text": "'To become eligible to apply for the fellowship program, participants must enroll in the required Pre-Fellowship Training modules before 22 November 2026.' Once the modules are completed the application link is emailed within 24 hours. 'The application process operates on a rolling basis. Eligible participants may submit their application as soon as they receive the application link and no later than 18 December 2026.' The Applicant Journey shows enrolment 'Opens 23 September 2026' and completion of the training 'By 18 December 2026'. Enrolment closed on 22 November 2026, so only participants already enrolled can still apply.",
+   "program_dates": "Review and Notification: 'Review, ranking, and shortlist checks.' 21 December 2026 - 19 February 2027. Selected fellows: kick-off (1.5-hour onboarding call) 24 February 2027; leadership sessions 1 March - 28 May 2027; project execution 1 June - 30 November 2027; reporting and graduation 29 November - 13 December 2027.",
+   "action": "Enrolment in the pre-fellowship training closed on 22 November 2026. If you enrolled before then, finish the modules and submit the application from the emailed link no later than 18 December 2026, and check that your passport will be valid for travel in 2027. If you did not enrol, this cycle is closed to you: watch the page for the next enrolment window (this cycle's opened on 23 September 2026).",
+   "eligibility_reason": "Only participants who enrolled in the free pre-fellowship training before 22 November 2026 and complete it can apply; the profile does not record such an enrolment. The page also requires a valid passport (six months beyond fellowship travel) and a high level of written and spoken English; the profile lists English without a level or test and does not record a passport.",
+   "potential_issues": [
+    "Enrolment in the pre-fellowship training closed on 22 November 2026: only participants who enrolled before then can finish the modules and apply, no later than 18 December 2026",
+    "A concrete Internet-related project is needed",
+    "The subject is far from the recorded experience",
+    "A passport valid six months beyond 2027 travel is required and is not recorded",
+    "The USD 5,000 project stipend pays direct project costs only, not personal compensation (FAQ)",
+    "'Travel support' to an Internet event is not itemised: flight, accommodation and visa costs are not specified"
+   ],
+   "notes": "9 November 2026 (source_changed flag): page re-read. It now says participants must 'enroll' (not complete) before 22 November 2026, adds a 'By 22 December 2026' date in one graphic, moves the kick-off to 24 February 2027 in the selected-fellows section, and lists a passport, four hours a week, reliable Internet and not being a current 2026 fellow among the requirements. Label lowered from LIKELY to POSSIBLY ELIGIBLE because the passport and English level are not recorded in the profile. 19 November 2026 (evidence backlog, scout A): page, FAQ and brochure re-read and every tracked field compared. The 'By 22 December 2026' graphic now reads 'By 18 December 2026', so deadline_text was updated. The FAQ says the USD 5,000 project stipend covers 'justified direct project costs' and is 'not designed to provide personal compensation', and 'Travel support' is not itemised on the page or in the brochure, so coverage.stipend and coverage.flight were lowered from Covered to Not specified and funding_type from Substantially Funded to Partially Funded. 7 December 2026 (orchestrator re-verification, corrected after the judge returned the first patch): page re-read. The 'Timeline' block with '18 December 2026 Fellowship applications close' and the 29 January and 22 February 2027 dates is gone; 'Review and Notification' now reads 21 December 2026 - 19 February 2027. The 18 December 2026 application limit, the 22 November 2026 enrolment limit, the requirements and the benefits are unchanged. deadline_text, program_dates, action, eligibility_reason and the first potential issue were rewritten to match.",
+   "last_verified": "2026-12-07"
   }
  ],
  "merged": {
@@ -438,6 +455,152 @@
     ],
     "cycles": []
    }
+  },
+  "internet-society-fellowship-2027": {
+   "id": "internet-society-fellowship-2027",
+   "title": "Internet Society Fellowship Program 2027",
+   "organization": "Internet Society",
+   "overview": "Structured fellowship combining training, mentorship and a funded project, plus travel support to attend a global or regional Internet event. Anyone who completes the free pre-fellowship training by 22 November 2026 receives the application link.",
+   "category": [
+    "Fellowship",
+    "Technology",
+    "Travel"
+   ],
+   "subcategory": [
+    "Internet policy",
+    "Project fellowship"
+   ],
+   "education_levels": [
+    "Open to all",
+    "Professional"
+   ],
+   "country": "Online, with travel to an Internet event",
+   "city": "Varies by event",
+   "region": "Global",
+   "continent": "Global",
+   "location_type": "Hybrid",
+   "delivery_mode": "Hybrid",
+   "program_dates": "Review and Notification: 'Review, ranking, and shortlist checks.' 21 December 2026 - 19 February 2027. Selected fellows: kick-off (1.5-hour onboarding call) 24 February 2027; leadership sessions 1 March - 28 May 2027; project execution 1 June - 30 November 2027; reporting and graduation 29 November - 13 December 2027.",
+   "application_deadline": "2026-12-18",
+   "deadline_utc": "",
+   "deadline_text": "'To become eligible to apply for the fellowship program, participants must enroll in the required Pre-Fellowship Training modules before 22 November 2026.' Once the modules are completed the application link is emailed within 24 hours. 'The application process operates on a rolling basis. Eligible participants may submit their application as soon as they receive the application link and no later than 18 December 2026.' The Applicant Journey shows enrolment 'Opens 23 September 2026' and completion of the training 'By 18 December 2026'. Enrolment closed on 22 November 2026, so only participants already enrolled can still apply.",
+   "deadline_timezone": "Unknown / Not specified",
+   "opens_on": "2026-09-23",
+   "open_now": false,
+   "rolling": false,
+   "recurring": true,
+   "expected_next_cycle": "",
+   "last_cycle_deadline": "",
+   "status": "CLOSING SOON",
+   "funding_type": "Partially Funded",
+   "funding_details": [
+    "A project stipend of up to USD 5,000 for justified direct project costs (for example workshop expenses, printing, local transport, minor equipment hire), subject to approval of the project budget; the FAQ says project stipends 'are not designed to provide personal compensation'",
+    "Travel support to attend a global or regional Internet event (for example IGF, AfPIF or the NDSS Symposium); the page and the brochure do not say what it pays (flight, accommodation, visa)",
+    "A dedicated mentor and expert sessions",
+    "Benefits apply only to applicants offered a place; enrolling in the Pre-Fellowship Training does not by itself give access to them"
+   ],
+   "coverage": {
+    "tuition": "Not specified",
+    "stipend": "Not specified",
+    "flight": "Not specified",
+    "accommodation": "Not specified",
+    "meals": "Not specified",
+    "visa": "Not specified",
+    "insurance": "Not specified",
+    "local_transport": "Not specified"
+   },
+   "travel_funded": false,
+   "flight_funded": false,
+   "accommodation_funded": false,
+   "meals_funded": false,
+   "visa_funded": false,
+   "insurance_funded": false,
+   "local_transport_funded": false,
+   "participation_fee": "Unknown / Not specified",
+   "stipend": "No personal stipend is stated; a project stipend of up to USD 5,000 for direct project costs, subject to budget approval",
+   "eligibility": [
+    "Enrol in the required Pre-Fellowship Training before 22 November 2026 and complete it before applying",
+    "Choose a track and sub-track: Internet Policy and Mobilization, Internet Connectivity, or Internet Safety and Security",
+    "High level of reading, speaking and writing skills in English",
+    "Reliable Internet access and equipment to join virtual sessions",
+    "At least four hours a week, with weekly sessions, during the 10-month programme",
+    "A valid passport that remains valid for at least six months beyond anticipated fellowship-related travel dates",
+    "Not currently taking part in a 2026 Internet Society fellowship"
+   ],
+   "nationality_requirements": [
+    "No nationality restriction stated on the page read"
+   ],
+   "age_requirement": "Unknown / Not specified",
+   "education_requirement": "Unknown / Not specified",
+   "experience_requirement": "Unknown / Not specified",
+   "language_requirement": "English",
+   "other_requirements": [],
+   "documents_required": [],
+   "application_process": [
+    "By 22 November 2026: enrol in the self-paced pre-fellowship training (short form, choose a track and sub-track)",
+    "Complete the modules; the application link is emailed within 24 hours",
+    "Apply no later than 18 December 2026 (rolling review)",
+    "Review and selection 21 December 2026 - 29 January 2027; kick-off 24 February 2027 for selected fellows"
+   ],
+   "official_application_url": "https://www.internetsociety.org/fellowship/",
+   "official_information_url": "https://www.internetsociety.org/fellowship/",
+   "source_url": "https://www.internetsociety.org/fellowship/",
+   "source_type": "Official",
+   "source_confidence": "HIGH",
+   "verification": "VERIFIED",
+   "sources": [
+    {
+     "label": "Internet Society Fellowship Program",
+     "url": "https://www.internetsociety.org/fellowship/",
+     "type": "Official"
+    },
+    {
+     "label": "Internet Society Fellowship Program: FAQ (project stipend rules)",
+     "url": "https://www.internetsociety.org/fellowship/faq/",
+     "type": "Official"
+    }
+   ],
+   "eligibility_for_me": "POSSIBLY ELIGIBLE",
+   "eligibility_reason": "Only participants who enrolled in the free pre-fellowship training before 22 November 2026 and complete it can apply; the profile does not record such an enrolment. The page also requires a valid passport (six months beyond fellowship travel) and a high level of written and spoken English; the profile lists English without a level or test and does not record a passport.",
+   "potential_issues": [
+    "Enrolment in the pre-fellowship training closed on 22 November 2026: only participants who enrolled before then can finish the modules and apply, no later than 18 December 2026",
+    "A concrete Internet-related project is needed",
+    "The subject is far from the recorded experience",
+    "A passport valid six months beyond 2027 travel is required and is not recorded",
+    "The USD 5,000 project stipend pays direct project costs only, not personal compensation (FAQ)",
+    "'Travel support' to an Internet event is not itemised: flight, accommodation and visa costs are not specified"
+   ],
+   "benefits": [
+    "Funded project",
+    "Mentor",
+    "Travel to an international Internet event"
+   ],
+   "relevance": {
+    "academic": "Medium",
+    "career": "Medium",
+    "travel": "High",
+    "networking": "High",
+    "funding": "High",
+    "accessibility": "High",
+    "profile_fit": "Medium"
+   },
+   "relevance_reason": "The policy track is the natural entry for someone with public-sector research experience, and the open training route makes it unusually accessible.",
+   "travel_value": "High",
+   "career_value": "Medium",
+   "academic_value": "Medium",
+   "networking_value": "High",
+   "visa": {
+    "required": "Depends on the event location",
+    "support": "Unknown / Not specified"
+   },
+   "upfront_cost_risk": "Unknown / Not specified",
+   "action": "Enrolment in the pre-fellowship training closed on 22 November 2026. If you enrolled before then, finish the modules and submit the application from the emailed link no later than 18 December 2026, and check that your passport will be valid for travel in 2027. If you did not enrol, this cycle is closed to you: watch the page for the next enrolment window (this cycle's opened on 23 September 2026).",
+   "last_verified": "2026-12-07",
+   "date_discovered": "2026-10-02",
+   "notes": "9 November 2026 (source_changed flag): page re-read. It now says participants must 'enroll' (not complete) before 22 November 2026, adds a 'By 22 December 2026' date in one graphic, moves the kick-off to 24 February 2027 in the selected-fellows section, and lists a passport, four hours a week, reliable Internet and not being a current 2026 fellow among the requirements. Label lowered from LIKELY to POSSIBLY ELIGIBLE because the passport and English level are not recorded in the profile. 19 November 2026 (evidence backlog, scout A): page, FAQ and brochure re-read and every tracked field compared. The 'By 22 December 2026' graphic now reads 'By 18 December 2026', so deadline_text was updated. The FAQ says the USD 5,000 project stipend covers 'justified direct project costs' and is 'not designed to provide personal compensation', and 'Travel support' is not itemised on the page or in the brochure, so coverage.stipend and coverage.flight were lowered from Covered to Not specified and funding_type from Substantially Funded to Partially Funded. 7 December 2026 (orchestrator re-verification, corrected after the judge returned the first patch): page re-read. The 'Timeline' block with '18 December 2026 Fellowship applications close' and the 29 January and 22 February 2027 dates is gone; 'Review and Notification' now reads 21 December 2026 - 19 February 2027. The 18 December 2026 application limit, the 22 November 2026 enrolment limit, the requirements and the benefits are unchanged. deadline_text, program_dates, action, eligibility_reason and the first potential issue were rewritten to match.",
+   "match_keywords": [
+    "internet society fellowship"
+   ]
   }
  },
  "findings": {
@@ -454,7 +617,8 @@
     "rule": "not-re-read-today",
     "message": "last_verified is 2026-11-02: was this page read in this cycle?"
    }
-  ]
+  ],
+  "internet-society-fellowship-2027": []
  },
  "lead_exclusions": [
   {

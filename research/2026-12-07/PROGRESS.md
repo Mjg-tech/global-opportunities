@@ -65,3 +65,7 @@ December 2026, so the monthly audit (`Audit 2026-12`) is due after the final res
   (potential_issues only) and 1 RETURN: internet-society-fellowship-2027 (timeline wording and review dates changed,
   enrolment closed 22 Nov so the action is stale). 47 quotes found. J4 (scouts C+D) started. The orchestrator corrects
   the ISOC patch in `scouts/orchestrator.json`; it is re-judged in J5 together with scout E.
+- 13:35 ISOC patch rewritten in `scouts/orchestrator.json` (deadline_text, program_dates, action, eligibility_reason,
+  first potential issue, notes) from the page read today; `judge/input-J5.json` rebuilt: E's 2 evidence patches + the
+  corrected ISOC patch + E's 2 lead exclusions. J5 starts when J3 or J4 returns. When merging, J5's ISOC verdict replaces
+  J2's RETURN.
