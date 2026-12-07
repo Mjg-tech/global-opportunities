@@ -1,0 +1,74 @@
+{
+ "records": [
+  {
+   "id": "fortis-fellowship-2027",
+   "decision": "ACCEPT",
+   "reason": "Re-read 2026-12-07: the fellowship page still gives 'Application deadline November 8th, 2026' (its 'now open' banner is stale), so closed cycle, last_cycle_deadline and action hold; 'open to applicants everywhere' supports nationality MET, no education rule, UNKNOWN humble-beginnings caps it at POSSIBLY ELIGIBLE; participation_fee line is now 'Paid directly by organiser' with 'No fee' in conditions, matching its quote; other_support conditions say travel is not itemised, coverage stays Not specified; organiser (Future Leaders Foundation, 501(c)(3)) confirmed on About page; all 6 evidence-block quotes found by the gate reader.",
+   "evidence": [
+    {
+     "url": "https://fortissociety.org/fellowship",
+     "quote": "Application deadline November 8th, 2026"
+    },
+    {
+     "url": "https://fortissociety.org/fellowship",
+     "quote": "We're open to applicants everywhere and expect this class to span many regions."
+    },
+    {
+     "url": "https://fortissociety.org/fellowship",
+     "quote": "Nothing to apply, and nothing for the fellowship. Your cohort days and the Summit are funded."
+    },
+    {
+     "url": "https://fortissociety.org/fellowship",
+     "quote": "Anyone from humble beginnings with the ambition to have a significant, positive impact can apply."
+    }
+   ]
+  },
+  {
+   "id": "kectil-program-2027",
+   "decision": "ACCEPT",
+   "reason": "Re-read 2026-12-07: who-can-apply, home and apply pages say 'The 2027 application portal is closed' with no next-call date; ages 17-26, 'live in least developed and developing countries' (no country list), English proficiency and 'provided free to accepted applicants' / 'fully supported by the Malmar Knowles Family Foundation' match the record; participation_fee line now 'Paid directly by organiser' with 'No fee' in conditions; eligibility_reason now names the three missing facts and agrees with the three UNKNOWN criteria, and the lowered INSUFFICIENT INFORMATION is allowed by rule 5; all 6 evidence-block quotes found. Minor, not a wrong fact: the criterion labelled 'nationality' is a residence rule ('Applicants live in'), same DRC fact and same UNKNOWN.",
+   "evidence": [
+    {
+     "url": "https://kectil.com/program/who-can-apply",
+     "quote": "Parents and donors can read the program without applying. The 2027 application portal is closed."
+    },
+    {
+     "url": "https://kectil.com/program/who-can-apply",
+     "quote": "High-potential youth aged 17–26 who have demonstrated a talent and passion for leadership, scholarship, or innovation."
+    },
+    {
+     "url": "https://kectil.com/program/who-can-apply",
+     "quote": "Applicants live in least developed and developing countries and intend to serve their communities and countries."
+    },
+    {
+     "url": "https://kectil.com/program/who-can-apply",
+     "quote": "The 2027 Program is provided free to accepted applicants."
+    }
+   ]
+  },
+  {
+   "id": "mozilla-foundation-fellowship-2027-2028",
+   "decision": "ACCEPT",
+   "reason": "Call page and FAQ re-read 2026-12-07: title (10 Fellowships for 2027-2028), organiser, Letter of Intent deadline 17 Dec 2026 11:59 PM Pacific (deadline_utc 2026-12-18T07:59Z is right), 16 Feb / 12 Mar / 30 Apr 2027 stages, 1 June 2027 start for 12 months, USD 100,000 / 125,000 packages (75,000 / 100,000 stipend plus 25,000 project budget), individuals only via a U.S. 501(c)(3), no U.S. citizenship needed, bank account accepting U.S. funds, run in English: all match; employment MET now rests on the FAQ 'can be employed or be a student' sentence (neither is required), language_requirement now quotes the FAQ, airfare/accommodation conditions state gatherings only and that the FAQ says only 'covered' without the mechanism; UNKNOWN nationality, project and language keep it at POSSIBLY ELIGIBLE and PARTIALLY VERIFIED (RFP and eligibility guidelines unread, flagged); all 9 evidence-block quotes found. Minor paraphrases only: out_of_pocket says 'US-dollar bank account' and 'taxable' for 'can accept U.S. funds' and 'paying any taxes owed'.",
+   "evidence": [
+    {
+     "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
+     "quote": "Letter of Intent deadline: December 17, 2026 at 11:59 PM Pacific (UTC-8)"
+    },
+    {
+     "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
+     "quote": "Embedded Fellows receive a total package of $100,000 ($75,000 stipend and $25,000 project budget) while Independent Fellows receive a total package of $125,000 ($100,000 stipend and $25,000 project budget)."
+    },
+    {
+     "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
+     "quote": "Travel and accommodation for program gatherings are covered by Mozilla Foundation."
+    },
+    {
+     "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/faqs/",
+     "quote": "No. Fellows do not need U.S. citizenship, permanent residency, or independent work authorization to receive funding."
+    }
+   ]
+  }
+ ],
+ "lead_outcomes": []
+}

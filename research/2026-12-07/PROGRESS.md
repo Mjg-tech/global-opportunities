@@ -85,3 +85,4 @@ December 2026, so the monthly audit (`Audit 2026-12`) is due after the final res
 - 14:15 Audit packets written: `audit/input-A1.json` (20 items, rejected:no_opportunity_word) and `audit/input-A2.json`
   (20 items, rejected:not_opportunity), from `reports/audit-2026-12-sample.json` (drawn with --today 2026-12-07).
   Audit workers start after J6 and the GLC re-read; their parts go to `audit/verdicts-A1.json` and `audit/verdicts-A2.json`.
+- 14:20 GLC re-read (J5 agent) -> `judge/verdicts-J7.json`: ACCEPT. Audit worker A1 started (J6 still running).

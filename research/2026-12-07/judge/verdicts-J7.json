@@ -1,0 +1,28 @@
+{
+ "records": [
+  {
+   "id": "global-leadership-challenge-2026",
+   "decision": "ACCEPT",
+   "reason": "Correction round: the evidence block now matches the apply page (read today, HTTP 200) and the profile. education 'Undergraduate studies finished' MET is supported by 'You have finished your undergraduate studies.' (bachelor's 2024); the new 'other' criterion (student in a Master's/PhD or young professional aged 21-30) is UNKNOWN with the missing facts named, which fits a profile with no enrolment, internships only and an under-30 band; age UNKNOWN and nationality UNKNOWN ('around the world' names no country list) are right; the 2026 HISTORICAL CYCLE matches 'Application Opens: 29 September 2026' and 'Application Closes: 5 November 2026'. All five evidence-block quotes are found by the gate reader; every page is in sources[]; POSSIBLY ELIGIBLE is consistent with the UNKNOWNs. not-re-read-today is expected for an evidence-only patch: the page is readable and says 'Applications are Closed', matching the stored closed-cycle status.",
+   "evidence": [
+    {
+     "url": "https://www.leadership-challenge.org/applynow",
+     "quote": "You have finished your undergraduate studies."
+    },
+    {
+     "url": "https://www.leadership-challenge.org/applynow",
+     "quote": "You are a student (currently enrolled in a Masters or a PhD programme ) or a young professional (aged between 21-30 years )."
+    },
+    {
+     "url": "https://www.leadership-challenge.org/applynow",
+     "quote": "Application Closes: 5 November 2026"
+    },
+    {
+     "url": "https://www.leadership-challenge.org/applynow",
+     "quote": "Applications are Closed"
+    }
+   ]
+  }
+ ],
+ "lead_outcomes": []
+}
