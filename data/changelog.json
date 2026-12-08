@@ -2,6 +2,22 @@
   "schema_version": 1,
   "entries": [
     {
+      "date": "2026-12-08",
+      "id": "gtf-telemachus-mentoring-2027",
+      "title": "Telemachus Mentoring Programme 2027 (Global Thinkers Forum)",
+      "field": "(cycle closed)",
+      "old": "2026-11-23",
+      "new": "rolled to next cycle"
+    },
+    {
+      "date": "2026-12-08",
+      "id": "mastercard-foundation-scholars-sciences-po-2027",
+      "title": "Mastercard Foundation Scholars Program at Sciences Po (two-year master's, 2027 entry)",
+      "field": "(cycle closed)",
+      "old": "2026-11-23",
+      "new": "rolled to next cycle"
+    },
+    {
       "date": "2026-12-07",
       "id": "fortis-fellowship-2027",
       "title": "Fortis Fellowship 2027",
@@ -4114,22 +4130,6 @@
       "field": "evidence:cycle:next call",
       "old": null,
       "new": "NOT YET ANNOUNCED"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "african-union-youth-volunteer-corps",
-      "title": "African Union Youth Volunteer Corps (AU-YVC)",
-      "field": "evidence:cycle:13th cohort (2026)",
-      "old": null,
-      "new": "HISTORICAL CYCLE"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "orange-digital-center-drc",
-      "title": "Orange Digital Center (DRC): free digital training",
-      "field": "deadline_text",
-      "old": "No training calendar or registration dates on the pages read.",
-      "new": "No training calendar or registration dates on the pages read (21 November 2026)."
     }
   ]
 }

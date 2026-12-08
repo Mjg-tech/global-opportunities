@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "opportunities": [
     {
       "id": "mckinsey-forward-fall-2026",
@@ -2791,6 +2791,316 @@
       ],
       "archive_id": "afs-youth-assembly-sir-cyril-taylor-young-african-leaders-2027@2026-11-19",
       "archived_on": "2026-12-04"
+    },
+    {
+      "id": "gtf-telemachus-mentoring-2027",
+      "title": "Telemachus Mentoring Programme 2027 (Global Thinkers Forum)",
+      "organization": "Global Thinkers Forum (GTF), a London-based non-profit",
+      "overview": "Eight-month mentoring programme that pairs young people aged 18 to 29 from around the world with volunteer mentors (the parallel Athena track is for women of any age above 22). Mentees also join the wider Global Thinkers Forum community.",
+      "category": [
+        "Leadership",
+        "Training"
+      ],
+      "subcategory": [
+        "Mentoring",
+        "Career development"
+      ],
+      "education_levels": [
+        "Open to all"
+      ],
+      "country": "Unknown / Not specified",
+      "city": "Unknown / Not specified",
+      "region": "Global",
+      "continent": "Global",
+      "location_type": "Remote",
+      "delivery_mode": "Online",
+      "program_dates": "2027 cycle; mentoring runs 'over a period of eight months'. Start date not stated on the official pages read.",
+      "application_deadline": "2026-11-23",
+      "deadline_utc": "",
+      "deadline_text": "'Applications for the 2027 Telemachus & Athena Mentoring Programmes Are Now Open!' 'Applications deadline: November 23, 2026'.",
+      "deadline_timezone": "Unknown / Not specified",
+      "opens_on": "",
+      "open_now": true,
+      "rolling": false,
+      "recurring": true,
+      "expected_next_cycle": "",
+      "last_cycle_deadline": "",
+      "status": "DEADLINE PASSED",
+      "funding_type": "Funding Unclear",
+      "funding_details": [
+        "The official pages and the application form state no fee and no financial support; mentors volunteer their time",
+        "The guidelines say the mentoring 'is by no means a certificate, a qualification or a degree'"
+      ],
+      "coverage": {
+        "tuition": "Not applicable",
+        "stipend": "Not specified",
+        "flight": "Not applicable",
+        "accommodation": "Not applicable",
+        "meals": "Not applicable",
+        "visa": "Not applicable",
+        "insurance": "Not applicable",
+        "local_transport": "Not applicable"
+      },
+      "travel_funded": false,
+      "flight_funded": false,
+      "accommodation_funded": false,
+      "meals_funded": false,
+      "visa_funded": false,
+      "insurance_funded": false,
+      "local_transport_funded": false,
+      "participation_fee": "No fee is asked on the official application form",
+      "stipend": "Unknown / Not specified",
+      "eligibility": [
+        "Telemachus: 'a young individual between 18-29' (official home page)",
+        "Applicants with fluent English who have completed a Bachelor's degree, or have equally relevant professional experience of at least five years, are prioritised",
+        "Candidates are expected to show motivation, commitment and critical thinking skills",
+        "Able to communicate with the mentor by email, instant messaging and video calls (application form)"
+      ],
+      "nationality_requirements": [
+        "No nationality restriction stated; mentees are youth 'from around the world'"
+      ],
+      "age_requirement": "18 to 29 (Telemachus)",
+      "education_requirement": "Bachelor's degree prioritised, not required",
+      "experience_requirement": "None required",
+      "language_requirement": "Fluent English prioritised",
+      "other_requirements": [],
+      "documents_required": [
+        "Resume/CV",
+        "Motivational letter",
+        "Biography of 150-180 words (Word file)",
+        "High-resolution portrait photo (PNG, JPEG or JPG)",
+        "Copy of passport or ID"
+      ],
+      "application_process": [
+        "Complete the Google Form linked from globalthinkersmentors.org/mentees-application (personal details, education, work status, goals, six 200-word answers, social media links)",
+        "Email the documents to mentoring@globalthinkersforum.org by 23 November 2026"
+      ],
+      "official_application_url": "https://globalthinkersmentors.org/mentees-application",
+      "official_information_url": "https://globalthinkersmentors.org/",
+      "source_url": "https://globalthinkersmentors.org/mentees-application",
+      "source_type": "Official",
+      "source_confidence": "HIGH",
+      "verification": "VERIFIED",
+      "sources": [
+        {
+          "label": "Telemachus & Athena 2027 mentees application",
+          "url": "https://globalthinkersmentors.org/mentees-application",
+          "type": "Official"
+        },
+        {
+          "label": "Global Thinkers Mentors home (eligibility, eight-month duration, organiser)",
+          "url": "https://globalthinkersmentors.org/",
+          "type": "Official"
+        },
+        {
+          "label": "Opportunity Desk listing (mentions an optional three-month GTF internship; not confirmed on the official pages)",
+          "url": "https://opportunitydesk.org/2026/10/30/telemachus-athena-mentoring-programme-2027/",
+          "type": "Aggregator"
+        },
+        {
+          "label": "GTF Mentoring Programme 2027 - Telemachus & Athena mentees application form (Google Forms)",
+          "url": "https://docs.google.com/forms/d/e/1FAIpQLSf14C6CUynazKbdizBWQ8Y0lP38e91v1UciZkdMWPURI66ePw/viewform",
+          "type": "Official"
+        }
+      ],
+      "eligibility_for_me": "POSSIBLY ELIGIBLE",
+      "eligibility_reason": "The stated criteria (age 18 to 29, a Bachelor's degree prioritised, fluent English) match the profile's age band, degree and languages. The exact age and the English level are not recorded, so the verdict stays at possibly eligible.",
+      "potential_issues": [
+        "Start date not stated; mentoring runs for eight months, remotely",
+        "The optional GTF internship is reported only by an aggregator",
+        "A mentoring programme, not a funded mobility",
+        "The form asks for a copy of a passport or ID, sent by email"
+      ],
+      "benefits": [
+        "One-to-one mentoring for eight months by an experienced professional",
+        "Membership of the Global Thinkers Forum community"
+      ],
+      "relevance": {
+        "academic": "Low",
+        "career": "Medium",
+        "travel": "Low",
+        "networking": "Medium",
+        "funding": "Low",
+        "accessibility": "High",
+        "profile_fit": "Medium"
+      },
+      "relevance_reason": "Open worldwide to 18-29 year olds with a degree, so accessible, and a mentor can help with fellowship and master's applications. It brings no travel or funding.",
+      "travel_value": "Low",
+      "career_value": "Medium",
+      "academic_value": "Low",
+      "networking_value": "Medium",
+      "visa": {
+        "required": "No",
+        "support": "Not applicable (no travel stated)"
+      },
+      "upfront_cost_risk": "Low",
+      "action": "If a mentor would help, fill in the mentees form and email your CV, motivation letter, a 150-180-word biography (Word), a portrait photo and a copy of your passport or ID to mentoring@globalthinkersforum.org by 23 November 2026.",
+      "last_verified": "2026-11-19",
+      "date_discovered": "2026-11-02",
+      "notes": "Found as a feed lead (Opportunity Desk, 30 October 2026). The organiser's home page still carries the 2026 heading; the 2027 call and deadline are on the application page. 9 November 2026: the application page, the guidelines section of the home page and the embedded Google Form were read (the form opens without sign-in; nothing was submitted). The form lists the documents and asks for no payment, so deadline, eligibility and the absence of fees now come from official pages. 19 November 2026: the mentees application page, the home page (eligibility and guidelines) and the Google Form were re-read with the repository's plain reader (nothing was submitted) and every tracked field compared. Deadline 23 November 2026, eligibility (18-29 'from around the world'; Bachelor's degree and fluent English prioritised) and the absence of any payment request are unchanged. Coverage of travel items changed from 'Not specified' to 'Not applicable' because the mentoring is remote (the form asks whether the mentee can use email, instant messaging and video calls), following the field guidance for online programmes. Evidence block added.",
+      "match_keywords": [
+        "telemachus",
+        "athena mentoring",
+        "global thinkers forum",
+        "telemachus & athena"
+      ],
+      "archive_id": "gtf-telemachus-mentoring-2027@2026-11-23",
+      "archived_on": "2026-12-08"
+    },
+    {
+      "id": "mastercard-foundation-scholars-sciences-po-2027",
+      "title": "Mastercard Foundation Scholars Program at Sciences Po (two-year master's, 2027 entry)",
+      "organization": "Sciences Po, with the Mastercard Foundation",
+      "overview": "Full-need scholarships for African graduates of partner universities to take a two-year master's at Sciences Po in Paris. The only DRC partner institution is the Université de Kinshasa.",
+      "category": [
+        "Scholarship"
+      ],
+      "subcategory": [
+        "Master's degree"
+      ],
+      "education_levels": [
+        "Master's"
+      ],
+      "country": "France",
+      "city": "Paris",
+      "region": "Western Europe",
+      "continent": "Europe",
+      "location_type": "International travel",
+      "delivery_mode": "In-person",
+      "program_dates": "Two-year master's starting September 2027",
+      "application_deadline": "2026-11-23",
+      "deadline_utc": "",
+      "deadline_text": "Scholarship application deadlines: '23 November 2026 if you wish to receive your master's admission decision by 11 February 2027' and '14 December 2026 if you wish to receive your master's admission decision by 1 April 2027.' No time of day given. Scholars Program results 'will be communicated in April 2027'. (General master's deadline 21 February 2027, 11:59pm Paris time, does not apply: Mastercard applicants 'must submit your application before the deadline of the scholarship'.)",
+      "deadline_timezone": "Unknown / Not specified",
+      "opens_on": "",
+      "open_now": false,
+      "rolling": false,
+      "recurring": true,
+      "expected_next_cycle": "",
+      "last_cycle_deadline": "",
+      "status": "DEADLINE PASSED",
+      "funding_type": "Fully Funded",
+      "funding_details": [
+        "'The Program covers the full financial needs of selected Scholars' (not itemised on the page read)",
+        "Application fee waived for eligible candidates"
+      ],
+      "coverage": {
+        "tuition": "Covered",
+        "stipend": "Not specified",
+        "flight": "Not specified",
+        "accommodation": "Not specified",
+        "meals": "Not specified",
+        "visa": "Not specified",
+        "insurance": "Not specified",
+        "local_transport": "Not specified"
+      },
+      "travel_funded": false,
+      "flight_funded": false,
+      "accommodation_funded": false,
+      "meals_funded": false,
+      "visa_funded": false,
+      "insurance_funded": false,
+      "local_transport_funded": false,
+      "participation_fee": "Application fee waived for eligible candidates",
+      "stipend": "Unknown / Not specified",
+      "eligibility": [
+        "'Hold the citizenship of an African country.' Dual citizenship that includes a country outside the African continent is not eligible",
+        "'Be currently completing, or already hold, a Bachelor's degree from one of the universities on this list of institutions' (the only DRC institution listed is the Université de Kinshasa); or a Bachelor's plus a recognised bridge or mentoring programme of an approved organisation; or a Bachelor's plus current or past UNHCR refugee status",
+        "'Be under 35 years of age on 1 September of the year in which the scholarship application is submitted.'",
+        "'Not already hold, or currently pursuing, a Master's degree'; applying to the Mastercard Foundation Scholars Program for the first time",
+        "Students currently enrolled in, or graduated from, a French higher education institution are not eligible",
+        "Sciences Po master's academic prerequisite for a degree from the DRC: '14/20 or 70%' (table of minimum academic results); applicants below it are 'automatically deemed ineligible'"
+      ],
+      "nationality_requirements": [
+        "Citizen of an African country"
+      ],
+      "age_requirement": "Under 35 on 1 September of the year in which the scholarship application is submitted (an application made in 2026 is measured on 1 September 2026)",
+      "education_requirement": "Bachelor's (completed or in progress) from a partner institution (DRC: Université de Kinshasa only), or a Bachelor's plus a recognised bridge or mentoring programme, or a Bachelor's plus UNHCR refugee status",
+      "experience_requirement": "Unknown / Not specified",
+      "language_requirement": "Unknown / Not specified",
+      "other_requirements": [
+        "Create the Master's application on the Sciences Po admissions platform at the same time as the eligibility request; otherwise the application-fee waiver is lost 'even if you are found eligible for the scholarship at a later stage'"
+      ],
+      "documents_required": [],
+      "application_process": [
+        "Submit the two-year Sciences Po master's application with the Mastercard Foundation scholarship application by 23 November 2026 (decision by 11 February 2027) or 14 December 2026 (decision by 1 April 2027)",
+        "Interviews on Zoom, approximately 25 minutes",
+        "Scholars Program results April 2027"
+      ],
+      "official_application_url": "https://www.sciencespo.fr/admissions/en/graduate/international-admissions/deadlines/",
+      "official_information_url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/mastercard-foundation-scholarships/graduate-study/",
+      "source_url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/mastercard-foundation-scholarships/graduate-study/",
+      "source_type": "Official",
+      "source_confidence": "HIGH",
+      "verification": "VERIFIED",
+      "sources": [
+        {
+          "label": "Mastercard Foundation Scholarships, graduate study",
+          "url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/mastercard-foundation-scholarships/graduate-study/",
+          "type": "Official"
+        },
+        {
+          "label": "Graduate admissions deadlines",
+          "url": "https://www.sciencespo.fr/admissions/en/graduate/international-admissions/deadlines/",
+          "type": "Official"
+        },
+        {
+          "label": "Partner institutions list (PDF)",
+          "url": "https://www.sciencespo.fr/students/sites/sciencespo.fr.students/files/sciencespo-mastercard-foundation-institutions-partenaires-en.pdf",
+          "type": "Official"
+        },
+        {
+          "label": "Sciences Po: table of minimum academic results required by country of the home university (Google Sheet linked from the Sciences Po pages)",
+          "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSgHLsBbXSENgZKgjpEyKQaXCZ-2UcTKxpbstlegjQY7BqRYvNqzoUUzLPls7Prx8yeDtIU6rKYDKP8/pubhtml?gid=30040017&single=true",
+          "type": "Official"
+        }
+      ],
+      "eligibility_for_me": "INSUFFICIENT INFORMATION",
+      "eligibility_reason": "Citizenship, age and degree level fit, but eligibility depends on the bachelor's coming from a partner institution (the DRC's only one is the Université de Kinshasa) and on an average of at least 14/20 or 70%, Sciences Po's minimum for DRC degrees. The profile records neither the awarding university nor the grade.",
+      "potential_issues": [
+        "Restricted to graduates of listed partner universities (the only DRC institution listed is the Université de Kinshasa), or Bachelor's holders with a recognised bridge or mentoring programme or UNHCR refugee status",
+        "Two scholarship deadlines (23 November and 14 December 2026); no time of day is stated",
+        "The general international admissions deadlines page lists 29 November 2026 for a decision before 11 February 2027; scholarship applicants must meet the earlier date on the scholarship page (23 November 2026)",
+        "The Master's application must be created at the same time as the eligibility request, or the application-fee waiver is lost",
+        "Funding is described as covering 'the full financial needs of selected Scholars' without an itemised list",
+        "Deferring admission makes the applicant ineligible",
+        "Dual citizenship that includes a non-African country, and current or former students of French higher-education institutions, are not eligible",
+        "Sciences Po's minimum academic result for DRC degrees is 14/20 or 70%; below it the application is automatically ineligible",
+        "Selection includes written assignments and an interview; the page warns that relying on AI may lower the evaluation"
+      ],
+      "benefits": [
+        "Two-year Sciences Po master's in Paris",
+        "Full financial needs covered"
+      ],
+      "relevance": {
+        "academic": "Very High",
+        "career": "Very High",
+        "travel": "High",
+        "networking": "Very High",
+        "funding": "Very High",
+        "accessibility": "Low",
+        "profile_fit": "High"
+      },
+      "relevance_reason": "Public policy at Sciences Po, in French or English, is a strong thematic fit; access depends entirely on the awarding university.",
+      "travel_value": "High",
+      "career_value": "Very High",
+      "academic_value": "Very High",
+      "networking_value": "Very High",
+      "visa": {
+        "required": "Yes (French student visa)",
+        "support": "Unknown / Not specified"
+      },
+      "upfront_cost_risk": "Low",
+      "action": "If your Licence is from the Université de Kinshasa and its average is at least 14/20 (70%), create your two-year master's application on the Sciences Po platform and send the Scholars Program eligibility request at the same time, then apply by 23 November 2026 (14 December 2026 at the latest). Otherwise skip.",
+      "last_verified": "2026-11-09",
+      "date_discovered": "2026-10-05",
+      "notes": "Previously on the research watchlist. 19 October 2026 (source_changed flag): the page now publishes two scholarship deadlines (23 November and 14 December 2026) and an April 2027 results date; the earlier 'October to mid-December 2026' fee-waiver wording is no longer on the page. 29 October 2026: the scholarship page was re-read in full; the age rule is measured on 1 September of the year in which the scholarship application is submitted (the earlier record read 1 September 2027, a year the page does not give). 9 November 2026: scholarship and deadlines pages re-read; deadlines unchanged. The page now asks applicants to check the table of minimum academic results by country before applying; it gives '14/20 or 70%' for the Democratic Republic of the Congo.",
+      "match_keywords": [
+        "mastercard foundation scholars program at sciences po",
+        "sciences po mastercard"
+      ],
+      "archive_id": "mastercard-foundation-scholars-sciences-po-2027@2026-11-23",
+      "archived_on": "2026-12-08"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "entries": [
     {
       "id": "724c7aa70a44",
@@ -3403,6 +3403,96 @@
       "url": "https://partiuintercambio.org/community-college-o-que-e-e-vale-a-pena/",
       "reason": "no_opportunity_word",
       "detail": ""
+    },
+    {
+      "id": "98b05d438afc",
+      "date": "2026-12-08",
+      "source": "Organisation internationale de la Francophonie",
+      "title": "Pourquoi le #FFII2026 ?",
+      "url": "https://www.francophonie.org/node/8830",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "be1d8ed040cc",
+      "date": "2026-12-08",
+      "source": "Organisation internationale de la Francophonie",
+      "title": "Madagascar : des femmes parlementaires mobilisées pour les droits de l’Homme et le leadership politique",
+      "url": "https://www.francophonie.org/madagascar-formation-femmes-parlementaires-droits-de-l-homme-et-leadership-8829",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "8670720c82bd",
+      "date": "2026-12-08",
+      "source": "Organisation internationale de la Francophonie",
+      "title": "Madagascar : renforcer les capacités des jeunes en leadership, dialogue et médiation",
+      "url": "https://www.francophonie.org/madagascar-renforcement-capacites-jeunes-leadership-dialogue-mediation-8828",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "5a7018d7a148",
+      "date": "2026-12-08",
+      "source": "Opportunites du Monde",
+      "title": "ONU Femmes recrute un Analyste de programme international en télétravail (poste entièrement à distance)",
+      "url": "https://www.lesopportunites.com/opportunite/haiti/avis-de-recrutement/developpement-international/onu-femmes-recrute-un-analyste-de-programme-international-en-teletravail-poste-entierement-a-distance/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "2f8bb4c4a058",
+      "date": "2026-12-08",
+      "source": "Opportunites du Monde",
+      "title": "L’IFRC lance un appel d’offres pour recruter des Entreprises de BTP chargées de construire l’hôpital secondaire de Boali, dans la région du Plateau en RCA",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/appel-doffres/construction/lifrc-lance-un-appel-doffres-pour-recruter-des-entreprises-de-btp-chargees-de-construire-lhopital-secondaire-de-boali-dans-la-region-du-plateau-en-rca/",
+      "reason": "not_opportunity",
+      "detail": "appel d’offres"
+    },
+    {
+      "id": "a2d97216a84b",
+      "date": "2026-12-08",
+      "source": "Opportunites du Monde",
+      "title": "Concern Worldwide au Tchad lance un avis d’appel d’offres international pour la réalisation de travaux de construction d’infrastructures dans le cadre de son projet DECILAC, mis en œuvre dans la province du Lac",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/appel-doffres/construction/concern-worldwide-au-tchad-lance-un-avis-dappel-doffres-international-pour-la-realisation-de-travaux-de-construction-dinfrastructures-dans-le-cadre-de-son-projet-decilac-mis-en-oeuvre-dans-la-p/",
+      "reason": "not_opportunity",
+      "detail": "avis d’appel"
+    },
+    {
+      "id": "96f588e41d6d",
+      "date": "2026-12-08",
+      "source": "Opportunites du Monde",
+      "title": "COOPI lance un recrutement pour le poste d’Assistant(e) Chef de projet (H/F), basé à Sarh, au Tchad",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/gestion-de-projets/coopi-lance-un-recrutement-pour-le-poste-dassistante-chef-de-projet-h-f-base-a-sarh-au-tchad/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "2b3683eb911d",
+      "date": "2026-12-08",
+      "source": "Opportunites du Monde",
+      "title": "La Fédération Luthérienne Mondiale (FLM) au Tchad lance un avis d’appel à manifestation d’intérêt en vue de la signature d’un contrat-cadre pour la réalisation et la construction de 55 latrines durables dans deux provinces du Tchad",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/appel-doffres/construction/la-federation-lutherienne-mondiale-flm-au-tchad-lance-un-avis-dappel-a-manifestation-dinteret-en-vue-de-la-signature-dun-contrat-cadre-pour-la-realisation-et-la-construction-de-55-latrines-dur/",
+      "reason": "not_opportunity",
+      "detail": "avis d’appel"
+    },
+    {
+      "id": "8760d9aa0934",
+      "date": "2026-12-08",
+      "source": "Opportunites du Monde",
+      "title": "Le Cabinet Hexagone recrute un(e) Directeur(rice) des soins à N’Djamena, au Tchad",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/infirmier/le-cabinet-hexagone-recrute-une-directeurrice-des-soins-a-ndjamena-au-tchad/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "9c16ff7abd27",
+      "date": "2026-12-08",
+      "source": "Opportunites du Monde",
+      "title": "Le Cabinet Hexagone lance un recrutement pour le poste d’Infirmier(ère) cadre de chirurgie, basé à N’Djamena, au Tchad",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/infirmier/le-cabinet-hexagone-lance-un-recrutement-pour-le-poste-dinfirmierere-cadre-de-chirurgie-base-a-ndjamena-au-tchad/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
     }
   ]
 }
