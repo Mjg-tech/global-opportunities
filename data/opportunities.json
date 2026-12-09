@@ -5072,7 +5072,7 @@
       "recurring": true,
       "expected_next_cycle": "",
       "last_cycle_deadline": "",
-      "status": "CLOSING SOON",
+      "status": "DEADLINE PASSED",
       "funding_type": "Fully Funded",
       "funding_details": [
         "'A Gates Cambridge Scholarship covers the full cost of studying at Cambridge'",
@@ -7773,7 +7773,7 @@
       "recurring": true,
       "expected_next_cycle": "",
       "last_cycle_deadline": "",
-      "status": "CLOSING SOON",
+      "status": "DEADLINE PASSED",
       "funding_type": "Fully Funded",
       "funding_details": [
         "'In addition to course fees, a monthly living allowance and a return flight, the programme covers other expenses including the student visa and Immigration Health Surcharge (IHS).'",
@@ -15398,5 +15398,5 @@
       ]
     }
   ],
-  "status_computed_on": "2026-12-08"
+  "status_computed_on": "2026-12-09"
 }
