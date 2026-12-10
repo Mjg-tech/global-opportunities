@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "entries": [
     {
       "id": "724c7aa70a44",
@@ -3680,6 +3680,285 @@
       "source": "Mastercard Foundation - News and programmes",
       "title": "The McKenna Institute and JEDI Launch STEAM initiative, Wabanaki in Motion NB: Roots to Stars 23 June 2026",
       "url": "https://mastercardfdn.org/en/news/the-mckenna-institute-and-jedi-launch-steam-initiative-wabanaki-in-motion-nb-roots-to-stars/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "01340bb1003c",
+      "date": "2026-12-10",
+      "source": "Organisation internationale de la Francophonie",
+      "title": "2e Forum de dialogue entre les réseaux francophones et africains de régulation des médias et les grandes plateformes numériques",
+      "url": "https://www.francophonie.org/2e-forum-dialogue-reseaux-francophones-regulation-medias-et-grandes-plateformes-numeriques-8839",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "3bbcb00212e5",
+      "date": "2026-12-10",
+      "source": "Opportunity Desk",
+      "title": "20 Job Opportunities Currently Open – December 10, 2026",
+      "url": "https://opportunitydesk.org/2026/12/10/20-job-opportunities-currently-open-december-10-2026/",
+      "reason": "not_opportunity",
+      "detail": "Job"
+    },
+    {
+      "id": "42ea5ddf1652",
+      "date": "2026-12-10",
+      "source": "Opportunity Desk",
+      "title": "Making Finance Work for Small Businesses: Unlocking Capital, Building Resilience and Driving Growth",
+      "url": "https://opportunitydesk.org/2026/12/10/making-finance-work-for-small-businesses-unlocking-capital-building-resilience-and-driving-growth/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "6bb70659c382",
+      "date": "2026-12-10",
+      "source": "Opportunity Desk",
+      "title": "Beyond Survival: Building Organisations That Grow, Thrive and Stand the Test of Time",
+      "url": "https://opportunitydesk.org/2026/12/10/beyond-survival-building-organisations-that-grow-thrive-and-stand-the-test-of-time/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "08866138f96e",
+      "date": "2026-12-10",
+      "source": "Opportunities for Africans",
+      "title": "The TWAS-FAPESP Postdoctoral Fellowship Programme 2027 for Developing Countries",
+      "url": "https://www.opportunitiesforafricans.com/the-twas-fapesp-postdoctoral-fellowship-programme-2027-for-developing-countries/",
+      "reason": "not_opportunity",
+      "detail": "Postdoc"
+    },
+    {
+      "id": "48045b9a45b7",
+      "date": "2026-12-10",
+      "source": "Opportunities for Africans",
+      "title": "The University of Pretoria Postdoctoral Research Fellowship 2027 (R360,000 annually)",
+      "url": "https://www.opportunitiesforafricans.com/the-university-of-pretoria-postdoctoral-research-fellowship-2027/",
+      "reason": "not_opportunity",
+      "detail": "Postdoc"
+    },
+    {
+      "id": "9851b5714b21",
+      "date": "2026-12-10",
+      "source": "Opportunities for Youth",
+      "title": "FCDO Senior Research Fellowships 2027: Two Opportunities for Associate Professors in Hybrid Threats and Technology Geopolitics",
+      "url": "https://opportunitiesforyouth.org/2026/12/10/fcdo-senior-research-fellowships-2027-two-opportunities-for-associate-professors-in-hybrid-threats-and-technology-geopolitics/",
+      "reason": "not_opportunity",
+      "detail": "Professor"
+    },
+    {
+      "id": "b64218a02554",
+      "date": "2026-12-10",
+      "source": "Opportunities for Youth",
+      "title": "University of Birmingham Global Talent Fund 2026/2027: £4.35 Million Research Opportunity for Exceptional International Researchers in the UK",
+      "url": "https://opportunitiesforyouth.org/2026/12/10/university-of-birmingham-global-talent-fund-2026-2027-4-35-million-research-opportunity-for-exceptional-international-researchers-in-the-uk/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "44d705baa316",
+      "date": "2026-12-10",
+      "source": "Opportunities for Youth",
+      "title": "AstraZeneca Graduate Programmes 2027: 15+ Graduate Job Opportunities in the UK, Sweden and USA",
+      "url": "https://opportunitiesforyouth.org/2026/12/10/astrazeneca-graduate-programmes-2027-15-graduate-job-opportunities-in-the-uk-sweden-and-usa/",
+      "reason": "not_opportunity",
+      "detail": "Job"
+    },
+    {
+      "id": "230b72b5688e",
+      "date": "2026-12-10",
+      "source": "Opportunites du Monde",
+      "title": "La Fédération Luthérienne Mondiale (FLM) au Tchad recrute un(e) Responsable Finance pour son bureau basé à Liwa",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/administration/la-federation-lutherienne-mondiale-flm-au-tchad-recrute-une-responsable-finance-pour-son-bureau-base-a-liwa/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "317230d25804",
+      "date": "2026-12-10",
+      "source": "Opportunites du Monde",
+      "title": "La Fédération Luthérienne Mondiale (FLM) au Tchad lance un recrutement pour le poste de Responsable Protection et Violences Basées sur le Genre (VBG), basé à Liwa",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/developpement-international/la-federation-lutherienne-mondiale-flm-au-tchad-lance-un-recrutement-pour-le-poste-de-responsable-protection-et-violences-basees-sur-le-genre-vbg-base-a-liwa/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "6529d892ce68",
+      "date": "2026-12-10",
+      "source": "Opportunites du Monde",
+      "title": "La Fédération Luthérienne Mondiale (FLM) recrute un(e) Responsable Eau, Hygiène et Assainissement (WASH) basé(e) à Liwa, au Tchad",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/construction/la-federation-lutherienne-mondiale-flm-recrute-une-responsable-eau-hygiene-et-assainissement-wash-basee-a-liwa-au-tchad/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "c751eaffaf9a",
+      "date": "2026-12-10",
+      "source": "Opportunites du Monde",
+      "title": "ARD ONG International lance un recrutement au Tchad pour le poste d’Expert(e) en Genre",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/genre/ard-ong-international-lance-un-recrutement-au-tchad-pour-le-poste-dexperte-en-genre/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "53cfd685f2e5",
+      "date": "2026-12-10",
+      "source": "Opportunites du Monde",
+      "title": "Le Comité International de la Croix-Rouge (CICR) annonce le recrutement d’un(e) Aide Mécanicien(ne) pour son bureau basé à N’Djamena, au Tchad",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/mecanique/le-comite-international-de-la-croix-rouge-cicr-annonce-le-recrutement-dune-aide-mecanicienne-pour-son-bureau-base-a-ndjamena-au-tchad/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "0b5b1ed23d3d",
+      "date": "2026-12-10",
+      "source": "Opportunites du Monde",
+      "title": "Le Comité International de la Croix-Rouge (CICR) recrute un(e) Assistant(e) Santé du Personnel (H/F) pour son bureau basé à N’Djamena, au Tchad",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/infirmier/le-comite-international-de-la-croix-rouge-cicr-recrute-une-assistante-sante-du-personnel-h-f-pour-son-bureau-base-a-ndjamena-au-tchad/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "77d1afe86e04",
+      "date": "2026-12-10",
+      "source": "Opportunites du Monde",
+      "title": "ARD ONG International lance un recrutement au Tchad pour le poste d’Expert(e) juriste en foncier et agropastoralisme",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/droit/ard-ong-international-lance-un-recrutement-au-tchad-pour-le-poste-dexperte-juriste-en-foncier-et-agropastoralisme/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "a3ad3fba7e51",
+      "date": "2026-12-10",
+      "source": "Opportunites du Monde",
+      "title": "Le Conseil Norvégien pour les Réfugiés (NRC) lance un recrutement pour le poste de Responsable Finances (H/F) basé à Iriba, au Tchad",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/comptabilite-audit/le-conseil-norvegien-pour-les-refugies-nrc-lance-un-recrutement-pour-le-poste-de-responsable-finances-h-f-base-a-iriba-au-tchad/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "8e4c2256e38a",
+      "date": "2026-12-10",
+      "source": "Opportunites du Monde",
+      "title": "Le Conseil Norvégien pour les Réfugiés (NRC) recrute un Chef d’équipe logistique (H/F) pour son bureau basé à N’Djamena, au Tchad",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/chaine-dapprovisionnement/le-conseil-norvegien-pour-les-refugies-nrc-recrute-un-chef-dequipe-logistique-h-f-pour-son-bureau-base-a-ndjamena-au-tchad/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "2346add692c8",
+      "date": "2026-12-10",
+      "source": "Southern African Development Community - Latest news (calls for entries)",
+      "title": "SADC Advances Regional Trade in Services through EU–German Support",
+      "url": "https://www.sadc.int/latest-news/sadc-advances-regional-trade-services-through-eu-german-support",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "655e7fdf001e",
+      "date": "2026-12-10",
+      "source": "Southern African Development Community - Latest news (calls for entries)",
+      "title": "SADC and UN Human Rights Office explore strengthened cooperation on regional human rights priorities",
+      "url": "https://www.sadc.int/latest-news/sadc-and-un-human-rights-office-explore-strengthened-cooperation-regional-human-rights",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "e6c3aebea89e",
+      "date": "2026-12-10",
+      "source": "Southern African Development Community - Latest news (calls for entries)",
+      "title": "SADC Member States Reaffirm Commitment to Improving Nutrition Across the Region",
+      "url": "https://www.sadc.int/latest-news/sadc-member-states-reaffirm-commitment-improving-nutrition-across-region",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "a18e71e43759",
+      "date": "2026-12-10",
+      "source": "Common Market for Eastern and Southern Africa - News feed",
+      "title": "Regional Validation Meeting on Model Policy and Regulatory Framework for Digital Inclusion",
+      "url": "https://www.comesa.int/regional-validation-meeting-on-model-policy-and-regulatory-framework-for-digital-inclusion/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "40603ac92644",
+      "date": "2026-12-10",
+      "source": "Common Market for Eastern and Southern Africa - News feed",
+      "title": "COMESA Pushes for Harmonised Digital Rules Across 29 States",
+      "url": "https://www.comesa.int/comesa-pushes-for-harmonised-digital-rules-across-29-states/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "c3dbdbba3929",
+      "date": "2026-12-10",
+      "source": "Common Market for Eastern and Southern Africa - News feed",
+      "title": "COMESA Chair Calls for People-Centred Drive to Build a Prosperous Africa",
+      "url": "https://www.comesa.int/comesa-chair-calls-for-people-centred-drive-to-build-a-prosperous-africa/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "9efd8bfcdb6b",
+      "date": "2026-12-10",
+      "source": "Common Market for Eastern and Southern Africa - News feed",
+      "title": "COMESA Attracts USD$36bn in FDI as Manufacturing and Investment Facilitation Gain Momentum",
+      "url": "https://www.comesa.int/comesa-attracts-usd36bn-in-fdi-as-manufacturing-and-investment-facilitation-gain-momentum/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "29b4928aba57",
+      "date": "2026-12-10",
+      "source": "Common Market for Eastern and Southern Africa - News feed",
+      "title": "Feeding Africa Through Trade: From Emergency Sourcing to Predictable Markets",
+      "url": "https://www.comesa.int/feeding-africa-through-trade-from-emergency-sourcing-to-predictable-markets/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "c5e7ed3d9fc2",
+      "date": "2026-12-10",
+      "source": "Common Market for Eastern and Southern Africa - News feed",
+      "title": "COMESA Member States Meet to Validate a Regional AI Strategy, Policy Guidelines and Regulatory Framework",
+      "url": "https://www.comesa.int/comesa-member-states-meet-to-validate-a-regional-ai-strategy-policy-guidelines-and-regulatory-framework/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "6867aee53fc2",
+      "date": "2026-12-10",
+      "source": "Common Market for Eastern and Southern Africa - News feed",
+      "title": "COMESA Policy Organs Meetings Open in Lusaka",
+      "url": "https://www.comesa.int/comesa-policy-organs-meetings-open-in-lusaka/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "e4bc88de1b93",
+      "date": "2026-12-10",
+      "source": "East African Community - Press releases feed",
+      "title": "Six in Ten People in the EAC Live in Multidimensional Poverty, New EAC Report Finds",
+      "url": "https://www.eac.int/press-releases/3643-six-in-ten-people-in-the-eac-live-in-multidimensional-poverty,-new-eac-report-finds",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "54136a5eabec",
+      "date": "2026-12-10",
+      "source": "East African Community - Press releases feed",
+      "title": "East Africa Moves to Deliver an Integrated Digital Future through Innovation, Investment and Partnerships",
+      "url": "https://www.eac.int/eadrip-news-updates/eardip-press-releases/3642-east-africa-moves-to-deliver-an-integrated-digital-future-through-innovation,-investment-and-partnerships",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "c399a1683dfa",
+      "date": "2026-12-10",
+      "source": "East African Community - Press releases feed",
+      "title": "EAC Secretary General Receives Credentials from Two Ambassadors, Holds Talks with Swiss Envoy and UNEP Representative",
+      "url": "https://www.eac.int/press-releases/151-international-relations/3640-eac-secretary-general-receives-credentials-from-two-ambassadors,-holds-talks-with-swiss-envoy-and-unep-representative",
       "reason": "no_opportunity_word",
       "detail": ""
     }
