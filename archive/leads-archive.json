@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "leads": [
     {
       "id": "937c76f80105",
@@ -2161,6 +2161,97 @@
       "flags": [],
       "last_seen": "2026-10-25",
       "archived_on": "2026-12-10",
+      "archive_reason": "not reviewed within 45 days",
+      "status_before_archive": "NEW"
+    },
+    {
+      "id": "ba47bed20fb5",
+      "title": "Fully Funded Grants in the USA 2027 | International Cultural Exchange",
+      "url": "https://oyaop.com/opportunity/scholarships-and-fellowships/fully-funded-grants-in-the-usa-2027-international-cultural-exchange/",
+      "source": "OYA Opportunities",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-10-25",
+      "first_seen": "2026-10-26",
+      "status": "ARCHIVED",
+      "score": 55,
+      "flags": [],
+      "last_seen": "2026-10-26",
+      "archived_on": "2026-12-11",
+      "archive_reason": "not reviewed within 45 days",
+      "status_before_archive": "NEW"
+    },
+    {
+      "id": "ae80b0962a3f",
+      "title": "UNHCR Internship Program 2027 (Fully Funded)",
+      "url": "https://opportunitiescorners.com/unhcr-internship-program-2027/",
+      "source": "Opportunities Corners",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-10-26",
+      "first_seen": "2026-10-26",
+      "status": "ARCHIVED",
+      "also_seen_in": [
+        "OYA Opportunities"
+      ],
+      "score": 55,
+      "flags": [],
+      "last_seen": "2026-10-26",
+      "archived_on": "2026-12-11",
+      "archive_reason": "not reviewed within 45 days",
+      "status_before_archive": "NEW"
+    },
+    {
+      "id": "2d410fba7d31",
+      "title": "HENNGE Global Internship 2027 in Japan (Fully Funded)",
+      "url": "https://opportunitiescorners.com/hennge-global-internship-2027/",
+      "source": "Opportunities Corners",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-10-26",
+      "first_seen": "2026-10-26",
+      "status": "ARCHIVED",
+      "also_seen_in": [
+        "OYA Opportunities"
+      ],
+      "score": 55,
+      "flags": [],
+      "last_seen": "2026-12-10",
+      "archived_on": "2026-12-11",
+      "archive_reason": "not reviewed within 45 days",
+      "status_before_archive": "NEW"
+    },
+    {
+      "id": "2c7e243a7134",
+      "title": "Heinrich Boll Foundation Internship 2027 in USA (Visa and $700 Stipend)",
+      "url": "https://opportunitiescorners.com/heinrich-boll-foundation-internship-2027/",
+      "source": "Opportunities Corners",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-10-25",
+      "first_seen": "2026-10-26",
+      "status": "ARCHIVED",
+      "score": 48,
+      "flags": [],
+      "last_seen": "2026-10-26",
+      "archived_on": "2026-12-11",
+      "archive_reason": "not reviewed within 45 days",
+      "status_before_archive": "NEW"
+    },
+    {
+      "id": "fc99e36989d2",
+      "title": "33 Global Trainings, Awards and Travel Abroad Opportunities Currently Open – October 25, 2026",
+      "url": "https://opportunitydesk.org/2026/10/25/33-global-trainings-awards-and-travel-abroad-opportunities-currently-open-october-25-2026/",
+      "source": "Opportunity Desk",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-10-25",
+      "first_seen": "2026-10-26",
+      "status": "ARCHIVED",
+      "score": 40,
+      "flags": [],
+      "last_seen": "2026-10-26",
+      "archived_on": "2026-12-11",
       "archive_reason": "not reviewed within 45 days",
       "status_before_archive": "NEW"
     }

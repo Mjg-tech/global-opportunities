@@ -7159,7 +7159,7 @@
       "recurring": true,
       "expected_next_cycle": "Organiser states: 'For participating programmes for academic year 2028-2029 you can apply from 1 October 2027 onwards.'",
       "last_cycle_deadline": "",
-      "status": "CLOSING SOON",
+      "status": "DEADLINE PASSED",
       "funding_type": "Fully Funded",
       "funding_details": [
         "'offers 18 full scholarships, including tuition fee waiver and monthly stipend'",
@@ -15398,5 +15398,5 @@
       ]
     }
   ],
-  "status_computed_on": "2026-12-10"
+  "status_computed_on": "2026-12-11"
 }
