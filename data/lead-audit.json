@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "entries": [
     {
       "id": "724c7aa70a44",
@@ -4112,6 +4112,69 @@
       "source": "Afri-Carrieres",
       "title": "Étudiant africain en France : travailler dans la location courte durée, puis créer sa conciergerie après le diplôme",
       "url": "https://afri-carrieres.com/etudiant-africain-en-france/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "9a94214bbc3e",
+      "date": "2026-12-12",
+      "source": "Opportunities for Youth",
+      "title": "The Dana Foundation Funding Opportunity: Supporting Locally Led Development Initiatives to Address Poverty and Strengthen Communities",
+      "url": "https://opportunitiesforyouth.org/2026/12/12/the-dana-foundation-funding-opportunity-supporting-locally-led-development-initiatives-to-address-poverty-and-strengthen-communities/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "a7a7ed3724c9",
+      "date": "2026-12-12",
+      "source": "Opportunites du Monde",
+      "title": "L’ONG AIRD recrute (4) Chargés des Moyens de Subsistance et des Compétences (H/F) dans les provinces du Ouaddaï, du Wadi Fira, du Sila et de l’Ennedi Est, au Tchad",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/agriculture/long-aird-recrute-4-charges-des-moyens-de-subsistance-et-des-competences-h-f-dans-les-provinces-du-ouaddai-du-wadi-fira-du-sila-et-de-lennedi-est-au-tchad/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "b258fbb93f14",
+      "date": "2026-12-12",
+      "source": "Opportunites du Monde",
+      "title": "L’ONG AIRD recrute un Chargé de Genre et Inclusion (H/F) à N’Djamena, au Tchad",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/genre/long-aird-recrute-un-charge-de-genre-et-inclusion-h-f-a-ndjamena-au-tchad/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "069820b35b8a",
+      "date": "2026-12-12",
+      "source": "Opportunites du Monde",
+      "title": "L’ONG AIRD recrute un Chauffeur (H/F) à N’Djamena, au Tchad",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/chauffeur/long-aird-recrute-un-chauffeur-h-f-a-ndjamena-au-tchad/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "5f47ce96b075",
+      "date": "2026-12-12",
+      "source": "Opportunites du Monde",
+      "title": "L’ONG AIRD recrute (4) Chargés de Suivi, Évaluation et Apprentissage (MEAL) à N’Djamena, au Tchad",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/demographie/long-aird-recrute-4-charges-de-suivi-evaluation-et-apprentissage-meal-a-ndjamena-au-tchad/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "440ce06e3806",
+      "date": "2026-12-12",
+      "source": "Opportunites du Monde",
+      "title": "L’ONG AIRD recrute un(e) Chargé(e) des Finances et de l’Administration à N’Djamena, au Tchad",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/administration-des-affaires/long-aird-recrute-une-chargee-des-finances-et-de-ladministration-a-ndjamena-au-tchad/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "a0e247db80bf",
+      "date": "2026-12-12",
+      "source": "African Union Commission - Announcements (calls for applications)",
+      "title": "African Union Commission Announces the Conclusion of the Fund for African Women Addis Ababa, Ethiopia",
+      "url": "https://au.int/en/announcements/20261209/african-union-commission-announces-conclusion-fund-african-women-addis-ababa",
       "reason": "no_opportunity_word",
       "detail": ""
     }
