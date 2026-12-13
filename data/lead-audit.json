@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "entries": [
     {
       "id": "724c7aa70a44",
@@ -4177,6 +4177,15 @@
       "url": "https://au.int/en/announcements/20261209/african-union-commission-announces-conclusion-fund-african-women-addis-ababa",
       "reason": "no_opportunity_word",
       "detail": ""
+    },
+    {
+      "id": "61a0c88abe9a",
+      "date": "2026-12-13",
+      "source": "Opportunities for Youth",
+      "title": "Global Fund for Children (GFC) Opens USD $40,000 Research Consultancy: Addressing Root Causes (ARC) Outcomes Analysis Study in South Asia – Apply by 19 December 2026",
+      "url": "https://opportunitiesforyouth.org/2026/12/13/global-fund-for-children-gfc-opens-usd-40000-research-consultancy-addressing-root-causes-arc-outcomes-analysis-study-in-south-asia-apply-by-19-december-2026/",
+      "reason": "not_opportunity",
+      "detail": "Consultan"
     }
   ]
 }

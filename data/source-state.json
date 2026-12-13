@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "sources": {
     "oif-jeunesse": {
-      "last_checked": "2026-12-12",
+      "last_checked": "2026-12-13",
       "last_http": 200,
       "last_note": "robots.txt allows",
       "items_last_scan": 20,
-      "total_runs": 24,
-      "ok_runs": 22,
-      "last_successful_scan": "2026-12-12",
+      "total_runs": 25,
+      "ok_runs": 23,
+      "last_successful_scan": "2026-12-13",
       "fail_streak": 0,
       "leads_total": 26,
-      "next_check": "2026-12-13",
+      "next_check": "2026-12-14",
       "reliability": "HIGH"
     },
     "au-announcements": {
