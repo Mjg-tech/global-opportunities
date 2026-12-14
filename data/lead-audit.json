@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "entries": [
     {
       "id": "724c7aa70a44",
@@ -4186,6 +4186,51 @@
       "url": "https://opportunitiesforyouth.org/2026/12/13/global-fund-for-children-gfc-opens-usd-40000-research-consultancy-addressing-root-causes-arc-outcomes-analysis-study-in-south-asia-apply-by-19-december-2026/",
       "reason": "not_opportunity",
       "detail": "Consultan"
+    },
+    {
+      "id": "048091415193",
+      "date": "2026-12-14",
+      "source": "Organisation internationale de la Francophonie",
+      "title": "Intelligence artificielle, éthique et sécurité internationale : quels principes d'encadrement des nouvelles technologies militaires ?",
+      "url": "https://www.francophonie.org/ia-ethique-quels-principes-d-encadrement-des-nouvelles-technologies-militaires-8846",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "85e1e6aca1c5",
+      "date": "2026-12-14",
+      "source": "Organisation internationale de la Francophonie",
+      "title": "La coopération francophone en matière d’intégrité de l’information au cœur d’un Forum à Chypre",
+      "url": "https://www.francophonie.org/la-cooperation-francophone-en-matiere-d-integrite-de-l-information-au-coeur-d-un-forum-a-chypre-8844",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "2bce5cf8984c",
+      "date": "2026-12-14",
+      "source": "Opportunities for Youth",
+      "title": "IMF Economist Job in Shanghai, China 2026: International Monetary Fund Opens Research Position for PhD Economists – Apply Now",
+      "url": "https://opportunitiesforyouth.org/2026/12/14/imf-economist-job-in-shanghai-china-2026-international-monetary-fund-opens-research-position-for-phd-economists-apply-now/",
+      "reason": "not_opportunity",
+      "detail": "Job"
+    },
+    {
+      "id": "6e07bae095b7",
+      "date": "2026-12-14",
+      "source": "OYA Opportunities",
+      "title": "Stanford AI Governance Lab Policy Fellow 2027 in USA (Paid)",
+      "url": "https://oyaop.com/opportunity/scholarships-and-fellowships/stanford-ai-governance-lab-policy-fellow-2027-in-usa-paid/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "7d143cbe0437",
+      "date": "2026-12-14",
+      "source": "Opportunites du Monde",
+      "title": "HCR recrute un Chargé de protection – Inclusion des personnes handicapées en télétravail (poste entièrement à distance)",
+      "url": "https://www.lesopportunites.com/opportunite/suisse/avis-de-recrutement/droit/hcr-recrute-un-charge-de-protection-inclusion-des-personnes-handicapees-en-teletravail-poste-entierement-a-distance/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
     }
   ]
 }

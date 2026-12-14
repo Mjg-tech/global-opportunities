@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "last_refresh": "2026-12-13T19:56:28Z",
+  "last_refresh": "2026-12-14T22:40:17Z",
   "counts": {
     "total": 100,
-    "archived": 21,
+    "archived": 22,
     "by_status": {
       "OPEN": 23,
-      "CLOSING SOON": 6,
-      "UPCOMING": 46,
+      "CLOSING SOON": 5,
+      "UPCOMING": 47,
       "DEADLINE PASSED": 15,
       "ROLLING": 3,
       "DATE UNKNOWN": 7
@@ -28,8 +28,8 @@
       "INSUFFICIENT INFORMATION": 13
     },
     "by_verification": {
-      "VERIFIED": 38,
-      "PARTIALLY VERIFIED": 53,
+      "VERIFIED": 37,
+      "PARTIALLY VERIFIED": 54,
       "NEEDS VERIFICATION": 9
     },
     "travel_funded": 42
@@ -47,22 +47,21 @@
     ],
     "14": [],
     "7": [
-      "internet-society-fellowship-2027",
-      "mozilla-foundation-fellowship-2027-2028"
+      "internet-society-fellowship-2027"
     ],
     "3": [
-      "auc-african-graduate-fellowship-2027",
       "french-african-foundation-young-leaders",
-      "noha-erasmus-mundus-humanitarian-action-2027"
+      "mozilla-foundation-fellowship-2027-2028"
     ],
     "1": [
-      "east-africa-biodesign-fellowship-2027-2028"
+      "auc-african-graduate-fellowship-2027",
+      "noha-erasmus-mundus-humanitarian-action-2027"
     ]
   },
   "watch": {
     "checked": 100,
-    "ok": 88,
-    "blocked_or_unreachable": 11,
+    "ok": 86,
+    "blocked_or_unreachable": 13,
     "dead": 1
   },
   "flags": [
@@ -75,7 +74,7 @@
     {
       "id": "icann-fellowship",
       "type": "source_changed",
-      "since": "2026-12-10",
+      "since": "2026-12-14",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {
@@ -91,6 +90,12 @@
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {
+      "id": "stipendium-hungaricum-2027",
+      "type": "source_changed",
+      "since": "2026-12-14",
+      "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
+    },
+    {
       "id": "hsc-youth-ambassador-program-2027",
       "type": "source_changed",
       "since": "2026-12-08",
@@ -99,13 +104,13 @@
     {
       "id": "raisina-young-fellows-2027-pcns",
       "type": "dead_link",
-      "since": "2026-12-13",
+      "since": "2026-12-14",
       "detail": "Official page returned HTTP 404 on two runs."
     },
     {
       "id": "eu-delegation-drc-subsidised-internship",
       "type": "source_changed",
-      "since": "2026-12-10",
+      "since": "2026-12-14",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {
@@ -118,6 +123,12 @@
       "id": "african-union-commission-internship-programme",
       "type": "source_changed",
       "since": "2026-12-10",
+      "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
+    },
+    {
+      "id": "e-just-ticad9-fall-2027",
+      "type": "source_changed",
+      "since": "2026-12-14",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     }
   ],
@@ -133,8 +144,8 @@
         "too_old": 10
       },
       "empty_streak": 0,
-      "stale_streak": 26,
-      "alert": "only stale items for 26 runs"
+      "stale_streak": 27,
+      "alert": "only stale items for 27 runs"
     },
     {
       "name": "Organisation internationale de la Francophonie",
@@ -157,10 +168,8 @@
       "tier": 3,
       "status": 200,
       "items": 10,
-      "new": 0,
-      "skipped": {
-        "not_opportunity": 1
-      },
+      "new": 7,
+      "skipped": {},
       "empty_streak": 0,
       "stale_streak": 0,
       "alert": ""
@@ -185,9 +194,9 @@
       "items": 0,
       "new": 0,
       "skipped": {},
-      "empty_streak": 26,
+      "empty_streak": 27,
       "stale_streak": 0,
-      "alert": "no items for 26 runs"
+      "alert": "no items for 27 runs"
     },
     {
       "name": "Opportunities for Youth",
@@ -195,10 +204,9 @@
       "tier": 3,
       "status": 200,
       "items": 10,
-      "new": 2,
+      "new": 4,
       "skipped": {
-        "not_opportunity": 1,
-        "no_opportunity_word": 1
+        "not_opportunity": 2
       },
       "empty_streak": 0,
       "stale_streak": 0,
@@ -215,8 +223,8 @@
         "too_old": 12
       },
       "empty_streak": 0,
-      "stale_streak": 26,
-      "alert": "only stale items for 26 runs"
+      "stale_streak": 27,
+      "alert": "only stale items for 27 runs"
     },
     {
       "name": "OYA Opportunities",
@@ -225,7 +233,9 @@
       "status": 200,
       "items": 10,
       "new": 0,
-      "skipped": {},
+      "skipped": {
+        "no_opportunity_word": 1
+      },
       "empty_streak": 0,
       "stale_streak": 0,
       "alert": ""
@@ -236,7 +246,7 @@
       "tier": 3,
       "status": 200,
       "items": 6,
-      "new": 2,
+      "new": 1,
       "skipped": {},
       "empty_streak": 0,
       "stale_streak": 0,
@@ -248,9 +258,9 @@
       "tier": 3,
       "status": 200,
       "items": 10,
-      "new": 0,
+      "new": 4,
       "skipped": {
-        "not_opportunity": 5
+        "not_opportunity": 1
       },
       "empty_streak": 0,
       "stale_streak": 0,
@@ -275,13 +285,13 @@
       "name": "Mastere.tn",
       "url": "https://www.mastere.tn/feed/",
       "tier": 3,
-      "status": 520,
+      "status": 202,
       "items": 0,
       "new": 0,
       "skipped": {},
-      "empty_streak": 26,
+      "empty_streak": 27,
       "stale_streak": 0,
-      "alert": "no items for 26 runs"
+      "alert": "no items for 27 runs"
     },
     {
       "name": "Partiu Intercambio",
@@ -309,8 +319,8 @@
         "too_old": 10
       },
       "empty_streak": 0,
-      "stale_streak": 26,
-      "alert": "only stale items for 26 runs"
+      "stale_streak": 27,
+      "alert": "only stale items for 27 runs"
     },
     {
       "name": "Mas Oportunidades",
@@ -330,40 +340,47 @@
   "reseen": [
     {
       "id": "yenching-academy-2027",
-      "title": "Yenching Global Symposium 2027: Fully Funded International Conference in China – Applications Open to All Nationalities",
-      "url": "https://opportunitiesforyouth.org/2026/12/12/yenching-global-symposium-2027-fully-funded-international-conference-in-china-applications-open-to-all-nationalities/",
-      "source": "Opportunities for Youth",
-      "seen": "2026-12-13"
+      "title": "Yenching Global Symposium 2027 in China (Fully Funded)",
+      "url": "https://oyaop.com/opportunity/conferences/yenching-global-symposium-2027-in-china-fully-funded/",
+      "source": "OYA Opportunities",
+      "seen": "2026-12-14"
     },
     {
       "id": "mastercard-foundation-scholars-cambridge-2027",
       "title": "Mastercard Foundation Scholars Program at Cambridge University 2027–2028 (Fully Funded)",
       "url": "https://oyaop.com/opportunity/scholarships-and-fellowships/mastercard-foundation-scholars-program-at-cambridge-university-2027-2028-fully-funded/",
       "source": "OYA Opportunities",
-      "seen": "2026-12-13"
+      "seen": "2026-12-14"
+    },
+    {
+      "id": "stipendium-hungaricum-2027",
+      "title": "Stipendium Hungaricum Scholarship 2027/28 (Fully Funded)",
+      "url": "https://opportunitiescorners.com/stipendium-hungaricum-scholarship-2027/",
+      "source": "Opportunities Corners",
+      "seen": "2026-12-14"
     },
     {
       "id": "yenching-academy-2027",
       "title": "Yenching Global Symposium 2027 in China (Fully Funded)",
       "url": "https://opportunitiescorners.com/yenching-global-symposium-2027-in-china/",
       "source": "Opportunities Corners",
-      "seen": "2026-12-13"
+      "seen": "2026-12-14"
     }
   ],
-  "new_leads_last_run": 4,
+  "new_leads_last_run": 16,
   "leads": {
-    "active": 521,
-    "archived_total": 142,
-    "retired_this_run": 11,
+    "active": 525,
+    "archived_total": 154,
+    "retired_this_run": 12,
     "rejected_this_run": {
       "too_old": 61,
       "no_opportunity_word": 13,
-      "not_opportunity": 8
+      "not_opportunity": 4
     },
-    "audit_entries": 465,
+    "audit_entries": 470,
     "sources": {
       "registered": 30,
-      "scanned": 1,
+      "scanned": 2,
       "failed": [],
       "new_leads": 0,
       "rows": [
@@ -376,33 +393,23 @@
           "new": 0,
           "would_add": 0,
           "note": ""
+        },
+        {
+          "id": "china-embassy-kinshasa",
+          "name": "Embassy of the People's Republic of China in the Democratic Republic of the Congo - Embassy home page (French)",
+          "status": "proposed",
+          "http": 200,
+          "items": 19,
+          "new": 0,
+          "would_add": 3,
+          "note": ""
         }
       ]
     }
   },
   "upcoming": {
-    "generated": "2026-12-13",
+    "generated": "2026-12-14",
     "items": [
-      {
-        "id": "un-young-professionals-programme-2026",
-        "title": "United Nations Young Professionals Programme (YPP) 2026 examination",
-        "organization": "United Nations Secretariat",
-        "state": "EXPECTED NEXT CYCLE",
-        "basis": "pattern",
-        "history": [
-          "2025-12-14"
-        ],
-        "eligibility_for_me": "INSUFFICIENT INFORMATION",
-        "funding_type": "Participation Funded",
-        "organiser_text": "",
-        "url": "https://careers.un.org/ypp",
-        "phase": "Expected again (estimate)",
-        "window_text": "around December 2026 (closing)",
-        "expected_deadline_month": "2026-12",
-        "pattern": "one earlier cycle",
-        "days_until": 1,
-        "check_now": true
-      },
       {
         "id": "pan-african-university-scholarships",
         "title": "Pan African University scholarships (master's and PhD)",
@@ -420,7 +427,7 @@
         "window_text": "around December 2026 (closing)",
         "expected_deadline_month": "2026-12",
         "pattern": "one earlier cycle",
-        "days_until": 2,
+        "days_until": 1,
         "check_now": true
       },
       {
@@ -436,7 +443,7 @@
         "url": "https://www.tonyelumelufoundation.org/tef-entrepreneurship-programme",
         "phase": "Opening announced",
         "window_text": "opens 2027-01-01",
-        "days_until": 19,
+        "days_until": 18,
         "check_now": false
       },
       {
@@ -456,7 +463,7 @@
         "window_text": "around January 2027 (closing)",
         "expected_deadline_month": "2027-01",
         "pattern": "one earlier cycle",
-        "days_until": 43,
+        "days_until": 42,
         "check_now": true
       },
       {
@@ -476,7 +483,7 @@
         "window_text": "around February 2027 (closing)",
         "expected_deadline_month": "2027-02",
         "pattern": "one earlier cycle",
-        "days_until": 69,
+        "days_until": 68,
         "check_now": true
       },
       {
@@ -492,7 +499,7 @@
         "url": "https://clide.umk.pl/",
         "phase": "Opening announced",
         "window_text": "opens 2027-02-22",
-        "days_until": 71,
+        "days_until": 70,
         "check_now": false
       },
       {
@@ -508,7 +515,7 @@
         "url": "https://www.mandelarhodes.org/scholarship/apply/",
         "phase": "Opening announced",
         "window_text": "opens 2027-03-09",
-        "days_until": 86,
+        "days_until": 85,
         "check_now": false
       },
       {
@@ -524,7 +531,7 @@
         "url": "https://www.icann.org/fellowshipprogram",
         "phase": "Opening announced",
         "window_text": "opens 2027-03-22",
-        "days_until": 99,
+        "days_until": 98,
         "check_now": false
       },
       {
@@ -544,7 +551,7 @@
         "window_text": "around March 2027 (closing)",
         "expected_deadline_month": "2027-03",
         "pattern": "one earlier cycle",
-        "days_until": 108,
+        "days_until": 107,
         "check_now": false
       },
       {
@@ -564,7 +571,7 @@
         "window_text": "around April 2027 (closing)",
         "expected_deadline_month": "2027-04",
         "pattern": "one earlier cycle",
-        "days_until": 109,
+        "days_until": 108,
         "check_now": false
       },
       {
@@ -584,7 +591,7 @@
         "window_text": "around April 2027 (closing)",
         "expected_deadline_month": "2027-04",
         "pattern": "one earlier cycle",
-        "days_until": 134,
+        "days_until": 133,
         "check_now": false
       },
       {
@@ -605,7 +612,7 @@
         "window_text": "around May 2027 (closing)",
         "expected_deadline_month": "2027-05",
         "pattern": "2 earlier cycles, same time of year",
-        "days_until": 148,
+        "days_until": 147,
         "check_now": false
       },
       {
@@ -625,7 +632,7 @@
         "window_text": "around May 2027 (closing)",
         "expected_deadline_month": "2027-05",
         "pattern": "one earlier cycle",
-        "days_until": 167,
+        "days_until": 166,
         "check_now": false
       },
       {
@@ -645,7 +652,7 @@
         "window_text": "around June 2027 (closing)",
         "expected_deadline_month": "2027-06",
         "pattern": "one earlier cycle",
-        "days_until": 190,
+        "days_until": 189,
         "check_now": false
       },
       {
@@ -666,7 +673,7 @@
         "window_text": "around June 2027 (closing)",
         "expected_deadline_month": "2027-06",
         "pattern": "2 earlier cycles, months vary by 2",
-        "days_until": 197,
+        "days_until": 196,
         "check_now": false
       },
       {
@@ -686,7 +693,27 @@
         "window_text": "around July 2027 (closing)",
         "expected_deadline_month": "2027-07",
         "pattern": "one earlier cycle",
-        "days_until": 230,
+        "days_until": 229,
+        "check_now": false
+      },
+      {
+        "id": "east-africa-biodesign-fellowship-2027-2028",
+        "title": "East Africa Biodesign Fellowship 2027-2028",
+        "organization": "University of Global Health Equity (UGHE), with the University of Rwanda, Kenyatta University and Stanford Biodesign",
+        "state": "EXPECTED NEXT CYCLE",
+        "basis": "pattern",
+        "history": [
+          "2024-08-02"
+        ],
+        "eligibility_for_me": "INSUFFICIENT INFORMATION",
+        "funding_type": "Funding Unclear",
+        "organiser_text": "",
+        "url": "https://ughe.org/east-africa-biodesign-fellowship/",
+        "phase": "Expected again (estimate)",
+        "window_text": "around August 2027 (closing)",
+        "expected_deadline_month": "2027-08",
+        "pattern": "one earlier cycle",
+        "days_until": 231,
         "check_now": false
       },
       {
@@ -706,7 +733,7 @@
         "window_text": "around August 2027 (closing)",
         "expected_deadline_month": "2027-08",
         "pattern": "one earlier cycle",
-        "days_until": 244,
+        "days_until": 243,
         "check_now": false
       },
       {
@@ -726,7 +753,7 @@
         "window_text": "around September 2027 (closing)",
         "expected_deadline_month": "2027-09",
         "pattern": "one earlier cycle",
-        "days_until": 268,
+        "days_until": 267,
         "check_now": false
       },
       {
@@ -746,7 +773,7 @@
         "window_text": "around September 2027 (closing)",
         "expected_deadline_month": "2027-09",
         "pattern": "one earlier cycle",
-        "days_until": 271,
+        "days_until": 270,
         "check_now": false
       },
       {
@@ -766,7 +793,7 @@
         "window_text": "around September 2027 (closing)",
         "expected_deadline_month": "2027-09",
         "pattern": "one earlier cycle",
-        "days_until": 290,
+        "days_until": 289,
         "check_now": false
       },
       {
@@ -786,7 +813,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "one earlier cycle",
-        "days_until": 296,
+        "days_until": 295,
         "check_now": false
       },
       {
@@ -806,7 +833,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "one earlier cycle",
-        "days_until": 297,
+        "days_until": 296,
         "check_now": false
       },
       {
@@ -827,7 +854,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "2 earlier cycles, same time of year",
-        "days_until": 302,
+        "days_until": 301,
         "check_now": false
       },
       {
@@ -847,7 +874,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "one earlier cycle",
-        "days_until": 304,
+        "days_until": 303,
         "check_now": false
       },
       {
@@ -867,7 +894,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "one earlier cycle",
-        "days_until": 310,
+        "days_until": 309,
         "check_now": false
       },
       {
@@ -887,7 +914,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "one earlier cycle",
-        "days_until": 316,
+        "days_until": 315,
         "check_now": false
       },
       {
@@ -907,7 +934,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "one earlier cycle",
-        "days_until": 317,
+        "days_until": 316,
         "check_now": false
       },
       {
@@ -927,7 +954,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "one earlier cycle",
-        "days_until": 321,
+        "days_until": 320,
         "check_now": false
       },
       {
@@ -947,7 +974,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "one earlier cycle",
-        "days_until": 322,
+        "days_until": 321,
         "check_now": false
       },
       {
@@ -967,7 +994,7 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 323,
+        "days_until": 322,
         "check_now": false
       },
       {
@@ -987,7 +1014,7 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 324,
+        "days_until": 323,
         "check_now": false
       },
       {
@@ -1007,7 +1034,7 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 327,
+        "days_until": 326,
         "check_now": false
       },
       {
@@ -1027,7 +1054,7 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 330,
+        "days_until": 329,
         "check_now": false
       },
       {
@@ -1047,7 +1074,7 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 330,
+        "days_until": 329,
         "check_now": false
       },
       {
@@ -1067,7 +1094,7 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 333,
+        "days_until": 332,
         "check_now": false
       },
       {
@@ -1087,7 +1114,7 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 337,
+        "days_until": 336,
         "check_now": false
       },
       {
@@ -1107,7 +1134,7 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 341,
+        "days_until": 340,
         "check_now": false
       },
       {
@@ -1127,7 +1154,47 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 345,
+        "days_until": 344,
+        "check_now": false
+      },
+      {
+        "id": "sciences-po-emile-boutmy-masters-2027",
+        "title": "Sciences Po Émile Boutmy Scholarship for two-year master's programmes (2027 entry)",
+        "organization": "Sciences Po",
+        "state": "EXPECTED NEXT CYCLE",
+        "basis": "pattern",
+        "history": [
+          "2026-11-29"
+        ],
+        "eligibility_for_me": "POSSIBLY ELIGIBLE",
+        "funding_type": "Partially Funded",
+        "organiser_text": "Recurring programme; previous cycle closed on 2026-11-29.",
+        "url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+        "phase": "Expected again (estimate)",
+        "window_text": "around November 2027 (closing)",
+        "expected_deadline_month": "2027-11",
+        "pattern": "one earlier cycle",
+        "days_until": 350,
+        "check_now": false
+      },
+      {
+        "id": "un-young-professionals-programme-2026",
+        "title": "United Nations Young Professionals Programme (YPP) 2026 examination",
+        "organization": "United Nations Secretariat",
+        "state": "EXPECTED NEXT CYCLE",
+        "basis": "pattern",
+        "history": [
+          "2025-12-14"
+        ],
+        "eligibility_for_me": "INSUFFICIENT INFORMATION",
+        "funding_type": "Participation Funded",
+        "organiser_text": "",
+        "url": "https://careers.un.org/ypp",
+        "phase": "Expected again (estimate)",
+        "window_text": "around December 2027 (closing)",
+        "expected_deadline_month": "2027-12",
+        "pattern": "one earlier cycle",
+        "days_until": 365,
         "check_now": false
       },
       {
@@ -1258,11 +1325,6 @@
         "id": "schwarzman-scholars-2028",
         "title": "Schwarzman Scholars (Class of 2028-2029)",
         "organiser_text": "Class of 2028-2029: Global application open April 2027 to September 2027 (official admissions page); interviews late October (London) and early November (New York). Exact deadline not yet published."
-      },
-      {
-        "id": "sciences-po-emile-boutmy-masters-2027",
-        "title": "Sciences Po Émile Boutmy Scholarship for two-year master's programmes (2027 entry)",
-        "organiser_text": ""
       },
       {
         "id": "volontaires-unis-pour-la-francophonie",

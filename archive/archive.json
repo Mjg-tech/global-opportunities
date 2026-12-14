@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "opportunities": [
     {
       "id": "mckinsey-forward-fall-2026",
@@ -3101,6 +3101,180 @@
       ],
       "archive_id": "mastercard-foundation-scholars-sciences-po-2027@2026-11-23",
       "archived_on": "2026-12-08"
+    },
+    {
+      "id": "sciences-po-emile-boutmy-masters-2027",
+      "title": "Sciences Po Émile Boutmy Scholarship for two-year master's programmes (2027 entry)",
+      "organization": "Sciences Po",
+      "overview": "Merit-based tuition scholarship for first-time applicants from outside the European Union admitted to a Sciences Po two-year master's programme in Paris. At master's level it is a EUR 18,500 tuition exemption for each of the two years; the 2026-2027 non-EEA master's tuition is EUR 20,640 a year. Applicants request it in the 'Financial information' section of the admission application.",
+      "category": [
+        "Scholarship"
+      ],
+      "subcategory": [
+        "Master's scholarship",
+        "Tuition waiver"
+      ],
+      "education_levels": [
+        "Master's"
+      ],
+      "country": "France",
+      "city": "Paris",
+      "region": "Western Europe",
+      "continent": "Europe",
+      "location_type": "International travel",
+      "delivery_mode": "In-person",
+      "program_dates": "Two-year master's programmes starting in autumn 2027",
+      "application_deadline": "2026-11-29",
+      "deadline_utc": "",
+      "deadline_text": "Émile Boutmy page (read 30 November 2026): 'Deadline for master programme : 18 October (1st committee, results before January 20) or 29 November (2nd committee, results before March 2).' The page gives no year (on 9 November 2026 it gave the 1st-committee results as 'before December 20'). The international graduate deadlines page lists '29 November 2026 , you will receive our decision before 11 February 2027' and says: 'If you are applying for a Boutmy or Mastercard scholarship for your two-year master's programme at Sciences Po, you must submit your application before the deadline of the scholarship, regardless of the selected programmes.' The general two-year master's closing date is 21 February 2027 (11.59pm, Paris time), too late for the scholarship.",
+      "deadline_timezone": "Not stated for the scholarship (Paris time is used for programme deadlines)",
+      "opens_on": "",
+      "open_now": false,
+      "rolling": false,
+      "recurring": true,
+      "expected_next_cycle": "",
+      "last_cycle_deadline": "",
+      "status": "DEADLINE PASSED",
+      "funding_type": "Partially Funded",
+      "funding_details": [
+        "Tuition exemption of EUR 18,500 for each of the two years of the master's",
+        "2026-2027 master's tuition for fiscal residents outside the EEA: EUR 20,640 a year, so about EUR 2,140 a year remains payable",
+        "Living costs and travel are not mentioned (the page covers tuition only)"
+      ],
+      "coverage": {
+        "tuition": "Partially covered",
+        "stipend": "Not covered",
+        "flight": "Not specified",
+        "accommodation": "Not specified",
+        "meals": "Not specified",
+        "visa": "Not specified",
+        "insurance": "Not specified",
+        "local_transport": "Not specified"
+      },
+      "travel_funded": false,
+      "flight_funded": false,
+      "accommodation_funded": false,
+      "meals_funded": false,
+      "visa_funded": false,
+      "insurance_funded": false,
+      "local_transport_funded": false,
+      "participation_fee": "Application fee is mandatory ('It is mandatory to pay the application fees'); amount not stated on the pages read; some applicants may be exempted",
+      "stipend": "None (tuition exemption only)",
+      "eligibility": [
+        "First-time applicant to Sciences Po",
+        "National of a non-European Union state whose household does not file taxes within the European Union",
+        "Admitted to a two-year master's programme (one-year master's, PhD and exchange candidates are excluded; dual EU citizens, Swiss and Norwegian applicants excluded)",
+        "Awarded on merit and the profile sought by the programme, assessed within the admission review",
+        "Undergraduate degree of 180 ECTS (bachelor's or equivalent)",
+        "Sciences Po master's academic prerequisite for a degree from the DRC: '14/20 or 70%' (table of minimum academic results); applicants below it are 'automatically deemed ineligible'"
+      ],
+      "nationality_requirements": [
+        "Non-EU nationals (the DRC qualifies as a non-EU state); no country list"
+      ],
+      "age_requirement": "Unknown / Not specified",
+      "education_requirement": "Bachelor's degree or equivalent (180 ECTS); minimum grade averages are set in a spreadsheet that was not read",
+      "experience_requirement": "Unknown / Not specified",
+      "language_requirement": "Language test or exemption required according to the programme's language. French test exemption: at least two consecutive years in the same degree programme taught entirely in French, with proof that French was the only medium of instruction. Native language is not taken into account. A C1 English level must be proven by the end of the master's.",
+      "other_requirements": [
+        "Complete admission file (all documents) by the scholarship deadline; incomplete files are not assessed"
+      ],
+      "documents_required": [
+        "Online application with 'Financial information' section completed",
+        "Transcripts for every year of higher education",
+        "CV in French or English depending on the programme",
+        "Motivation letter (up to 1,000 words) typed in the form",
+        "Academic and professional references through the online form",
+        "Language test result or proof of exemption"
+      ],
+      "application_process": [
+        "Choose a two-year master's programme and check its language and minimum-grade requirements",
+        "Apply online and indicate the Émile Boutmy request in the 'Financial information' section",
+        "Submit the complete file, fee included, before 29 November"
+      ],
+      "official_application_url": "https://www.sciencespo.fr/admissions/en/graduate/international-admissions/deadlines/",
+      "official_information_url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+      "source_url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+      "source_type": "Official",
+      "source_confidence": "HIGH",
+      "verification": "VERIFIED",
+      "sources": [
+        {
+          "label": "Sciences Po: The Émile Boutmy scholarship (eligibility, amount, deadlines)",
+          "url": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+          "type": "Official"
+        },
+        {
+          "label": "Sciences Po: Deadlines - International graduate admissions (2027 intake)",
+          "url": "https://www.sciencespo.fr/admissions/en/graduate/international-admissions/deadlines/",
+          "type": "Official"
+        },
+        {
+          "label": "Sciences Po: Tuition fees 2026-2027",
+          "url": "https://www.sciencespo.fr/students/en/fees-funding/tuition-fees/",
+          "type": "Official"
+        },
+        {
+          "label": "Sciences Po: Graduate admissions FAQ (documents, minimum degree)",
+          "url": "https://www.sciencespo.fr/admissions/en/graduate/faq/",
+          "type": "Official"
+        },
+        {
+          "label": "Sciences Po: Language requirements - International graduate admissions",
+          "url": "https://www.sciencespo.fr/admissions/en/graduate/language-requirements/",
+          "type": "Official"
+        },
+        {
+          "label": "Sciences Po: table of minimum academic results required by country of the home university (Google Sheet linked from the Sciences Po pages)",
+          "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vSgHLsBbXSENgZKgjpEyKQaXCZ-2UcTKxpbstlegjQY7BqRYvNqzoUUzLPls7Prx8yeDtIU6rKYDKP8/pubhtml?gid=30040017&single=true",
+          "type": "Official"
+        }
+      ],
+      "eligibility_for_me": "POSSIBLY ELIGIBLE",
+      "eligibility_reason": "As a DRC national with a bachelor's degree the profile meets the non-EU nationality and degree criteria. Admission needs an average of at least 14/20 or 70% (Sciences Po's minimum for DRC degrees), and the award depends on admission and merit; the grade is not recorded. The French test exemption depends on proof that the Licence was taught entirely in French, which is not recorded either.",
+      "potential_issues": [
+        "Covers tuition only: about EUR 2,140 a year of tuition plus all Paris living costs, travel and visa remain at the applicant's expense",
+        "Application fee amount not stated",
+        "Scholarship page gives deadline dates without a year; the 29 November 2026 date is matched from the deadlines page",
+        "Results date differs between pages (before 2 March on the scholarship page, 11 February 2027 on the admissions page)",
+        "The Mastercard Foundation Scholars Program at Sciences Po (separate record) offers fuller funding for African applicants",
+        "Sciences Po's minimum academic result for DRC degrees is 14/20 or 70%; below it the application is automatically ineligible",
+        "Application fee wording not confirmed on 7 December 2026: the sentence quoted in participation_fee ('It is mandatory to pay the application fees') is not on the cited pages, and those pages mention exemptions only for language tests and tuition, not for the application fee. The graduate FAQ says the application fee is not refundable and states a reduced fee of 100 euros for current Sciences Po students; the standard amount for other applicants is not stated."
+      ],
+      "benefits": [
+        "EUR 37,000 of tuition exemption over two years",
+        "Master's at a leading public-policy and international-affairs school"
+      ],
+      "relevance": {
+        "academic": "High",
+        "career": "High",
+        "travel": "High",
+        "networking": "High",
+        "funding": "Medium",
+        "accessibility": "Medium",
+        "profile_fit": "High"
+      },
+      "relevance_reason": "Strong academic and career fit for policy and public-sector analysis, open to DRC nationals and possibly accessible in French, but it leaves living costs uncovered, so it is useful mainly combined with other funding.",
+      "travel_value": "High",
+      "career_value": "High",
+      "academic_value": "High",
+      "networking_value": "High",
+      "visa": {
+        "required": "Yes",
+        "support": "Unknown / Not specified"
+      },
+      "upfront_cost_risk": "Application fee, possible language test, then living costs in Paris and the remaining tuition",
+      "action": "The 2027 Boutmy deadline (29 November 2026) has passed. If you applied, watch for the committee result before 2 March 2027. Next cycle's dates are not announced (this cycle's committees closed on 18 October and 29 November); check them when published, and check your Licence average against the 14/20 minimum for DRC degrees beforehand.",
+      "last_verified": "2026-12-07",
+      "date_discovered": "2026-10-19",
+      "notes": "9 November 2026: Boutmy page and deadlines page re-read; amounts (EUR 18,500 a year for two years) and the 18 October / 29 November committees unchanged. The Sciences Po minimum-results table gives '14/20 or 70%' for DRC degrees.",
+      "match_keywords": [
+        "emile boutmy",
+        "émile boutmy",
+        "boutmy scholarship",
+        "sciences po scholarship"
+      ],
+      "archive_id": "sciences-po-emile-boutmy-masters-2027@2026-11-29",
+      "archived_on": "2026-12-14"
     }
   ]
 }

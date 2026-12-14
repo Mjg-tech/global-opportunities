@@ -2,6 +2,14 @@
   "schema_version": 1,
   "entries": [
     {
+      "date": "2026-12-14",
+      "id": "sciences-po-emile-boutmy-masters-2027",
+      "title": "Sciences Po Émile Boutmy Scholarship for two-year master's programmes (2027 entry)",
+      "field": "(cycle closed)",
+      "old": "2026-11-29",
+      "new": "rolled to next cycle"
+    },
+    {
       "date": "2026-12-08",
       "id": "gtf-telemachus-mentoring-2027",
       "title": "Telemachus Mentoring Programme 2027 (Global Thinkers Forum)",
@@ -4122,14 +4130,6 @@
       "field": "evidence:funding:insurance",
       "old": null,
       "new": "Unknown"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "african-union-youth-volunteer-corps",
-      "title": "African Union Youth Volunteer Corps (AU-YVC)",
-      "field": "evidence:cycle:next call",
-      "old": null,
-      "new": "NOT YET ANNOUNCED"
     }
   ]
 }
