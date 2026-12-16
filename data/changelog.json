@@ -2,6 +2,62 @@
   "schema_version": 1,
   "entries": [
     {
+      "date": "2026-12-16",
+      "id": "jim-leech-mastercard-foundation-fellowship-2027",
+      "title": "Jim Leech Mastercard Foundation Fellowship on Entrepreneurship",
+      "field": "(cycle closed)",
+      "old": "2026-12-01",
+      "new": "rolled to next cycle"
+    },
+    {
+      "date": "2026-12-16",
+      "id": "mundus-mapp-2027",
+      "title": "Mundus MAPP: Erasmus Mundus Master's in Public Policy (2027-2029)",
+      "field": "(cycle closed)",
+      "old": "2026-12-01",
+      "new": "rolled to next cycle"
+    },
+    {
+      "date": "2026-12-16",
+      "id": "un-young-professionals-programme-2026",
+      "title": "United Nations Young Professionals Programme (YPP) 2026 examination",
+      "field": "(cycle closed)",
+      "old": "2026-11-30",
+      "new": "rolled to next cycle"
+    },
+    {
+      "date": "2026-12-16",
+      "id": "wageningen-africa-scholarship-programme-2027",
+      "title": "Wageningen University Africa Scholarship Programme (ASP), MSc 2027-28",
+      "field": "(cycle closed)",
+      "old": "2026-12-01",
+      "new": "rolled to next cycle"
+    },
+    {
+      "date": "2026-12-16",
+      "id": "wff-youth-policy-board-2027-2028",
+      "title": "World Food Forum Youth Policy Board 2027-2028",
+      "field": "(cycle closed)",
+      "old": "2026-11-30",
+      "new": "rolled to next cycle"
+    },
+    {
+      "date": "2026-12-16",
+      "id": "yenching-academy-2027",
+      "title": "Yenching Academy of Peking University (2027 entry)",
+      "field": "(cycle closed)",
+      "old": "2026-11-30",
+      "new": "rolled to next cycle"
+    },
+    {
+      "date": "2026-12-16",
+      "id": "youth-global-forum-2027-paris-cgdl",
+      "title": "Youth Global Forum 2027, Paris (Center for Global Dialogue and Leadership)",
+      "field": "(cycle closed)",
+      "old": "2026-11-30",
+      "new": "rolled to next cycle"
+    },
+    {
       "date": "2026-12-14",
       "id": "sciences-po-emile-boutmy-masters-2027",
       "title": "Sciences Po Émile Boutmy Scholarship for two-year master's programmes (2027 entry)",
@@ -4074,62 +4130,6 @@
       "field": "evidence:age",
       "old": null,
       "new": "MET"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "african-union-youth-volunteer-corps",
-      "title": "African Union Youth Volunteer Corps (AU-YVC)",
-      "field": "evidence:education",
-      "old": null,
-      "new": "MET"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "african-union-youth-volunteer-corps",
-      "title": "African Union Youth Volunteer Corps (AU-YVC)",
-      "field": "evidence:experience",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "african-union-youth-volunteer-corps",
-      "title": "African Union Youth Volunteer Corps (AU-YVC)",
-      "field": "evidence:other",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "african-union-youth-volunteer-corps",
-      "title": "African Union Youth Volunteer Corps (AU-YVC)",
-      "field": "evidence:funding:daily_allowance",
-      "old": null,
-      "new": "Covered through an allowance"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "african-union-youth-volunteer-corps",
-      "title": "African Union Youth Volunteer Corps (AU-YVC)",
-      "field": "evidence:funding:airfare",
-      "old": null,
-      "new": "Paid directly by organiser"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "african-union-youth-volunteer-corps",
-      "title": "African Union Youth Volunteer Corps (AU-YVC)",
-      "field": "evidence:funding:accommodation",
-      "old": null,
-      "new": "Unknown"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "african-union-youth-volunteer-corps",
-      "title": "African Union Youth Volunteer Corps (AU-YVC)",
-      "field": "evidence:funding:insurance",
-      "old": null,
-      "new": "Unknown"
     }
   ]
 }

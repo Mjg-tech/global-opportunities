@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "entries": [
     {
       "id": "724c7aa70a44",
@@ -4231,6 +4231,150 @@
       "url": "https://www.lesopportunites.com/opportunite/suisse/avis-de-recrutement/droit/hcr-recrute-un-charge-de-protection-inclusion-des-personnes-handicapees-en-teletravail-poste-entierement-a-distance/",
       "reason": "not_opportunity",
       "detail": "recrut"
+    },
+    {
+      "id": "4d4354085463",
+      "date": "2026-12-16",
+      "source": "Organisation internationale de la Francophonie",
+      "title": "Gabon : 300 jeunes formés aux métiers du numérique à Libreville et Port-Gentil",
+      "url": "https://www.francophonie.org/gabon-300-jeunes-formes-aux-metiers-du-numerique-a-libreville-et-port-gentil-8849",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "08d8b964ed6d",
+      "date": "2026-12-16",
+      "source": "Opportunity Desk",
+      "title": "21 Hot Job Opportunities Currently Open – December 15, 2026",
+      "url": "https://opportunitydesk.org/2026/12/15/21-hot-job-opportunities-currently-open-december-15-2026/",
+      "reason": "not_opportunity",
+      "detail": "Job"
+    },
+    {
+      "id": "d53127fc002b",
+      "date": "2026-12-16",
+      "source": "Opportunity Desk",
+      "title": "Canada Fund for Local Initiatives – Sri Lanka and Maldives 2027",
+      "url": "https://opportunitydesk.org/2026/12/15/canada-fund-for-local-initiatives-sri-lanka-and-maldives-2027/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "da0915dd94df",
+      "date": "2026-12-16",
+      "source": "Opportunity Desk",
+      "title": "Penn-TNC Sustainability and Conservation Science Postdoctoral Fellowship 2027 ($70,000 stipend)",
+      "url": "https://opportunitydesk.org/2026/12/15/penn-tnc-sustainability-and-conservation-science-postdoctoral-fellowship-2027/",
+      "reason": "not_opportunity",
+      "detail": "Postdoc"
+    },
+    {
+      "id": "f563fbcdabc8",
+      "date": "2026-12-16",
+      "source": "Opportunity Desk",
+      "title": "How to Craft a Compelling Scholarship Application Story",
+      "url": "https://opportunitydesk.org/2026/12/14/how-to-craft-a-compelling-scholarship-application-story/",
+      "reason": "not_opportunity",
+      "detail": "How to"
+    },
+    {
+      "id": "5ca4b5844c81",
+      "date": "2026-12-16",
+      "source": "Opportunity Desk",
+      "title": "Building a New Business: From an Idea to a Sustainable Enterprise",
+      "url": "https://opportunitydesk.org/2026/12/14/building-a-new-business-from-an-idea-to-a-sustainable-enterprise/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "150d76d69501",
+      "date": "2026-12-16",
+      "source": "Opportunities for Youth",
+      "title": "IIE Scholar Rescue Fund Fellowship 2027: International Fellowship for Threatened Professors, Researchers and Academics Worldwide – Apply by January 10, 2027",
+      "url": "https://opportunitiesforyouth.org/2026/12/15/iie-scholar-rescue-fund-fellowship-2027-international-fellowship-for-threatened-professors-researchers-and-academics-worldwide-apply-by-january-10-2027/",
+      "reason": "not_opportunity",
+      "detail": "Professor"
+    },
+    {
+      "id": "ef4847f6b897",
+      "date": "2026-12-16",
+      "source": "Opportunities for Youth",
+      "title": "Global Centre for the Responsibility to Protect (GCR2P) Recruitment 2027: Apply for the Research and Advocacy Officer Position in Geneva, Switzerland",
+      "url": "https://opportunitiesforyouth.org/2026/12/15/global-centre-for-the-responsibility-to-protect-gcr2p-recruitment-2027-apply-for-the-research-and-advocacy-officer-position-in-geneva-switzerland/",
+      "reason": "not_opportunity",
+      "detail": "Recruit"
+    },
+    {
+      "id": "5457e9384bf7",
+      "date": "2026-12-16",
+      "source": "Opportunities for Youth",
+      "title": "OpenAI Faculty Studio January 2027: Applications Open for Educators to Learn How to Transform Teaching and Academic Work with Artificial Intelligence",
+      "url": "https://opportunitiesforyouth.org/2026/12/15/openai-faculty-studio-january-2027-applications-open-for-educators-to-learn-how-to-transform-teaching-and-academic-work-with-artificial-intelligence/",
+      "reason": "not_opportunity",
+      "detail": "How to"
+    },
+    {
+      "id": "51518b590ff7",
+      "date": "2026-12-16",
+      "source": "Opportunities for Youth",
+      "title": "Council of Europe Public International Call for Experts 2026: Apply for the CEMG Multilevel Governance Consultancy Opportunity – 25 Providers Sought Per Lot",
+      "url": "https://opportunitiesforyouth.org/2026/12/15/council-of-europe-public-international-call-for-experts-2026-apply-for-the-cemg-multilevel-governance-consultancy-opportunity-25-providers-sought-per-lot/",
+      "reason": "not_opportunity",
+      "detail": "Consultan"
+    },
+    {
+      "id": "7decaaddf929",
+      "date": "2026-12-16",
+      "source": "Opportunites du Monde",
+      "title": "La Fédération Luthérienne Mondiale (FLM) au Tchad lance un appel d’offres pour la fourniture et la livraison de consommables, fournitures de bureau et produits d’entretien",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/appel-doffres/logistique/la-federation-lutherienne-mondiale-flm-au-tchad-lance-un-appel-doffres-pour-la-fourniture-et-la-livraison-de-consommables-fournitures-de-bureau-et-produits-dentretien/",
+      "reason": "not_opportunity",
+      "detail": "appel d’offres"
+    },
+    {
+      "id": "ef3b0f40af80",
+      "date": "2026-12-16",
+      "source": "Opportunites du Monde",
+      "title": "Enfants du Monde lance un appel à manifestation d’intérêt pour la constitution de son répertoire de fournisseurs et prestataires agréés pour l’année 2027",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/appel-doffres/base-de-donnees/enfants-du-monde-lance-un-appel-a-manifestation-dinteret-pour-la-constitution-de-son-repertoire-de-fournisseurs-et-prestataires-agrees-pour-lannee-2027/",
+      "reason": "not_opportunity",
+      "detail": "prestataire"
+    },
+    {
+      "id": "52e6ebde7ca9",
+      "date": "2026-12-16",
+      "source": "Opportunites du Monde",
+      "title": "La Fédération Luthérienne Mondiale (FLM) au Tchad lance un avis d’appel d’offres en vue de la signature d’un contrat-cadre avec une entreprise spécialisée dans la location de véhicules pour les besoins de ses différents projets",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/appel-doffres/logistique/la-federation-lutherienne-mondiale-flm-au-tchad-lance-un-avis-dappel-doffres-en-vue-de-la-signature-dun-contrat-cadre-avec-une-entreprise-specialisee-dans-la-location-de-v/",
+      "reason": "not_opportunity",
+      "detail": "avis d’appel"
+    },
+    {
+      "id": "4d708a9cbd95",
+      "date": "2026-12-16",
+      "source": "Opportunites du Monde",
+      "title": "La Fédération Luthérienne Mondiale (FLM) au Tchad lance un avis d’appel d’offres en vue de la signature d’un contrat-cadre avec une entreprise spécialisée dans l’entretien et la maintenance des véhicules et des groupes électrogènes destinés à ses différents projets",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/appel-doffres/logistique/la-federation-lutherienne-mondiale-flm-au-tchad-lance-un-avis-dappel-doffres-en-vue-de-la-signature-dun-contrat-cadre-avec-une-entreprise-specialisee-dans-lentret/",
+      "reason": "not_opportunity",
+      "detail": "avis d’appel"
+    },
+    {
+      "id": "1acc4cb8ce05",
+      "date": "2026-12-16",
+      "source": "Mastercard Foundation - News and programmes",
+      "title": "Frequently Asked Questions",
+      "url": "https://mastercardfdn.org/en/frequently-asked-questions/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "45022b284aee",
+      "date": "2026-12-16",
+      "source": "Mastercard Foundation - News and programmes",
+      "title": "Subscribe: Stay Connected",
+      "url": "https://mastercardfdn.org/en/newsletter/",
+      "reason": "no_opportunity_word",
+      "detail": ""
     }
   ]
 }
