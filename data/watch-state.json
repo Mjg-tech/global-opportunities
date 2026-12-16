@@ -291,8 +291,8 @@
     "url": "https://www.turkiyeburslari.gov.tr/",
     "status": 200,
     "checked": "2026-12-16",
-    "fingerprint": "6057cd20b5b40b84",
-    "changed_on": "2026-11-30",
+    "fingerprint": "b9ebdf2e029b08ca",
+    "changed_on": "2026-12-16",
     "fail_streak": 0
   },
   "vlir-uos-icp-connect-2027": {
@@ -513,11 +513,11 @@
   },
   "raisina-young-fellows-2027-pcns": {
     "url": "https://www.policycenter.ma/events/call-applications-raisina-young-fellows-programme-2027",
-    "status": 0,
+    "status": 404,
     "checked": "2026-12-16",
     "fingerprint": "50f7de97b702650e",
     "changed_on": "",
-    "fail_streak": 0
+    "fail_streak": 1
   },
   "schwarzman-scholars-2028": {
     "url": "https://www.schwarzmanscholars.org/admissions/",
