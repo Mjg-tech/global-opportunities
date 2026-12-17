@@ -649,7 +649,7 @@
       "recurring": true,
       "expected_next_cycle": "",
       "last_cycle_deadline": "",
-      "status": "OPEN",
+      "status": "CLOSING SOON",
       "funding_type": "Self Funded",
       "funding_details": [
         "AU portal posting: 'The AU will have no financial obligation towards interns - travel arrangements and cost of accommodation and living expenses will be the responsibility of the interns.'",
@@ -4462,7 +4462,7 @@
       "recurring": true,
       "expected_next_cycle": "",
       "last_cycle_deadline": "",
-      "status": "OPEN",
+      "status": "CLOSING SOON",
       "funding_type": "Partially Funded",
       "funding_details": [
         "'FAO provides a monthly stipend to interns if they are not sponsored by sending universities or other entities.' (vacancy). The Internship FAQ: 'Interns will receive a stipend in local currency and not exceeding US$ 700 per month'; sponsored interns are paid by their sponsor",
@@ -4936,7 +4936,7 @@
       "recurring": true,
       "expected_next_cycle": "",
       "last_cycle_deadline": "",
-      "status": "CLOSING SOON",
+      "status": "DEADLINE PASSED",
       "funding_type": "Funding Unclear",
       "funding_details": [
         "Not stated on the page read."
@@ -14367,17 +14367,17 @@
       "location_type": "International travel",
       "delivery_mode": "In-person",
       "program_dates": "6 months, start between 15 February and 15 March 2027",
-      "application_deadline": "2026-12-02",
+      "application_deadline": "",
       "deadline_utc": "",
-      "deadline_text": "Applications will be accepted until Wednesday 2 December 2026.",
+      "deadline_text": "Last cycle closed on 2026-12-02. Next cycle not announced yet.",
       "deadline_timezone": "Unknown / Not specified",
       "opens_on": "",
       "open_now": true,
       "rolling": false,
       "recurring": true,
-      "expected_next_cycle": "",
-      "last_cycle_deadline": "",
-      "status": "DEADLINE PASSED",
+      "expected_next_cycle": "Recurring programme; previous cycle closed on 2026-12-02.",
+      "last_cycle_deadline": "2026-12-02",
+      "status": "OPEN",
       "funding_type": "Funding Unclear",
       "funding_details": [
         "Paid employment: Monthly gross compensation of CHF 4’500 (salary and medical allowance).",
@@ -14477,7 +14477,7 @@
       "action": "Apply on the Workday posting with a resume by 2 December 2026 only if the experience gap and Swiss work authorisation are acceptable risks.",
       "last_verified": "2026-12-02",
       "date_discovered": "2026-11-30",
-      "notes": "Lead 3efa04693e60 (reported by scout E). Read in the headless browser only: readpage.py returns the Workday shell with no lines, so quotes cannot be checked by it; the judge may declare via browser.",
+      "notes": "Lead 3efa04693e60 (reported by scout E). Read in the headless browser only: readpage.py returns the Workday shell with no lines, so quotes cannot be checked by it; the judge may declare via browser. [auto 2026-12-17] Cycle closed. The details below describe the previous cycle and must be re-verified when the next call opens.",
       "match_keywords": [
         "early careers programme",
         "world economic forum early careers"
@@ -15398,5 +15398,5 @@
       ]
     }
   ],
-  "status_computed_on": "2026-12-16"
+  "status_computed_on": "2026-12-17"
 }

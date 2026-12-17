@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "leads": [
     {
       "id": "937c76f80105",
@@ -3013,6 +3013,60 @@
       "flags": [],
       "last_seen": "2026-10-31",
       "archived_on": "2026-12-16",
+      "archive_reason": "not reviewed within 45 days",
+      "status_before_archive": "NEW"
+    },
+    {
+      "id": "dde79a3b0121",
+      "title": "GovAI Summer Fellowship 2027 in London (Fully Funded)",
+      "url": "https://opportunitiescorners.com/govai-summer-fellowship-2027-in-london/",
+      "source": "Opportunities Corners",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-11-01",
+      "first_seen": "2026-11-01",
+      "status": "ARCHIVED",
+      "score": 55,
+      "flags": [],
+      "last_seen": "2026-11-01",
+      "archived_on": "2026-12-17",
+      "archive_reason": "not reviewed within 45 days",
+      "status_before_archive": "NEW"
+    },
+    {
+      "id": "a3dff2a05e20",
+      "title": "UTokyo Amgen Scholars Program 2027 in Japan (Fully Funded Internship)",
+      "url": "https://opportunitiescorners.com/utokyo-amgen-scholars-program-2027-in-japan/",
+      "source": "Opportunities Corners",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-11-01",
+      "first_seen": "2026-11-01",
+      "status": "ARCHIVED",
+      "also_seen_in": [
+        "OYA Opportunities"
+      ],
+      "score": 55,
+      "flags": [],
+      "last_seen": "2026-11-01",
+      "archived_on": "2026-12-17",
+      "archive_reason": "not reviewed within 45 days",
+      "status_before_archive": "NEW"
+    },
+    {
+      "id": "56a1b38aff04",
+      "title": "Erasmus PlantHealth3 Scholarship 2027/29 (Fully Funded)",
+      "url": "https://opportunitiescorners.com/erasmus-planthealth3-scholarship/",
+      "source": "Opportunities Corners",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-10-31",
+      "first_seen": "2026-11-01",
+      "status": "ARCHIVED",
+      "score": 55,
+      "flags": [],
+      "last_seen": "2026-11-01",
+      "archived_on": "2026-12-17",
       "archive_reason": "not reviewed within 45 days",
       "status_before_archive": "NEW"
     }

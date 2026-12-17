@@ -2,6 +2,14 @@
   "schema_version": 1,
   "entries": [
     {
+      "date": "2026-12-17",
+      "id": "wef-early-careers-programme-spring-2027-geneva",
+      "title": "World Economic Forum Early Careers Programme, Spring 2027 cohort (Geneva)",
+      "field": "(cycle closed)",
+      "old": "2026-12-02",
+      "new": "rolled to next cycle"
+    },
+    {
       "date": "2026-12-16",
       "id": "jim-leech-mastercard-foundation-fellowship-2027",
       "title": "Jim Leech Mastercard Foundation Fellowship on Entrepreneurship",
@@ -4122,14 +4130,6 @@
       "field": "evidence:nationality",
       "old": null,
       "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "african-union-youth-volunteer-corps",
-      "title": "African Union Youth Volunteer Corps (AU-YVC)",
-      "field": "evidence:age",
-      "old": null,
-      "new": "MET"
     }
   ]
 }
