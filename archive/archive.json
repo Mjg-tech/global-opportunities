@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "opportunities": [
     {
       "id": "mckinsey-forward-fall-2026",
@@ -4534,6 +4534,167 @@
       ],
       "archive_id": "wef-early-careers-programme-spring-2027-geneva@2026-12-02",
       "archived_on": "2026-12-17"
+    },
+    {
+      "id": "mcw-global-young-leaders-fellowship-2027",
+      "title": "MCW Global Young Leaders Fellowship 2027 (New York and Vermont)",
+      "organization": "MCW Global (Miracle Corners of the World), New York",
+      "overview": "A year-long leadership fellowship for 18 to 26-year-olds from anywhere in the world who want to tackle a community issue in education, health or economic security: a one-month virtual community needs assessment, a 10-day in-person training in New York and Burlington, Vermont (20-29 July 2027), then ten months carrying out the project with an alumni mentor.",
+      "category": [
+        "Fellowship",
+        "Leadership",
+        "Travel"
+      ],
+      "subcategory": [
+        "Youth leadership",
+        "Community development",
+        "United States"
+      ],
+      "education_levels": [
+        "Open to all"
+      ],
+      "country": "United States",
+      "city": "New York (NY) and Burlington (VT)",
+      "region": "North America",
+      "continent": "North America",
+      "location_type": "International travel",
+      "delivery_mode": "Hybrid",
+      "program_dates": "Community Needs Assessment June-July 2027 (virtual); in-person training 20-29 July 2027 in New York and Burlington, Vermont; whole fellowship July 2027 - July 2028",
+      "application_deadline": "2026-12-03",
+      "deadline_utc": "2026-12-04T04:59:00Z",
+      "deadline_text": "'Submit a completed application on or before Thursday, December 3, 2026, 11:59 PM (NYC EST time)'. Timeline: application opens 5 November 2026; first-round decisions and second-round application 21 December 2026; second round closes 8 January 2027; interviews with alumni 3-16 February 2027; acceptances 23 February 2027; confirmation 2 March 2027; U.S. visa interview date and deposit by 16 March 2027. Re-read 7 December 2026: the page is now titled '2027 YOUNG LEADERS FELLOWSHIP — APPLICATIONS ARE CLOSED!'.",
+      "deadline_timezone": "New York time (EST, UTC-5)",
+      "opens_on": "2026-11-05",
+      "open_now": false,
+      "rolling": false,
+      "recurring": true,
+      "expected_next_cycle": "",
+      "last_cycle_deadline": "",
+      "status": "DEADLINE PASSED",
+      "funding_type": "Substantially Funded",
+      "funding_details": [
+        "Costs covered by MCW: 'International Economy Flights for international participants'; housing from the evening of 19 July to 29 July 2027 (New York University and Champlain College); three meals a day from 20 to 29 July 2027; round trip New York - Burlington; public transport to and from JFK, LaGuardia and Newark airports",
+        "Not covered: passport fees, visa fees and in-country costs (travel to the airport, extra baggage fees)",
+        "Accepted participants pay a USD 100 deposit by 16 March 2027, refunded in full in July 2027 after completing the in-person programme",
+        "Under the liability release, participants pay for any medical care during the in-person programme",
+        "The page does not use the words 'fully funded'"
+      ],
+      "coverage": {
+        "tuition": "Not specified",
+        "stipend": "Not specified",
+        "flight": "Covered",
+        "accommodation": "Covered",
+        "meals": "Covered",
+        "visa": "Not covered",
+        "insurance": "Not specified",
+        "local_transport": "Covered"
+      },
+      "travel_funded": true,
+      "flight_funded": true,
+      "accommodation_funded": true,
+      "meals_funded": true,
+      "visa_funded": false,
+      "insurance_funded": false,
+      "local_transport_funded": true,
+      "participation_fee": "No application fee mentioned; accepted participants pay a refundable USD 100 deposit",
+      "stipend": "Not specified",
+      "eligibility": [
+        "Aged 18 to 26 at the start of the programme (1 June 2027); no exceptions",
+        "Open to applicants from all countries and regions worldwide, with no geographic restrictions",
+        "Demonstrate commitment to their community and identify an issue in it in education, health or economic security",
+        "Strong motivation to create positive change and interest in social projects (original ideas are valued over AI-generated responses)",
+        "Fluent in written and spoken English",
+        "Commit to the Community Needs Assessment in June, the 10-day in-person programme in July and a year carrying out the community project",
+        "Access to email and the internet throughout the year-long programme",
+        "Eligible for appropriate visa and travel documentation"
+      ],
+      "nationality_requirements": [
+        "Open to applicants from all countries and regions worldwide: 'There are no geographic restrictions on eligibility' (official page, updated 10 November 2026). The DRC is not excluded."
+      ],
+      "age_requirement": "18 to 26 at the start of the programme (1 June 2027)",
+      "education_requirement": "Not stated",
+      "experience_requirement": "Not stated; the essays ask for a community issue and an example of leadership",
+      "language_requirement": "Fluent written and spoken English; the application, resume and recommendation letters must be in English",
+      "other_requirements": [
+        "A U.S. visa: accepted participants confirm their U.S. visa interview date by 16 March 2027",
+        "Stay with the group for the whole 10-day in-person programme",
+        "Follow the graduation guidelines given on acceptance"
+      ],
+      "documents_required": [
+        "Online application (general information and two essays: a community issue and how you would address it; a time you used leadership skills to solve a challenge)",
+        "One-page resume",
+        "Two letters of recommendation, not from friends or family, with the recommender's name, position, contact details and relationship at the top",
+        "Signed liability waiver and logistics acknowledgement"
+      ],
+      "application_process": [
+        "Apply on applicant.mcwglobal.org by 3 December 2026, 11:59 PM New York time",
+        "21 December 2026: first-round decisions; shortlisted candidates complete a second-round application by 8 January 2027",
+        "3-16 February 2027: interviews with alumni; acceptances 23 February 2027; confirmation by 2 March 2027",
+        "By 16 March 2027: confirm the U.S. visa interview date and pay the refundable USD 100 deposit"
+      ],
+      "official_application_url": "https://applicant.mcwglobal.org/apply/2027-mentee-call-young-leaders-fellowship",
+      "official_information_url": "https://mcwglobal.org/young-leaders-fellowship-2027/",
+      "source_url": "https://mcwglobal.org/young-leaders-fellowship-2027/",
+      "source_type": "Official",
+      "source_confidence": "HIGH",
+      "verification": "VERIFIED",
+      "sources": [
+        {
+          "label": "MCW Global: 2027 Young Leaders Fellowship - Applications are open! (eligibility, timeline, costs, liability release)",
+          "url": "https://mcwglobal.org/young-leaders-fellowship-2027/",
+          "type": "Official"
+        },
+        {
+          "label": "Opportunity Desk listing (feed lead)",
+          "url": "https://opportunitydesk.org/2026/11/07/mcw-global-young-leaders-fellowship-2027-funded/",
+          "type": "Aggregator"
+        }
+      ],
+      "eligibility_for_me": "POSSIBLY ELIGIBLE",
+      "eligibility_reason": "The fellowship is open worldwide and sets no degree or experience threshold, but the age limit is 26 on 1 June 2027 and the profile records only an under-30 band. Fluent English and a U.S. visa are also needed; the profile records no English level and no passport.",
+      "potential_issues": [
+        "Age limit 26 on 1 June 2027: the profile's under-30 band does not show whether this is met",
+        "A U.S. visa is required and its fees are not covered; travel is withdrawn if a late visa application means the visa arrives less than a month before the programme",
+        "USD 100 deposit due by 16 March 2027, refunded after the in-person programme (NYU's USD 50 cancellation fee is deducted if a requested room is not used)",
+        "Participants pay for any medical care during the programme (liability release)",
+        "Two selection rounds and an alumni interview; essays should not be AI-generated"
+      ],
+      "benefits": [
+        "International economy flight to New York and back",
+        "Housing and three meals a day during the 10-day training (20-29 July 2027)",
+        "A year of mentoring by an alumni mentor while carrying out a community project",
+        "Training in vision planning and project development"
+      ],
+      "relevance": {
+        "academic": "Low",
+        "career": "Medium",
+        "travel": "Very High",
+        "networking": "High",
+        "funding": "High",
+        "accessibility": "Medium",
+        "profile_fit": "Medium"
+      },
+      "relevance_reason": "A travel-funded international programme with a community project, open worldwide without a degree or experience threshold. Fit depends on age (26 or younger on 1 June 2027) and on having a concrete community issue in education, health or economic security.",
+      "travel_value": "Very High",
+      "career_value": "Medium",
+      "academic_value": "Low",
+      "networking_value": "High",
+      "visa": {
+        "required": "Yes: a U.S. visa (the timeline asks accepted participants to confirm their U.S. visa interview date by 16 March 2027)",
+        "support": "Not stated; visa fees are not covered"
+      },
+      "upfront_cost_risk": "Medium: refundable USD 100 deposit, passport and U.S. visa fees, travel to the airport and any medical costs",
+      "action": "Applications for the 2027 fellowship closed on 3 December 2026. If you applied, watch for first-round decisions on 21 December 2026; otherwise look for the 2028 call around November 2027 (if you will still be 26 or younger on 1 June 2028).",
+      "last_verified": "2026-12-07",
+      "date_discovered": "2026-11-09",
+      "notes": "Seen in the feeds on 6-8 November 2026 (Opportunity Desk, Opportunities for Africans, Opportunities Corners). Official page read on 9 November 2026 (posted 27 October, updated 5 November 2026); MCW Global says it hosted the 29th edition of the fellowship in July 2026. The applicant portal answered HTTP 429 (too many requests) to the plain reader and was not read. 19 November 2026 (evidence backlog, scout A): official page re-read (now dated 10 November 2026) and every tracked field compared. Deadline (3 December 2026, 11:59 PM New York time), timeline, costs covered and not covered, the USD 100 refundable deposit, the age rule and the apply link are unchanged. The page now states geographic eligibility explicitly ('Open to applicants from all countries and regions worldwide. There are no geographic restrictions on eligibility.'), so nationality_requirements and the eligibility line were reworded; no label changed.",
+      "match_keywords": [
+        "mcw global",
+        "mcw young leaders",
+        "mcw global's young leaders"
+      ],
+      "archive_id": "mcw-global-young-leaders-fellowship-2027@2026-12-03",
+      "archived_on": "2026-12-18"
     }
   ]
 }

@@ -2,6 +2,14 @@
   "schema_version": 1,
   "entries": [
     {
+      "date": "2026-12-18",
+      "id": "mcw-global-young-leaders-fellowship-2027",
+      "title": "MCW Global Young Leaders Fellowship 2027 (New York and Vermont)",
+      "field": "(cycle closed)",
+      "old": "2026-12-03",
+      "new": "rolled to next cycle"
+    },
+    {
       "date": "2026-12-17",
       "id": "wef-early-careers-programme-spring-2027-geneva",
       "title": "World Economic Forum Early Careers Programme, Spring 2027 cohort (Geneva)",
@@ -4122,14 +4130,6 @@
       "field": "deadline_text",
       "old": "No open call on 26 October 2026: the AU careers posting for the AU-YVC now says 'You can't view this job because it's not available at this time.' Last call (13th cohort, AU press release of 26 March 2026): 'Applications are opened for qualified young Africans across the continent and the Diaspora from 26 March to 26 April 2026'; 'All applications must be submitted by April 26, 2026, at 11:59 p.m. EAT.'",
       "new": "No open call on 21 November 2026: the AU careers posting for the AU-YVC still says 'You can't view this job because it's not available at this time.' and the AU volunteer page only says 'please be on the lookout for an advertised Call for Applications on the AU Careers page and official social media platforms.' Last call (13th cohort, AU press release of 26 March 2026): 'Applications are opened for qualified young Africans across the continent and the Diaspora from 26 March to 26 April 2026'; 'All applications must be submitted by April 26, 2026, at 11:59 p.m. EAT.'"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "african-union-youth-volunteer-corps",
-      "title": "African Union Youth Volunteer Corps (AU-YVC)",
-      "field": "evidence:nationality",
-      "old": null,
-      "new": "UNKNOWN"
     }
   ]
 }

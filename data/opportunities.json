@@ -9058,17 +9058,17 @@
       "location_type": "International travel",
       "delivery_mode": "Hybrid",
       "program_dates": "Community Needs Assessment June-July 2027 (virtual); in-person training 20-29 July 2027 in New York and Burlington, Vermont; whole fellowship July 2027 - July 2028",
-      "application_deadline": "2026-12-03",
-      "deadline_utc": "2026-12-04T04:59:00Z",
-      "deadline_text": "'Submit a completed application on or before Thursday, December 3, 2026, 11:59 PM (NYC EST time)'. Timeline: application opens 5 November 2026; first-round decisions and second-round application 21 December 2026; second round closes 8 January 2027; interviews with alumni 3-16 February 2027; acceptances 23 February 2027; confirmation 2 March 2027; U.S. visa interview date and deposit by 16 March 2027. Re-read 7 December 2026: the page is now titled '2027 YOUNG LEADERS FELLOWSHIP — APPLICATIONS ARE CLOSED!'.",
+      "application_deadline": "",
+      "deadline_utc": "",
+      "deadline_text": "Last cycle closed on 2026-12-03. Next cycle not announced yet.",
       "deadline_timezone": "New York time (EST, UTC-5)",
-      "opens_on": "2026-11-05",
+      "opens_on": "",
       "open_now": false,
       "rolling": false,
       "recurring": true,
-      "expected_next_cycle": "",
-      "last_cycle_deadline": "",
-      "status": "DEADLINE PASSED",
+      "expected_next_cycle": "Recurring programme; previous cycle closed on 2026-12-03.",
+      "last_cycle_deadline": "2026-12-03",
+      "status": "UPCOMING",
       "funding_type": "Substantially Funded",
       "funding_details": [
         "Costs covered by MCW: 'International Economy Flights for international participants'; housing from the evening of 19 July to 29 July 2027 (New York University and Champlain College); three meals a day from 20 to 29 July 2027; round trip New York - Burlington; public transport to and from JFK, LaGuardia and Newark airports",
@@ -9135,7 +9135,7 @@
       "source_url": "https://mcwglobal.org/young-leaders-fellowship-2027/",
       "source_type": "Official",
       "source_confidence": "HIGH",
-      "verification": "VERIFIED",
+      "verification": "PARTIALLY VERIFIED",
       "sources": [
         {
           "label": "MCW Global: 2027 Young Leaders Fellowship - Applications are open! (eligibility, timeline, costs, liability release)",
@@ -9185,7 +9185,7 @@
       "action": "Applications for the 2027 fellowship closed on 3 December 2026. If you applied, watch for first-round decisions on 21 December 2026; otherwise look for the 2028 call around November 2027 (if you will still be 26 or younger on 1 June 2028).",
       "last_verified": "2026-12-07",
       "date_discovered": "2026-11-09",
-      "notes": "Seen in the feeds on 6-8 November 2026 (Opportunity Desk, Opportunities for Africans, Opportunities Corners). Official page read on 9 November 2026 (posted 27 October, updated 5 November 2026); MCW Global says it hosted the 29th edition of the fellowship in July 2026. The applicant portal answered HTTP 429 (too many requests) to the plain reader and was not read. 19 November 2026 (evidence backlog, scout A): official page re-read (now dated 10 November 2026) and every tracked field compared. Deadline (3 December 2026, 11:59 PM New York time), timeline, costs covered and not covered, the USD 100 refundable deposit, the age rule and the apply link are unchanged. The page now states geographic eligibility explicitly ('Open to applicants from all countries and regions worldwide. There are no geographic restrictions on eligibility.'), so nationality_requirements and the eligibility line were reworded; no label changed.",
+      "notes": "Seen in the feeds on 6-8 November 2026 (Opportunity Desk, Opportunities for Africans, Opportunities Corners). Official page read on 9 November 2026 (posted 27 October, updated 5 November 2026); MCW Global says it hosted the 29th edition of the fellowship in July 2026. The applicant portal answered HTTP 429 (too many requests) to the plain reader and was not read. 19 November 2026 (evidence backlog, scout A): official page re-read (now dated 10 November 2026) and every tracked field compared. Deadline (3 December 2026, 11:59 PM New York time), timeline, costs covered and not covered, the USD 100 refundable deposit, the age rule and the apply link are unchanged. The page now states geographic eligibility explicitly ('Open to applicants from all countries and regions worldwide. There are no geographic restrictions on eligibility.'), so nationality_requirements and the eligibility line were reworded; no label changed. [auto 2026-12-18] Cycle closed. The details below describe the previous cycle and must be re-verified when the next call opens.",
       "match_keywords": [
         "mcw global",
         "mcw young leaders",
@@ -9358,7 +9358,7 @@
       "recurring": true,
       "expected_next_cycle": "",
       "last_cycle_deadline": "",
-      "status": "CLOSING SOON",
+      "status": "DEADLINE PASSED",
       "funding_type": "Substantially Funded",
       "funding_details": [
         "Embedded track: USD 100,000 in total, as a USD 75,000 stipend and a USD 25,000 project budget",
@@ -15398,5 +15398,5 @@
       ]
     }
   ],
-  "status_computed_on": "2026-12-17"
+  "status_computed_on": "2026-12-18"
 }
