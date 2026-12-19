@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "entries": [
     {
       "id": "724c7aa70a44",
@@ -4672,6 +4672,42 @@
       "url": "https://www.lesopportunites.com/opportunite/tchad/appel-doffres/prestation-de-service/la-giz-au-tchad-lance-un-appel-doffres-pour-recruter-un-bureau-detudes-specialise-en-analyse-socio-economique-modelisation-de-la-demande-electrique-et-planification-des-reseaux-de-d/",
       "reason": "not_opportunity",
       "detail": "appel d’offres"
+    },
+    {
+      "id": "3da5263a2090",
+      "date": "2026-12-19",
+      "source": "Opportunities for Youth",
+      "title": "NATO Assistant Jobs 2027: Multiple Administrative and Programme Support Positions in Brussels, Belgium – International Recruitment and Reserve Lists",
+      "url": "https://opportunitiesforyouth.org/2026/12/19/nato-assistant-jobs-2027-multiple-administrative-and-programme-support-positions-in-brussels-belgium-international-recruitment-and-reserve-lists/",
+      "reason": "not_opportunity",
+      "detail": "Jobs"
+    },
+    {
+      "id": "84c0b5d3ce3b",
+      "date": "2026-12-19",
+      "source": "Opportunities for Youth",
+      "title": "Columbia University Human Rights Essay Contest 2027: Win Up to $700 for Outstanding Undergraduate and Graduate Research Papers",
+      "url": "https://opportunitiesforyouth.org/2026/12/18/columbia-university-human-rights-essay-contest-2027-win-up-to-700-for-outstanding-undergraduate-and-graduate-research-papers/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "fdd94cc70445",
+      "date": "2026-12-19",
+      "source": "Opportunities for Youth",
+      "title": "Westminster Foundation for Democracy Programme Manager, Africa Team 2027: UK-Based International Development Job Paying £40,000 Per Year",
+      "url": "https://opportunitiesforyouth.org/2026/12/18/westminster-foundation-for-democracy-programme-manager-africa-team-2027-uk-based-international-development-job-paying-40000-per-year/",
+      "reason": "not_opportunity",
+      "detail": "Job"
+    },
+    {
+      "id": "518a97e85b37",
+      "date": "2026-12-19",
+      "source": "Opportunites du Monde",
+      "title": "La Fondation Hirondelle recherche un Chauffeur (H/F) basé à N’Djamena, au Tchad",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/chauffeur/la-fondation-hirondelle-recherche-un-chauffeur-h-f-base-a-ndjamena-au-tchad/",
+      "reason": "not_opportunity",
+      "detail": "recherche un"
     }
   ]
 }

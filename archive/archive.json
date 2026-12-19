@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "opportunities": [
     {
       "id": "mckinsey-forward-fall-2026",
@@ -4695,6 +4695,179 @@
       ],
       "archive_id": "mcw-global-young-leaders-fellowship-2027@2026-12-03",
       "archived_on": "2026-12-18"
+    },
+    {
+      "id": "obama-foundation-leaders",
+      "title": "Obama Foundation Leaders programme",
+      "organization": "The Obama Foundation",
+      "overview": "Eight-month, free, virtual leadership programme for changemakers aged 24 to 45 in Africa, Asia-Pacific, Europe and the United States. The 2027-2028 call is open: Leaders Africa takes 35 leaders from all nations and territories on the African continent. Priority deadline 23 November 2026; final deadline 4 December 2026, 12:00 PM US Central Time.",
+      "category": [
+        "Leadership",
+        "Fellowship"
+      ],
+      "subcategory": [
+        "Young leaders"
+      ],
+      "education_levels": [
+        "Open to all",
+        "Professional"
+      ],
+      "country": "Online (Africa cohort)",
+      "city": "Online",
+      "region": "Africa",
+      "continent": "Africa",
+      "location_type": "Remote",
+      "delivery_mode": "Online",
+      "program_dates": "Leaders Africa FAQ (2027-2028): scheduled to begin the week of 1 September 2027 and to conclude no later than 1 May 2028, with planned breaks; exact dates are subject to change. Eight-month programme, 8-12 hours a month: weekly virtual sessions mainly on Wednesdays from 18:00 Central Africa Time, one to two hours of coaching a month and community groups. Decisions are scheduled for July 2027.",
+      "application_deadline": "2026-12-04",
+      "deadline_utc": "2026-12-04T18:00:00Z",
+      "deadline_text": "Closed. Leaders Africa FAQ (re-read 7 December 2026): 'Applications for the 2027-2028 Leaders Africa Program are now closed. Late or incomplete applications will not be considered. Applications for the 2028-2029 Leaders Africa Program will open in Fall 2027.' When read on 21 November 2026 the FAQ said: 'Applications open November 9, 2026, and close December 4, 2026, at 12:00 PM United States Central Time (GMT-6).'",
+      "deadline_timezone": "US Central Time (GMT-6)",
+      "opens_on": "2026-11-09",
+      "open_now": false,
+      "rolling": false,
+      "recurring": true,
+      "expected_next_cycle": "Organiser states: 'Applications for the 2028-2029 Leaders Africa Program will open in Fall 2027.' No date is given.",
+      "last_cycle_deadline": "",
+      "status": "DEADLINE PASSED",
+      "funding_type": "Participation Funded",
+      "funding_details": [
+        "Leaders Africa FAQ (2027-2028 cohort): 'Participants selected for the Obama Foundation Leaders program incur no fees.' The Leaders page: 'The program is open across four regions and free to all participants.'",
+        "'Leaders will not be paid a stipend.' The Foundation does not offer grants or financial support for selected participants' work",
+        "The FAQ says 'The 2027-2028 program will be delivered virtually' (an in-person graduation is only being explored), so no travel cost is stated",
+        "A computer with a camera and a reliable internet connection are needed (FAQ)"
+      ],
+      "coverage": {
+        "tuition": "Covered",
+        "stipend": "Not covered",
+        "flight": "Not applicable",
+        "accommodation": "Not applicable",
+        "meals": "Not applicable",
+        "visa": "Not applicable",
+        "insurance": "Not applicable",
+        "local_transport": "Not applicable"
+      },
+      "travel_funded": false,
+      "flight_funded": false,
+      "accommodation_funded": false,
+      "meals_funded": false,
+      "visa_funded": false,
+      "insurance_funded": false,
+      "local_transport_funded": false,
+      "participation_fee": "None: 'Participants selected for the Obama Foundation Leaders program incur no fees' (2027-2028 FAQ)",
+      "stipend": "None: 'Leaders will not be paid a stipend' (2027-2028 FAQ)",
+      "eligibility": [
+        "Leaders Africa covers 'All nations and territories on/in the continent' (FAQ); you must be living in the region for the whole programme and be a citizen or permanent resident of an eligible country, a refugee or asylum seeker in an eligible nation or territory, or have lived in an eligible country for at least the last 5 years",
+        "Work geographically focused on local communities, an eligible African nation or territory and/or the African region, with a strong commitment to keep working in Africa",
+        "Be between 24 and 45 years of age on 1 September 2027",
+        "At least 3 years of relevant experience in your issue area; a clear issue of focus whose impact you can describe or measure; a leadership position in changemaking work, full-time or volunteer (no rank or title requirement)",
+        "Be professionally proficient in English",
+        "No education requirement",
+        "Commit to the full eight-month programme: 8 to 12 hours of required virtual programming a month plus coaching and community-group sessions; do not miss more than four sessions",
+        "Refrain from running as a candidate in an electoral campaign for political office from acceptance through 1 May 2028",
+        "Be under no legal or regulatory restriction that would limit participation in virtual Foundation programming or travel to the U.S. for in-person programming (if any)",
+        "Not a previous participant of any Obama Foundation Leaders programme in any region (alumni of other Obama Foundation programmes such as Voyagers or Scholars may apply); apply to one Leaders region only",
+        "A computer with a camera and a reliable internet connection"
+      ],
+      "nationality_requirements": [
+        "All nations and territories on/in the continent of Africa are eligible (Leaders Africa FAQ: 'All nations and territories on/in the continent'); the DRC is an African nation, and the Leaders Africa page lists a Leader from the Democratic Republic of the Congo in the 2026-2027 cohort. You must live in the region for the whole programme and be a citizen or permanent resident of an eligible country, a refugee or asylum seeker there, or have lived there for at least the last 5 years."
+      ],
+      "age_requirement": "24 to 45 on 1 September 2027 (Leaders Africa FAQ)",
+      "education_requirement": "No education requirement: 'No, there is no education requirement for admission to the Obama Leaders program.' (FAQ)",
+      "experience_requirement": "At least 3 years of relevant experience in your issue area, and a leadership position in changemaking work, whether full-time or volunteer (no leadership rank or title requirement) (2027-2028 FAQ)",
+      "language_requirement": "Professional proficiency in English (2027-2028 FAQ)",
+      "other_requirements": [
+        "Refrain from participating in an electoral campaign as a candidate for political office from acceptance through 1 May 2028",
+        "Under no legal or regulatory restriction that would limit participation in virtual Foundation programming or travel to the U.S. for in-person programming (if any)",
+        "Previous participants of any Obama Foundation Leaders programme are not eligible; only one Leaders region may be applied to",
+        "Participants should not miss more than four sessions over the eight-month programme",
+        "The Submittable page says: 'We do not make exceptions to the specified eligibility criteria.'"
+      ],
+      "documents_required": [
+        "General information form and a resume/CV (Submittable page)",
+        "Five or six short written answers, each with its own word limit from 50 to 250 words (Submittable page)",
+        "Two short video responses of up to 2 minutes each, in MKV, MOV, MP4 or MPEG format (Submittable page)",
+        "Names, email addresses and affiliations of two references; the Foundation contacts them directly and accepts no other reference letters (Submittable page and FAQ)"
+      ],
+      "application_process": [
+        "Read the Leaders Africa FAQ and confirm every eligibility criterion first (the Submittable page says no exceptions are made)",
+        "Use 'Apply Now' on the Leaders page, which opens the Obama Foundation Submission Manager on Submittable; a free Submittable account (or Google or Facebook sign-in) is needed to submit, and progress can be saved",
+        "Apply by the priority deadline of 23 November 2026 if possible; applications are accepted until 4 December 2026, 12:00 PM US Central Time (GMT-6) and later ones are reviewed only as space allows",
+        "Application decisions are scheduled for July 2027 and all applicants are notified by email; the programme starts the week of 1 September 2027"
+      ],
+      "official_application_url": "https://thebarackobamafoundation.submittable.com/submit",
+      "official_information_url": "https://www.obama.org/programs/leaders/",
+      "source_url": "https://www.obama.org/programs/leaders/",
+      "source_type": "Official",
+      "source_confidence": "HIGH",
+      "verification": "VERIFIED",
+      "sources": [
+        {
+          "label": "Obama Foundation Leaders (call open, priority deadline 23 November 2026, eight-month virtual programme, free)",
+          "url": "https://www.obama.org/programs/leaders/",
+          "type": "Official"
+        },
+        {
+          "label": "Obama Foundation Leaders Africa ('Applications for 2027-2028 Leaders Africa are now open!')",
+          "url": "https://www.obama.org/programs/leaders/africa/",
+          "type": "Official"
+        },
+        {
+          "label": "Leaders Africa Frequently Asked Questions (2027-2028 cohort: eligible nations, criteria, dates, deadlines, cost, stipend, format)",
+          "url": "https://www.obama.org/programs/leaders/africa/faq/",
+          "type": "Official"
+        },
+        {
+          "label": "Obama Foundation Submission Manager on Submittable (the Apply button's page: deadlines and what the application contains)",
+          "url": "https://thebarackobamafoundation.submittable.com/submit",
+          "type": "Official"
+        }
+      ],
+      "eligibility_for_me": "POSSIBLY ELIGIBLE",
+      "eligibility_reason": "All nations and territories on the African continent are eligible, so a DRC citizen living in the DRC can apply, and the programme is free and virtual. The profile records only an under-30 band (the minimum is 24 on 1 September 2027), no English proficiency level, and under one year of internships against a requirement of three years' relevant experience in an issue area plus a leadership role in changemaking work; the Foundation says it makes no exceptions.",
+      "potential_issues": [
+        "Minimum age 24 on 1 September 2027; the profile records only an under-30 band, so the exact age decides",
+        "Main gap: at least 3 years of relevant experience in an issue area and a leadership position in changemaking work (full-time or volunteer); the profile records under one year of internships and field assignments and no volunteer or changemaking role, and the Submittable page says no exceptions are made to the eligibility criteria",
+        "English must be 'professional'; the profile records English as a language but no level or test",
+        "Two deadlines: priority 23 November 2026 (2 days away) and final 4 December 2026, 12:00 PM US Central Time (GMT-6). The Leaders page says to apply by the priority deadline 'to be considered', while the FAQ says later applications are still reviewed as space allows",
+        "The official pages disagree on format: the FAQ says the 2027-2028 programme 'will be delivered virtually' and only explores an in-person graduation; the Leaders Africa page calls it an eight-month 'hybrid' journey for 35 leaders; the Leaders page summary still calls Leaders Africa 'six-month, virtual'",
+        "No stipend and no grants; a computer with a camera and a reliable internet connection are required",
+        "The application is substantial: CV, five or six written answers, two 2-minute videos and two references, through a free Submittable account",
+        "As of 7 December 2026 the 2027-2028 call is closed: the priority (23 November 2026) and final (4 December 2026) deadlines mentioned above have passed, and the '2 days away' wording dates from 21 November 2026. The FAQ states the age rule as 'between 24 and 45 years of age during your tenure in the program'; the 1 September 2027 reference date is inferred from the programme start, not stated as the date on which age is counted."
+      ],
+      "benefits": [
+        "Virtual group sessions, peer-led spaces and individual coaching",
+        "Continental network of peers; membership of the Obama Foundation Leadership Network (more than 1,800 alumni, per the FAQ) after completing the programme"
+      ],
+      "relevance": {
+        "academic": "Low",
+        "career": "Medium",
+        "travel": "Low",
+        "networking": "Very High",
+        "funding": "Medium",
+        "accessibility": "Medium",
+        "profile_fit": "Medium"
+      },
+      "relevance_reason": "Valuable network, but selection rewards a visible leadership record that the profile does not yet document.",
+      "travel_value": "Low",
+      "career_value": "Medium",
+      "academic_value": "Low",
+      "networking_value": "Very High",
+      "visa": {
+        "required": "No (the 2027-2028 programme is delivered virtually; an in-person graduation is only being explored)",
+        "support": "Not applicable"
+      },
+      "upfront_cost_risk": "Low: no fees are charged; a computer with a camera and a reliable internet connection are the applicant's own",
+      "action": "Applications for the 2027-2028 Leaders Africa cohort are closed. The 2028-2029 call opens in fall 2027 (no date yet): if you will be 24 or older by then, use the time to build the leadership and changemaking record the programme asks for.",
+      "last_verified": "2026-12-07",
+      "date_discovered": "2026-10-02",
+      "notes": "29 October 2026: the page now reads 'Applications live on November 9!'. On 12 October 2026 it still gave no exact dates for the next application window. 9 November 2026: the Leaders and Leaders Africa pages re-read at 07:31 UTC (call not yet live); the Leaders Africa FAQ (2026-2027 cohort) read for the first time: no fees, no stipend, entirely virtual, three years of relevant experience, professional English. Funding label set to Participation Funded on that wording. 21 November 2026 (re-verification): the call is OPEN. The Leaders page (repo reader) now says 'Applications for the Obama Leaders Program are currently open!' with a priority deadline of November 23, 2026; the Leaders Africa page says 'Applications for 2027-2028 Leaders Africa are now open!'; the Leaders Africa FAQ now describes the 2027-2028 cohort (start the week of 1 September 2027, end no later than 1 May 2028, applications 9 November to 4 December 2026 at 12:00 PM US Central Time (GMT-6), decisions July 2027, age 24-45 on 1 September 2027, 3 years of relevant experience, professional English, no education requirement, no fees, no stipend, 'All nations and territories on/in the continent'). The Apply link (Submittable, linked from both Obama.org pages) was read as a public page only; no account was created and nothing was submitted. Previous stored fields were from the 2026-2027 FAQ; the 9 November 'applications live on November 9' wording is replaced by the open call. The Africa page lists a Leader from the Democratic Republic of the Congo (Bakadi Patient Beya) in the 2026-2027 cohort.",
+      "match_keywords": [
+        "obama foundation leaders",
+        "obama leaders"
+      ],
+      "archive_id": "obama-foundation-leaders@2026-12-04",
+      "archived_on": "2026-12-19"
     }
   ]
 }
