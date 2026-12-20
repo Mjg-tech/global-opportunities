@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "leads": [
     {
       "id": "fdd9afdcc7e3",
@@ -139,7 +139,7 @@
       "language": "en",
       "published": "2026-12-17",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 65,
       "flags": [],
@@ -445,7 +445,7 @@
       "language": "en",
       "published": "2026-12-18",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -459,7 +459,7 @@
       "language": "en",
       "published": "2026-12-18",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -473,7 +473,7 @@
       "language": "en",
       "published": "2026-12-18",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -487,7 +487,7 @@
       "language": "en",
       "published": "2026-12-17",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -501,7 +501,7 @@
       "language": "en",
       "published": "2026-12-17",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -515,7 +515,7 @@
       "language": "en",
       "published": "2026-12-18",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -529,7 +529,7 @@
       "language": "en",
       "published": "2026-12-18",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -543,10 +543,13 @@
       "language": "en",
       "published": "2026-12-18",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 60,
-      "flags": []
+      "flags": [],
+      "also_seen_in": [
+        "OYA Opportunities"
+      ]
     },
     {
       "id": "84a4ea8f77a6",
@@ -613,7 +616,7 @@
       "language": "en",
       "published": "2026-12-17",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -756,7 +759,7 @@
       "language": "en",
       "published": "2026-12-16",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -784,7 +787,7 @@
       "language": "en",
       "published": "2026-12-16",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -1051,7 +1054,7 @@
       "language": "en",
       "published": "2026-12-10",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -1070,7 +1073,7 @@
       "language": "en",
       "published": "2026-12-10",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -1363,7 +1366,7 @@
       "language": "pt",
       "published": "2026-12-07",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -1377,7 +1380,7 @@
       "language": "pt",
       "published": "2026-12-07",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -2838,7 +2841,7 @@
       "language": "fr",
       "published": "2026-12-19",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 58,
       "flags": []
@@ -3596,53 +3599,63 @@
       "last_seen": "2026-11-05"
     },
     {
-      "id": "dfa45013b7dd",
-      "title": "Finnish Dinner Date 2027: Fully Funded Finland Travel Experience for International Singles",
-      "url": "https://oyaop.com/opportunity/exchange-programs/finnish-dinner-date-2027-fully-funded-finland-travel-experience-for-international-singles/",
+      "id": "cb1f668c6095",
+      "title": "Programme d’études supérieures de l’ONU 2027 à Genève, en Suisse – candidatures ouvertes pour la 65e édition et la participation est gratuite",
+      "url": "https://www.lesopportunites.com/opportunite/suisse/formation/commerce/programme-detudes-superieures-de-lonu-2027-a-geneve-en-suisse-candidatures-ouvertes-pour-la-65e-edition-et-la-participation-est-gratuite/",
+      "source": "Opportunites du Monde",
+      "source_tier": 3,
+      "language": "fr",
+      "published": "2026-12-19",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "status": "NEW",
+      "score": 53,
+      "flags": []
+    },
+    {
+      "id": "ad65d040b45d",
+      "title": "Emerson Collective Summer Internship Programme 2027: Earn $25 Per Hour Working on Education, Climate, Health, Social Impact and More",
+      "url": "https://opportunitiesforyouth.org/2026/12/19/emerson-collective-summer-internship-programme-2027-earn-25-per-hour-working-on-education-climate-health-social-impact-and-more/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-19",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "status": "NEW",
+      "score": 53,
+      "flags": []
+    },
+    {
+      "id": "9b045a43f28b",
+      "title": "Sara Blakely Next-Gen Intensive 2027 in the USA – Summer Entrepreneurship Programme",
+      "url": "https://oyaop.com/opportunity/exchange-programs/sara-blakely-next-gen-intensive-2027-in-the-usa-summer-entrepreneurship-programme/",
       "source": "OYA Opportunities",
       "source_tier": 3,
       "language": "en",
-      "published": "2026-11-04",
-      "first_seen": "2026-11-04",
+      "published": "2026-12-20",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
       "status": "NEW",
-      "also_seen_in": [
-        "Opportunities Corners"
-      ],
-      "score": 55,
-      "flags": [],
-      "last_seen": "2026-11-04"
+      "score": 53,
+      "flags": []
     },
     {
-      "id": "c47d8d3864f4",
-      "title": "CEPS Climate Leadership Program 2027 in Belgium (Fully Funded)",
-      "url": "https://opportunitiescorners.com/ceps-climate-leadership-program-2027-in-belgium-fully-funded/",
+      "id": "3159bbe55024",
+      "title": "NIG Summer Internship 2027 in Japan (Funded)",
+      "url": "https://opportunitiescorners.com/nig-summer-internship-2027/",
       "source": "Opportunities Corners",
       "source_tier": 3,
       "language": "en",
-      "published": "2026-11-04",
-      "first_seen": "2026-11-04",
+      "published": "2026-12-19",
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-20",
       "status": "NEW",
-      "also_seen_in": [
-        "Opportunity Desk",
-        "Opportunities for Africans"
+      "score": 53,
+      "flags": [
+        "recurring:seen-before"
       ],
-      "score": 55,
-      "flags": [],
-      "last_seen": "2026-11-04"
-    },
-    {
-      "id": "c17a841c94e1",
-      "title": "Institute for Policy Integrity Legal Fellowship 2027",
-      "url": "https://opportunitydesk.org/2026/11/04/institute-for-policy-integrity-legal-fellowship-2027/",
-      "source": "Opportunity Desk",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-04",
-      "first_seen": "2026-11-04",
-      "status": "NEW",
-      "score": 55,
-      "flags": [],
-      "last_seen": "2026-11-04"
+      "seen_before": "4dce148eeb23"
     },
     {
       "id": "ddfeef094142",
@@ -3653,7 +3666,7 @@
       "language": "en",
       "published": "2026-12-19",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 53,
       "flags": [
@@ -3670,7 +3683,7 @@
       "language": "en",
       "published": "2026-12-18",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 53,
       "flags": [
@@ -3686,7 +3699,7 @@
       "language": "en",
       "published": "2026-12-19",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -3700,7 +3713,7 @@
       "language": "en",
       "published": "2026-12-17",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -3742,7 +3755,7 @@
       "language": "en",
       "published": "2026-12-17",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 53,
       "flags": [
@@ -3817,7 +3830,7 @@
       "language": "en",
       "published": "2026-12-16",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 53,
       "flags": [],
@@ -3848,7 +3861,7 @@
       "language": "en",
       "published": "2026-12-16",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -4146,7 +4159,7 @@
       "language": "en",
       "published": "2026-12-11",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -5450,20 +5463,6 @@
       "official_page": "https://www.eyecity.africa/hei-call-for-applications"
     },
     {
-      "id": "37ce64a4993f",
-      "title": "International Crisis Group West Africa and Sahel Projects Internship 2027",
-      "url": "https://opportunitydesk.org/2026/11/04/international-crisis-group-west-africa-and-sahel-projects-internship-2027/",
-      "source": "Opportunity Desk",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-04",
-      "first_seen": "2026-11-04",
-      "status": "NEW",
-      "score": 53,
-      "flags": [],
-      "last_seen": "2026-11-04"
-    },
-    {
       "id": "7a298cc60543",
       "title": "Africa AiPreneur Prize 2027 ($200,000 grand prize)",
       "url": "https://opportunitydesk.org/2026/12/18/africa-aipreneur-prize-2027/",
@@ -5472,7 +5471,7 @@
       "language": "en",
       "published": "2026-12-18",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 50,
       "flags": []
@@ -5486,7 +5485,7 @@
       "language": "en",
       "published": "2026-12-18",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 50,
       "flags": []
@@ -5742,34 +5741,6 @@
       "last_seen": "2026-11-05"
     },
     {
-      "id": "b135ca98e46d",
-      "title": "TechCongress Programs Internship 2027",
-      "url": "https://opportunitydesk.org/2026/11/04/techcongress-programs-internship-2027/",
-      "source": "Opportunity Desk",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-04",
-      "first_seen": "2026-11-04",
-      "status": "NEW",
-      "score": 48,
-      "flags": [],
-      "last_seen": "2026-11-04"
-    },
-    {
-      "id": "0f914156079c",
-      "title": "TechCongress Communications Internship 2027",
-      "url": "https://opportunitydesk.org/2026/11/04/techcongress-communications-internship-2027/",
-      "source": "Opportunity Desk",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-04",
-      "first_seen": "2026-11-04",
-      "status": "NEW",
-      "score": 48,
-      "flags": [],
-      "last_seen": "2026-11-04"
-    },
-    {
       "id": "885779526823",
       "title": "Appel à candidatures – Programme de sélection des Ambassadeurs en Action climatique et Environnementale – Green Earth Action Foundation (GEAF) 2027",
       "url": "https://www.lesopportunites.com/opportunite/afrique/call-for-papers/environnement/appel-a-candidatures-programme-de-selection-des-ambassadeurs-en-action-climatique-et-environnementale-green-earth-action-foundation-geaf-2027/",
@@ -5794,7 +5765,7 @@
       "language": "en",
       "published": "2026-12-17",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -5808,7 +5779,7 @@
       "language": "en",
       "published": "2026-12-18",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 45,
       "flags": [],
@@ -5895,7 +5866,7 @@
       "language": "fr",
       "published": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -5909,7 +5880,7 @@
       "language": "en",
       "published": "2026-12-14",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 45,
       "flags": [],
@@ -5941,7 +5912,7 @@
       "language": "en",
       "published": "2026-12-14",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 45,
       "flags": [],
@@ -6029,7 +6000,7 @@
       "language": "fr",
       "published": "2026-12-11",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -7582,7 +7553,7 @@
       "language": "en",
       "published": "2026-12-17",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 35,
       "flags": [
@@ -8192,7 +8163,7 @@
       "language": "en",
       "published": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-20",
       "status": "NEW",
       "score": 18,
       "flags": [
