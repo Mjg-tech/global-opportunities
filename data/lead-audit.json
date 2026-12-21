@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "entries": [
     {
       "id": "724c7aa70a44",
@@ -4708,6 +4708,24 @@
       "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/chauffeur/la-fondation-hirondelle-recherche-un-chauffeur-h-f-base-a-ndjamena-au-tchad/",
       "reason": "not_opportunity",
       "detail": "recherche un"
+    },
+    {
+      "id": "a9c49110565f",
+      "date": "2026-12-21",
+      "source": "Opportunities for Youth",
+      "title": "Women in Food Safety: Join a Global Community of Female Professionals, Build Industry Connections, and Advance Your Career",
+      "url": "https://opportunitiesforyouth.org/2026/12/21/women-in-food-safety-join-a-global-community-of-female-professionals-build-industry-connections-and-advance-your-career/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "f6ce9cec6bb7",
+      "date": "2026-12-21",
+      "source": "Afri-Carrieres",
+      "title": "Comment valoriser ses certificats en ligne gratuits dans un CV pour décrocher un entretien ?",
+      "url": "https://afri-carrieres.com/comment-valoriser-ses-certificats-en-ligne-dans-un-cv/",
+      "reason": "not_opportunity",
+      "detail": "CV"
     }
   ]
 }

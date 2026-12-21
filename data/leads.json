@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "leads": [
     {
       "id": "fdd9afdcc7e3",
@@ -11,7 +11,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
       "status": "NOT CURRENTLY OPEN",
       "score": 85,
       "flags": [],
@@ -78,7 +78,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
       "status": "NOT CURRENTLY OPEN",
       "score": 78,
       "flags": [],
@@ -131,6 +131,20 @@
       "seen_before": "1aa877064f32"
     },
     {
+      "id": "b53cd704bf3c",
+      "title": "Candidatures ouvertes pour la troisième promotion (2027) de la Kingsgate Young Scholars Academy – Programme de leadership entièrement financé pour les jeunes Africains",
+      "url": "https://www.lesopportunites.com/opportunite/afrique/call-for-papers/formation/candidatures-ouvertes-pour-la-troisieme-promotion-2027-de-la-kingsgate-young-scholars-academy-programme-de-leadership-entierement-finance-pour-les-jeunes-africains/",
+      "source": "Opportunites du Monde",
+      "source_tier": 3,
+      "language": "fr",
+      "published": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "NEW",
+      "score": 65,
+      "flags": []
+    },
+    {
       "id": "6b99fd9cf10a",
       "title": "The Atlantic Fellows for Racial Equity (AFRE) Programme 2027 for young Changemakers ($10,000 in Funding plus Fully Funded in-person convening in Accra, Ghana, and a two-week residency in South Africa)e",
       "url": "https://www.opportunitiesforafricans.com/the-atlantic-fellows-for-racial-equity-afre-programme-2027-for-young-changemakers/",
@@ -139,7 +153,7 @@
       "language": "en",
       "published": "2026-12-17",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 65,
       "flags": [],
@@ -437,6 +451,20 @@
       "official_page": "https://opportunitydesk.org/2026/11/11/afdb-group-shou-scholarship-masters-degree-program-2027/"
     },
     {
+      "id": "66f39631acfb",
+      "title": "Boston New Urban Mechanics Summer Fellowship 2027: Applications Now Open for a 10-Week Civic Innovation and Public Service Opportunity",
+      "url": "https://opportunitiesforyouth.org/2026/12/21/boston-new-urban-mechanics-summer-fellowship-2027-applications-now-open-for-a-10-week-civic-innovation-and-public-service-opportunity/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
       "id": "dd94931e1ff8",
       "title": "NUS IRIS Internship 2027 in Singapore (Fully Funded)",
       "url": "https://opportunitiescorners.com/iris-internship-2027-in-singapore/",
@@ -445,10 +473,13 @@
       "language": "en",
       "published": "2026-12-18",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 60,
-      "flags": []
+      "flags": [],
+      "also_seen_in": [
+        "OYA Opportunities"
+      ]
     },
     {
       "id": "62d46ff98fa1",
@@ -459,10 +490,13 @@
       "language": "en",
       "published": "2026-12-18",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 60,
-      "flags": []
+      "flags": [],
+      "also_seen_in": [
+        "OYA Opportunities"
+      ]
     },
     {
       "id": "2e5d34445be4",
@@ -501,7 +535,7 @@
       "language": "en",
       "published": "2026-12-17",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -543,7 +577,7 @@
       "language": "en",
       "published": "2026-12-18",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -616,7 +650,7 @@
       "language": "en",
       "published": "2026-12-17",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -787,7 +821,7 @@
       "language": "en",
       "published": "2026-12-16",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -1054,7 +1088,7 @@
       "language": "en",
       "published": "2026-12-10",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -1073,7 +1107,7 @@
       "language": "en",
       "published": "2026-12-10",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -1366,7 +1400,7 @@
       "language": "pt",
       "published": "2026-12-07",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -1380,7 +1414,7 @@
       "language": "pt",
       "published": "2026-12-07",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -1718,10 +1752,13 @@
       "language": "en",
       "published": "2026-12-02",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 60,
-      "flags": []
+      "flags": [],
+      "also_seen_in": [
+        "Opportunities Corners"
+      ]
     },
     {
       "id": "b2a262bf6627",
@@ -2833,6 +2870,20 @@
       "official_page": "https://www.globalsouthopportunities.com/2026/10/23/nrf-6/"
     },
     {
+      "id": "0427298d0f4a",
+      "title": "DELTAS Africa Platform 2027: Apply for Up to US$6 Million in Research Grants to Advance African-Led Scientific Innovation, Health Research and Institutional Development",
+      "url": "https://opportunitiesforyouth.org/2026/12/21/deltas-africa-platform-2027-apply-for-up-to-us6-million-in-research-grants-to-advance-african-led-scientific-innovation-health-research-and-institutional-development/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "NEW",
+      "score": 58,
+      "flags": []
+    },
+    {
       "id": "a93d2b5d9d15",
       "title": "Programme de sélection de 50 jeunes militants africains engagés pour la santé sexuelle et reproductive en Afrique",
       "url": "https://www.lesopportunites.com/opportunite/afrique/call-for-papers/sciences-sociales/programme-de-selection-de-50-jeunes-militants-africains-engages-pour-la-sante-sexuelle-et-reproductive-en-afrique/",
@@ -2841,7 +2892,7 @@
       "language": "fr",
       "published": "2026-12-19",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 58,
       "flags": []
@@ -3248,7 +3299,7 @@
       "language": "es",
       "published": "2026-12-01",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 55,
       "flags": []
@@ -3521,34 +3572,6 @@
       "reviewed_on": "2026-12-07"
     },
     {
-      "id": "98673b21e8e7",
-      "title": "EDSAFE AI Fellowship 2027",
-      "url": "https://opportunitydesk.org/2026/11/04/edsafe-ai-fellowship-2027/",
-      "source": "Opportunity Desk",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-04",
-      "first_seen": "2026-11-05",
-      "status": "NEW",
-      "score": 55,
-      "flags": [],
-      "last_seen": "2026-11-05"
-    },
-    {
-      "id": "948ce51a4fa8",
-      "title": "Santa Fe Institute Summer Program 2027 in USA (Fully Funded)",
-      "url": "https://opportunitiescorners.com/santa-fe-institute-summer-program-2027/",
-      "source": "Opportunities Corners",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-05",
-      "first_seen": "2026-11-05",
-      "status": "NEW",
-      "score": 55,
-      "flags": [],
-      "last_seen": "2026-11-05"
-    },
-    {
       "id": "86ca8e8f911f",
       "title": "Young Security Conference 2026/2027 in Germany (Fully Funded)",
       "url": "https://opportunitiescorners.com/oung-security-conference-in-germany/",
@@ -3568,35 +3591,60 @@
       "official_page": "https://www.youngsecurityconference.com/"
     },
     {
-      "id": "7bde77953e39",
-      "title": "Cannes Lions Scholarship 2027 (Fully-funded)",
-      "url": "https://opportunitydesk.org/2026/11/05/cannes-lions-scholarship-2027/",
-      "source": "Opportunity Desk",
+      "id": "f3bac98a8f53",
+      "title": "Global Disability Fund Humanitarian Grant 2027: Apply for Up to $450,000 to Strengthen Disability-Inclusive Humanitarian Services in Nine Countries",
+      "url": "https://opportunitiesforyouth.org/2026/12/21/global-disability-fund-humanitarian-grant-2027-apply-for-up-to-450000-to-strengthen-disability-inclusive-humanitarian-services-in-nine-countries/",
+      "source": "Opportunities for Youth",
       "source_tier": 3,
       "language": "en",
-      "published": "2026-11-05",
-      "first_seen": "2026-11-05",
+      "published": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
       "status": "NEW",
-      "also_seen_in": [
-        "Opportunities for Africans"
-      ],
-      "score": 55,
-      "flags": [],
-      "last_seen": "2026-11-05"
+      "score": 53,
+      "flags": []
     },
     {
-      "id": "62b59323ba60",
-      "title": "The Centre for Research in the Arts, Humanities and Social Sciences (CRASSH) at the University of Cambridge Visiting Fellowships 2027/2028 (Funded)",
-      "url": "https://www.opportunitiesforafricans.com/the-centre-for-research-in-the-arts-humanities-and-social-sciences-crassh-at-the-university-of-cambridge-visiting-fellowships-2027-2028/",
-      "source": "Opportunities for Africans",
+      "id": "b7aceba6cbea",
+      "title": "Programme de Stages rémunérés au PNUD 2027 – Opportunité internationale en télétravail dans le domaine des énergies renouvelables",
+      "url": "https://www.lesopportunites.com/opportunite/afrique/stages/electricite-mecanique/programme-de-stages-remuneres-au-pnud-2027-opportunite-internationale-en-teletravail-dans-le-domaine-des-energies-renouvelables/",
+      "source": "Opportunites du Monde",
+      "source_tier": 3,
+      "language": "fr",
+      "published": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "NEW",
+      "score": 53,
+      "flags": []
+    },
+    {
+      "id": "a38d206e4c11",
+      "title": "Council of the Federation Youth Internship Program 2027–2028 in Canada: Earn CAD $50,000 Annually and Gain Professional Experience in Canadian Government Relations",
+      "url": "https://opportunitiesforyouth.org/2026/12/21/council-of-the-federation-youth-internship-program-2027-2028-in-canada-earn-cad-50000-annually-and-gain-professional-experience-in-canadian-government-relations/",
+      "source": "Opportunities for Youth",
       "source_tier": 3,
       "language": "en",
-      "published": "2026-11-04",
-      "first_seen": "2026-11-05",
+      "published": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
       "status": "NEW",
-      "score": 55,
-      "flags": [],
-      "last_seen": "2026-11-05"
+      "score": 53,
+      "flags": []
+    },
+    {
+      "id": "8db981b4ca3e",
+      "title": "Sheikh Saud bin Saqr Al Qasimi Foundation 2027 Research Grants: Apply for Funding of Up to USD 136,000 for Research Projects Worldwide",
+      "url": "https://opportunitiesforyouth.org/2026/12/21/sheikh-saud-bin-saqr-al-qasimi-foundation-2027-research-grants-apply-for-funding-of-up-to-usd-136000-for-research-projects-worldwide/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "NEW",
+      "score": 53,
+      "flags": []
     },
     {
       "id": "cb1f668c6095",
@@ -3607,7 +3655,7 @@
       "language": "fr",
       "published": "2026-12-19",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -3635,7 +3683,7 @@
       "language": "en",
       "published": "2026-12-20",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -3649,13 +3697,16 @@
       "language": "en",
       "published": "2026-12-19",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 53,
       "flags": [
         "recurring:seen-before"
       ],
-      "seen_before": "4dce148eeb23"
+      "seen_before": "4dce148eeb23",
+      "also_seen_in": [
+        "OYA Opportunities"
+      ]
     },
     {
       "id": "ddfeef094142",
@@ -3755,7 +3806,7 @@
       "language": "en",
       "published": "2026-12-17",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 53,
       "flags": [
@@ -3830,7 +3881,7 @@
       "language": "en",
       "published": "2026-12-16",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 53,
       "flags": [],
@@ -4159,7 +4210,7 @@
       "language": "en",
       "published": "2026-12-11",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -4750,10 +4801,13 @@
       "language": "en",
       "published": "2026-11-30",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 53,
-      "flags": []
+      "flags": [],
+      "also_seen_in": [
+        "Opportunities for Youth"
+      ]
     },
     {
       "id": "ecbeafc1f6f7",
@@ -5485,7 +5539,7 @@
       "language": "en",
       "published": "2026-12-18",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 50,
       "flags": []
@@ -5699,48 +5753,6 @@
       "last_seen": "2026-11-06"
     },
     {
-      "id": "e1bf1a7c5652",
-      "title": "Precursor Ventures AI & Investment Operations Internship 2027",
-      "url": "https://opportunitydesk.org/2026/11/04/precursor-ventures-ai-investment-operations-internship-2027/",
-      "source": "Opportunity Desk",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-04",
-      "first_seen": "2026-11-05",
-      "status": "NEW",
-      "score": 48,
-      "flags": [],
-      "last_seen": "2026-11-05"
-    },
-    {
-      "id": "52d8376baa6d",
-      "title": "Stage National – Unité Éducation, Yaoundé, Cameroun, 6 mois (ressortissants camerounais uniquement)",
-      "url": "https://www.lesopportunites.com/opportunite/cameroun/stages/economie/stage-national-unite-education-yaounde-cameroun-6-mois-ressortissants-camerounais-uniquement/",
-      "source": "Opportunites du Monde",
-      "source_tier": 3,
-      "language": "fr",
-      "published": "2026-11-05",
-      "first_seen": "2026-11-05",
-      "status": "NEW",
-      "score": 48,
-      "flags": [],
-      "last_seen": "2026-11-05"
-    },
-    {
-      "id": "214f15a2cdce",
-      "title": "Friedrich Ebert Foundation (FES) Young Leaders Program 2027",
-      "url": "https://opportunitydesk.org/2026/11/04/fes-young-leaders-programme-2027/",
-      "source": "Opportunity Desk",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-04",
-      "first_seen": "2026-11-05",
-      "status": "NEW",
-      "score": 48,
-      "flags": [],
-      "last_seen": "2026-11-05"
-    },
-    {
       "id": "885779526823",
       "title": "Appel à candidatures – Programme de sélection des Ambassadeurs en Action climatique et Environnementale – Green Earth Action Foundation (GEAF) 2027",
       "url": "https://www.lesopportunites.com/opportunite/afrique/call-for-papers/environnement/appel-a-candidatures-programme-de-selection-des-ambassadeurs-en-action-climatique-et-environnementale-green-earth-action-foundation-geaf-2027/",
@@ -5755,6 +5767,50 @@
       "last_seen": "2026-10-23",
       "reviewed_on": "2026-11-24",
       "official_page": "https://www.geaf.foundation/ambassador"
+    },
+    {
+      "id": "b0b269e78079",
+      "title": "UN Women Regional AI School Call for Proposals 2027: Funding of Up to US$150,000 for Civil Society Organisations Advancing Gender-Responsive AI",
+      "url": "https://opportunitiesforyouth.org/2026/12/21/un-women-regional-ai-school-call-for-proposals-2027-funding-of-up-to-us150000-for-civil-society-organisations-advancing-gender-responsive-ai/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "NEW",
+      "score": 45,
+      "flags": [
+        "check:gender-term:Women"
+      ]
+    },
+    {
+      "id": "8d4f52d91cdf",
+      "title": "Free Online Course on UNFC and UNRMS: Learn Sustainable Resource Management and Critical Energy Transition Minerals",
+      "url": "https://opportunitiesforyouth.org/2026/12/21/free-online-course-on-unfc-and-unrms-learn-sustainable-resource-management-and-critical-energy-transition-minerals/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "NEW",
+      "score": 45,
+      "flags": []
+    },
+    {
+      "id": "445b1cf2ac99",
+      "title": "Suivez gratuitement la formation en ligne de la GIZ sur l’agriculture de conservation – obtenez un certificat après évaluation",
+      "url": "https://www.lesopportunites.com/opportunite/afrique/formation/agriculture/suivez-gratuitement-la-formation-en-ligne-de-la-giz-sur-lagriculture-de-conservation-obtenez-un-certificat-apres-evaluation/",
+      "source": "Opportunites du Monde",
+      "source_tier": 3,
+      "language": "fr",
+      "published": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "NEW",
+      "score": 45,
+      "flags": []
     },
     {
       "id": "fe7a6b8a24a6",
@@ -5866,7 +5922,7 @@
       "language": "fr",
       "published": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -5880,7 +5936,7 @@
       "language": "en",
       "published": "2026-12-14",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 45,
       "flags": [],
@@ -5912,7 +5968,7 @@
       "language": "en",
       "published": "2026-12-14",
       "first_seen": "2026-12-14",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 45,
       "flags": [],
@@ -6000,7 +6056,7 @@
       "language": "fr",
       "published": "2026-12-11",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -6258,7 +6314,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -6876,7 +6932,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -6909,7 +6965,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -6923,7 +6979,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -6967,7 +7023,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7147,7 +7203,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7175,7 +7231,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7189,7 +7245,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7203,7 +7259,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7259,7 +7315,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7315,7 +7371,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7391,7 +7447,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7405,7 +7461,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7433,7 +7489,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
       "status": "NOT CURRENTLY OPEN",
       "score": 40,
       "flags": [],
@@ -7553,7 +7609,7 @@
       "language": "en",
       "published": "2026-12-17",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 35,
       "flags": [
@@ -8008,6 +8064,22 @@
       ]
     },
     {
+      "id": "2331f2038bb3",
+      "title": "2027 Africa Climate Mobility Academy: Applications Open for African Researchers to Advance Climate Change, Migration and Sustainable Development Research",
+      "url": "https://opportunitiesforyouth.org/2026/12/21/2027-africa-climate-mobility-academy-applications-open-for-african-researchers-to-advance-climate-change-migration-and-sustainable-development-research/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-21",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "status": "NEW",
+      "score": 25,
+      "flags": [
+        "audience:level-only:Researchers"
+      ]
+    },
+    {
       "id": "57159547ffd1",
       "title": "The Sasria Bursary Scheme 2027 for young South Africans (Fully Funded)",
       "url": "https://www.opportunitiesforafricans.com/the-sasria-bursary-scheme-2027/",
@@ -8163,7 +8235,7 @@
       "language": "en",
       "published": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 18,
       "flags": [
@@ -8434,7 +8506,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
       "status": "NEW",
       "score": 15,
       "flags": [
