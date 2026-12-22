@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "entries": [
     {
       "id": "724c7aa70a44",
@@ -4726,6 +4726,60 @@
       "url": "https://afri-carrieres.com/comment-valoriser-ses-certificats-en-ligne-dans-un-cv/",
       "reason": "not_opportunity",
       "detail": "CV"
+    },
+    {
+      "id": "816c94babc2c",
+      "date": "2026-12-22",
+      "source": "Opportunity Desk",
+      "title": "How NGOs Can Get a Professional Business Email Address and Send Newsletters People Reply To",
+      "url": "https://opportunitydesk.org/2026/12/21/how-to-get-a-professional-business-email-address/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "26d234c3afb0",
+      "date": "2026-12-22",
+      "source": "Opportunity Desk",
+      "title": "Center for Rising Generations/Tandem Foundation Early Career Advisory Group 2027",
+      "url": "https://opportunitydesk.org/2026/12/21/early-career-advisory-group-2027/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "882af4f858bb",
+      "date": "2026-12-22",
+      "source": "Opportunites du Monde",
+      "title": "L’appel à propositions de sessions est ouvert pour la Conférence régionale africaine sur la recherche et l’innovation en matière de durabilité (SRI 2027) – Exclusivement en ligne",
+      "url": "https://www.lesopportunites.com/opportunite/egypte/call-for-papers/developpement-durable/lappel-a-propositions-de-sessions-est-ouvert-pour-la-conference-regionale-africaine-sur-la-recherche-et-linnovation-en-matiere-de-durabilite-sri-2027-exclusivement-en-ligne/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "1f0670095756",
+      "date": "2026-12-22",
+      "source": "Opportunites du Monde",
+      "title": "L’ONG ACORD Tchad lance un avis d’appel d’offres pour la réalisation des travaux de construction d’un parc de vaccination entre les villages de Kaya et Yakoua, dans le département de Mamdi",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/appel-doffres/construction/long-acord-tchad-lance-un-avis-dappel-doffres-pour-la-realisation-des-travaux-de-construction-dun-parc-de-vaccination-entre-les-villages-de-kaya-et-yakoua-dans-le/",
+      "reason": "not_opportunity",
+      "detail": "avis d’appel"
+    },
+    {
+      "id": "33c067c2b1c3",
+      "date": "2026-12-22",
+      "source": "Opportunites du Monde",
+      "title": "L’ONG ACORD Tchad lance un avis d’appel d’offres pour la réalisation des travaux de construction de huit (08) hangars commerciaux et de deux (02) blocs de latrines à Mao Centre, dans la province du Kanem",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/appel-doffres/construction/long-acord-tchad-lance-un-avis-dappel-doffres-pour-la-realisation-des-travaux-de-construction-de-huit-08-hangars-commerciaux-et-de-deux-02-blocs-de-latrines-a-mao-centre/",
+      "reason": "not_opportunity",
+      "detail": "avis d’appel"
+    },
+    {
+      "id": "b6880a0af37f",
+      "date": "2026-12-22",
+      "source": "Opportunites du Monde",
+      "title": "L’ONG ACORD Tchad lance un avis d’appel d’offres pour la réalisation des travaux de balisage du corridor dans la sous-préfecture de Bol, département de Mamdi, au Tchad",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/appel-doffres/construction/long-acord-tchad-lance-un-avis-dappel-doffres-pour-la-realisation-des-travaux-de-balisage-du-corridor-dans-la-sous-prefecture-de-bol-departement-de-mamdi-au-tchad/",
+      "reason": "not_opportunity",
+      "detail": "avis d’appel"
     }
   ]
 }

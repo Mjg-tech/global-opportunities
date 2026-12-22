@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "opportunities": [
     {
       "id": "mckinsey-forward-fall-2026",
@@ -4868,6 +4868,161 @@
       ],
       "archive_id": "obama-foundation-leaders@2026-12-04",
       "archived_on": "2026-12-19"
+    },
+    {
+      "id": "ned-hurford-youth-fellows-2027",
+      "title": "Hurford Youth Fellows Program 2027 (National Endowment for Democracy, Washington DC)",
+      "organization": "International Forum for Democratic Studies, National Endowment for Democracy (NED), with the Hurford Foundation",
+      "overview": "A four-month residential fellowship in Washington, DC (1 May - 31 August 2027) for emerging democracy leaders aged 30 or younger. Up to three fellows work on a project about a democratic challenge in their country or region and its implications for young people, produce at least one product (article, toolkit, podcast, video or similar) and join seminars with NED and its core institutes.",
+      "category": [
+        "Fellowship",
+        "Leadership",
+        "Research"
+      ],
+      "subcategory": [
+        "Democracy and governance",
+        "Youth participation",
+        "United States"
+      ],
+      "education_levels": [
+        "Open to all"
+      ],
+      "country": "United States",
+      "city": "Washington, DC",
+      "region": "North America",
+      "continent": "North America",
+      "location_type": "International travel",
+      "delivery_mode": "In-person",
+      "program_dates": "1 May - 31 August 2027 (four months in Washington, DC)",
+      "application_deadline": "2026-12-07",
+      "deadline_utc": "",
+      "deadline_text": "'Deadlines: Applications: December 7, 2026. Recommendation Letters: December 11, 2026.' No time of day or time zone is given. When the page was read on 9 November 2026 it gave 30 November and 4 December 2026; the page does not mention an extension.",
+      "deadline_timezone": "Unknown / Not specified",
+      "opens_on": "",
+      "open_now": false,
+      "rolling": false,
+      "recurring": true,
+      "expected_next_cycle": "",
+      "last_cycle_deadline": "",
+      "status": "DEADLINE PASSED",
+      "funding_type": "Substantially Funded",
+      "funding_details": [
+        "'Each fellow receives a monthly stipend for living expenses, basic health insurance coverage, and roundtrip economy-class travel to and from Washington, D.C., at the beginning and end of the fellowship.'",
+        "'Stipends are calculated to cover a short-term furnished rental apartment, food, local transportation, and other necessities.' The amount is not stated",
+        "Fellows who bring family members pay their dependents' travel and living costs",
+        "Visa costs are not mentioned; the page does not use the words 'fully funded'"
+      ],
+      "coverage": {
+        "tuition": "Not applicable",
+        "stipend": "Covered",
+        "flight": "Covered",
+        "accommodation": "Covered",
+        "meals": "Covered",
+        "visa": "Not specified",
+        "insurance": "Covered",
+        "local_transport": "Covered"
+      },
+      "travel_funded": true,
+      "flight_funded": true,
+      "accommodation_funded": true,
+      "meals_funded": true,
+      "visa_funded": false,
+      "insurance_funded": true,
+      "local_transport_funded": true,
+      "participation_fee": "No fee mentioned",
+      "stipend": "Monthly stipend for living expenses, calculated to cover a furnished rental, food and local transport (amount not stated)",
+      "eligibility": [
+        "30 years of age or younger",
+        "Demonstrated commitment to, and experience in, advancing youth participation in democracy",
+        "Applications especially encouraged from leaders affiliated with civic organizations, human rights groups and initiatives working to strengthen democracy",
+        "A project on a democratic challenge in your country or region and its implications for young people (a study of U.S. democracy is not expected)",
+        "Open to 'emerging youth leaders from around the world'"
+      ],
+      "nationality_requirements": [
+        "'Emerging youth leaders from around the world'; no country list"
+      ],
+      "age_requirement": "30 or younger",
+      "education_requirement": "Not stated",
+      "experience_requirement": "Experience in advancing youth participation in democracy",
+      "language_requirement": "Not stated; products may be created in English or another language",
+      "other_requirements": [
+        "Four months' residence in Washington, DC (1 May - 31 August 2027)",
+        "Complete at least one product (article, handbook, toolkit, podcast, tech tool or video)"
+      ],
+      "documents_required": [
+        "Online application with a project proposal",
+        "Recommendation letters, due 11 December 2026 (number not stated on the page)"
+      ],
+      "application_process": [
+        "Create an account on the NED Fellowships Online Application System and choose the Hurford Youth Fellowship; submit by 7 December 2026",
+        "Recommendation letters due 11 December 2026",
+        "Questions: fellowships@ned.org",
+        "AI: limited use for ideas, editing and translation is acceptable; copy-pasting AI-generated answers is prohibited"
+      ],
+      "official_application_url": "https://hurford.nedfellowships.org/",
+      "official_information_url": "https://www.ned.org/fellowships/hurford-youth-fellows-program/",
+      "source_url": "https://www.ned.org/fellowships/hurford-youth-fellows-program/",
+      "source_type": "Official",
+      "source_confidence": "HIGH",
+      "verification": "VERIFIED",
+      "sources": [
+        {
+          "label": "NED: Hurford Youth Fellows Program (2027 call, eligibility, financial support, deadlines)",
+          "url": "https://www.ned.org/fellowships/hurford-youth-fellows-program/",
+          "type": "Official"
+        },
+        {
+          "label": "NED Fellowships Online Application System ('intended for early-career candidates who are 30 years old or younger')",
+          "url": "https://hurford.nedfellowships.org/",
+          "type": "Official"
+        },
+        {
+          "label": "Opportunities for Africans listing (feed lead)",
+          "url": "https://www.opportunitiesforafricans.com/the-hurford-youth-fellows-program-2027/",
+          "type": "Aggregator"
+        }
+      ],
+      "eligibility_for_me": "POSSIBLY ELIGIBLE",
+      "eligibility_reason": "The under-30 age band fits the limit of 30 or younger, and no degree or nationality condition applies. The deciding criterion, demonstrated experience in advancing youth participation in democracy, is not recorded in the profile, whose experience is internships in logistics, public-sector research and health-campaign monitoring.",
+      "potential_issues": [
+        "Up to three fellows worldwide: extremely competitive",
+        "Requires a record in youth civic or democracy work, which the profile does not show",
+        "A U.S. visa is needed (general requirement); the page does not mention visas or their cost",
+        "Stipend amount not stated"
+      ],
+      "benefits": [
+        "Four months in Washington, DC with a monthly stipend, basic health insurance and round-trip economy travel",
+        "Work with NED and its core institutes; seminars, roundtables and field trips",
+        "A published product such as an article, toolkit, podcast or video"
+      ],
+      "relevance": {
+        "academic": "Medium",
+        "career": "Medium",
+        "travel": "Very High",
+        "networking": "Very High",
+        "funding": "Very High",
+        "accessibility": "Low",
+        "profile_fit": "Low"
+      },
+      "relevance_reason": "A well-funded four-month residency in Washington, but built for young democracy activists with a track record, and only three are chosen. Worth applying only with real civic or youth-participation work to show.",
+      "travel_value": "Very High",
+      "career_value": "Medium",
+      "academic_value": "Medium",
+      "networking_value": "Very High",
+      "visa": {
+        "required": "Yes, for the United States (general requirement; not stated on the page)",
+        "support": "Unknown / Not specified"
+      },
+      "upfront_cost_risk": "Low: no fee mentioned; travel, a stipend and health insurance are provided; visa costs not stated",
+      "action": "Apply by 7 December 2026 (the page now gives this date instead of 30 November) only if you have concrete experience in youth civic or democracy work and a project idea on a democratic challenge in the DRC; line up recommenders for 11 December 2026.",
+      "last_verified": "2026-12-07",
+      "date_discovered": "2026-11-09",
+      "notes": "Seen in the feeds on 7 November 2026 (Opportunities for Africans, Opportunities Corners, Opportunity Desk). The NED call page and the application system's home page were read on 9 November 2026. 19 November 2026: the NED call page and the application system's home page were re-read (repository plain reader, confirmed with WebFetch) and every tracked field compared. The deadlines changed: applications 7 December 2026 and recommendation letters 11 December 2026 (previously 30 November and 4 December 2026); eligibility, dates (1 May - 31 August 2027) and financial support are unchanged. Evidence block added.",
+      "match_keywords": [
+        "hurford"
+      ],
+      "archive_id": "ned-hurford-youth-fellows-2027@2026-12-07",
+      "archived_on": "2026-12-22"
     }
   ]
 }

@@ -9785,17 +9785,17 @@
       "location_type": "International travel",
       "delivery_mode": "In-person",
       "program_dates": "1 May - 31 August 2027 (four months in Washington, DC)",
-      "application_deadline": "2026-12-07",
+      "application_deadline": "",
       "deadline_utc": "",
-      "deadline_text": "'Deadlines: Applications: December 7, 2026. Recommendation Letters: December 11, 2026.' No time of day or time zone is given. When the page was read on 9 November 2026 it gave 30 November and 4 December 2026; the page does not mention an extension.",
+      "deadline_text": "Last cycle closed on 2026-12-07. Next cycle not announced yet.",
       "deadline_timezone": "Unknown / Not specified",
       "opens_on": "",
       "open_now": false,
       "rolling": false,
       "recurring": true,
-      "expected_next_cycle": "",
-      "last_cycle_deadline": "",
-      "status": "DEADLINE PASSED",
+      "expected_next_cycle": "Recurring programme; previous cycle closed on 2026-12-07.",
+      "last_cycle_deadline": "2026-12-07",
+      "status": "UPCOMING",
       "funding_type": "Substantially Funded",
       "funding_details": [
         "'Each fellow receives a monthly stipend for living expenses, basic health insurance coverage, and roundtrip economy-class travel to and from Washington, D.C., at the beginning and end of the fellowship.'",
@@ -9855,7 +9855,7 @@
       "source_url": "https://www.ned.org/fellowships/hurford-youth-fellows-program/",
       "source_type": "Official",
       "source_confidence": "HIGH",
-      "verification": "VERIFIED",
+      "verification": "PARTIALLY VERIFIED",
       "sources": [
         {
           "label": "NED: Hurford Youth Fellows Program (2027 call, eligibility, financial support, deadlines)",
@@ -9908,7 +9908,7 @@
       "action": "Apply by 7 December 2026 (the page now gives this date instead of 30 November) only if you have concrete experience in youth civic or democracy work and a project idea on a democratic challenge in the DRC; line up recommenders for 11 December 2026.",
       "last_verified": "2026-12-07",
       "date_discovered": "2026-11-09",
-      "notes": "Seen in the feeds on 7 November 2026 (Opportunities for Africans, Opportunities Corners, Opportunity Desk). The NED call page and the application system's home page were read on 9 November 2026. 19 November 2026: the NED call page and the application system's home page were re-read (repository plain reader, confirmed with WebFetch) and every tracked field compared. The deadlines changed: applications 7 December 2026 and recommendation letters 11 December 2026 (previously 30 November and 4 December 2026); eligibility, dates (1 May - 31 August 2027) and financial support are unchanged. Evidence block added.",
+      "notes": "Seen in the feeds on 7 November 2026 (Opportunities for Africans, Opportunities Corners, Opportunity Desk). The NED call page and the application system's home page were read on 9 November 2026. 19 November 2026: the NED call page and the application system's home page were re-read (repository plain reader, confirmed with WebFetch) and every tracked field compared. The deadlines changed: applications 7 December 2026 and recommendation letters 11 December 2026 (previously 30 November and 4 December 2026); eligibility, dates (1 May - 31 August 2027) and financial support are unchanged. Evidence block added. [auto 2026-12-22] Cycle closed. The details below describe the previous cycle and must be re-verified when the next call opens.",
       "match_keywords": [
         "hurford"
       ]
@@ -15398,5 +15398,5 @@
       ]
     }
   ],
-  "status_computed_on": "2026-12-21"
+  "status_computed_on": "2026-12-22"
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "leads": [
     {
       "id": "fdd9afdcc7e3",
@@ -11,7 +11,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NOT CURRENTLY OPEN",
       "score": 85,
       "flags": [],
@@ -27,7 +27,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 80,
       "flags": []
@@ -41,7 +41,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-22",
       "status": "NOT CURRENTLY OPEN",
       "score": 80,
       "flags": [],
@@ -62,7 +62,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-22",
       "status": "RECURRING PROGRAMME",
       "score": 80,
       "flags": [],
@@ -78,7 +78,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NOT CURRENTLY OPEN",
       "score": 78,
       "flags": [],
@@ -94,7 +94,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 73,
       "flags": []
@@ -108,7 +108,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 73,
       "flags": []
@@ -139,7 +139,7 @@
       "language": "fr",
       "published": "2026-12-21",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 65,
       "flags": []
@@ -153,7 +153,7 @@
       "language": "en",
       "published": "2026-12-17",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 65,
       "flags": [],
@@ -451,6 +451,98 @@
       "official_page": "https://opportunitydesk.org/2026/11/11/afdb-group-shou-scholarship-masters-degree-program-2027/"
     },
     {
+      "id": "d6745dde0d1d",
+      "title": "Rosalynn Carter Fellowships for Mental Health Journalism 2027-2028 ($10,000 stipend)",
+      "url": "https://opportunitydesk.org/2026/12/21/rosalynn-carter-fellowships-for-mental-health-journalism-2027-2028/",
+      "source": "Opportunity Desk",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "d585474df3aa",
+      "title": "International Volunteer Fellowship Azerbaijan 2027 | Fully Funded",
+      "url": "https://opportunitiescorners.com/international-volunteer-fellowship-azerbaijan/",
+      "source": "Opportunities Corners",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "aae6f6331c20",
+      "title": "19th APNG Camp 2027 in Malaysia (Fully Funded)",
+      "url": "https://opportunitiescorners.com/19th-apng-camp-2027-in-malaysia/",
+      "source": "Opportunities Corners",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "53225ddc2a88",
+      "title": "Columbia SPS CUNY Fellowship 2027 (Funded)",
+      "url": "https://opportunitydesk.org/2026/12/21/columbia-sps-cuny-fellowship-2027/",
+      "source": "Opportunity Desk",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "383546ecdcf7",
+      "title": "Thriving Girls Fellowship Program 2027 ($5,000 grant)",
+      "url": "https://opportunitydesk.org/2026/12/21/thriving-girls-fellowship-program-2027/",
+      "source": "Opportunity Desk",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "status": "NEW",
+      "score": 60,
+      "flags": [
+        "check:gender-term:Girls"
+      ]
+    },
+    {
+      "id": "373f2f554ece",
+      "title": "MATS Summer 2027 Fellowship – Fully Funded AI Research",
+      "url": "https://oyaop.com/opportunity/scholarships-and-fellowships/mats-summer-2027-fellowship-fully-funded-ai-research/",
+      "source": "OYA Opportunities",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "status": "NEW",
+      "score": 60,
+      "flags": [
+        "recurring:seen-before"
+      ],
+      "seen_before": "1ed92e8e9a6e",
+      "also_seen_in": [
+        "Opportunities Corners"
+      ]
+    },
+    {
       "id": "66f39631acfb",
       "title": "Boston New Urban Mechanics Summer Fellowship 2027: Applications Now Open for a 10-Week Civic Innovation and Public Service Opportunity",
       "url": "https://opportunitiesforyouth.org/2026/12/21/boston-new-urban-mechanics-summer-fellowship-2027-applications-now-open-for-a-10-week-civic-innovation-and-public-service-opportunity/",
@@ -473,7 +565,7 @@
       "language": "en",
       "published": "2026-12-18",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -490,7 +582,7 @@
       "language": "en",
       "published": "2026-12-18",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -577,7 +669,7 @@
       "language": "en",
       "published": "2026-12-18",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -706,10 +798,13 @@
       "language": "en",
       "published": "2026-12-16",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 60,
-      "flags": []
+      "flags": [],
+      "also_seen_in": [
+        "OYA Opportunities"
+      ]
     },
     {
       "id": "d3dd993bbc2d",
@@ -1088,7 +1183,7 @@
       "language": "en",
       "published": "2026-12-10",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -1107,7 +1202,7 @@
       "language": "en",
       "published": "2026-12-10",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -1135,7 +1230,7 @@
       "language": "en",
       "published": "2026-12-10",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -1235,7 +1330,7 @@
       "language": "en",
       "published": "2026-12-09",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -1400,7 +1495,7 @@
       "language": "pt",
       "published": "2026-12-07",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -1414,7 +1509,7 @@
       "language": "pt",
       "published": "2026-12-07",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -1573,7 +1668,7 @@
       "language": "en",
       "published": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -1752,12 +1847,13 @@
       "language": "en",
       "published": "2026-12-02",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 60,
       "flags": [],
       "also_seen_in": [
-        "Opportunities Corners"
+        "Opportunities Corners",
+        "OYA Opportunities"
       ]
     },
     {
@@ -2870,6 +2966,34 @@
       "official_page": "https://www.globalsouthopportunities.com/2026/10/23/nrf-6/"
     },
     {
+      "id": "639edc5de59c",
+      "title": "Les candidatures à la 5ᵉ édition du programme d’incubation AYCH 2027 sont ouvertes aux jeunes Africains",
+      "url": "https://www.lesopportunites.com/opportunite/afrique/call-for-papers/developpement-international/les-candidatures-a-la-5%e1%b5%89-edition-du-programme-dincubation-aych-2027-sont-ouvertes-aux-jeunes-africains/",
+      "source": "Opportunites du Monde",
+      "source_tier": 3,
+      "language": "fr",
+      "published": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "status": "NEW",
+      "score": 58,
+      "flags": []
+    },
+    {
+      "id": "3072797c818d",
+      "title": "PNUD – 500 Postes de volontaires en ligne ouverts aux Africains pour contribuer à la refonte des plans nationaux de développement",
+      "url": "https://www.lesopportunites.com/opportunite/ethiopie/volontaires/communication/pnud-500-postes-de-volontaires-en-ligne-ouverts-aux-africains-pour-contribuer-a-la-refonte-des-plans-nationaux-de-developpement/",
+      "source": "Opportunites du Monde",
+      "source_tier": 3,
+      "language": "fr",
+      "published": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "status": "NEW",
+      "score": 58,
+      "flags": []
+    },
+    {
       "id": "0427298d0f4a",
       "title": "DELTAS Africa Platform 2027: Apply for Up to US$6 Million in Research Grants to Advance African-Led Scientific Innovation, Health Research and Institutional Development",
       "url": "https://opportunitiesforyouth.org/2026/12/21/deltas-africa-platform-2027-apply-for-up-to-us6-million-in-research-grants-to-advance-african-led-scientific-innovation-health-research-and-institutional-development/",
@@ -3299,7 +3423,7 @@
       "language": "es",
       "published": "2026-12-01",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 55,
       "flags": []
@@ -3529,34 +3653,6 @@
       "last_seen": "2026-11-07"
     },
     {
-      "id": "8e69e31ecb38",
-      "title": "15 Global Scholarship Opportunities Currently Open – November 5, 2026",
-      "url": "https://opportunitydesk.org/2026/11/05/15-global-scholarship-opportunities-currently-open-november-5-2026/",
-      "source": "Opportunity Desk",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-05",
-      "first_seen": "2026-11-06",
-      "status": "NEW",
-      "score": 55,
-      "flags": [],
-      "last_seen": "2026-11-28"
-    },
-    {
-      "id": "23edec56429b",
-      "title": "University of Vienna Faculty of Law Fellowship Programme – Summer 2027",
-      "url": "https://opportunitydesk.org/2026/11/05/university-of-vienna-faculty-of-law-fellowship-programme-summer-2027/",
-      "source": "Opportunity Desk",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-05",
-      "first_seen": "2026-11-06",
-      "status": "NEW",
-      "score": 55,
-      "flags": [],
-      "last_seen": "2026-11-06"
-    },
-    {
       "id": "b6fbd91a219a",
       "title": "New Generation Leaders Summit 2027 in Thailand (Fully Funded)",
       "url": "https://opportunitiescorners.com/new-generation-leaders-summit-2027-in-thailand/",
@@ -3613,7 +3709,7 @@
       "language": "fr",
       "published": "2026-12-21",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -3669,10 +3765,13 @@
       "language": "en",
       "published": "2026-12-19",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 53,
-      "flags": []
+      "flags": [],
+      "also_seen_in": [
+        "Opportunity Desk"
+      ]
     },
     {
       "id": "9b045a43f28b",
@@ -3683,7 +3782,7 @@
       "language": "en",
       "published": "2026-12-20",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -3697,7 +3796,7 @@
       "language": "en",
       "published": "2026-12-19",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 53,
       "flags": [
@@ -3717,13 +3816,16 @@
       "language": "en",
       "published": "2026-12-19",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 53,
       "flags": [
         "recurring:seen-before"
       ],
-      "seen_before": "045e7f239e46"
+      "seen_before": "045e7f239e46",
+      "also_seen_in": [
+        "Opportunity Desk"
+      ]
     },
     {
       "id": "c5f55644f3ad",
@@ -3806,7 +3908,7 @@
       "language": "en",
       "published": "2026-12-17",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 53,
       "flags": [
@@ -5539,7 +5641,7 @@
       "language": "en",
       "published": "2026-12-18",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 50,
       "flags": []
@@ -5725,34 +5827,6 @@
       "last_seen": "2026-11-07"
     },
     {
-      "id": "9614b09c6dcf",
-      "title": "Appel à candidatures – Programme de Stage affirmatif UNFPA Burkina Faso 2026-2027",
-      "url": "https://www.lesopportunites.com/opportunite/burkina-faso/stages/communication/appel-a-candidatures-programme-de-stage-affirmatif-unfpa-burkina-faso-2026-2027/",
-      "source": "Opportunites du Monde",
-      "source_tier": 3,
-      "language": "fr",
-      "published": "2026-11-06",
-      "first_seen": "2026-11-06",
-      "status": "NEW",
-      "score": 48,
-      "flags": [],
-      "last_seen": "2026-11-06"
-    },
-    {
-      "id": "5f51972bf998",
-      "title": "IX-WAI Early Career Development Grant 2027 (up to £1,000)",
-      "url": "https://opportunitydesk.org/2026/11/05/ix-wai-early-career-development-grant-2027/",
-      "source": "Opportunity Desk",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-05",
-      "first_seen": "2026-11-06",
-      "status": "NEW",
-      "score": 48,
-      "flags": [],
-      "last_seen": "2026-11-06"
-    },
-    {
       "id": "885779526823",
       "title": "Appel à candidatures – Programme de sélection des Ambassadeurs en Action climatique et Environnementale – Green Earth Action Foundation (GEAF) 2027",
       "url": "https://www.lesopportunites.com/opportunite/afrique/call-for-papers/environnement/appel-a-candidatures-programme-de-selection-des-ambassadeurs-en-action-climatique-et-environnementale-green-earth-action-foundation-geaf-2027/",
@@ -5767,6 +5841,66 @@
       "last_seen": "2026-10-23",
       "reviewed_on": "2026-11-24",
       "official_page": "https://www.geaf.foundation/ambassador"
+    },
+    {
+      "id": "f9be3b020c7a",
+      "title": "The 2026/2027 UNESCO Kalinga Prize for the Popularization of Science (US$40,000 monetary award)",
+      "url": "https://www.opportunitiesforafricans.com/the-2026-2027-unesco-kalinga-prize-for-the-popularization-of-science/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "status": "NEW",
+      "score": 45,
+      "flags": []
+    },
+    {
+      "id": "f4f6ed7367ca",
+      "title": "The UNIDIR Women in AI Bootcamp 2027: Nairobi edition for women diplomats and government representatives.",
+      "url": "https://www.opportunitiesforafricans.com/the-unidir-women-in-ai-bootcamp-2027/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "status": "NEW",
+      "score": 45,
+      "flags": [
+        "check:gender-term:Women"
+      ]
+    },
+    {
+      "id": "82e7e40dfbb6",
+      "title": "Bourses de perfectionnement professionnel 2027 de la Gabera Foundation au Niger (bourses d’un an avec une allocation mensuelle de 100 000 F CFA)",
+      "url": "https://www.lesopportunites.com/opportunite/niger/bourses/communication/bourses-de-perfectionnement-professionnel-2027-de-la-gabera-foundation-au-niger-bourses-dun-an-avec-une-allocation-mensuelle-de-100-000-f-cfa/",
+      "source": "Opportunites du Monde",
+      "source_tier": 3,
+      "language": "fr",
+      "published": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "status": "NEW",
+      "score": 45,
+      "flags": [
+        "audience:country:au Niger"
+      ]
+    },
+    {
+      "id": "43d333650163",
+      "title": "Alliance for Medical Access 2027 Call for Proposals",
+      "url": "https://opportunitydesk.org/2026/12/21/alliance-for-medical-access-2027-call-for-proposals/",
+      "source": "Opportunity Desk",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-21",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "status": "NEW",
+      "score": 45,
+      "flags": []
     },
     {
       "id": "b0b269e78079",
@@ -5807,7 +5941,7 @@
       "language": "fr",
       "published": "2026-12-21",
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -5866,10 +6000,13 @@
       "language": "en",
       "published": "2026-12-18",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 45,
-      "flags": []
+      "flags": [],
+      "also_seen_in": [
+        "Opportunities for Africans"
+      ]
     },
     {
       "id": "fd3ef70fb694",
@@ -6056,7 +6193,7 @@
       "language": "fr",
       "published": "2026-12-11",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -6115,7 +6252,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -6160,7 +6297,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -6314,7 +6451,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -6574,7 +6711,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -6882,6 +7019,34 @@
       "last_seen": "2026-11-11"
     },
     {
+      "id": "d7897ac04e6d",
+      "title": "Appel à candidatures | Bénéficier d'une formation en droit international à l’ADI (La Haye)",
+      "url": "https://www.wbi.be/fr/actualites/appel-candidatures-beneficier-dune-formation-droit-international-ladi-haye-2",
+      "source": "Wallonie-Bruxelles International - Actualités (stages, bourses)",
+      "source_tier": 1,
+      "language": "fr",
+      "published": "",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "status": "NEW",
+      "score": 40,
+      "flags": []
+    },
+    {
+      "id": "76327139403f",
+      "title": "Appel à candidatures | Contributeur.trice pour le projet Interreg Grande Région \"PasserelleAdminGR\"",
+      "url": "https://www.wbi.be/fr/actualites/appel-candidatures-contributeurtrice-projet-interreg-grande-region-passerelleadmingr",
+      "source": "Wallonie-Bruxelles International - Actualités (stages, bourses)",
+      "source_tier": 1,
+      "language": "fr",
+      "published": "",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "status": "NEW",
+      "score": 40,
+      "flags": []
+    },
+    {
       "id": "451b7bed4b5e",
       "title": "COMESA, EAC and SADC Tripartite Partners Convene Validation Workshop on Simplified Trade Regime Baseline Survey and Monitoring Framework in Mozambique",
       "url": "https://www.sadc.int/latest-news/comesa-eac-and-sadc-tripartite-partners-convene-validation-workshop-simplified-trade",
@@ -6918,7 +7083,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -6932,7 +7097,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -6965,7 +7130,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -6979,7 +7144,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7023,7 +7188,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7189,7 +7354,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7203,7 +7368,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7231,7 +7396,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7245,7 +7410,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7259,7 +7424,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7287,7 +7452,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7315,7 +7480,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7343,7 +7508,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7371,7 +7536,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7385,7 +7550,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7399,7 +7564,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-22",
       "status": "UNDER REVIEW",
       "score": 40,
       "flags": [],
@@ -7417,7 +7582,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7431,7 +7596,7 @@
       "language": "en",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-22",
       "status": "NOT CURRENTLY OPEN",
       "score": 40,
       "flags": [],
@@ -7447,7 +7612,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7461,7 +7626,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7489,7 +7654,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NOT CURRENTLY OPEN",
       "score": 40,
       "flags": [],
@@ -8064,6 +8229,22 @@
       ]
     },
     {
+      "id": "70f5aa964d2a",
+      "title": "The IOM/CMARN-NAMAN Africa Climate Mobility Academy 2027 for Early-Career African Researchers (Moshi, Tanzania)",
+      "url": "https://www.opportunitiesforafricans.com/the-iom-cmarn-naman-africa-climate-mobility-academy-2027-for-early-career-african-researchers-moshi-tanzania/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "status": "NEW",
+      "score": 25,
+      "flags": [
+        "audience:level-only:Researchers"
+      ]
+    },
+    {
       "id": "2331f2038bb3",
       "title": "2027 Africa Climate Mobility Academy: Applications Open for African Researchers to Advance Climate Change, Migration and Sustainable Development Research",
       "url": "https://opportunitiesforyouth.org/2026/12/21/2027-africa-climate-mobility-academy-applications-open-for-african-researchers-to-advance-climate-change-migration-and-sustainable-development-research/",
@@ -8224,6 +8405,22 @@
       "score": 23,
       "flags": [
         "audience:nationality:for young South African"
+      ]
+    },
+    {
+      "id": "f8dc3f88bd9e",
+      "title": "Digital Opportunity Trust/Mastercard Foundation Going Beyond Youth Leadership Programme 2027 for Young Malawian Graduates",
+      "url": "https://www.opportunitiesforafricans.com/digital-opportunity-trust-mastercard-foundation-going-beyond-youth-leadership-programme-2027/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-22",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "status": "NEW",
+      "score": 18,
+      "flags": [
+        "audience:nationality:for Young Malawian"
       ]
     },
     {
@@ -8506,7 +8703,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 15,
       "flags": [
@@ -8555,7 +8752,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-22",
       "status": "NEW",
       "score": 15,
       "flags": [
