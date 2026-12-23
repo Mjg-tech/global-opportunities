@@ -2,6 +2,22 @@
   "schema_version": 1,
   "entries": [
     {
+      "date": "2026-12-23",
+      "id": "gates-cambridge-2027",
+      "title": "Gates Cambridge Scholarship (2027-28 entry)",
+      "field": "(cycle closed)",
+      "old": "2026-12-08",
+      "new": "rolled to next cycle"
+    },
+    {
+      "date": "2026-12-23",
+      "id": "mastercard-foundation-scholars-cambridge-2027",
+      "title": "Mastercard Foundation Scholars Program at the University of Cambridge (2027/28 master's)",
+      "field": "(cycle closed)",
+      "old": "2026-12-08",
+      "new": "rolled to next cycle"
+    },
+    {
       "date": "2026-12-22",
       "id": "ned-hurford-youth-fellows-2027",
       "title": "Hurford Youth Fellows Program 2027 (National Endowment for Democracy, Washington DC)",
@@ -4114,22 +4130,6 @@
       "field": "evidence:funding:meals",
       "old": null,
       "new": "Not covered"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "european-forum-alpbach-scholarships",
-      "title": "European Forum Alpbach scholarship programme",
-      "field": "evidence:funding:other_support",
-      "old": null,
-      "new": "Partially covered"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "european-forum-alpbach-scholarships",
-      "title": "European Forum Alpbach scholarship programme",
-      "field": "evidence:cycle:2027",
-      "old": null,
-      "new": "EXPECTED NEXT CYCLE"
     }
   ]
 }

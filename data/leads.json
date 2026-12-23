@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "leads": [
     {
       "id": "fdd9afdcc7e3",
@@ -451,6 +451,48 @@
       "official_page": "https://opportunitydesk.org/2026/11/11/afdb-group-shou-scholarship-masters-degree-program-2027/"
     },
     {
+      "id": "e25ce9da8882",
+      "title": "Harvard Kennedy School Carr-Ryan Center Fellowship 2027–2028: Apply for a Human Rights Research Fellowship at Harvard University",
+      "url": "https://opportunitiesforyouth.org/2026/12/22/harvard-kennedy-school-carr-ryan-center-fellowship-2027-2028-apply-for-a-human-rights-research-fellowship-at-harvard-university/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-22",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "5ec49a3801b0",
+      "title": "EMILDAI 2027–2029 Scholarships: Study for a Master’s Degree in Europe with a Fully Funded Erasmus Mundus Scholarship Worth €1,400 Monthly",
+      "url": "https://opportunitiesforyouth.org/2026/12/23/emildai-2027-2029-scholarships-study-for-a-masters-degree-in-europe-with-a-fully-funded-erasmus-mundus-scholarship-worth-e1400-monthly/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "4fc2b60e761b",
+      "title": "Constellations Fellowship 2027: Apply for Paid Remote Climate Change Fellowships Worldwide and Earn a $1,000 Stipend",
+      "url": "https://opportunitiesforyouth.org/2026/12/22/constellations-fellowship-2027-apply-for-paid-remote-climate-change-fellowships-worldwide-and-earn-a-1000-stipend/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-22",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
       "id": "d6745dde0d1d",
       "title": "Rosalynn Carter Fellowships for Mental Health Journalism 2027-2028 ($10,000 stipend)",
       "url": "https://opportunitydesk.org/2026/12/21/rosalynn-carter-fellowships-for-mental-health-journalism-2027-2028/",
@@ -473,7 +515,7 @@
       "language": "en",
       "published": "2026-12-22",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -487,7 +529,7 @@
       "language": "en",
       "published": "2026-12-22",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -501,10 +543,13 @@
       "language": "en",
       "published": "2026-12-21",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "status": "NEW",
       "score": 60,
-      "flags": []
+      "flags": [],
+      "also_seen_in": [
+        "OYA Opportunities"
+      ]
     },
     {
       "id": "383546ecdcf7",
@@ -515,11 +560,14 @@
       "language": "en",
       "published": "2026-12-21",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "status": "NEW",
       "score": 60,
       "flags": [
         "check:gender-term:Girls"
+      ],
+      "also_seen_in": [
+        "OYA Opportunities"
       ]
     },
     {
@@ -531,7 +579,7 @@
       "language": "en",
       "published": "2026-12-22",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "status": "NEW",
       "score": 60,
       "flags": [
@@ -565,7 +613,7 @@
       "language": "en",
       "published": "2026-12-18",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -582,7 +630,7 @@
       "language": "en",
       "published": "2026-12-18",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -798,7 +846,7 @@
       "language": "en",
       "published": "2026-12-16",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -1495,7 +1543,7 @@
       "language": "pt",
       "published": "2026-12-07",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -1509,7 +1557,7 @@
       "language": "pt",
       "published": "2026-12-07",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -1668,7 +1716,7 @@
       "language": "en",
       "published": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -1847,7 +1895,7 @@
       "language": "en",
       "published": "2026-12-02",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -2575,11 +2623,12 @@
       "first_seen": "2026-11-16",
       "status": "NEW",
       "also_seen_in": [
-        "OYA Opportunities"
+        "OYA Opportunities",
+        "Opportunities for Youth"
       ],
       "score": 60,
       "flags": [],
-      "last_seen": "2026-11-28"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "de2725ae424d",
@@ -3593,66 +3642,6 @@
       "last_seen": "2026-11-08"
     },
     {
-      "id": "c7acf5054fdc",
-      "title": "CFA Institute Access Scholarship Programme 2026/2027 for aspiring Finance Professionals",
-      "url": "https://www.opportunitiesforafricans.com/cfa-institute-access-scholarship-programme-2026-2027/",
-      "source": "Opportunities for Africans",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-06",
-      "first_seen": "2026-11-07",
-      "status": "NEW",
-      "score": 55,
-      "flags": [],
-      "last_seen": "2026-11-07"
-    },
-    {
-      "id": "8de007d1e567",
-      "title": "Reagan-Fascell Democracy Fellows Program 2027-2028 (Fully-funded)",
-      "url": "https://opportunitydesk.org/2026/11/06/reagan-fascell-democracy-fellows-program-2027-2028/",
-      "source": "Opportunity Desk",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-06",
-      "first_seen": "2026-11-07",
-      "status": "NEW",
-      "also_seen_in": [
-        "Opportunities for Africans",
-        "OYA Opportunities"
-      ],
-      "score": 55,
-      "flags": [],
-      "last_seen": "2026-11-07"
-    },
-    {
-      "id": "36d550089080",
-      "title": "International Blue Carbon Institute (IBCI) Fellowship Program 2027 ($60,000 grant)",
-      "url": "https://opportunitydesk.org/2026/11/06/ibci-fellowship-program-2027/",
-      "source": "Opportunity Desk",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-06",
-      "first_seen": "2026-11-07",
-      "status": "NEW",
-      "score": 55,
-      "flags": [],
-      "last_seen": "2026-11-07"
-    },
-    {
-      "id": "159f91aaf782",
-      "title": "Spencer Fellowship for Education Reporting 2027 (Funded)",
-      "url": "https://opportunitydesk.org/2026/11/06/spencer-fellowship-for-education-reporting-2027/",
-      "source": "Opportunity Desk",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-06",
-      "first_seen": "2026-11-07",
-      "status": "NEW",
-      "score": 55,
-      "flags": [],
-      "last_seen": "2026-11-07"
-    },
-    {
       "id": "b6fbd91a219a",
       "title": "New Generation Leaders Summit 2027 in Thailand (Fully Funded)",
       "url": "https://opportunitiescorners.com/new-generation-leaders-summit-2027-in-thailand/",
@@ -3685,6 +3674,48 @@
       "last_seen": "2026-11-05",
       "reviewed_on": "2026-11-24",
       "official_page": "https://www.youngsecurityconference.com/"
+    },
+    {
+      "id": "e763e359f9b5",
+      "title": "Candidature – Programme de stage 2027 | CARE International Cameroun",
+      "url": "https://www.lesopportunites.com/opportunite/cameroun/stages/economie/candidature-programme-de-stage-2027-care-international-cameroun/",
+      "source": "Opportunites du Monde",
+      "source_tier": 3,
+      "language": "fr",
+      "published": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "status": "NEW",
+      "score": 53,
+      "flags": []
+    },
+    {
+      "id": "9737df841226",
+      "title": "WTO Ethics, Risk and Compliance Internship 2027 in Switzerland – Apply for a 6-Month International Internship in Geneva",
+      "url": "https://opportunitiesforyouth.org/2026/12/22/wto-ethics-risk-and-compliance-internship-2027-in-switzerland-apply-for-a-6-month-international-internship-in-geneva/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-22",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "status": "NEW",
+      "score": 53,
+      "flags": []
+    },
+    {
+      "id": "920797819cbd",
+      "title": "GIZ Civil Society Gender Equality Forum 2027: Call for Expressions of Interest for Serbian Organisations | Berlin Process",
+      "url": "https://opportunitiesforyouth.org/2026/12/23/giz-civil-society-gender-equality-forum-2027-call-for-expressions-of-interest-for-serbian-organisations-berlin-process/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "status": "NEW",
+      "score": 53,
+      "flags": []
     },
     {
       "id": "f3bac98a8f53",
@@ -3782,7 +3813,7 @@
       "language": "en",
       "published": "2026-12-20",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -3796,7 +3827,7 @@
       "language": "en",
       "published": "2026-12-19",
       "first_seen": "2026-12-20",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "status": "NEW",
       "score": 53,
       "flags": [
@@ -5810,23 +5841,6 @@
       ]
     },
     {
-      "id": "0124c38ff583",
-      "title": "Asia Foundation Development Fellows Program 2027",
-      "url": "https://opportunitydesk.org/2026/11/06/asia-foundation-development-fellows-program-2027/",
-      "source": "Opportunity Desk",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-06",
-      "first_seen": "2026-11-07",
-      "status": "NEW",
-      "also_seen_in": [
-        "Opportunities Corners"
-      ],
-      "score": 48,
-      "flags": [],
-      "last_seen": "2026-11-07"
-    },
-    {
       "id": "885779526823",
       "title": "Appel à candidatures – Programme de sélection des Ambassadeurs en Action climatique et Environnementale – Green Earth Action Foundation (GEAF) 2027",
       "url": "https://www.lesopportunites.com/opportunite/afrique/call-for-papers/environnement/appel-a-candidatures-programme-de-selection-des-ambassadeurs-en-action-climatique-et-environnementale-green-earth-action-foundation-geaf-2027/",
@@ -5851,7 +5865,7 @@
       "language": "en",
       "published": "2026-12-22",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -5865,7 +5879,7 @@
       "language": "en",
       "published": "2026-12-22",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "status": "NEW",
       "score": 45,
       "flags": [
@@ -5881,7 +5895,7 @@
       "language": "fr",
       "published": "2026-12-22",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "status": "NEW",
       "score": 45,
       "flags": [
@@ -6000,7 +6014,7 @@
       "language": "en",
       "published": "2026-12-18",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "status": "NEW",
       "score": 45,
       "flags": [],
@@ -6193,7 +6207,7 @@
       "language": "fr",
       "published": "2026-12-11",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -7690,34 +7704,6 @@
       "last_seen": "2026-11-09"
     },
     {
-      "id": "a3236a5eb721",
-      "title": "Call for judges : Join the OD Impact Challenge 2026 global judging panel",
-      "url": "https://opportunitydesk.org/2026/11/07/call-for-judges-join-the-od-impact-challenge-2026-global-judging-panel/",
-      "source": "Opportunity Desk",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-07",
-      "first_seen": "2026-11-07",
-      "status": "NEW",
-      "score": 40,
-      "flags": [],
-      "last_seen": "2026-11-07"
-    },
-    {
-      "id": "710ea78edf00",
-      "title": "Nusuk App Challenge 2026 – Win a FREE Umrah Trip",
-      "url": "https://opportunitiescorners.com/nusuk-app-challenge-2026/",
-      "source": "Opportunities Corners",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-07",
-      "first_seen": "2026-11-07",
-      "status": "NEW",
-      "score": 40,
-      "flags": [],
-      "last_seen": "2026-11-07"
-    },
-    {
       "id": "86b033db176d",
       "title": "Le Cabinet CEFOREP SARL, basé à N’Djamena, organise une Formation en Administration du Personnel avec le Logiciel SAGE RH",
       "url": "https://www.lesopportunites.com/opportunite/tchad/formation/administration/le-cabinet-ceforep-sarl-base-a-ndjamena-organise-une-formation-en-administration-du-personnel-avec-le-logiciel-sage-rh/",
@@ -7747,6 +7733,38 @@
       "score": 38,
       "flags": [
         "audience:country:au Cameroun"
+      ]
+    },
+    {
+      "id": "ad119145ac5a",
+      "title": "Youth Ambassadors Program 2027: Fully Funded International Exchange Opportunities for U.S. High School Students and Adult Mentors",
+      "url": "https://opportunitiesforyouth.org/2026/12/23/youth-ambassadors-program-2027-fully-funded-international-exchange-opportunities-for-u-s-high-school-students-and-adult-mentors/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "status": "NEW",
+      "score": 35,
+      "flags": [
+        "audience:level-only:High School"
+      ]
+    },
+    {
+      "id": "297eba98c514",
+      "title": "Fully Funded PhD Studentship in Public Leadership and Social Enterprise at The Open University, UK – 2027/2028",
+      "url": "https://opportunitiesforyouth.org/2026/12/23/fully-funded-phd-studentship-in-public-leadership-and-social-enterprise-at-the-open-university-uk-2027-2028/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-23",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "status": "NEW",
+      "score": 35,
+      "flags": [
+        "audience:level-only:PhD"
       ]
     },
     {
@@ -8237,7 +8255,7 @@
       "language": "en",
       "published": "2026-12-22",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "status": "NEW",
       "score": 25,
       "flags": [
@@ -8376,6 +8394,39 @@
       ]
     },
     {
+      "id": "ade7b9ee4947",
+      "title": "The National Treasury Graduate Internship Programme 2027 for Young South African graduates (24 months)",
+      "url": "https://www.opportunitiesforafricans.com/national-treasury-internship-programme-2027/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-22",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "status": "NEW",
+      "score": 23,
+      "flags": [
+        "audience:nationality:for Young South African"
+      ]
+    },
+    {
+      "id": "ab1fbe1b3c4b",
+      "title": "The Sasol Women In Mining Incubator Programme 2027 for South African Entrepreneurs",
+      "url": "https://www.opportunitiesforafricans.com/the-sasol-women-in-mining-incubator-programme-2027-for-south-african-entrepreneurs/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-22",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "status": "NEW",
+      "score": 23,
+      "flags": [
+        "audience:nationality:for South African",
+        "check:gender-term:Women"
+      ]
+    },
+    {
       "id": "2618bdc288be",
       "title": "The Coronation Fund Managers Graduate Programmes 2027 for South African graduates.",
       "url": "https://www.opportunitiesforafricans.com/the-coronation-fund-managers-graduate-programmes-2027-for-south-african-graduates/",
@@ -8408,6 +8459,38 @@
       ]
     },
     {
+      "id": "f86199c54e9f",
+      "title": "The Access Bank Entry-Level Graduate Trainee Program (ELTP Retail) 2027 for young Nigerian graduates.",
+      "url": "https://www.opportunitiesforafricans.com/the-access-bank-entry-level-graduate-trainee-program-eltp-retail-2027/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-22",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "status": "NEW",
+      "score": 18,
+      "flags": [
+        "audience:nationality:for young Nigerian"
+      ]
+    },
+    {
+      "id": "e76f8b5a3fa3",
+      "title": "The UAC Chemical and Allied Products PLC (CAP) Management Trainee Programme 2027 for young Nigerian graduates.",
+      "url": "https://www.opportunitiesforafricans.com/the-uac-chemical-and-allied-products-plc-cap-management-trainee-programme-2027-for-young-nigerian-graduates/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-22",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "status": "NEW",
+      "score": 18,
+      "flags": [
+        "audience:nationality:for young Nigerian"
+      ]
+    },
+    {
       "id": "f8dc3f88bd9e",
       "title": "Digital Opportunity Trust/Mastercard Foundation Going Beyond Youth Leadership Programme 2027 for Young Malawian Graduates",
       "url": "https://www.opportunitiesforafricans.com/digital-opportunity-trust-mastercard-foundation-going-beyond-youth-leadership-programme-2027/",
@@ -8416,7 +8499,7 @@
       "language": "en",
       "published": "2026-12-22",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "status": "NEW",
       "score": 18,
       "flags": [

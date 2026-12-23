@@ -357,7 +357,7 @@
       "recurring": true,
       "expected_next_cycle": "",
       "last_cycle_deadline": "",
-      "status": "OPEN",
+      "status": "CLOSING SOON",
       "funding_type": "Funding Unclear",
       "funding_details": [
         "Secondary sources: full course fees and a living-cost grant of at least GBP 21,805, for up to three scholars. Not confirmed on the official page."
@@ -4790,7 +4790,7 @@
       "recurring": true,
       "expected_next_cycle": "",
       "last_cycle_deadline": "2026-01-08",
-      "status": "OPEN",
+      "status": "CLOSING SOON",
       "funding_type": "Substantially Funded",
       "funding_details": [
         "Master's level: monthly allowance of EUR 1,200 (from January 2026)",
@@ -5062,17 +5062,17 @@
       "location_type": "International travel",
       "delivery_mode": "In-person",
       "program_dates": "Courses starting in the 2027-28 academic year",
-      "application_deadline": "2026-12-08",
-      "deadline_utc": "2026-12-08T23:59:00Z",
-      "deadline_text": "Main round: 'Tuesday 8th December 2026 or Wednesday 6th January 2027', depending on the course, at 11:59pm UK time. Results by 8 March 2027; interviews 22-23 March 2027; offers by early April 2027.",
+      "application_deadline": "",
+      "deadline_utc": "",
+      "deadline_text": "Last cycle closed on 2026-12-08. Next cycle not announced yet.",
       "deadline_timezone": "UK time (GMT in December)",
-      "opens_on": "2026-09-11",
+      "opens_on": "",
       "open_now": false,
       "rolling": false,
       "recurring": true,
-      "expected_next_cycle": "",
-      "last_cycle_deadline": "",
-      "status": "DEADLINE PASSED",
+      "expected_next_cycle": "Recurring programme; previous cycle closed on 2026-12-08.",
+      "last_cycle_deadline": "2026-12-08",
+      "status": "UPCOMING",
       "funding_type": "Fully Funded",
       "funding_details": [
         "'A Gates Cambridge Scholarship covers the full cost of studying at Cambridge'",
@@ -5129,7 +5129,7 @@
       "source_url": "https://www.gatescambridge.org/apply/timeline/",
       "source_type": "Official",
       "source_confidence": "HIGH",
-      "verification": "VERIFIED",
+      "verification": "PARTIALLY VERIFIED",
       "sources": [
         {
           "label": "How to apply",
@@ -5195,7 +5195,7 @@
       "action": "Look at one-year MPhil courses that fit public policy or development and check their grade and English requirements. Apply only if both can be met before the course deadline.",
       "last_verified": "2026-12-07",
       "date_discovered": "2026-10-05",
-      "notes": "9 November 2026: timeline page re-read; 8 December 2026 / 6 January 2027 (by course), results by 8 March 2027 and interviews 22-23 March 2027 unchanged. 19 November 2026: timeline, eligibility, how-to-apply and scholarship pages and the Cambridge application-fee and fee-waiver pages re-read. Main round 'usually either Tuesday 8th December 2026 or Wednesday 6th January 2027' (11:59pm UK time), results by 8 March 2027, interviews 22-23 March 2027 and offers by early April 2027 unchanged; maintenance GBP 23,152 (2026-27 rate), airfares, visa costs and the Immigration Health Surcharge unchanged. The fee-waiver list ('last updated September 2026') still names 'Congo (DRC)', with the fee waived automatically for nationals who have lived there since birth.",
+      "notes": "9 November 2026: timeline page re-read; 8 December 2026 / 6 January 2027 (by course), results by 8 March 2027 and interviews 22-23 March 2027 unchanged. 19 November 2026: timeline, eligibility, how-to-apply and scholarship pages and the Cambridge application-fee and fee-waiver pages re-read. Main round 'usually either Tuesday 8th December 2026 or Wednesday 6th January 2027' (11:59pm UK time), results by 8 March 2027, interviews 22-23 March 2027 and offers by early April 2027 unchanged; maintenance GBP 23,152 (2026-27 rate), airfares, visa costs and the Immigration Health Surcharge unchanged. The fee-waiver list ('last updated September 2026') still names 'Congo (DRC)', with the fee waived automatically for nationals who have lived there since birth. [auto 2026-12-23] Cycle closed. The details below describe the previous cycle and must be re-verified when the next call opens.",
       "match_keywords": [
         "gates cambridge"
       ]
@@ -7763,17 +7763,17 @@
       "location_type": "International travel",
       "delivery_mode": "In-person",
       "program_dates": "Master's courses starting in the 2027/28 academic year",
-      "application_deadline": "2026-12-08",
-      "deadline_utc": "2026-12-08T23:59:00Z",
-      "deadline_text": "Funding deadline depends on the course. Cambridge postgraduate funding page: 'For 2027/28 entry, the main University funding deadlines are:' Tuesday 8 December 2026 and Wednesday 6 January 2027; 'To be considered for funding, you must submit your complete application, including references, by 23:59 GMT on the relevant deadline.' Check the chosen course page. Programme pages: offer letters are sent 'in late March or early April' (how to apply); 'Scholarship offer letters are sent in April.' (FAQ).",
+      "application_deadline": "",
+      "deadline_utc": "",
+      "deadline_text": "Last cycle closed on 2026-12-08. Next cycle not announced yet.",
       "deadline_timezone": "UK time (GMT)",
-      "opens_on": "2026-09-11",
+      "opens_on": "",
       "open_now": false,
       "rolling": false,
       "recurring": true,
-      "expected_next_cycle": "",
-      "last_cycle_deadline": "",
-      "status": "DEADLINE PASSED",
+      "expected_next_cycle": "Recurring programme; previous cycle closed on 2026-12-08.",
+      "last_cycle_deadline": "2026-12-08",
+      "status": "UPCOMING",
       "funding_type": "Fully Funded",
       "funding_details": [
         "'In addition to course fees, a monthly living allowance and a return flight, the programme covers other expenses including the student visa and Immigration Health Surcharge (IHS).'",
@@ -7829,7 +7829,7 @@
       "source_url": "https://www.mastercardfoundation.fund.cam.ac.uk/news/2027-applications-now-open",
       "source_type": "Official",
       "source_confidence": "HIGH",
-      "verification": "VERIFIED",
+      "verification": "PARTIALLY VERIFIED",
       "sources": [
         {
           "label": "How to apply",
@@ -7906,7 +7906,7 @@
       "action": "Pick one eligible one-year master's, check on its course page whether its funding deadline is 8 December 2026 or 6 January 2027, confirm your grade meets the 2:1 equivalent, and line up references early.",
       "last_verified": "2026-12-07",
       "date_discovered": "2026-10-05",
-      "notes": "9 November 2026: how-to-apply and eligibility pages re-read; funding deadlines unchanged. The DRC is on the list of countries whose application fee is waived automatically; eligibility criterion 5 names sustainability and climate resilience. 19 November 2026: how-to-apply, timeline, what-we-offer, eligibility, FAQ and 2027/2028 news pages and the Cambridge funding and application-deadline pages re-read. Funding deadlines unchanged (8 December 2026 or 6 January 2027, 23:59 GMT, by course); the dated wording now sits on the Cambridge funding page (the old /finance/funding and /applying/application-deadlines addresses redirect to /funding and /apply/application-deadlines), while the programme timeline gives only 'either early December or early January'. 'Congo (Dem. Rep.)' is still on the automatic fee-waiver list. The FAQ, now added to sources, supports the 'no upper age limit' rule, the laptop and the airport transfer already in this record. The eligibility page adds: 'You can apply if you’re temporarily living outside of Africa for study or work.'",
+      "notes": "9 November 2026: how-to-apply and eligibility pages re-read; funding deadlines unchanged. The DRC is on the list of countries whose application fee is waived automatically; eligibility criterion 5 names sustainability and climate resilience. 19 November 2026: how-to-apply, timeline, what-we-offer, eligibility, FAQ and 2027/2028 news pages and the Cambridge funding and application-deadline pages re-read. Funding deadlines unchanged (8 December 2026 or 6 January 2027, 23:59 GMT, by course); the dated wording now sits on the Cambridge funding page (the old /finance/funding and /applying/application-deadlines addresses redirect to /funding and /apply/application-deadlines), while the programme timeline gives only 'either early December or early January'. 'Congo (Dem. Rep.)' is still on the automatic fee-waiver list. The FAQ, now added to sources, supports the 'no upper age limit' rule, the laptop and the airport transfer already in this record. The eligibility page adds: 'You can apply if you’re temporarily living outside of Africa for study or work.' [auto 2026-12-23] Cycle closed. The details below describe the previous cycle and must be re-verified when the next call opens.",
       "match_keywords": [
         "mastercard foundation scholars program at the university of cambridge",
         "mastercard foundation cambridge"
@@ -15398,5 +15398,5 @@
       ]
     }
   ],
-  "status_computed_on": "2026-12-22"
+  "status_computed_on": "2026-12-23"
 }

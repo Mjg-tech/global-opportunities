@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "opportunities": [
     {
       "id": "mckinsey-forward-fall-2026",
@@ -5023,6 +5023,341 @@
       ],
       "archive_id": "ned-hurford-youth-fellows-2027@2026-12-07",
       "archived_on": "2026-12-22"
+    },
+    {
+      "id": "gates-cambridge-2027",
+      "title": "Gates Cambridge Scholarship (2027-28 entry)",
+      "organization": "Gates Cambridge Trust, University of Cambridge",
+      "overview": "Full-cost scholarships for outstanding applicants from outside the UK to pursue a PhD, MLitt or one-year postgraduate course (such as an MPhil) at the University of Cambridge.",
+      "category": [
+        "Scholarship"
+      ],
+      "subcategory": [
+        "Master's degree",
+        "PhD"
+      ],
+      "education_levels": [
+        "Master's",
+        "PhD"
+      ],
+      "country": "United Kingdom",
+      "city": "Cambridge",
+      "region": "Northern Europe",
+      "continent": "Europe",
+      "location_type": "International travel",
+      "delivery_mode": "In-person",
+      "program_dates": "Courses starting in the 2027-28 academic year",
+      "application_deadline": "2026-12-08",
+      "deadline_utc": "2026-12-08T23:59:00Z",
+      "deadline_text": "Main round: 'Tuesday 8th December 2026 or Wednesday 6th January 2027', depending on the course, at 11:59pm UK time. Results by 8 March 2027; interviews 22-23 March 2027; offers by early April 2027.",
+      "deadline_timezone": "UK time (GMT in December)",
+      "opens_on": "2026-09-11",
+      "open_now": false,
+      "rolling": false,
+      "recurring": true,
+      "expected_next_cycle": "",
+      "last_cycle_deadline": "",
+      "status": "DEADLINE PASSED",
+      "funding_type": "Fully Funded",
+      "funding_details": [
+        "'A Gates Cambridge Scholarship covers the full cost of studying at Cambridge'",
+        "University Composition Fee at the appropriate rate",
+        "Maintenance GBP 23,152 for 12 months (2026-27 rate), pro rata for shorter courses",
+        "One economy single airfare at the beginning and the end of the course",
+        "Inbound visa costs and the Immigration Health Surcharge",
+        "Discretionary academic development funding GBP 750-4,000; child allowance where applicable"
+      ],
+      "coverage": {
+        "tuition": "Covered",
+        "stipend": "Covered",
+        "flight": "Covered",
+        "accommodation": "Partially covered",
+        "meals": "Not specified",
+        "visa": "Covered",
+        "insurance": "Covered",
+        "local_transport": "Not specified"
+      },
+      "travel_funded": true,
+      "flight_funded": true,
+      "accommodation_funded": false,
+      "meals_funded": false,
+      "visa_funded": true,
+      "insurance_funded": true,
+      "local_transport_funded": false,
+      "participation_fee": "Cambridge charges GBP 85 per non-doctoral application; the fee waiver page lists 'Congo (DRC)' and waives it automatically for nationals who have lived there since birth.",
+      "stipend": "GBP 23,152 for 12 months (2026-27 rate)",
+      "eligibility": [
+        "A citizen of any country outside the United Kingdom",
+        "Applying to a full-time PhD, MLitt or one-year postgraduate course at Cambridge (with some exceptions)",
+        "Admission requirements (grade class, English test) are set by each Cambridge course",
+        "Selection on outstanding intellectual ability, leadership potential, commitment to improving the lives of others and fit with the chosen course"
+      ],
+      "nationality_requirements": [
+        "Any nationality except UK"
+      ],
+      "age_requirement": "No age limit stated",
+      "education_requirement": "Course-specific (not read)",
+      "experience_requirement": "Unknown / Not specified",
+      "language_requirement": "Course-specific (not read)",
+      "other_requirements": [],
+      "documents_required": [
+        "Cambridge graduate application with the Gates Cambridge funding section (four selection questions)",
+        "Two academic references",
+        "One Gates Cambridge reference"
+      ],
+      "application_process": [
+        "Choose an eligible course and its deadline (8 December 2026 or 6 January 2027)",
+        "Apply through the Cambridge Graduate Application Portal and complete the Gates Cambridge section"
+      ],
+      "official_application_url": "https://www.gatescambridge.org/apply/how-to-apply/",
+      "official_information_url": "https://www.gatescambridge.org/apply/eligibility/",
+      "source_url": "https://www.gatescambridge.org/apply/timeline/",
+      "source_type": "Official",
+      "source_confidence": "HIGH",
+      "verification": "VERIFIED",
+      "sources": [
+        {
+          "label": "How to apply",
+          "url": "https://www.gatescambridge.org/apply/how-to-apply/",
+          "type": "Official"
+        },
+        {
+          "label": "Timeline",
+          "url": "https://www.gatescambridge.org/apply/timeline/",
+          "type": "Official"
+        },
+        {
+          "label": "Eligibility",
+          "url": "https://www.gatescambridge.org/apply/eligibility/",
+          "type": "Official"
+        },
+        {
+          "label": "The scholarship (coverage)",
+          "url": "https://www.gatescambridge.org/programme/the-scholarship/",
+          "type": "Official"
+        },
+        {
+          "label": "Cambridge application fee",
+          "url": "https://www.postgraduate.study.cam.ac.uk/apply/how/application-fee",
+          "type": "Institutional"
+        },
+        {
+          "label": "Cambridge application fee waiver (lists Congo DRC)",
+          "url": "https://www.postgraduate.study.cam.ac.uk/apply/how/application-fee-waiver",
+          "type": "Institutional"
+        }
+      ],
+      "eligibility_for_me": "POSSIBLY ELIGIBLE",
+      "eligibility_reason": "DRC position: the rule is 'a citizen of any country outside the United Kingdom', so DRC citizens may apply, including for a one-year master's. Admission depends on the course's grade and English-test requirements, and neither the grade nor a test score is recorded.",
+      "potential_issues": [
+        "Extremely competitive",
+        "Course deadlines differ (8 December 2026 or 6 January 2027): check the chosen course",
+        "Cambridge courses usually require an English test, and none is recorded"
+      ],
+      "benefits": [
+        "Full cost of study including flights and visa",
+        "Lifelong Gates Cambridge community"
+      ],
+      "relevance": {
+        "academic": "Very High",
+        "career": "Very High",
+        "travel": "High",
+        "networking": "Very High",
+        "funding": "Very High",
+        "accessibility": "Low",
+        "profile_fit": "Medium"
+      },
+      "relevance_reason": "One of the best-funded scholarships open to DRC citizens, but admission to Cambridge needs a strong grade and an English test, which makes it a long shot this cycle.",
+      "travel_value": "High",
+      "career_value": "Very High",
+      "academic_value": "Very High",
+      "networking_value": "Very High",
+      "visa": {
+        "required": "Yes (UK Student visa)",
+        "support": "Inbound visa costs and Immigration Health Surcharge covered"
+      },
+      "upfront_cost_risk": "Low",
+      "action": "Look at one-year MPhil courses that fit public policy or development and check their grade and English requirements. Apply only if both can be met before the course deadline.",
+      "last_verified": "2026-12-07",
+      "date_discovered": "2026-10-05",
+      "notes": "9 November 2026: timeline page re-read; 8 December 2026 / 6 January 2027 (by course), results by 8 March 2027 and interviews 22-23 March 2027 unchanged. 19 November 2026: timeline, eligibility, how-to-apply and scholarship pages and the Cambridge application-fee and fee-waiver pages re-read. Main round 'usually either Tuesday 8th December 2026 or Wednesday 6th January 2027' (11:59pm UK time), results by 8 March 2027, interviews 22-23 March 2027 and offers by early April 2027 unchanged; maintenance GBP 23,152 (2026-27 rate), airfares, visa costs and the Immigration Health Surcharge unchanged. The fee-waiver list ('last updated September 2026') still names 'Congo (DRC)', with the fee waived automatically for nationals who have lived there since birth.",
+      "match_keywords": [
+        "gates cambridge"
+      ],
+      "archive_id": "gates-cambridge-2027@2026-12-08",
+      "archived_on": "2026-12-23"
+    },
+    {
+      "id": "mastercard-foundation-scholars-cambridge-2027",
+      "title": "Mastercard Foundation Scholars Program at the University of Cambridge (2027/28 master's)",
+      "organization": "University of Cambridge, with the Mastercard Foundation",
+      "overview": "Full scholarships for people from and living in Africa to take a full-time master's at Cambridge, covering fees, living costs, visa and travel.",
+      "category": [
+        "Scholarship"
+      ],
+      "subcategory": [
+        "Master's degree"
+      ],
+      "education_levels": [
+        "Master's"
+      ],
+      "country": "United Kingdom",
+      "city": "Cambridge",
+      "region": "Northern Europe",
+      "continent": "Europe",
+      "location_type": "International travel",
+      "delivery_mode": "In-person",
+      "program_dates": "Master's courses starting in the 2027/28 academic year",
+      "application_deadline": "2026-12-08",
+      "deadline_utc": "2026-12-08T23:59:00Z",
+      "deadline_text": "Funding deadline depends on the course. Cambridge postgraduate funding page: 'For 2027/28 entry, the main University funding deadlines are:' Tuesday 8 December 2026 and Wednesday 6 January 2027; 'To be considered for funding, you must submit your complete application, including references, by 23:59 GMT on the relevant deadline.' Check the chosen course page. Programme pages: offer letters are sent 'in late March or early April' (how to apply); 'Scholarship offer letters are sent in April.' (FAQ).",
+      "deadline_timezone": "UK time (GMT)",
+      "opens_on": "2026-09-11",
+      "open_now": false,
+      "rolling": false,
+      "recurring": true,
+      "expected_next_cycle": "",
+      "last_cycle_deadline": "",
+      "status": "DEADLINE PASSED",
+      "funding_type": "Fully Funded",
+      "funding_details": [
+        "'In addition to course fees, a monthly living allowance and a return flight, the programme covers other expenses including the student visa and Immigration Health Surcharge (IHS).'",
+        "FAQ: 'We aim to cover everything you need to pursue your master’s and get the most out of your time in Cambridge, including:' course fee, maintenance / living allowance, visa and health surcharge, travel including flights and a taxi into Cambridge, and a laptop; 'We arrange transport from the airport to Cambridge'",
+        "Application fee waived automatically for listed countries, including 'Congo (Dem. Rep.)'; other countries must file the fee-waiver form by 20 November 2026"
+      ],
+      "coverage": {
+        "tuition": "Covered",
+        "stipend": "Covered",
+        "flight": "Covered",
+        "accommodation": "Partially covered",
+        "meals": "Not specified",
+        "visa": "Covered",
+        "insurance": "Covered",
+        "local_transport": "Partially covered"
+      },
+      "travel_funded": true,
+      "flight_funded": true,
+      "accommodation_funded": false,
+      "meals_funded": false,
+      "visa_funded": true,
+      "insurance_funded": true,
+      "local_transport_funded": false,
+      "participation_fee": "None for DRC applicants: the application fee is waived automatically ('Congo (Dem. Rep.)' is listed).",
+      "stipend": "Unknown / Not specified",
+      "eligibility": [
+        "Have a bachelor's degree",
+        "Meet the course's academic entry requirements: 'Some courses require the equivalent of a UK first-class honours degree and others an upper second-class degree'",
+        "'Be from, and live in, an African country'",
+        "Any full-time master's except MACC, MBA, MCL and MFIN",
+        "'There is no upper age limit'",
+        "IELTS not needed to apply ('conditional offer'); the required score is 'either 7.0 or 7.5 overall'",
+        "Demonstrate a commitment to giving back to your community, home country or Africa more generally, and to the themes of sustainability and climate resilience"
+      ],
+      "nationality_requirements": [
+        "From and living in an African country"
+      ],
+      "age_requirement": "No upper age limit",
+      "education_requirement": "Bachelor's at UK 2:1 or first equivalent (course-dependent)",
+      "experience_requirement": "Unknown / Not specified",
+      "language_requirement": "IELTS 7.0 or 7.5 overall, can be met after a conditional offer",
+      "other_requirements": [],
+      "documents_required": [],
+      "application_process": [
+        "Choose an eligible full-time master's on postgraduate.study.cam.ac.uk/courses and check whether its funding deadline is 8 December 2026 or 6 January 2027",
+        "Opt in for funding, select the Mastercard Foundation Scholars Program and write the scholarship statement; submit with references by 23:59 GMT on the funding deadline",
+        "Departmental offers December to February; scholarship offers late March or early April",
+        "Outstanding documents (such as IELTS) due by 31 July 2027",
+        "Application fee: waived automatically at submission for applicants from Congo (Dem. Rep.) and the other listed countries; the fee-waiver form (deadline 20 November 2026) is only for countries not on that list"
+      ],
+      "official_application_url": "https://www.mastercardfoundation.fund.cam.ac.uk/apply/how-apply",
+      "official_information_url": "https://www.mastercardfoundation.fund.cam.ac.uk/apply/eligibility",
+      "source_url": "https://www.mastercardfoundation.fund.cam.ac.uk/news/2027-applications-now-open",
+      "source_type": "Official",
+      "source_confidence": "HIGH",
+      "verification": "VERIFIED",
+      "sources": [
+        {
+          "label": "How to apply",
+          "url": "https://www.mastercardfoundation.fund.cam.ac.uk/apply/how-apply",
+          "type": "Official"
+        },
+        {
+          "label": "Application process timeline",
+          "url": "https://www.mastercardfoundation.fund.cam.ac.uk/apply/application-process-timeline",
+          "type": "Official"
+        },
+        {
+          "label": "What we offer",
+          "url": "https://www.mastercardfoundation.fund.cam.ac.uk/about-us/what-we-offer",
+          "type": "Official"
+        },
+        {
+          "label": "Eligibility",
+          "url": "https://www.mastercardfoundation.fund.cam.ac.uk/apply/eligibility",
+          "type": "Official"
+        },
+        {
+          "label": "2027 applications now open (11 September 2026)",
+          "url": "https://www.mastercardfoundation.fund.cam.ac.uk/news/2027-applications-now-open",
+          "type": "Official"
+        },
+        {
+          "label": "Cambridge postgraduate funding (2027/28 funding deadlines)",
+          "url": "https://www.postgraduate.study.cam.ac.uk/finance/funding",
+          "type": "Official"
+        },
+        {
+          "label": "Cambridge postgraduate application deadlines",
+          "url": "https://www.postgraduate.study.cam.ac.uk/applying/application-deadlines",
+          "type": "Official"
+        },
+        {
+          "label": "FAQ (no upper age limit; what the scholarship covers, including a laptop and the airport transfer)",
+          "url": "https://www.mastercardfoundation.fund.cam.ac.uk/faq",
+          "type": "Official"
+        }
+      ],
+      "eligibility_for_me": "POSSIBLY ELIGIBLE",
+      "eligibility_reason": "DRC position: the rule is 'Be from, and live in, an African country' with no eligibility country list, and 'Congo (Dem. Rep.)' is named on the programme's list of countries whose application fee is waived automatically. A DRC citizen living in the DRC with a bachelor's meets the nationality, residence and degree rules, and IELTS can follow an offer; the deciding unknown is the degree grade (a UK 2:1 or first equivalent, depending on the course).",
+      "potential_issues": [
+        "Two funding deadlines (8 December 2026 or 6 January 2027) depending on the course; references must also be in by then",
+        "IELTS 7.0-7.5 needed by 31 July 2027",
+        "The page warns: 'You should not pay anyone for support with your application.'",
+        "The 'Congo (Dem. Rep.)' fee-waiver country list cited in participation_fee and eligibility_reason could not be found on any cited programme page on 7 December 2026; the FAQ says only 'you will receive an application fee waiver for one course'. Confirm in the Applicant Portal that the fee is waived before paying anything."
+      ],
+      "benefits": [
+        "Full cost of a Cambridge master's, including flights and laptop",
+        "Application fee waived for DRC applicants"
+      ],
+      "relevance": {
+        "academic": "Very High",
+        "career": "Very High",
+        "travel": "High",
+        "networking": "Very High",
+        "funding": "Very High",
+        "accessibility": "Medium",
+        "profile_fit": "High"
+      },
+      "relevance_reason": "Targeted at Africans, fully funded, no IELTS needed to apply and no fee for DRC applicants; the grade threshold is the main question.",
+      "travel_value": "High",
+      "career_value": "Very High",
+      "academic_value": "Very High",
+      "networking_value": "Very High",
+      "visa": {
+        "required": "Yes (UK Student visa)",
+        "support": "Visa and health surcharge covered"
+      },
+      "upfront_cost_risk": "Low",
+      "action": "Pick one eligible one-year master's, check on its course page whether its funding deadline is 8 December 2026 or 6 January 2027, confirm your grade meets the 2:1 equivalent, and line up references early.",
+      "last_verified": "2026-12-07",
+      "date_discovered": "2026-10-05",
+      "notes": "9 November 2026: how-to-apply and eligibility pages re-read; funding deadlines unchanged. The DRC is on the list of countries whose application fee is waived automatically; eligibility criterion 5 names sustainability and climate resilience. 19 November 2026: how-to-apply, timeline, what-we-offer, eligibility, FAQ and 2027/2028 news pages and the Cambridge funding and application-deadline pages re-read. Funding deadlines unchanged (8 December 2026 or 6 January 2027, 23:59 GMT, by course); the dated wording now sits on the Cambridge funding page (the old /finance/funding and /applying/application-deadlines addresses redirect to /funding and /apply/application-deadlines), while the programme timeline gives only 'either early December or early January'. 'Congo (Dem. Rep.)' is still on the automatic fee-waiver list. The FAQ, now added to sources, supports the 'no upper age limit' rule, the laptop and the airport transfer already in this record. The eligibility page adds: 'You can apply if you’re temporarily living outside of Africa for study or work.'",
+      "match_keywords": [
+        "mastercard foundation scholars program at the university of cambridge",
+        "mastercard foundation cambridge"
+      ],
+      "archive_id": "mastercard-foundation-scholars-cambridge-2027@2026-12-08",
+      "archived_on": "2026-12-23"
     }
   ]
 }

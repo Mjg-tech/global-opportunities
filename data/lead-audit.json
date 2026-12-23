@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "entries": [
     {
       "id": "724c7aa70a44",
@@ -4778,6 +4778,69 @@
       "source": "Opportunites du Monde",
       "title": "L’ONG ACORD Tchad lance un avis d’appel d’offres pour la réalisation des travaux de balisage du corridor dans la sous-préfecture de Bol, département de Mamdi, au Tchad",
       "url": "https://www.lesopportunites.com/opportunite/tchad/appel-doffres/construction/long-acord-tchad-lance-un-avis-dappel-doffres-pour-la-realisation-des-travaux-de-balisage-du-corridor-dans-la-sous-prefecture-de-bol-departement-de-mamdi-au-tchad/",
+      "reason": "not_opportunity",
+      "detail": "avis d’appel"
+    },
+    {
+      "id": "9022d2192127",
+      "date": "2026-12-23",
+      "source": "Opportunities for Youth",
+      "title": "Novo Nordisk Graduate Jobs 2027: 30 Graduate Career Opportunities in Denmark, the United States, India, China, Singapore, Turkey and Australia",
+      "url": "https://opportunitiesforyouth.org/2026/12/23/novo-nordisk-graduate-jobs-2027-30-graduate-career-opportunities-in-denmark-the-united-states-india-china-singapore-turkey-and-australia/",
+      "reason": "not_opportunity",
+      "detail": "Jobs"
+    },
+    {
+      "id": "dc71f70399e6",
+      "date": "2026-12-23",
+      "source": "Opportunities for Youth",
+      "title": "UNIDIR Research Assistant Job 2027 in Geneva, Switzerland: Apply for a 12-Month Full-Time United Nations Opportunity",
+      "url": "https://opportunitiesforyouth.org/2026/12/22/unidir-research-assistant-job-2027-in-geneva-switzerland-apply-for-a-12-month-full-time-united-nations-opportunity/",
+      "reason": "not_opportunity",
+      "detail": "Job"
+    },
+    {
+      "id": "3da5fead74a9",
+      "date": "2026-12-23",
+      "source": "Opportunites du Monde",
+      "title": "BCEAO : 18 Postes du BAC+2 au BAC+5 à pourvoir jusqu’au 28 Décembre 2026",
+      "url": "https://www.lesopportunites.com/opportunite/benin/avis-de-recrutement/communication/bceao-18-postes-du-bac2-au-bac5-a-pourvoir-jusquau-28-decembre-2026/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "fedec779782b",
+      "date": "2026-12-23",
+      "source": "Opportunites du Monde",
+      "title": "Coris Bank International recrute vingt (20) Caissiers au Burkina Faso",
+      "url": "https://www.lesopportunites.com/opportunite/burkina-faso/avis-de-recrutement/banque/coris-bank-international-recrute-vingt-20-caissiers-au-burkina-faso/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "3c71b95c4db5",
+      "date": "2026-12-23",
+      "source": "Opportunites du Monde",
+      "title": "L’ONG ACORD Tchad lance un avis d’appel d’offres pour la réalisation des travaux de balisage du corridor dans la sous-préfecture de Bol, département de Mamdi",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/appel-doffres/construction/long-acord-tchad-lance-un-avis-dappel-doffres-pour-la-realisation-des-travaux-de-balisage-du-corridor-dans-la-sous-prefecture-de-bol-departement-de-mamdi/",
+      "reason": "not_opportunity",
+      "detail": "avis d’appel"
+    },
+    {
+      "id": "527257cfaa76",
+      "date": "2026-12-23",
+      "source": "Opportunites du Monde",
+      "title": "Catholic Relief Services (CRS) au Tchad lance un avis d’appel d’offres pour la sélection de Prestataires de services de formation professionnelle destinés aux jeunes apprenants dans les provinces du Ouaddaï et du Wadi Fira",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/appel-doffres/prestation-de-service/catholic-relief-services-crs-au-tchad-lance-un-avis-dappel-doffres-pour-la-selection-de-prestataires-de-services-de-formation-professionnelle-destines-aux-jeunes-apprenants-dans-les-provinces-du/",
+      "reason": "not_opportunity",
+      "detail": "avis d’appel"
+    },
+    {
+      "id": "4b0eb48e1b6e",
+      "date": "2026-12-23",
+      "source": "Opportunites du Monde",
+      "title": "L’ONG ACORD Tchad lance un avis d’appel d’offres pour la réalisation des travaux de construction de deux (02) blocs de salles de classe dans les localités de Wadjigui et Delelinga, situées dans la province du Kanem",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/appel-doffres/construction/long-acord-tchad-lance-un-avis-dappel-doffres-pour-la-realisation-des-travaux-de-construction-de-deux-02-blocs-de-salles-de-classe-dans-les-localites-de-wadjigui-et-deleli/",
       "reason": "not_opportunity",
       "detail": "avis d’appel"
     }
