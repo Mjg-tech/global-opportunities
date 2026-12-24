@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "entries": [
     {
       "id": "724c7aa70a44",
@@ -4843,6 +4843,42 @@
       "url": "https://www.lesopportunites.com/opportunite/tchad/appel-doffres/construction/long-acord-tchad-lance-un-avis-dappel-doffres-pour-la-realisation-des-travaux-de-construction-de-deux-02-blocs-de-salles-de-classe-dans-les-localites-de-wadjigui-et-deleli/",
       "reason": "not_opportunity",
       "detail": "avis d’appel"
+    },
+    {
+      "id": "171b97e220cc",
+      "date": "2026-12-24",
+      "source": "Opportunites du Monde",
+      "title": "Recrutement international – 100 Postes vacants au Programme des Nations Unies pour le développement (PNUD) dans plusieurs pays du monde",
+      "url": "https://www.lesopportunites.com/opportunite/afrique/avis-de-recrutement/developpement-durable/recrutement-international-100-postes-vacants-au-programme-des-nations-unies-pour-le-developpement-pnud-dans-plusieurs-pays-du-monde/",
+      "reason": "not_opportunity",
+      "detail": "Recrut"
+    },
+    {
+      "id": "b70364eaac11",
+      "date": "2026-12-24",
+      "source": "Opportunites du Monde",
+      "title": "Action Contre la Faim lance un appel d’offres national au Tchad pour des travaux de construction et de réhabilitation du projet SAME dans le Mayo-Kebbi (Est/Ouest) et le Chari-Baguirmi",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/appel-doffres/construction/action-contre-la-faim-lance-un-appel-doffres-national-au-tchad-pour-des-travaux-de-construction-et-de-rehabilitation-du-projet-same-dans-le-mayo-kebbi-est-ouest-et-le-chari-baguirmi/",
+      "reason": "not_opportunity",
+      "detail": "appel d’offres"
+    },
+    {
+      "id": "5deabb0fa5e7",
+      "date": "2026-12-24",
+      "source": "Southern African Development Community - Latest news (calls for entries)",
+      "title": "SADC ADVANCES CONSULTATIONS ON A HARMONISED REGIONAL CARBON MARKET FRAMEWORK",
+      "url": "https://www.sadc.int/latest-news/sadc-advances-consultations-harmonised-regional-carbon-market-framework",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "4ae9f9102667",
+      "date": "2026-12-24",
+      "source": "East African Community - Press releases feed",
+      "title": "South Sudan Strengthens Capacity as is Prepares to Join the East African Payment System",
+      "url": "https://www.eac.int/press-releases/145-financial-sector/3718-south-sudan-strengthens-capacity-as-is-prepares-to-join-the-east-african-payment-system",
+      "reason": "no_opportunity_word",
+      "detail": ""
     }
   ]
 }

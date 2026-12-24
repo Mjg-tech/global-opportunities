@@ -5515,7 +5515,7 @@
       "recurring": true,
       "expected_next_cycle": "",
       "last_cycle_deadline": "",
-      "status": "OPEN",
+      "status": "CLOSING SOON",
       "funding_type": "Substantially Funded",
       "funding_details": [
         "'a maximum of 18 full Erasmus Mundus scholarships to the best-ranked students worldwide' for 2027-2028",
@@ -5974,7 +5974,7 @@
       "recurring": true,
       "expected_next_cycle": "",
       "last_cycle_deadline": "",
-      "status": "OPEN",
+      "status": "CLOSING SOON",
       "funding_type": "Substantially Funded",
       "funding_details": [
         "'Student scholarships are allocated as per the Erasmus Mundus guidelines for 15 scholarships per edition.'",
@@ -15398,5 +15398,5 @@
       ]
     }
   ],
-  "status_computed_on": "2026-12-23"
+  "status_computed_on": "2026-12-24"
 }

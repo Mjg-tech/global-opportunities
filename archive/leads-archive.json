@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "leads": [
     {
       "id": "937c76f80105",
@@ -3827,6 +3827,61 @@
       "flags": [],
       "last_seen": "2026-11-07",
       "archived_on": "2026-12-23",
+      "archive_reason": "not reviewed within 45 days",
+      "status_before_archive": "NEW"
+    },
+    {
+      "id": "bb7b6da30843",
+      "title": "Arewa Creative Writing and Advocacy Fellowship (ACWAF) 2026 – Cohort 1",
+      "url": "https://opportunitydesk.org/2026/11/07/arewa-creative-writing-and-advocacy-fellowship-2026-cohort-1/",
+      "source": "Opportunity Desk",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-11-07",
+      "first_seen": "2026-11-08",
+      "status": "ARCHIVED",
+      "score": 55,
+      "flags": [],
+      "last_seen": "2026-11-08",
+      "archived_on": "2026-12-24",
+      "archive_reason": "not reviewed within 45 days",
+      "status_before_archive": "NEW"
+    },
+    {
+      "id": "a0f296e00981",
+      "title": "Center for Effective Global Action (CEGA) Visiting Fellowship 2027-2028",
+      "url": "https://opportunitydesk.org/2026/11/07/cega-visiting-fellowship-2027-2028/",
+      "source": "Opportunity Desk",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-11-07",
+      "first_seen": "2026-11-08",
+      "status": "ARCHIVED",
+      "score": 55,
+      "flags": [],
+      "last_seen": "2026-11-08",
+      "archived_on": "2026-12-24",
+      "archive_reason": "not reviewed within 45 days",
+      "status_before_archive": "NEW"
+    },
+    {
+      "id": "d4e5a2e51a32",
+      "title": "Humboldt Residency Programme 2027 (Funded)",
+      "url": "https://opportunitydesk.org/2026/11/07/humboldt-residency-programme-2027/",
+      "source": "Opportunity Desk",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-11-07",
+      "first_seen": "2026-11-08",
+      "status": "ARCHIVED",
+      "score": 48,
+      "flags": [],
+      "last_seen": "2026-12-10",
+      "also_seen_in": [
+        "Opportunities Corners",
+        "OYA Opportunities"
+      ],
+      "archived_on": "2026-12-24",
       "archive_reason": "not reviewed within 45 days",
       "status_before_archive": "NEW"
     }
