@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "entries": [
     {
       "id": "724c7aa70a44",
@@ -4879,6 +4879,33 @@
       "url": "https://www.eac.int/press-releases/145-financial-sector/3718-south-sudan-strengthens-capacity-as-is-prepares-to-join-the-east-african-payment-system",
       "reason": "no_opportunity_word",
       "detail": ""
+    },
+    {
+      "id": "5750369f0a7d",
+      "date": "2026-12-25",
+      "source": "Opportunity Desk",
+      "title": "Columbia University Human Rights Essay Contest 2027",
+      "url": "https://opportunitydesk.org/2026/12/25/columbia-university-human-rights-essay-contest-2027/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "43f4684aeb9c",
+      "date": "2026-12-25",
+      "source": "Opportunities for Youth",
+      "title": "Commonwealth Secretariat Data and Policy Analyst Job 2027: Earn £57,554 Per Year in London",
+      "url": "https://opportunitiesforyouth.org/2026/12/25/commonwealth-secretariat-data-and-policy-analyst-job-2027-earn-57554-per-year-in-london/",
+      "reason": "not_opportunity",
+      "detail": "Job"
+    },
+    {
+      "id": "ef69733e568b",
+      "date": "2026-12-25",
+      "source": "Opportunites du Monde",
+      "title": "Recrutement international – 100 Postes actuellement vacants au sein du Programme des Nations Unies pour le développement (PNUD) dans plusieurs pays",
+      "url": "https://www.lesopportunites.com/opportunite/afrique/avis-de-recrutement/developpement-durable/recrutement-international-100-postes-actuellement-vacants-au-sein-du-programme-des-nations-unies-pour-le-developpement-pnud-dans-plusieurs-pays/",
+      "reason": "not_opportunity",
+      "detail": "Recrut"
     }
   ]
 }

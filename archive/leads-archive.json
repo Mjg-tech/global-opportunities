@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "leads": [
     {
       "id": "937c76f80105",
@@ -3882,6 +3882,74 @@
         "OYA Opportunities"
       ],
       "archived_on": "2026-12-24",
+      "archive_reason": "not reviewed within 45 days",
+      "status_before_archive": "NEW"
+    },
+    {
+      "id": "ccc2c64c11a2",
+      "title": "UNIL Summer Program 2027 in Switzerland (Fully Funded)",
+      "url": "https://opportunitiescorners.com/unil-summer-program-2027/",
+      "source": "Opportunities Corners",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-11-08",
+      "first_seen": "2026-11-09",
+      "status": "ARCHIVED",
+      "score": 55,
+      "flags": [],
+      "last_seen": "2026-11-09",
+      "archived_on": "2026-12-25",
+      "archive_reason": "not reviewed within 45 days",
+      "status_before_archive": "NEW"
+    },
+    {
+      "id": "3c6c7644f81b",
+      "title": "State of Black Entrepreneurship Fellows Program 2027 (up to $10,000)",
+      "url": "https://opportunitydesk.org/2026/11/09/state-of-black-entrepreneurship-fellows-program-2027/",
+      "source": "Opportunity Desk",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-11-09",
+      "first_seen": "2026-11-09",
+      "status": "ARCHIVED",
+      "score": 48,
+      "flags": [],
+      "last_seen": "2026-11-09",
+      "archived_on": "2026-12-25",
+      "archive_reason": "not reviewed within 45 days",
+      "status_before_archive": "NEW"
+    },
+    {
+      "id": "edaf49fc9a07",
+      "title": "Formation gratuite et certifiante en ligne sur les systèmes de semences dans les zones touchées par les conflits",
+      "url": "https://www.lesopportunites.com/opportunite/afrique/formation/environnement/formation-gratuite-et-certifiante-en-ligne-sur-les-systemes-de-semences-dans-les-zones-touchees-par-les-conflits/",
+      "source": "Opportunites du Monde",
+      "source_tier": 3,
+      "language": "fr",
+      "published": "2026-11-09",
+      "first_seen": "2026-11-09",
+      "status": "ARCHIVED",
+      "score": 40,
+      "flags": [],
+      "last_seen": "2026-11-09",
+      "archived_on": "2026-12-25",
+      "archive_reason": "not reviewed within 45 days",
+      "status_before_archive": "NEW"
+    },
+    {
+      "id": "d2f4272dc7c7",
+      "title": "La plateforme DisasterReady propose 6 formations gratuites en Suivi et Évaluation (S&E)",
+      "url": "https://www.lesopportunites.com/opportunite/afrique/formation/suivi-evaluation/la-plateforme-disasterready-propose-6-formations-gratuites-en-suivi-et-evaluation-se/",
+      "source": "Opportunites du Monde",
+      "source_tier": 3,
+      "language": "fr",
+      "published": "2026-11-09",
+      "first_seen": "2026-11-09",
+      "status": "ARCHIVED",
+      "score": 40,
+      "flags": [],
+      "last_seen": "2026-11-09",
+      "archived_on": "2026-12-25",
       "archive_reason": "not reviewed within 45 days",
       "status_before_archive": "NEW"
     }

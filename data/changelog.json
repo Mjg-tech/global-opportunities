@@ -2,6 +2,14 @@
   "schema_version": 1,
   "entries": [
     {
+      "date": "2026-12-25",
+      "id": "maastricht-nl-high-potential-2027",
+      "title": "Maastricht University NL-High Potential Scholarship (2027-2028)",
+      "field": "(cycle closed)",
+      "old": "2026-12-10",
+      "new": "rolled to next cycle"
+    },
+    {
       "date": "2026-12-23",
       "id": "gates-cambridge-2027",
       "title": "Gates Cambridge Scholarship (2027-28 entry)",
@@ -4120,14 +4128,6 @@
       "id": "european-forum-alpbach-scholarships",
       "title": "European Forum Alpbach scholarship programme",
       "field": "evidence:funding:insurance",
-      "old": null,
-      "new": "Not covered"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "european-forum-alpbach-scholarships",
-      "title": "European Forum Alpbach scholarship programme",
-      "field": "evidence:funding:meals",
       "old": null,
       "new": "Not covered"
     }

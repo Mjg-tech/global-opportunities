@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "opportunities": [
     {
       "id": "mckinsey-forward-fall-2026",
@@ -5358,6 +5358,153 @@
       ],
       "archive_id": "mastercard-foundation-scholars-cambridge-2027@2026-12-08",
       "archived_on": "2026-12-23"
+    },
+    {
+      "id": "maastricht-nl-high-potential-2027",
+      "title": "Maastricht University NL-High Potential Scholarship (2027-2028)",
+      "organization": "Maastricht University (UM Scholarship Fund) with the Dutch Ministry of Education, Culture and Science",
+      "overview": "18 scholarships a year for highly talented non-EU students admitted to a Maastricht University master's programme: tuition fee waiver, a monthly stipend, insurance and visa costs.",
+      "category": [
+        "Scholarship"
+      ],
+      "subcategory": [
+        "Master's degree"
+      ],
+      "education_levels": [
+        "Master's"
+      ],
+      "country": "Netherlands",
+      "city": "Maastricht",
+      "region": "Western Europe",
+      "continent": "Europe",
+      "location_type": "International travel",
+      "delivery_mode": "In-person",
+      "program_dates": "Master's programmes starting September 2027 (13 or 25 months of living allowance, by programme length)",
+      "application_deadline": "2026-12-10",
+      "deadline_utc": "",
+      "deadline_text": "Master's application file complete through Studielink 'before 10 December 2026'. Scholarship: 'Applications are open from 1 October 2026 until 1 February 2027 23:59 CET.'",
+      "deadline_timezone": "CET (scholarship deadline)",
+      "opens_on": "2026-10-01",
+      "open_now": false,
+      "rolling": false,
+      "recurring": true,
+      "expected_next_cycle": "Organiser states: 'For participating programmes for academic year 2028-2029 you can apply from 1 October 2027 onwards.'",
+      "last_cycle_deadline": "",
+      "status": "DEADLINE PASSED",
+      "funding_type": "Fully Funded",
+      "funding_details": [
+        "'offers 18 full scholarships, including tuition fee waiver and monthly stipend'",
+        "Living expenses EUR 1,550 per month: EUR 20,150 (13 months) or EUR 38,750 (25 months)",
+        "Health and liability insurance EUR 700; visa application costs, tuition fees and Pre-Academic Training 'At cost'",
+        "'air tickets are not included and must be paid by the candidate'; a mandatory UM room must be rented from the stipend; cleaning fee (about EUR 75) not included"
+      ],
+      "coverage": {
+        "tuition": "Covered",
+        "stipend": "Covered",
+        "flight": "Not covered",
+        "accommodation": "Partially covered",
+        "meals": "Not specified",
+        "visa": "Covered",
+        "insurance": "Covered",
+        "local_transport": "Not specified"
+      },
+      "travel_funded": false,
+      "flight_funded": false,
+      "accommodation_funded": false,
+      "meals_funded": false,
+      "visa_funded": true,
+      "insurance_funded": true,
+      "local_transport_funded": false,
+      "participation_fee": "No scholarship fee stated; UM does not cover a programme 'handling fee' where one applies.",
+      "stipend": "EUR 1,550 per month",
+      "eligibility": [
+        "'You hold a nationality in a country outside the EU/EEA, Switzerland or Surinam and meet the requirements for obtaining an entry visa and residence permit for the Netherlands'",
+        "Not older than 35 on 1 September 2027",
+        "GPA of 7.5 out of 10 or higher, 'equivalent to a minimum of 75% out of 100% or 3 out of 4'",
+        "Never participated in a degree-seeking higher education programme in the Netherlands",
+        "'Preference will be given to candidates who have not yet obtained a Master's degree'",
+        "Meets the admission requirements of a participating UM master's programme (English requirements set per programme)"
+      ],
+      "nationality_requirements": [
+        "Any nationality outside the EU/EEA, Switzerland or Surinam"
+      ],
+      "age_requirement": "35 or younger on 1 September 2027",
+      "education_requirement": "Bachelor's degree with GPA of at least 7.5/10 (75%)",
+      "experience_requirement": "Unknown / Not specified",
+      "language_requirement": "Set by the chosen master's programme (not read)",
+      "other_requirements": [],
+      "documents_required": [
+        "CV (max. two A4 pages)",
+        "Motivation letter on the UM template",
+        "Transcript showing GPA of 7.5 or higher, with an explanation of the grading system",
+        "Personal statement of financial need",
+        "One reference letter dated no earlier than February 2026, with the referee's work email and phone"
+      ],
+      "application_process": [
+        "Apply to a participating master's through Studielink and complete the file before 10 December 2026",
+        "Log in with the UM student account and submit the scholarship form by 1 February 2027 (one submission only)"
+      ],
+      "official_application_url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+      "official_information_url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+      "source_url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+      "source_type": "Official",
+      "source_confidence": "HIGH",
+      "verification": "VERIFIED",
+      "sources": [
+        {
+          "label": "NL-High Potential Scholarship page",
+          "url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
+          "type": "Official"
+        },
+        {
+          "label": "Participating programmes 2027-2028 (PDF, version 1, 31-08-2026)",
+          "url": "https://www.maastrichtuniversity.nl/file/um-hhpstudieprogrammas-2027-2028pdf-1",
+          "type": "Official"
+        }
+      ],
+      "eligibility_for_me": "POSSIBLY ELIGIBLE",
+      "eligibility_reason": "Nationality, age and degree level fit. The decisive unknowns are the degree grade (75% or higher is required and none is recorded) and the chosen programme's English requirement (no test score is recorded).",
+      "potential_issues": [
+        "Two deadlines: the master's file must be complete before 10 December 2026, long before the 1 February scholarship deadline",
+        "Only about 2% of applicants are awarded",
+        "Flights are not covered; accommodation is paid from the stipend",
+        "No Master of Public Policy or logistics MSc among participating programmes; business options include MSc International Business, Financial Economics and Learning and Development in Organisations"
+      ],
+      "benefits": [
+        "Tuition waiver and EUR 1,550 monthly stipend",
+        "Insurance and visa costs covered",
+        "Degree from a highly ranked European university"
+      ],
+      "relevance": {
+        "academic": "Very High",
+        "career": "High",
+        "travel": "High",
+        "networking": "High",
+        "funding": "Very High",
+        "accessibility": "Medium",
+        "profile_fit": "High"
+      },
+      "relevance_reason": "A business graduate fits the MSc International Business tracks; the GPA threshold and English requirement are the obstacles.",
+      "travel_value": "High",
+      "career_value": "High",
+      "academic_value": "Very High",
+      "networking_value": "High",
+      "visa": {
+        "required": "Yes (Dutch entry visa and residence permit)",
+        "support": "Visa application costs covered at cost"
+      },
+      "upfront_cost_risk": "Medium: the flight to the Netherlands is paid by the student",
+      "action": "Convert your Licence grade to a percentage. If it is 75% or higher, choose a participating MSc, check its English requirement, and complete the Studielink application before 10 December 2026.",
+      "last_verified": "2026-12-07",
+      "date_discovered": "2026-10-05",
+      "notes": "9 November 2026: page re-read; 18 scholarships, 10 December 2026 Studielink deadline, 1 February 2027 scholarship deadline and GPA 7.5/10 (75%) unchanged.",
+      "match_keywords": [
+        "maastricht university",
+        "nl-high potential",
+        "maastricht university scholarship"
+      ],
+      "archive_id": "maastricht-nl-high-potential-2027@2026-12-10",
+      "archived_on": "2026-12-25"
     }
   ]
 }

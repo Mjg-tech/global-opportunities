@@ -7149,17 +7149,17 @@
       "location_type": "International travel",
       "delivery_mode": "In-person",
       "program_dates": "Master's programmes starting September 2027 (13 or 25 months of living allowance, by programme length)",
-      "application_deadline": "2026-12-10",
+      "application_deadline": "",
       "deadline_utc": "",
-      "deadline_text": "Master's application file complete through Studielink 'before 10 December 2026'. Scholarship: 'Applications are open from 1 October 2026 until 1 February 2027 23:59 CET.'",
+      "deadline_text": "Last cycle closed on 2026-12-10. Next cycle not announced yet.",
       "deadline_timezone": "CET (scholarship deadline)",
-      "opens_on": "2026-10-01",
+      "opens_on": "",
       "open_now": false,
       "rolling": false,
       "recurring": true,
       "expected_next_cycle": "Organiser states: 'For participating programmes for academic year 2028-2029 you can apply from 1 October 2027 onwards.'",
-      "last_cycle_deadline": "",
-      "status": "DEADLINE PASSED",
+      "last_cycle_deadline": "2026-12-10",
+      "status": "UPCOMING",
       "funding_type": "Fully Funded",
       "funding_details": [
         "'offers 18 full scholarships, including tuition fee waiver and monthly stipend'",
@@ -7218,7 +7218,7 @@
       "source_url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
       "source_type": "Official",
       "source_confidence": "HIGH",
-      "verification": "VERIFIED",
+      "verification": "PARTIALLY VERIFIED",
       "sources": [
         {
           "label": "NL-High Potential Scholarship page",
@@ -7266,7 +7266,7 @@
       "action": "Convert your Licence grade to a percentage. If it is 75% or higher, choose a participating MSc, check its English requirement, and complete the Studielink application before 10 December 2026.",
       "last_verified": "2026-12-07",
       "date_discovered": "2026-10-05",
-      "notes": "9 November 2026: page re-read; 18 scholarships, 10 December 2026 Studielink deadline, 1 February 2027 scholarship deadline and GPA 7.5/10 (75%) unchanged.",
+      "notes": "9 November 2026: page re-read; 18 scholarships, 10 December 2026 Studielink deadline, 1 February 2027 scholarship deadline and GPA 7.5/10 (75%) unchanged. [auto 2026-12-25] Cycle closed. The details below describe the previous cycle and must be re-verified when the next call opens.",
       "match_keywords": [
         "maastricht university",
         "nl-high potential",
@@ -15398,5 +15398,5 @@
       ]
     }
   ],
-  "status_computed_on": "2026-12-24"
+  "status_computed_on": "2026-12-25"
 }
