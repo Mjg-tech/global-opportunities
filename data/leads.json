@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "leads": [
     {
       "id": "fdd9afdcc7e3",
@@ -11,7 +11,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NOT CURRENTLY OPEN",
       "score": 85,
       "flags": [],
@@ -78,7 +78,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NOT CURRENTLY OPEN",
       "score": 78,
       "flags": [],
@@ -202,7 +202,7 @@
       "language": "en",
       "published": "2026-12-11",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 65,
       "flags": [],
@@ -462,7 +462,7 @@
       "language": "en",
       "published": "2026-12-25",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -476,7 +476,7 @@
       "language": "en",
       "published": "2026-12-25",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -490,7 +490,7 @@
       "language": "en",
       "published": "2026-12-25",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -504,7 +504,7 @@
       "language": "en",
       "published": "2026-12-25",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -521,7 +521,7 @@
       "language": "fr",
       "published": "2026-12-23",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -535,7 +535,7 @@
       "language": "en",
       "published": "2026-12-23",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -549,7 +549,7 @@
       "language": "en",
       "published": "2026-12-24",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -577,7 +577,7 @@
       "language": "en",
       "published": "2026-12-23",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -647,7 +647,7 @@
       "language": "en",
       "published": "2026-12-22",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -661,7 +661,7 @@
       "language": "en",
       "published": "2026-12-22",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -695,7 +695,7 @@
       "language": "en",
       "published": "2026-12-21",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 60,
       "flags": [
@@ -1678,7 +1678,7 @@
       "language": "pt",
       "published": "2026-12-07",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -1692,7 +1692,7 @@
       "language": "pt",
       "published": "2026-12-07",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -2763,7 +2763,7 @@
       ],
       "score": 60,
       "flags": [],
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "de2725ae424d",
@@ -3158,7 +3158,7 @@
       "language": "en",
       "published": "2026-12-24",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 58,
       "flags": [],
@@ -3175,7 +3175,7 @@
       "language": "fr",
       "published": "2026-12-24",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 58,
       "flags": []
@@ -3638,7 +3638,7 @@
       "language": "es",
       "published": "2026-12-01",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 55,
       "flags": []
@@ -3684,66 +3684,6 @@
       "score": 55,
       "flags": [],
       "last_seen": "2026-11-11"
-    },
-    {
-      "id": "d6a11baa0b98",
-      "title": "Voices of the Future Global Fellowship 2027 (Fully-funded trip to France)",
-      "url": "https://opportunitydesk.org/2026/11/09/effie-lions-foundation-voices-of-the-future-global-fellowship-2027/",
-      "source": "Opportunity Desk",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-09",
-      "first_seen": "2026-11-10",
-      "status": "NEW",
-      "score": 55,
-      "flags": [],
-      "last_seen": "2026-11-10"
-    },
-    {
-      "id": "c34383a99636",
-      "title": "CERN Summer Student Program 2027 in Switzerland (Fully Funded)",
-      "url": "https://opportunitiescorners.com/cern-summer-student-program-2027/",
-      "source": "Opportunities Corners",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-10",
-      "first_seen": "2026-11-10",
-      "status": "NEW",
-      "score": 55,
-      "flags": [],
-      "last_seen": "2026-11-28",
-      "also_seen_in": [
-        "Opportunities for Youth",
-        "OYA Opportunities"
-      ]
-    },
-    {
-      "id": "99f41e030db1",
-      "title": "Rockefeller University USA Summer Fellowship 2027 (Fully Funded)",
-      "url": "https://opportunitiescorners.com/rockefeller-university-usa-summer-fellowship-2027/",
-      "source": "Opportunities Corners",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-10",
-      "first_seen": "2026-11-10",
-      "status": "NEW",
-      "score": 55,
-      "flags": [],
-      "last_seen": "2026-11-10"
-    },
-    {
-      "id": "5bba70dfe33a",
-      "title": "RIKEN CBS Summer Program 2027 in Japan (Fully Funded)",
-      "url": "https://opportunitiescorners.com/riken-cbs-summer-program-2027/",
-      "source": "Opportunities Corners",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-09",
-      "first_seen": "2026-11-10",
-      "status": "NEW",
-      "score": 55,
-      "flags": [],
-      "last_seen": "2026-11-10"
     },
     {
       "id": "119f78638187",
@@ -3808,7 +3748,7 @@
       "language": "en",
       "published": "2026-12-25",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -3822,7 +3762,7 @@
       "language": "en",
       "published": "2026-12-24",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -3836,7 +3776,7 @@
       "language": "en",
       "published": "2026-12-25",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -3850,7 +3790,7 @@
       "language": "en",
       "published": "2026-12-25",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 53,
       "flags": [
@@ -3866,7 +3806,7 @@
       "language": "en",
       "published": "2026-12-24",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 53,
       "flags": [],
@@ -3883,7 +3823,7 @@
       "language": "en",
       "published": "2026-12-23",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 53,
       "flags": [],
@@ -3928,7 +3868,7 @@
       "language": "en",
       "published": "2026-12-23",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -4063,7 +4003,7 @@
       "language": "en",
       "published": "2026-12-19",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 53,
       "flags": [
@@ -5840,20 +5780,6 @@
       "official_page": "https://form.jotform.com/262244888124159"
     },
     {
-      "id": "da8417104bb1",
-      "title": "Chatham House Research Fellow Africa Programme 2026-2027",
-      "url": "https://opportunitydesk.org/2026/11/09/chatham-house-research-fellow-africa-programme-2026-2027/",
-      "source": "Opportunity Desk",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-09",
-      "first_seen": "2026-11-10",
-      "status": "NEW",
-      "score": 53,
-      "flags": [],
-      "last_seen": "2026-11-10"
-    },
-    {
       "id": "d8deab6350ea",
       "title": "AfDB’s HEI Innovation and Entrepreneurship Programme Phase II for African higher education institutions and research centres.",
       "url": "https://www.opportunitiesforafricans.com/afdbs-hei-innovation-and-entrepreneurship-programme-phase-ii-for-african-higher-education-institutions-and-research-centres/",
@@ -6001,34 +5927,6 @@
       "last_seen": "2026-11-11"
     },
     {
-      "id": "db4598685da7",
-      "title": "Appel à candidatures – Lancement du 2e cycle du Programme d’Inclusion Économique de 20 000 Jeunes Camerounais — PFS-AIE",
-      "url": "https://www.lesopportunites.com/opportunite/cameroun/avis-de-recrutement/sciences-economiques/appel-a-candidatures-lancement-du-2e-cycle-du-programme-dinclusion-economique-de-20-000-jeunes-camerounais-pfs-aie/",
-      "source": "Opportunites du Monde",
-      "source_tier": 3,
-      "language": "fr",
-      "published": "2026-11-10",
-      "first_seen": "2026-11-10",
-      "status": "NEW",
-      "score": 48,
-      "flags": [],
-      "last_seen": "2026-11-10"
-    },
-    {
-      "id": "0ea026be2109",
-      "title": "Computation & Cognition Tübingen Summer (CaCTüS) Internship Program 2027",
-      "url": "https://opportunitydesk.org/2026/11/10/cactus-internship-program-2027/",
-      "source": "Opportunity Desk",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-10",
-      "first_seen": "2026-11-10",
-      "status": "NEW",
-      "score": 48,
-      "flags": [],
-      "last_seen": "2026-11-10"
-    },
-    {
       "id": "885779526823",
       "title": "Appel à candidatures – Programme de sélection des Ambassadeurs en Action climatique et Environnementale – Green Earth Action Foundation (GEAF) 2027",
       "url": "https://www.lesopportunites.com/opportunite/afrique/call-for-papers/environnement/appel-a-candidatures-programme-de-selection-des-ambassadeurs-en-action-climatique-et-environnementale-green-earth-action-foundation-geaf-2027/",
@@ -6045,6 +5943,20 @@
       "official_page": "https://www.geaf.foundation/ambassador"
     },
     {
+      "id": "4b9d08ef8f9a",
+      "title": "FAO en collaboration avec ses partenaires, propose une formation gratuite et certifiante en ligne intitulée « Cadres juridiques pour la gestion communautaire de la faune sauvage »",
+      "url": "https://www.lesopportunites.com/opportunite/afrique/formation/environnement/fao-en-collaboration-avec-ses-partenaires-propose-une-formation-gratuite-et-certifiante-en-ligne-intitulee-cadres-juridiques-pour-la-gestion-communautaire-de-la-faune-sauvage/",
+      "source": "Opportunites du Monde",
+      "source_tier": 3,
+      "language": "fr",
+      "published": "2026-12-26",
+      "first_seen": "2026-12-26",
+      "last_seen": "2026-12-26",
+      "status": "NEW",
+      "score": 45,
+      "flags": []
+    },
+    {
       "id": "84bd72314d38",
       "title": "Quaker United Nations Summer School 2027 in Switzerland: Applications Now Open for Young People Aged 20–26",
       "url": "https://opportunitiesforyouth.org/2026/12/24/quaker-united-nations-summer-school-2027-in-switzerland-applications-now-open-for-young-people-aged-20-26/",
@@ -6053,7 +5965,7 @@
       "language": "en",
       "published": "2026-12-24",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -6067,7 +5979,7 @@
       "language": "en",
       "published": "2026-12-25",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -6081,7 +5993,7 @@
       "language": "en",
       "published": "2026-12-23",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -6140,7 +6052,7 @@
       "language": "en",
       "published": "2026-12-22",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 45,
       "flags": [
@@ -6275,7 +6187,7 @@
       "language": "en",
       "published": "2026-12-18",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 45,
       "flags": [],
@@ -6469,7 +6381,7 @@
       "language": "fr",
       "published": "2026-12-11",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -6727,7 +6639,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -7373,7 +7285,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7406,7 +7318,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7420,7 +7332,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7464,7 +7376,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7644,7 +7556,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7672,7 +7584,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7686,7 +7598,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7700,7 +7612,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7756,7 +7668,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7812,7 +7724,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7888,7 +7800,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7902,7 +7814,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7930,7 +7842,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NOT CURRENTLY OPEN",
       "score": 40,
       "flags": [],
@@ -7978,7 +7890,7 @@
       "language": "en",
       "published": "2026-12-24",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 35,
       "flags": [
@@ -7994,7 +7906,7 @@
       "language": "en",
       "published": "2026-12-23",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 35,
       "flags": [
@@ -8338,7 +8250,7 @@
       "language": "fr",
       "published": "2026-12-23",
       "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 33,
       "flags": [
@@ -8524,7 +8436,7 @@
       "language": "en",
       "published": "2026-12-24",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 25,
       "flags": [
@@ -8540,7 +8452,7 @@
       "language": "en",
       "published": "2026-12-24",
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 25,
       "flags": [
@@ -8556,7 +8468,7 @@
       "language": "en",
       "published": "2026-12-22",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 25,
       "flags": [
@@ -8703,7 +8615,7 @@
       "language": "en",
       "published": "2026-12-22",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 23,
       "flags": [
@@ -8719,7 +8631,7 @@
       "language": "en",
       "published": "2026-12-22",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 23,
       "flags": [
@@ -8771,7 +8683,7 @@
       "language": "en",
       "published": "2026-12-22",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 18,
       "flags": [
@@ -8787,7 +8699,7 @@
       "language": "en",
       "published": "2026-12-22",
       "first_seen": "2026-12-23",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 18,
       "flags": [
@@ -8803,7 +8715,7 @@
       "language": "en",
       "published": "2026-12-22",
       "first_seen": "2026-12-22",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 18,
       "flags": [
@@ -9090,7 +9002,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-26",
       "status": "NEW",
       "score": 15,
       "flags": [

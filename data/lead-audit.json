@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "entries": [
     {
       "id": "724c7aa70a44",
@@ -4906,6 +4906,42 @@
       "url": "https://www.lesopportunites.com/opportunite/afrique/avis-de-recrutement/developpement-durable/recrutement-international-100-postes-actuellement-vacants-au-sein-du-programme-des-nations-unies-pour-le-developpement-pnud-dans-plusieurs-pays/",
       "reason": "not_opportunity",
       "detail": "Recrut"
+    },
+    {
+      "id": "a4e1d59cbec5",
+      "date": "2026-12-26",
+      "source": "OYA Opportunities",
+      "title": "Columbia University Human Rights Essay Contest 2027 – Win Up to USD 700",
+      "url": "https://oyaop.com/opportunity/competitions-and-awards/columbia-university-human-rights-essay-contest-2027-win-up-to-usd-700/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "087087b66ed9",
+      "date": "2026-12-26",
+      "source": "Opportunites du Monde",
+      "title": "PNUD recrute un(e) Spécialiste des entreprises et des droits de l’homme en télétravail (un salaire attractif et de nombreux avantages)",
+      "url": "https://www.lesopportunites.com/opportunite/suisse/avis-de-recrutement/droit/pnud-recrute-une-specialiste-des-entreprises-et-des-droits-de-lhomme-en-teletravail-un-salaire-attractif-et-de-nombreux-avantages/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "b46492e15470",
+      "date": "2026-12-26",
+      "source": "Opportunites du Monde",
+      "title": "SOCODEVI lance un recrutement pour le poste de Technicien en Nouvelles Technologies de l’Information et de la Communication (NTIC) basé à N’Djamena, au Tchad",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/informatique-electronique/socodevi-lance-un-recrutement-pour-le-poste-de-technicien-en-nouvelles-technologies-de-linformation-et-de-la-communication-ntic-base-a-ndjamena-au-tchad/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "909739b57573",
+      "date": "2026-12-26",
+      "source": "Opportunites du Monde",
+      "title": "SOCODEVI lance un recrutement pour le poste de Chauffeur (H/F) basé à N’Djamena, au Tchad",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/chauffeur/socodevi-lance-un-recrutement-pour-le-poste-de-chauffeur-h-f-base-a-ndjamena-au-tchad/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
     }
   ]
 }
