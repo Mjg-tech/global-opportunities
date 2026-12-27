@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "entries": [
     {
       "id": "724c7aa70a44",
@@ -4940,6 +4940,24 @@
       "source": "Opportunites du Monde",
       "title": "SOCODEVI lance un recrutement pour le poste de Chauffeur (H/F) basé à N’Djamena, au Tchad",
       "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/chauffeur/socodevi-lance-un-recrutement-pour-le-poste-de-chauffeur-h-f-base-a-ndjamena-au-tchad/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "0a9d84d18e06",
+      "date": "2026-12-27",
+      "source": "Opportunities for Youth",
+      "title": "Commonwealth Young Leaders Fellowship 2027: Eligibility, Benefits and How to Apply",
+      "url": "https://opportunitiesforyouth.org/2026/12/27/commonwealth-young-leaders-fellowship-2027-eligibility-benefits-and-how-to-apply/",
+      "reason": "not_opportunity",
+      "detail": "How to"
+    },
+    {
+      "id": "669036741e33",
+      "date": "2026-12-27",
+      "source": "Opportunites du Monde",
+      "title": "ACTED recrute un(e) Volontaire Finance Pays à N’Djaména, au Tchad",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/volontaires/comptabilite-audit/acted-recrute-une-volontaire-finance-pays-a-ndjamena-au-tchad/",
       "reason": "not_opportunity",
       "detail": "recrut"
     }
