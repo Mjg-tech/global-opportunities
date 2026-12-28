@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "entries": [
     {
       "id": "724c7aa70a44",
@@ -4958,6 +4958,33 @@
       "source": "Opportunites du Monde",
       "title": "ACTED recrute un(e) Volontaire Finance Pays à N’Djaména, au Tchad",
       "url": "https://www.lesopportunites.com/opportunite/tchad/volontaires/comptabilite-audit/acted-recrute-une-volontaire-finance-pays-a-ndjamena-au-tchad/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "5bef8446d3ca",
+      "date": "2026-12-28",
+      "source": "Opportunities for Youth",
+      "title": "OECD Paid Internship Programme 2027-28: How to Apply, Eligibility, Benefits & Work Areas",
+      "url": "https://opportunitiesforyouth.org/2026/12/28/oecd-internship-programme-2021/",
+      "reason": "not_opportunity",
+      "detail": "How to"
+    },
+    {
+      "id": "f7bbde086688",
+      "date": "2026-12-28",
+      "source": "Opportunites du Monde",
+      "title": "Humanité & Inclusion (HI) recrute un(e) Chargé(e) de Projet Résilience, Inclusion, Services accessibles et Emploi dans les zones frontalières au sud du Bénin et du Togo",
+      "url": "https://www.lesopportunites.com/opportunite/benin/avis-de-recrutement/science-politique/humanite-inclusion-hi-recrute-une-chargee-de-projet-resilience-inclusion-services-accessibles-et-emploi-dans-les-zones-frontalieres-au-sud-du-benin-et-du-togo/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "f25148f0f962",
+      "date": "2026-12-28",
+      "source": "Opportunites du Monde",
+      "title": "L’ARPS en partenariat avec le Programme Alimentaire Mondial (PAM), lance un appel à candidatures pour le recrutement de 80 Enquêteurs CIBLAGE et 80 Encodeurs (160 Postes) en RDC",
+      "url": "https://www.lesopportunites.com/opportunite/rdcongo/avis-de-recrutement/sciences-sociales/larps-en-partenariat-avec-le-programme-alimentaire-mondial-pam-lance-un-appel-a-candidatures-pour-le-recrutement-de-80-enqueteurs-ciblage-et-80-encodeurs-160-postes-en-rdc/",
       "reason": "not_opportunity",
       "detail": "recrut"
     }

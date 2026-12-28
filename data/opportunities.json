@@ -3217,17 +3217,17 @@
       "location_type": "International travel",
       "delivery_mode": "In-person",
       "program_dates": "10 months (2027-2028 cohort, dates not confirmed on the official page)",
-      "application_deadline": "2026-12-13",
+      "application_deadline": "",
       "deadline_utc": "",
-      "deadline_text": "Reported by secondary sources: Application Deadline: December 13, 2026. The official page still shows the 2025 cycle (deadline 2 August 2024).",
+      "deadline_text": "Last cycle closed on 2026-12-13. Next cycle not announced yet.",
       "deadline_timezone": "Unknown / Not specified",
       "opens_on": "",
       "open_now": true,
       "rolling": false,
       "recurring": true,
-      "expected_next_cycle": "",
-      "last_cycle_deadline": "2024-08-02",
-      "status": "DEADLINE PASSED",
+      "expected_next_cycle": "Recurring programme; previous cycle closed on 2026-12-13.",
+      "last_cycle_deadline": "2026-12-13",
+      "status": "OPEN",
       "funding_type": "Funding Unclear",
       "funding_details": [
         "Official FAQ (2025 cycle): The Fellowship provides a modest stipend during the 10-month program. Amount not stated.",
@@ -3327,7 +3327,7 @@
       "action": "Open the UGHE page in a browser and look for the 2027-2028 call; if it is not there, email cegs@ughe.org to confirm the 13 December 2026 deadline before preparing an application.",
       "last_verified": "2026-11-30",
       "date_discovered": "2026-11-30",
-      "notes": "Reported by secondary sources: deadline 13 December 2026.",
+      "notes": "Reported by secondary sources: deadline 13 December 2026. [auto 2026-12-28] Cycle closed. The details below describe the previous cycle and must be re-verified when the next call opens.",
       "match_keywords": [
         "east africa biodesign",
         "biodesign fellowship"
@@ -15398,5 +15398,5 @@
       ]
     }
   ],
-  "status_computed_on": "2026-12-27"
+  "status_computed_on": "2026-12-28"
 }
