@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "entries": [
     {
       "id": "724c7aa70a44",
@@ -4985,6 +4985,51 @@
       "source": "Opportunites du Monde",
       "title": "L’ARPS en partenariat avec le Programme Alimentaire Mondial (PAM), lance un appel à candidatures pour le recrutement de 80 Enquêteurs CIBLAGE et 80 Encodeurs (160 Postes) en RDC",
       "url": "https://www.lesopportunites.com/opportunite/rdcongo/avis-de-recrutement/sciences-sociales/larps-en-partenariat-avec-le-programme-alimentaire-mondial-pam-lance-un-appel-a-candidatures-pour-le-recrutement-de-80-enqueteurs-ciblage-et-80-encodeurs-160-postes-en-rdc/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "27f990ccb038",
+      "date": "2026-12-29",
+      "source": "Opportunites du Monde",
+      "title": "Médecins du Monde recrute un(e) Coordinateur(trice) des Ressources Humaines pour le Sahel (Mali, Niger et Tchad)",
+      "url": "https://www.lesopportunites.com/opportunite/mali/avis-de-recrutement/droit/medecins-du-monde-recrute-une-coordinateurtrice-des-ressources-humaines-pour-le-sahel-mali-niger-et-tchad/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "839a086462d8",
+      "date": "2026-12-29",
+      "source": "Opportunites du Monde",
+      "title": "Médecins Sans Frontières – Opération Centre Amsterdam (MSF-OCA) recrute un(e) Responsable Finances à N’Djamena, au Tchad",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/comptabilite-audit/medecins-sans-frontieres-operation-centre-amsterdam-msf-oca-recrute-une-responsable-finances-a-ndjamena-au-tchad/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "7a6025a6af4e",
+      "date": "2026-12-29",
+      "source": "Opportunites du Monde",
+      "title": "Programme de Stages internationaux en Suisse 2027 (Allocation mensuelle, frais de voyage, assurance maladie et logement entièrement pris en charge)",
+      "url": "https://www.lesopportunites.com/opportunite/suisse/stages/informatique-electronique/programme-de-stages-internationaux-en-suisse-2027-allocation-mensuelle-frais-de-voyage-assurance-maladie-et-logement-entierement-pris-en-charge/",
+      "reason": "not_opportunity",
+      "detail": "assurance"
+    },
+    {
+      "id": "921a8043023f",
+      "date": "2026-12-29",
+      "source": "Opportunites du Monde",
+      "title": "PNUD recherche 500 Volontaires en ligne pour soutenir la recherche sur la définition du programme de développement mondial après 2030",
+      "url": "https://www.lesopportunites.com/opportunite/ethiopie/volontaires/archiviste-documentation/pnud-recherche-500-volontaires-en-ligne-pour-soutenir-la-recherche-sur-la-definition-du-programme-de-developpement-mondial-apres-2030/",
+      "reason": "not_opportunity",
+      "detail": "recherche 5"
+    },
+    {
+      "id": "fbd1311db26a",
+      "date": "2026-12-29",
+      "source": "Opportunites du Monde",
+      "title": "L’Entreprise ATEMMIS Pro, basée au Tchad, lance un recrutement de deux (02) stagiaires pré-emploi : (01) Stagiaire en Hygiène, Sécurité et Environnement et (01) Stagiaire Tuyauteur industriel",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/stages/assainissement/lentreprise-atemmis-pro-basee-au-tchad-lance-un-recrutement-de-deux-02-stagiaires-pre-emploi-01-stagiaire-en-hygiene-securite-et-environnement-et-01-stagiaire-tuyauteur-industriel/",
       "reason": "not_opportunity",
       "detail": "recrut"
     }
