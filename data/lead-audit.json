@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "entries": [
     {
       "id": "724c7aa70a44",
@@ -5030,6 +5030,132 @@
       "source": "Opportunites du Monde",
       "title": "L’Entreprise ATEMMIS Pro, basée au Tchad, lance un recrutement de deux (02) stagiaires pré-emploi : (01) Stagiaire en Hygiène, Sécurité et Environnement et (01) Stagiaire Tuyauteur industriel",
       "url": "https://www.lesopportunites.com/opportunite/tchad/stages/assainissement/lentreprise-atemmis-pro-basee-au-tchad-lance-un-recrutement-de-deux-02-stagiaires-pre-emploi-01-stagiaire-en-hygiene-securite-et-environnement-et-01-stagiaire-tuyauteur-industriel/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "e06f2fb22908",
+      "date": "2026-12-30",
+      "source": "Organisation internationale de la Francophonie",
+      "title": "Madagascar s'inspire de la transition au Gabon",
+      "url": "https://www.francophonie.org/madagascar-sinspire-de-la-transition-au-gabon-8850",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "458d784b657f",
+      "date": "2026-12-30",
+      "source": "Opportunity Desk",
+      "title": "Nike Inc N7 Fund 2027 for Indigenous Youth (up to $25,000)",
+      "url": "https://opportunitydesk.org/2026/12/30/nike-inc-n7-fund-2027/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "2f851a9423b5",
+      "date": "2026-12-30",
+      "source": "Opportunity Desk",
+      "title": "iDICE Startup Bridge Founders Lab 2027",
+      "url": "https://opportunitydesk.org/2026/12/30/idice-startup-bridge-founders-lab-2027/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "eded0501c35e",
+      "date": "2026-12-30",
+      "source": "Opportunities for Youth",
+      "title": "James Marshall Public Policy Postdoctoral Fellowship 2027–2028 in the United States: $60,000 Annual Stipend for Social Scientists and Researchers",
+      "url": "https://opportunitiesforyouth.org/2026/12/30/james-marshall-public-policy-postdoctoral-fellowship-2027-2028-in-the-united-states-60000-annual-stipend-for-social-scientists-and-researchers/",
+      "reason": "not_opportunity",
+      "detail": "Postdoc"
+    },
+    {
+      "id": "35fdd639e33c",
+      "date": "2026-12-30",
+      "source": "Opportunities for Youth",
+      "title": "Philanthropy Solutions Group (PSG): Join an Exclusive Global Philanthropy Network for Nonprofit Leaders, Fundraising Professionals, Consultants and Grantmaking Experts",
+      "url": "https://opportunitiesforyouth.org/2026/12/30/philanthropy-solutions-group-psg-join-an-exclusive-global-philanthropy-network-for-nonprofit-leaders-fundraising-professionals-consultants-and-grantmaking-experts/",
+      "reason": "not_opportunity",
+      "detail": "Consultan"
+    },
+    {
+      "id": "2bbd3bae82cc",
+      "date": "2026-12-30",
+      "source": "Opportunities for Youth",
+      "title": "UN Women Is Recruiting a Junior Professional Officer (JPO) Programme Analyst in Peace and Security & Humanitarian Action in Cairo, Egypt – Exclusive Opportunity for Dutch Nationals | 2027",
+      "url": "https://opportunitiesforyouth.org/2026/12/30/un-women-is-recruiting-a-junior-professional-officer-jpo-programme-analyst-in-peace-and-security-humanitarian-action-in-cairo-egypt-exclusive-opportunity-for-dutch-nationals-2027/",
+      "reason": "not_opportunity",
+      "detail": "Recruit"
+    },
+    {
+      "id": "77b5b2902b04",
+      "date": "2026-12-30",
+      "source": "Opportunities for Youth",
+      "title": "Fully Funded Policy Fellowship 2027 in Germany: CHA and NHF Open Applications for Pre-Doctoral and Postdoctoral Researchers in Berlin",
+      "url": "https://opportunitiesforyouth.org/2026/12/30/fully-funded-policy-fellowship-2027-in-germany-cha-and-nhf-open-applications-for-pre-doctoral-and-postdoctoral-researchers-in-berlin/",
+      "reason": "not_opportunity",
+      "detail": "Postdoc"
+    },
+    {
+      "id": "db5930cd9581",
+      "date": "2026-12-30",
+      "source": "Opportunites du Monde",
+      "title": "Stage au PNUD Togo 2027 – Recrutement d’un(e) stagiaire en développement local à Lomé",
+      "url": "https://www.lesopportunites.com/opportunite/togo/avis-de-recrutement/communication/stage-au-pnud-togo-2027-recrutement-dune-stagiaire-en-developpement-local-a-lome/",
+      "reason": "not_opportunity",
+      "detail": "Recrut"
+    },
+    {
+      "id": "ab9795fb1b3f",
+      "date": "2026-12-30",
+      "source": "Opportunites du Monde",
+      "title": "Job Booster Chad recrute (3) Stagiaires dans les domaines de la Planification, des Finances et de la Communication – 2027",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/stages/administration/job-booster-chad-recrute-3-stagiaires-dans-les-domaines-de-la-planification-des-finances-et-de-la-communication-2027/",
+      "reason": "not_opportunity",
+      "detail": "Job"
+    },
+    {
+      "id": "c1f3bcf2a6c6",
+      "date": "2026-12-30",
+      "source": "Opportunites du Monde",
+      "title": "Global Synergies Solutions (GSS) recrute un(e) Stagiaire pré-embauche rémunéré(e) en Communication Digitale et Contenus",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/stages/communication/global-synergies-solutions-gss-recrute-une-stagiaire-pre-embauche-remuneree-en-communication-digitale-et-contenus/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "79865fcbb893",
+      "date": "2026-12-30",
+      "source": "Opportunites du Monde",
+      "title": "Le cabinet Tchad Consulting Center (TCC) recrute un(e) Chef(fe) des Ventes National(e) pour le compte de l’un de ses clients basé à N’Djamena, au Tchad",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/commerce/le-cabinet-tchad-consulting-center-tcc-recrute-une-cheffe-des-ventes-nationale-pour-le-compte-de-lun-de-ses-clients-base-a-ndjamena-au-tchad/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "3b2e7793eccc",
+      "date": "2026-12-30",
+      "source": "Opportunites du Monde",
+      "title": "Le cabinet Tchad Consulting Center (TCC) recrute un(e) Administrateur(trice) des Ventes pour le compte de l’un de ses clients basé à N’Djamena, au Tchad",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/commerce/le-cabinet-tchad-consulting-center-tcc-recrute-une-administrateurtrice-des-ventes-pour-le-compte-de-lun-de-ses-clients-base-a-ndjamena-au-tchad/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "2d321031f072",
+      "date": "2026-12-30",
+      "source": "Opportunites du Monde",
+      "title": "Le cabinet Tchad Consulting Center (TCC) recrute un(e) Directeur(trice) Commercial(e) et Marketing pour le compte de l’un de ses clients basé à N’Djamena, au Tchad",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/commerce/le-cabinet-tchad-consulting-center-tcc-recrute-une-directeurtrice-commerciale-et-marketing-pour-le-compte-de-lun-de-ses-clients-base-a-ndjamena-au-tchad/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "b20a4430ce02",
+      "date": "2026-12-30",
+      "source": "Opportunites du Monde",
+      "title": "Le cabinet Tchad Consulting Center (TCC) recrute (2) Commerciaux de zone pour le compte d’une entreprise cliente basée à N’Djamena, au Tchad",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/commerce/le-cabinet-tchad-consulting-center-tcc-recrute-2-commerciaux-de-zone-pour-le-compte-dune-entreprise-cliente-basee-a-ndjamena-au-tchad/",
       "reason": "not_opportunity",
       "detail": "recrut"
     }

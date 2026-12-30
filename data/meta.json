@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "last_refresh": "2026-12-29T13:31:38Z",
+  "last_refresh": "2026-12-30T12:50:55Z",
   "counts": {
     "total": 100,
-    "archived": 37,
+    "archived": 39,
     "by_status": {
       "OPEN": 17,
       "CLOSING SOON": 8,
-      "UPCOMING": 60,
-      "DEADLINE PASSED": 5,
+      "UPCOMING": 62,
+      "DEADLINE PASSED": 3,
       "ROLLING": 3,
       "DATE UNKNOWN": 7
     },
@@ -28,8 +28,8 @@
       "INSUFFICIENT INFORMATION": 13
     },
     "by_verification": {
-      "VERIFIED": 27,
-      "PARTIALLY VERIFIED": 64,
+      "VERIFIED": 26,
+      "PARTIALLY VERIFIED": 65,
       "NEEDS VERIFICATION": 9
     },
     "travel_funded": 42
@@ -42,19 +42,20 @@
       "si-scholarship-global-professionals"
     ],
     "14": [
-      "afox-graduate-scholarships-oxford-mba-2027",
       "aspire-leaders-program-2026-cohort-4",
       "e-just-ticad9-fall-2027",
-      "france-excellence-eiffel-2027",
       "grenfin-erasmus-mundus-energy-finance-2027",
       "humanresponse-erasmus-mundus-humanitarian-2027"
     ],
-    "7": [],
-    "3": [
+    "7": [
+      "afox-graduate-scholarships-oxford-mba-2027",
+      "france-excellence-eiffel-2027"
+    ],
+    "3": [],
+    "1": [
       "african-union-commission-internship-programme",
       "fao-internship-programme-africa-2026-2027"
-    ],
-    "1": []
+    ]
   },
   "watch": {
     "checked": 100,
@@ -96,7 +97,7 @@
     {
       "id": "stipendium-hungaricum-2027",
       "type": "dead_link",
-      "since": "2026-12-29",
+      "since": "2026-12-30",
       "detail": "Official page returned HTTP 404 on two runs."
     },
     {
@@ -108,7 +109,7 @@
     {
       "id": "turkiye-burslari-2027",
       "type": "source_changed",
-      "since": "2026-12-29",
+      "since": "2026-12-30",
       "detail": "Date or deadline wording on the official page changed after the last verification. Re-verify."
     },
     {
@@ -120,7 +121,7 @@
     {
       "id": "raisina-young-fellows-2027-pcns",
       "type": "dead_link",
-      "since": "2026-12-29",
+      "since": "2026-12-30",
       "detail": "Official page returned HTTP 404 on two runs."
     },
     {
@@ -166,8 +167,8 @@
         "too_old": 10
       },
       "empty_streak": 0,
-      "stale_streak": 42,
-      "alert": "only stale items for 42 runs"
+      "stale_streak": 43,
+      "alert": "only stale items for 43 runs"
     },
     {
       "name": "Organisation internationale de la Francophonie",
@@ -190,8 +191,10 @@
       "tier": 3,
       "status": 200,
       "items": 10,
-      "new": 8,
-      "skipped": {},
+      "new": 3,
+      "skipped": {
+        "no_opportunity_word": 2
+      },
       "empty_streak": 0,
       "stale_streak": 0,
       "alert": ""
@@ -202,7 +205,7 @@
       "tier": 3,
       "status": 200,
       "items": 10,
-      "new": 0,
+      "new": 3,
       "skipped": {},
       "empty_streak": 0,
       "stale_streak": 0,
@@ -216,9 +219,9 @@
       "items": 0,
       "new": 0,
       "skipped": {},
-      "empty_streak": 42,
+      "empty_streak": 43,
       "stale_streak": 0,
-      "alert": "no items for 42 runs"
+      "alert": "no items for 43 runs"
     },
     {
       "name": "Opportunities for Youth",
@@ -226,9 +229,9 @@
       "tier": 3,
       "status": 200,
       "items": 10,
-      "new": 4,
+      "new": 5,
       "skipped": {
-        "not_opportunity": 2
+        "not_opportunity": 4
       },
       "empty_streak": 0,
       "stale_streak": 0,
@@ -245,8 +248,8 @@
         "too_old": 12
       },
       "empty_streak": 0,
-      "stale_streak": 9,
-      "alert": "only stale items for 9 runs"
+      "stale_streak": 10,
+      "alert": "only stale items for 10 runs"
     },
     {
       "name": "OYA Opportunities",
@@ -254,10 +257,8 @@
       "tier": 3,
       "status": 200,
       "items": 10,
-      "new": 0,
-      "skipped": {
-        "no_opportunity_word": 1
-      },
+      "new": 1,
+      "skipped": {},
       "empty_streak": 0,
       "stale_streak": 0,
       "alert": ""
@@ -268,7 +269,7 @@
       "tier": 3,
       "status": 200,
       "items": 6,
-      "new": 0,
+      "new": 1,
       "skipped": {},
       "empty_streak": 0,
       "stale_streak": 0,
@@ -282,7 +283,7 @@
       "items": 10,
       "new": 0,
       "skipped": {
-        "not_opportunity": 7
+        "not_opportunity": 10
       },
       "empty_streak": 0,
       "stale_streak": 0,
@@ -312,9 +313,9 @@
       "items": 0,
       "new": 0,
       "skipped": {},
-      "empty_streak": 42,
+      "empty_streak": 43,
       "stale_streak": 0,
-      "alert": "no items for 42 runs"
+      "alert": "no items for 43 runs"
     },
     {
       "name": "Partiu Intercambio",
@@ -342,8 +343,8 @@
         "too_old": 10
       },
       "empty_streak": 0,
-      "stale_streak": 42,
-      "alert": "only stale items for 42 runs"
+      "stale_streak": 43,
+      "alert": "only stale items for 43 runs"
     },
     {
       "name": "Mas Oportunidades",
@@ -366,27 +367,27 @@
       "title": "Dubai Business Associates Programme 2027 in UAE (Fully Funded)",
       "url": "https://oyaop.com/opportunity/exchange-programs/dubai-business-associates-programme-2027-in-uae-fully-funded/",
       "source": "OYA Opportunities",
-      "seen": "2026-12-29"
+      "seen": "2026-12-30"
     },
     {
       "id": "stipendium-hungaricum-2027",
       "title": "Becas en Hungria para extranjeros Stipendium Hungaricum",
       "url": "https://masoportunidades.org/becas-en-hungria-para-extranjeros-stipendium-hungaricum/",
       "source": "Mas Oportunidades",
-      "seen": "2026-12-29"
+      "seen": "2026-12-30"
     }
   ],
-  "new_leads_last_run": 12,
+  "new_leads_last_run": 13,
   "leads": {
-    "active": 605,
-    "archived_total": 242,
-    "retired_this_run": 8,
+    "active": 616,
+    "archived_total": 244,
+    "retired_this_run": 2,
     "rejected_this_run": {
       "too_old": 60,
-      "no_opportunity_word": 12,
-      "not_opportunity": 10
+      "no_opportunity_word": 13,
+      "not_opportunity": 15
     },
-    "audit_entries": 559,
+    "audit_entries": 573,
     "sources": {
       "registered": 30,
       "scanned": 1,
@@ -407,7 +408,7 @@
     }
   },
   "upcoming": {
-    "generated": "2026-12-29",
+    "generated": "2026-12-30",
     "items": [
       {
         "id": "tony-elumelu-entrepreneurship-programme-2027",
@@ -422,7 +423,7 @@
         "url": "https://www.tonyelumelufoundation.org/tef-entrepreneurship-programme",
         "phase": "Opening announced",
         "window_text": "opens 2027-01-01",
-        "days_until": 3,
+        "days_until": 2,
         "check_now": true
       },
       {
@@ -442,7 +443,7 @@
         "window_text": "around January 2027 (closing)",
         "expected_deadline_month": "2027-01",
         "pattern": "one earlier cycle",
-        "days_until": 27,
+        "days_until": 26,
         "check_now": true
       },
       {
@@ -462,7 +463,7 @@
         "window_text": "around February 2027 (closing)",
         "expected_deadline_month": "2027-02",
         "pattern": "one earlier cycle",
-        "days_until": 53,
+        "days_until": 52,
         "check_now": true
       },
       {
@@ -478,7 +479,7 @@
         "url": "https://clide.umk.pl/",
         "phase": "Opening announced",
         "window_text": "opens 2027-02-22",
-        "days_until": 55,
+        "days_until": 54,
         "check_now": false
       },
       {
@@ -494,7 +495,7 @@
         "url": "https://www.mandelarhodes.org/scholarship/apply/",
         "phase": "Opening announced",
         "window_text": "opens 2027-03-09",
-        "days_until": 70,
+        "days_until": 69,
         "check_now": false
       },
       {
@@ -510,7 +511,7 @@
         "url": "https://www.icann.org/fellowshipprogram",
         "phase": "Opening announced",
         "window_text": "opens 2027-03-22",
-        "days_until": 83,
+        "days_until": 82,
         "check_now": false
       },
       {
@@ -530,7 +531,7 @@
         "window_text": "around March 2027 (closing)",
         "expected_deadline_month": "2027-03",
         "pattern": "one earlier cycle",
-        "days_until": 92,
+        "days_until": 91,
         "check_now": false
       },
       {
@@ -550,7 +551,7 @@
         "window_text": "around April 2027 (closing)",
         "expected_deadline_month": "2027-04",
         "pattern": "one earlier cycle",
-        "days_until": 93,
+        "days_until": 92,
         "check_now": false
       },
       {
@@ -570,7 +571,7 @@
         "window_text": "around April 2027 (closing)",
         "expected_deadline_month": "2027-04",
         "pattern": "one earlier cycle",
-        "days_until": 118,
+        "days_until": 117,
         "check_now": false
       },
       {
@@ -591,7 +592,7 @@
         "window_text": "around May 2027 (closing)",
         "expected_deadline_month": "2027-05",
         "pattern": "2 earlier cycles, same time of year",
-        "days_until": 132,
+        "days_until": 131,
         "check_now": false
       },
       {
@@ -611,7 +612,7 @@
         "window_text": "around May 2027 (closing)",
         "expected_deadline_month": "2027-05",
         "pattern": "one earlier cycle",
-        "days_until": 151,
+        "days_until": 150,
         "check_now": false
       },
       {
@@ -631,7 +632,7 @@
         "window_text": "around June 2027 (closing)",
         "expected_deadline_month": "2027-06",
         "pattern": "one earlier cycle",
-        "days_until": 174,
+        "days_until": 173,
         "check_now": false
       },
       {
@@ -652,7 +653,7 @@
         "window_text": "around June 2027 (closing)",
         "expected_deadline_month": "2027-06",
         "pattern": "2 earlier cycles, months vary by 2",
-        "days_until": 181,
+        "days_until": 180,
         "check_now": false
       },
       {
@@ -672,7 +673,7 @@
         "window_text": "around July 2027 (closing)",
         "expected_deadline_month": "2027-07",
         "pattern": "one earlier cycle",
-        "days_until": 214,
+        "days_until": 213,
         "check_now": false
       },
       {
@@ -692,7 +693,7 @@
         "window_text": "around August 2027 (closing)",
         "expected_deadline_month": "2027-08",
         "pattern": "one earlier cycle",
-        "days_until": 228,
+        "days_until": 227,
         "check_now": false
       },
       {
@@ -712,7 +713,7 @@
         "window_text": "around September 2027 (closing)",
         "expected_deadline_month": "2027-09",
         "pattern": "one earlier cycle",
-        "days_until": 252,
+        "days_until": 251,
         "check_now": false
       },
       {
@@ -732,7 +733,7 @@
         "window_text": "around September 2027 (closing)",
         "expected_deadline_month": "2027-09",
         "pattern": "one earlier cycle",
-        "days_until": 255,
+        "days_until": 254,
         "check_now": false
       },
       {
@@ -752,7 +753,7 @@
         "window_text": "around September 2027 (closing)",
         "expected_deadline_month": "2027-09",
         "pattern": "one earlier cycle",
-        "days_until": 274,
+        "days_until": 273,
         "check_now": false
       },
       {
@@ -772,7 +773,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "one earlier cycle",
-        "days_until": 280,
+        "days_until": 279,
         "check_now": false
       },
       {
@@ -792,7 +793,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "one earlier cycle",
-        "days_until": 281,
+        "days_until": 280,
         "check_now": false
       },
       {
@@ -813,7 +814,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "2 earlier cycles, same time of year",
-        "days_until": 286,
+        "days_until": 285,
         "check_now": false
       },
       {
@@ -833,7 +834,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "one earlier cycle",
-        "days_until": 288,
+        "days_until": 287,
         "check_now": false
       },
       {
@@ -853,7 +854,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "one earlier cycle",
-        "days_until": 294,
+        "days_until": 293,
         "check_now": false
       },
       {
@@ -873,7 +874,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "one earlier cycle",
-        "days_until": 300,
+        "days_until": 299,
         "check_now": false
       },
       {
@@ -893,7 +894,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "one earlier cycle",
-        "days_until": 301,
+        "days_until": 300,
         "check_now": false
       },
       {
@@ -913,7 +914,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "one earlier cycle",
-        "days_until": 305,
+        "days_until": 304,
         "check_now": false
       },
       {
@@ -933,7 +934,7 @@
         "window_text": "around October 2027 (closing)",
         "expected_deadline_month": "2027-10",
         "pattern": "one earlier cycle",
-        "days_until": 306,
+        "days_until": 305,
         "check_now": false
       },
       {
@@ -953,7 +954,7 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 307,
+        "days_until": 306,
         "check_now": false
       },
       {
@@ -973,7 +974,7 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 308,
+        "days_until": 307,
         "check_now": false
       },
       {
@@ -993,7 +994,7 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 311,
+        "days_until": 310,
         "check_now": false
       },
       {
@@ -1013,7 +1014,7 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 314,
+        "days_until": 313,
         "check_now": false
       },
       {
@@ -1033,7 +1034,7 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 314,
+        "days_until": 313,
         "check_now": false
       },
       {
@@ -1053,7 +1054,7 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 317,
+        "days_until": 316,
         "check_now": false
       },
       {
@@ -1073,7 +1074,7 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 321,
+        "days_until": 320,
         "check_now": false
       },
       {
@@ -1093,7 +1094,7 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 325,
+        "days_until": 324,
         "check_now": false
       },
       {
@@ -1113,7 +1114,7 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 329,
+        "days_until": 328,
         "check_now": false
       },
       {
@@ -1133,7 +1134,7 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 335,
+        "days_until": 334,
         "check_now": false
       },
       {
@@ -1154,7 +1155,7 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "2 earlier cycles, same time of year",
-        "days_until": 336,
+        "days_until": 335,
         "check_now": false
       },
       {
@@ -1174,7 +1175,7 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 336,
+        "days_until": 335,
         "check_now": false
       },
       {
@@ -1194,7 +1195,7 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 336,
+        "days_until": 335,
         "check_now": false
       },
       {
@@ -1214,7 +1215,7 @@
         "window_text": "around November 2027 (closing)",
         "expected_deadline_month": "2027-11",
         "pattern": "one earlier cycle",
-        "days_until": 336,
+        "days_until": 335,
         "check_now": false
       },
       {
@@ -1234,7 +1235,7 @@
         "window_text": "around December 2027 (closing)",
         "expected_deadline_month": "2027-12",
         "pattern": "one earlier cycle",
-        "days_until": 337,
+        "days_until": 336,
         "check_now": false
       },
       {
@@ -1254,7 +1255,7 @@
         "window_text": "around December 2027 (closing)",
         "expected_deadline_month": "2027-12",
         "pattern": "one earlier cycle",
-        "days_until": 337,
+        "days_until": 336,
         "check_now": false
       },
       {
@@ -1274,7 +1275,7 @@
         "window_text": "around December 2027 (closing)",
         "expected_deadline_month": "2027-12",
         "pattern": "one earlier cycle",
-        "days_until": 337,
+        "days_until": 336,
         "check_now": false
       },
       {
@@ -1294,7 +1295,7 @@
         "window_text": "around December 2027 (closing)",
         "expected_deadline_month": "2027-12",
         "pattern": "one earlier cycle",
-        "days_until": 339,
+        "days_until": 338,
         "check_now": false
       },
       {
@@ -1314,7 +1315,7 @@
         "window_text": "around December 2027 (closing)",
         "expected_deadline_month": "2027-12",
         "pattern": "one earlier cycle",
-        "days_until": 340,
+        "days_until": 339,
         "check_now": false
       },
       {
@@ -1334,7 +1335,7 @@
         "window_text": "around December 2027 (closing)",
         "expected_deadline_month": "2027-12",
         "pattern": "one earlier cycle",
-        "days_until": 343,
+        "days_until": 342,
         "check_now": false
       },
       {
@@ -1354,7 +1355,7 @@
         "window_text": "around December 2027 (closing)",
         "expected_deadline_month": "2027-12",
         "pattern": "one earlier cycle",
-        "days_until": 344,
+        "days_until": 343,
         "check_now": false
       },
       {
@@ -1374,7 +1375,7 @@
         "window_text": "around December 2027 (closing)",
         "expected_deadline_month": "2027-12",
         "pattern": "one earlier cycle",
-        "days_until": 344,
+        "days_until": 343,
         "check_now": false
       },
       {
@@ -1394,7 +1395,47 @@
         "window_text": "around December 2027 (closing)",
         "expected_deadline_month": "2027-12",
         "pattern": "one earlier cycle",
-        "days_until": 346,
+        "days_until": 345,
+        "check_now": false
+      },
+      {
+        "id": "auc-african-graduate-fellowship-2027",
+        "title": "American University in Cairo African Graduate Fellowship (Fall 2027)",
+        "organization": "The American University in Cairo (AUC)",
+        "state": "EXPECTED NEXT CYCLE",
+        "basis": "pattern",
+        "history": [
+          "2026-12-15"
+        ],
+        "eligibility_for_me": "POSSIBLY ELIGIBLE",
+        "funding_type": "Substantially Funded",
+        "organiser_text": "Recurring programme; previous cycle closed on 2026-12-15.",
+        "url": "https://aucegypt.edu/admissions/fellowships/listings/african-graduate",
+        "phase": "Expected again (estimate)",
+        "window_text": "around December 2027 (closing)",
+        "expected_deadline_month": "2027-12",
+        "pattern": "one earlier cycle",
+        "days_until": 350,
+        "check_now": false
+      },
+      {
+        "id": "noha-erasmus-mundus-humanitarian-action-2027",
+        "title": "NOHA Erasmus Mundus Joint Master in International Humanitarian Action (2027-2029)",
+        "organization": "NOHA Network on Humanitarian Action (university consortium)",
+        "state": "EXPECTED NEXT CYCLE",
+        "basis": "pattern",
+        "history": [
+          "2026-12-15"
+        ],
+        "eligibility_for_me": "POSSIBLY ELIGIBLE",
+        "funding_type": "Funding Unclear",
+        "organiser_text": "Recurring programme; previous cycle closed on 2026-12-15.",
+        "url": "https://www.nohanet.org/masters",
+        "phase": "Expected again (estimate)",
+        "window_text": "around December 2027 (closing)",
+        "expected_deadline_month": "2027-12",
+        "pattern": "one earlier cycle",
+        "days_until": 350,
         "check_now": false
       },
       {
@@ -1414,7 +1455,7 @@
         "window_text": "around December 2027 (closing)",
         "expected_deadline_month": "2027-12",
         "pattern": "one earlier cycle",
-        "days_until": 351,
+        "days_until": 350,
         "check_now": false
       },
       {
@@ -1477,11 +1518,6 @@
         "organiser_text": ""
       },
       {
-        "id": "auc-african-graduate-fellowship-2027",
-        "title": "American University in Cairo African Graduate Fellowship (Fall 2027)",
-        "organiser_text": ""
-      },
-      {
         "id": "chinese-government-scholarship-2027-2028",
         "title": "Chinese Government Scholarship 2027/2028 (CSC, study in China)",
         "organiser_text": ""
@@ -1505,11 +1541,6 @@
         "id": "nasser-fellowship-international-leadership",
         "title": "Nasser Fellowship for International Leadership",
         "organiser_text": "Next batch expected in 2027 if the yearly pattern holds; the 2026 batch closed its submissions by late March 2026."
-      },
-      {
-        "id": "noha-erasmus-mundus-humanitarian-action-2027",
-        "title": "NOHA Erasmus Mundus Joint Master in International Humanitarian Action (2027-2029)",
-        "organiser_text": ""
       },
       {
         "id": "orange-digital-center-drc",

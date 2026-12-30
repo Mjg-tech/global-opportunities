@@ -1514,17 +1514,17 @@
       "location_type": "International travel",
       "delivery_mode": "In-person",
       "program_dates": "Fall 2027 start; up to five semesters and one intervening summer session",
-      "application_deadline": "2026-12-15",
+      "application_deadline": "",
       "deadline_utc": "",
-      "deadline_text": "Graduate admission (graduate admissions page, re-read 19 November 2026): Spring 2027, October 1, 2026 (passed); Fall 2027, December 15, 2026 (Regular admission) and April 1, 2027 (Late admission). Fellowship applications, Fall 2027: Cycle 1 from 22 December to 17 January; Cycle 2 from 6 April to 6 May.",
+      "deadline_text": "Last cycle closed on 2026-12-15. Next cycle not announced yet.",
       "deadline_timezone": "Not stated (Cairo)",
       "opens_on": "",
       "open_now": false,
       "rolling": false,
       "recurring": true,
-      "expected_next_cycle": "",
-      "last_cycle_deadline": "",
-      "status": "DEADLINE PASSED",
+      "expected_next_cycle": "Recurring programme; previous cycle closed on 2026-12-15.",
+      "last_cycle_deadline": "2026-12-15",
+      "status": "UPCOMING",
       "funding_type": "Substantially Funded",
       "funding_details": [
         "Tuition for up to nine credits per semester",
@@ -1646,7 +1646,7 @@
       "action": "Choose an AUC programme (for example in business, economics or public policy), book a TOEFL/IELTS sitting, apply for admission by 15 December 2026 and submit the fellowship application between 22 December 2026 and 17 January 2027.",
       "last_verified": "2026-12-07",
       "date_discovered": "2026-10-12",
-      "notes": "2 November 2026 (rerun): the admissions page now labels 15 December 2026 'Regular admission' and 1 April 2027 'Late admission' (earlier text said early and regular). Fellowship terms re-read unchanged. 19 November 2026: fellowship listing, fellowship deadlines ('Last Updated : Nov 02, 2026') and graduate admissions pages re-read; eligibility, coverage, duties and all dates unchanged. The listing also says the fellowship is 'Open to all disciplines of graduate studies'. The old how-apply address now redirects to aucegypt.edu/admissions/graduate#howtoapply. The deadlines page shows an 'Extended Deadline' label in the Spring 2027 cycle (7 October - 8 November 2026), which does not concern Fall 2027.",
+      "notes": "2 November 2026 (rerun): the admissions page now labels 15 December 2026 'Regular admission' and 1 April 2027 'Late admission' (earlier text said early and regular). Fellowship terms re-read unchanged. 19 November 2026: fellowship listing, fellowship deadlines ('Last Updated : Nov 02, 2026') and graduate admissions pages re-read; eligibility, coverage, duties and all dates unchanged. The listing also says the fellowship is 'Open to all disciplines of graduate studies'. The old how-apply address now redirects to aucegypt.edu/admissions/graduate#howtoapply. The deadlines page shows an 'Extended Deadline' label in the Spring 2027 cycle (7 October - 8 November 2026), which does not concern Fall 2027. [auto 2026-12-30] Cycle closed. The details below describe the previous cycle and must be re-verified when the next call opens.",
       "match_keywords": [
         "american university in cairo",
         "auc african graduate fellowship",
@@ -9935,17 +9935,17 @@
       "location_type": "International travel",
       "delivery_mode": "In-person",
       "program_dates": "2027-2029 cohort (two years)",
-      "application_deadline": "2026-12-15",
-      "deadline_utc": "2026-12-15T23:59:00Z",
-      "deadline_text": "'1 October, 2026: Opening of the call for all applications to the programme for the 2027-2029 cohort.' '15 December 2026, 23.59pm GMT: Deadline for Erasmus Mundus scholarship applications'. '1 April, 2027: Central application deadline for all ordinary candidates.' '1 July, 2027: Application deadline for those without EU citizenship or valid EU residence permits.' Erasmus Mundus results 'by the end of March' 2027.",
+      "application_deadline": "",
+      "deadline_utc": "",
+      "deadline_text": "Last cycle closed on 2026-12-15. Next cycle not announced yet.",
       "deadline_timezone": "GMT",
-      "opens_on": "2026-10-01",
+      "opens_on": "",
       "open_now": false,
       "rolling": false,
       "recurring": true,
-      "expected_next_cycle": "",
-      "last_cycle_deadline": "",
-      "status": "DEADLINE PASSED",
+      "expected_next_cycle": "Recurring programme; previous cycle closed on 2026-12-15.",
+      "last_cycle_deadline": "2026-12-15",
+      "status": "UPCOMING",
       "funding_type": "Funding Unclear",
       "funding_details": [
         "Erasmus Mundus scholarship: '1.400€ per month x 24', which 'shall cover travel, visa, installation and subsistence costs'; 'The scholarship can only be awarded in full, and to full-time students.'",
@@ -9999,7 +9999,7 @@
       "source_url": "https://www.nohanet.org/masters",
       "source_type": "Official",
       "source_confidence": "HIGH",
-      "verification": "VERIFIED",
+      "verification": "PARTIALLY VERIFIED",
       "sources": [
         {
           "label": "NOHA Master's",
@@ -10052,7 +10052,7 @@
       "action": "If your bachelor's was not taught entirely in English, book an IELTS or TOEFL sitting with results before 15 December 2026. Apply on apply.nohanet.org by 23:59 GMT that day, and email NOHA to ask whether scholarship holders pay the EUR 4,000 semester participation costs.",
       "last_verified": "2026-12-07",
       "date_discovered": "2026-10-05",
-      "notes": "26 October 2026: the page is now consistent (2027-2029 cohort throughout; the '2026-2028' heading and the 'summer 2025' mention are gone). New on the page: call opened 1 October 2026; TOEFL iBT thresholds on the 0-5 scale; English-test exemption for BAs taught entirely in English; EM scholarship applicants must have graduated before the deadline. The page gives both '2025' and 'July 2026' for NOHA's latest Erasmus Mundus selection. 19 November 2026: nohanet.org/masters re-read in full. Dates unchanged (call opened 1 October 2026; Erasmus Mundus scholarship deadline '15 December 2026, 23.59pm GMT'; 1 April 2027 central deadline; 1 July 2027 for applicants without EU citizenship or residence; Erasmus Mundus results 'by the end of March'). Eligibility, English rules and the 4 + 8 + 4 scholarship split unchanged. Newly recorded from the same page: participation costs include an insurance scheme; at most 10% of scholarships per nationality; ineligible candidates are told at the beginning of January 2027 and may appeal within 7 days. The DRC's place in Region 9 is now cited from the Erasmus+ Programme Guide's eligible-countries page, which the NOHA page links to; the EPOG page still shows the same list.",
+      "notes": "26 October 2026: the page is now consistent (2027-2029 cohort throughout; the '2026-2028' heading and the 'summer 2025' mention are gone). New on the page: call opened 1 October 2026; TOEFL iBT thresholds on the 0-5 scale; English-test exemption for BAs taught entirely in English; EM scholarship applicants must have graduated before the deadline. The page gives both '2025' and 'July 2026' for NOHA's latest Erasmus Mundus selection. 19 November 2026: nohanet.org/masters re-read in full. Dates unchanged (call opened 1 October 2026; Erasmus Mundus scholarship deadline '15 December 2026, 23.59pm GMT'; 1 April 2027 central deadline; 1 July 2027 for applicants without EU citizenship or residence; Erasmus Mundus results 'by the end of March'). Eligibility, English rules and the 4 + 8 + 4 scholarship split unchanged. Newly recorded from the same page: participation costs include an insurance scheme; at most 10% of scholarships per nationality; ineligible candidates are told at the beginning of January 2027 and may appeal within 7 days. The DRC's place in Region 9 is now cited from the Erasmus+ Programme Guide's eligible-countries page, which the NOHA page links to; the EPOG page still shows the same list. [auto 2026-12-30] Cycle closed. The details below describe the previous cycle and must be re-verified when the next call opens.",
       "match_keywords": [
         "noha",
         "international humanitarian action"
@@ -15398,5 +15398,5 @@
       ]
     }
   ],
-  "status_computed_on": "2026-12-29"
+  "status_computed_on": "2026-12-30"
 }

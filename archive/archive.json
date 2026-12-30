@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "opportunities": [
     {
       "id": "mckinsey-forward-fall-2026",
@@ -5646,6 +5646,319 @@
       ],
       "archive_id": "east-africa-biodesign-fellowship-2027-2028@2026-12-13",
       "archived_on": "2026-12-28"
+    },
+    {
+      "id": "auc-african-graduate-fellowship-2027",
+      "title": "American University in Cairo African Graduate Fellowship (Fall 2027)",
+      "organization": "The American University in Cairo (AUC)",
+      "overview": "Annual graduate fellowship for non-Egyptian African nationals admitted to a full-time AUC master's or graduate diploma programme. It covers tuition (up to nine credits a semester), a stipend, fees, health insurance and housing, in exchange for 12 hours a week of academic work.",
+      "category": [
+        "Scholarship",
+        "Fellowship"
+      ],
+      "subcategory": [
+        "Master's scholarship",
+        "Graduate fellowship"
+      ],
+      "education_levels": [
+        "Master's",
+        "Graduate"
+      ],
+      "country": "Egypt",
+      "city": "New Cairo",
+      "region": "North Africa",
+      "continent": "Africa",
+      "location_type": "International travel",
+      "delivery_mode": "In-person",
+      "program_dates": "Fall 2027 start; up to five semesters and one intervening summer session",
+      "application_deadline": "2026-12-15",
+      "deadline_utc": "",
+      "deadline_text": "Graduate admission (graduate admissions page, re-read 19 November 2026): Spring 2027, October 1, 2026 (passed); Fall 2027, December 15, 2026 (Regular admission) and April 1, 2027 (Late admission). Fellowship applications, Fall 2027: Cycle 1 from 22 December to 17 January; Cycle 2 from 6 April to 6 May.",
+      "deadline_timezone": "Not stated (Cairo)",
+      "opens_on": "",
+      "open_now": false,
+      "rolling": false,
+      "recurring": true,
+      "expected_next_cycle": "",
+      "last_cycle_deadline": "",
+      "status": "DEADLINE PASSED",
+      "funding_type": "Substantially Funded",
+      "funding_details": [
+        "Tuition for up to nine credits per semester",
+        "A stipend",
+        "Student services and activities fees",
+        "Medical service and health insurance fees",
+        "A monthly housing allowance or University residence at the New Cairo campus",
+        "Possibly remedial English requirements",
+        "Travel is not mentioned"
+      ],
+      "coverage": {
+        "tuition": "Covered",
+        "stipend": "Covered",
+        "flight": "Not specified",
+        "accommodation": "Covered",
+        "meals": "Not specified",
+        "visa": "Not specified",
+        "insurance": "Covered",
+        "local_transport": "Not specified"
+      },
+      "travel_funded": false,
+      "flight_funded": false,
+      "accommodation_funded": true,
+      "meals_funded": false,
+      "visa_funded": false,
+      "insurance_funded": true,
+      "local_transport_funded": false,
+      "participation_fee": "Graduate application fee payable online (amount not stated on the page read)",
+      "stipend": "A stipend (amount not stated)",
+      "eligibility": [
+        "Non-Egyptian African national (dual nationals with a non-African nationality are not eligible)",
+        "Open to all disciplines of graduate studies",
+        "Admitted to an AUC graduate programme and meeting graduate admission requirements",
+        "TOEFL iBT or Academic IELTS score required for this fellowship even where other applicants are exempt (minimums: TOEFL 79 total and 21 writing; IELTS 6.5 total and 7 writing; some programmes higher)",
+        "Financial need",
+        "Continuing fellows must maintain a 3.2 GPA and full-time status"
+      ],
+      "nationality_requirements": [
+        "Non-Egyptian African nationals; African nationals with a dual non-African nationality are not eligible (no country list; the DRC is not named)"
+      ],
+      "age_requirement": "Unknown / Not specified",
+      "education_requirement": "Bachelor's degree meeting AUC graduate admission requirements",
+      "experience_requirement": "Unknown / Not specified",
+      "language_requirement": "TOEFL iBT 79 (writing 21) or IELTS Academic 6.5 (writing 7), higher for some programmes",
+      "other_requirements": [
+        "12 hours per week of related academic work",
+        "Teaching Assistantship training if assigned teaching duties"
+      ],
+      "documents_required": [
+        "Online graduate application and fee",
+        "Statement of purpose (about 500 words per programme)",
+        "CV",
+        "Two online recommendation letters",
+        "Official transcripts and proof of degree",
+        "English test results",
+        "Passport information pages",
+        "Photo"
+      ],
+      "application_process": [
+        "Apply to an AUC graduate programme online (early admission by 15 December 2026)",
+        "Submit the separate online fellowship application (Cycle 1: 22 December 2026 - 17 January 2027)",
+        "Questions: gradserv@aucegypt.edu"
+      ],
+      "official_application_url": "https://www.aucegypt.edu/admissions/graduate/how-apply",
+      "official_information_url": "https://aucegypt.edu/admissions/fellowships/listings/african-graduate",
+      "source_url": "https://aucegypt.edu/admissions/fellowships/listings/african-graduate",
+      "source_type": "Official",
+      "source_confidence": "HIGH",
+      "verification": "PARTIALLY VERIFIED",
+      "sources": [
+        {
+          "label": "AUC African Graduate Fellowships (eligibility, coverage)",
+          "url": "https://aucegypt.edu/admissions/fellowships/listings/african-graduate",
+          "type": "Official"
+        },
+        {
+          "label": "AUC fellowship deadlines",
+          "url": "https://www.aucegypt.edu/admissions/fellowships/deadlines",
+          "type": "Official"
+        },
+        {
+          "label": "AUC graduate How to Apply (admission deadlines, English minimums)",
+          "url": "https://www.aucegypt.edu/admissions/graduate/how-apply",
+          "type": "Official"
+        }
+      ],
+      "eligibility_for_me": "POSSIBLY ELIGIBLE",
+      "eligibility_reason": "DRC position: the fellowship is for 'Non-Egyptian African nationals' and gives no country list, so the DRC is not named. A bachelor's degree meets the level, but a TOEFL/IELTS score is mandatory for this fellowship and none is recorded; admission to a specific programme and financial need are also required.",
+      "potential_issues": [
+        "English test score is mandatory for this fellowship and none is recorded",
+        "Application fee payable (amount not checked)",
+        "The fellowship deadlines page does not name the African Graduate Fellowship; the dates shown are the general graduate-fellowship cycles (it also shows a Spring 2027 cycle from 7 October to 8 November 2026, but Spring 2027 admission closed on 1 October 2026)",
+        "The fellowship is awarded after admission, needs financial need, a 3.2 GPA to keep it, full-time study and 12 hours a week of assigned academic work",
+        "Travel to Egypt is not covered"
+      ],
+      "benefits": [
+        "Tuition, stipend, insurance and housing for up to five semesters",
+        "Teaching or research assistant experience"
+      ],
+      "relevance": {
+        "academic": "High",
+        "career": "High",
+        "travel": "High",
+        "networking": "Medium",
+        "funding": "High",
+        "accessibility": "Medium",
+        "profile_fit": "High"
+      },
+      "relevance_reason": "A substantially funded master's reserved for African nationals at a well-known university with business, economics and public policy programmes; the English test and the fee are the main barriers.",
+      "travel_value": "High",
+      "career_value": "High",
+      "academic_value": "High",
+      "networking_value": "Medium",
+      "visa": {
+        "required": "Yes",
+        "support": "Unknown / Not specified"
+      },
+      "upfront_cost_risk": "Application fee and English test fee",
+      "action": "Choose an AUC programme (for example in business, economics or public policy), book a TOEFL/IELTS sitting, apply for admission by 15 December 2026 and submit the fellowship application between 22 December 2026 and 17 January 2027.",
+      "last_verified": "2026-12-07",
+      "date_discovered": "2026-10-12",
+      "notes": "2 November 2026 (rerun): the admissions page now labels 15 December 2026 'Regular admission' and 1 April 2027 'Late admission' (earlier text said early and regular). Fellowship terms re-read unchanged. 19 November 2026: fellowship listing, fellowship deadlines ('Last Updated : Nov 02, 2026') and graduate admissions pages re-read; eligibility, coverage, duties and all dates unchanged. The listing also says the fellowship is 'Open to all disciplines of graduate studies'. The old how-apply address now redirects to aucegypt.edu/admissions/graduate#howtoapply. The deadlines page shows an 'Extended Deadline' label in the Spring 2027 cycle (7 October - 8 November 2026), which does not concern Fall 2027.",
+      "match_keywords": [
+        "american university in cairo",
+        "auc african graduate fellowship",
+        "african graduate fellowship",
+        "auc fellowship"
+      ],
+      "archive_id": "auc-african-graduate-fellowship-2027@2026-12-15",
+      "archived_on": "2026-12-30"
+    },
+    {
+      "id": "noha-erasmus-mundus-humanitarian-action-2027",
+      "title": "NOHA Erasmus Mundus Joint Master in International Humanitarian Action (2027-2029)",
+      "organization": "NOHA Network on Humanitarian Action (university consortium)",
+      "overview": "Two-year joint master's in humanitarian action across European partner universities, with Erasmus Mundus scholarships of EUR 1,400 a month for the 2027-2029 cohort.",
+      "category": [
+        "Scholarship"
+      ],
+      "subcategory": [
+        "Erasmus Mundus",
+        "Master's degree"
+      ],
+      "education_levels": [
+        "Master's"
+      ],
+      "country": "Multiple European countries",
+      "city": "",
+      "region": "Europe",
+      "continent": "Europe",
+      "location_type": "International travel",
+      "delivery_mode": "In-person",
+      "program_dates": "2027-2029 cohort (two years)",
+      "application_deadline": "2026-12-15",
+      "deadline_utc": "2026-12-15T23:59:00Z",
+      "deadline_text": "'1 October, 2026: Opening of the call for all applications to the programme for the 2027-2029 cohort.' '15 December 2026, 23.59pm GMT: Deadline for Erasmus Mundus scholarship applications'. '1 April, 2027: Central application deadline for all ordinary candidates.' '1 July, 2027: Application deadline for those without EU citizenship or valid EU residence permits.' Erasmus Mundus results 'by the end of March' 2027.",
+      "deadline_timezone": "GMT",
+      "opens_on": "2026-10-01",
+      "open_now": false,
+      "rolling": false,
+      "recurring": true,
+      "expected_next_cycle": "",
+      "last_cycle_deadline": "",
+      "status": "DEADLINE PASSED",
+      "funding_type": "Funding Unclear",
+      "funding_details": [
+        "Erasmus Mundus scholarship: '1.400€ per month x 24', which 'shall cover travel, visa, installation and subsistence costs'; 'The scholarship can only be awarded in full, and to full-time students.'",
+        "For the 2027-2029 intake: '4 scholarships from candidates from Programme Countries', '8 scholarships are targeted to students from Partner Countries' and '4 scholarships from candidates from concrete Targeted Regions' (Regions 1, 3, 5, 7, 8, 9, 10 and 11); 'no more than 10% of the total number of scholarships can be awarded to students from the same nationality'",
+        "Region 9 (Sub-Saharan Africa) includes 'Congo - Democratic Republic of the' in the Erasmus+ Programme Guide's list of eligible countries, which the NOHA page links to (the EPOG-JM scholarships page reproduces the same list)",
+        "Participation costs '4.000€ per semester (4 semester)', defined as tuition, library, laboratory and other mandatory costs; they 'include an insurance scheme for the duration of the studies' and do not cover accommodation, subsistence, travel or travel documents; whether scholarship holders are exempt is not stated on the page read",
+        "'In 2025, the NOHA master was once again selected as an Erasmus Mundus programme'; the FAQ says 'In July 2026, the NOHA Master was once again selected as an Erasmus Mundus programme and will continue to offer Erasmus Mundus scholarships for 4 editions.'"
+      ],
+      "coverage": {
+        "tuition": "Not specified",
+        "stipend": "Covered",
+        "flight": "Partially covered",
+        "accommodation": "Partially covered",
+        "meals": "Partially covered",
+        "visa": "Partially covered",
+        "insurance": "Not specified",
+        "local_transport": "Not specified"
+      },
+      "travel_funded": true,
+      "flight_funded": false,
+      "accommodation_funded": false,
+      "meals_funded": false,
+      "visa_funded": false,
+      "insurance_funded": false,
+      "local_transport_funded": false,
+      "participation_fee": "Participation costs EUR 4,000 per semester (waiver for scholarship holders not stated); application fee not mentioned",
+      "stipend": "EUR 1,400 per month for 24 months",
+      "eligibility": [
+        "Bachelor's of at least 180 ECTS 'in a discipline of relevance to humanitarian action (medical sciences, foods sciences, economics and management, ...)'",
+        "'Only candidates who have graduated before the application deadline are eligible to apply for an EM scholarship.'",
+        "English at C1: IELTS 'minimum overall score 6.5, with no component under 6.0', or TOEFL iBT 'minimum overall score of 5, minimum 5 in the writing section and no other component under 4.5 (scale 0-5)', or Cambridge CAE/CPE; native speakers and applicants whose entire BA was taught in English (shown on the diploma, transcripts or an official letter) are exempt",
+        "Erasmus Mundus applicants 'HAVE TO submit a full documentation as specified in the requirements before the announced deadline' (the late-test-score option applies only to other applicants)",
+        "Proof of residence issued within 12 months before the deadline ('National IDs, passports and utility bills are not acceptable')"
+      ],
+      "nationality_requirements": [
+        "No nationality restriction stated; Erasmus Mundus scholarships are split between Programme Countries (4), Partner Countries (8) and Targeted Regions 1, 3, 5, 7, 8, 9, 10 and 11 (4); the DRC is listed in Region 9 Sub-Saharan Africa of the Erasmus+ Programme Guide"
+      ],
+      "age_requirement": "Unknown / Not specified",
+      "education_requirement": "Bachelor's (180 ECTS) in a relevant discipline, including economics and management",
+      "experience_requirement": "Unknown / Not specified",
+      "language_requirement": "C1 English (IELTS 6.5 with no band under 6.0, TOEFL iBT 5 on the 0-5 scale with writing 5 and no band under 4.5, or Cambridge CAE/CPE), in the file by 15 December 2026; exempt if the whole BA was taught in English",
+      "other_requirements": [],
+      "documents_required": [],
+      "application_process": [
+        "Apply on apply.nohanet.org with complete documentation, including the English test, by 15 December 2026, 23:59 GMT (Erasmus Mundus scholarship applicants)",
+        "Documents: passport copy, diploma and transcripts, CV, two references dated within two years, proof of residence issued within 12 months of the deadline",
+        "Selected candidates notified in March"
+      ],
+      "official_application_url": "http://apply.nohanet.org",
+      "official_information_url": "https://www.nohanet.org/masters",
+      "source_url": "https://www.nohanet.org/masters",
+      "source_type": "Official",
+      "source_confidence": "HIGH",
+      "verification": "VERIFIED",
+      "sources": [
+        {
+          "label": "NOHA Master's",
+          "url": "https://www.nohanet.org/masters",
+          "type": "Official"
+        },
+        {
+          "label": "EPOG-JM scholarships page (Erasmus Mundus Region 9 country list)",
+          "url": "https://www.epog.eu/admission-and-scholarships/scholarships/",
+          "type": "Institutional"
+        },
+        {
+          "label": "Erasmus+ Programme Guide: eligible countries (Region 9 Sub-Saharan Africa lists the DRC)",
+          "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-a/eligible-countries",
+          "type": "Institutional"
+        }
+      ],
+      "eligibility_for_me": "POSSIBLY ELIGIBLE",
+      "eligibility_reason": "A business administration bachelor's falls under 'economics and management', and DRC nationals fall in Targeted Region 9, which has dedicated scholarships. No English test is recorded, and the profile does not say whether the bachelor's was taught entirely in English (which would exempt the applicant); otherwise C1 proof must be in the file by 15 December 2026, 23:59 GMT.",
+      "potential_issues": [
+        "English test result must be in the file by 15 December 2026, 23:59 GMT, unless the bachelor's was taught entirely in English",
+        "Whether the EUR 4,000 per semester participation cost is waived for scholarship holders is not stated",
+        "The page gives two different years (2025 and July 2026) for the latest Erasmus Mundus selection",
+        "Very competitive: 16 Erasmus Mundus scholarships for the 2027-2029 intake, at most 10% per nationality; the page says successful candidates 'generally display exceptional academic performance alongside prior experience in the field of Humanitarian Action'"
+      ],
+      "benefits": [
+        "EUR 1,400 monthly for 24 months",
+        "Study in several European countries",
+        "Direct fit with humanitarian logistics and coordination"
+      ],
+      "relevance": {
+        "academic": "High",
+        "career": "Very High",
+        "travel": "Very High",
+        "networking": "High",
+        "funding": "High",
+        "accessibility": "Medium",
+        "profile_fit": "High"
+      },
+      "relevance_reason": "Humanitarian programme coordination matches the vaccination-campaign and logistics experience; the English test deadline is the binding constraint.",
+      "travel_value": "Very High",
+      "career_value": "Very High",
+      "academic_value": "High",
+      "networking_value": "High",
+      "visa": {
+        "required": "Yes (Schengen student visas)",
+        "support": "Scholarship 'shall cover travel, visa, installation and subsistence costs'"
+      },
+      "upfront_cost_risk": "Medium",
+      "action": "If your bachelor's was not taught entirely in English, book an IELTS or TOEFL sitting with results before 15 December 2026. Apply on apply.nohanet.org by 23:59 GMT that day, and email NOHA to ask whether scholarship holders pay the EUR 4,000 semester participation costs.",
+      "last_verified": "2026-12-07",
+      "date_discovered": "2026-10-05",
+      "notes": "26 October 2026: the page is now consistent (2027-2029 cohort throughout; the '2026-2028' heading and the 'summer 2025' mention are gone). New on the page: call opened 1 October 2026; TOEFL iBT thresholds on the 0-5 scale; English-test exemption for BAs taught entirely in English; EM scholarship applicants must have graduated before the deadline. The page gives both '2025' and 'July 2026' for NOHA's latest Erasmus Mundus selection. 19 November 2026: nohanet.org/masters re-read in full. Dates unchanged (call opened 1 October 2026; Erasmus Mundus scholarship deadline '15 December 2026, 23.59pm GMT'; 1 April 2027 central deadline; 1 July 2027 for applicants without EU citizenship or residence; Erasmus Mundus results 'by the end of March'). Eligibility, English rules and the 4 + 8 + 4 scholarship split unchanged. Newly recorded from the same page: participation costs include an insurance scheme; at most 10% of scholarships per nationality; ineligible candidates are told at the beginning of January 2027 and may appeal within 7 days. The DRC's place in Region 9 is now cited from the Erasmus+ Programme Guide's eligible-countries page, which the NOHA page links to; the EPOG page still shows the same list.",
+      "match_keywords": [
+        "noha",
+        "international humanitarian action"
+      ],
+      "archive_id": "noha-erasmus-mundus-humanitarian-action-2027@2026-12-15",
+      "archived_on": "2026-12-30"
     }
   ]
 }

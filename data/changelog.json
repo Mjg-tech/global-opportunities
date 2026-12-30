@@ -2,6 +2,22 @@
   "schema_version": 1,
   "entries": [
     {
+      "date": "2026-12-30",
+      "id": "auc-african-graduate-fellowship-2027",
+      "title": "American University in Cairo African Graduate Fellowship (Fall 2027)",
+      "field": "(cycle closed)",
+      "old": "2026-12-15",
+      "new": "rolled to next cycle"
+    },
+    {
+      "date": "2026-12-30",
+      "id": "noha-erasmus-mundus-humanitarian-action-2027",
+      "title": "NOHA Erasmus Mundus Joint Master in International Humanitarian Action (2027-2029)",
+      "field": "(cycle closed)",
+      "old": "2026-12-15",
+      "new": "rolled to next cycle"
+    },
+    {
       "date": "2026-12-28",
       "id": "east-africa-biodesign-fellowship-2027-2028",
       "title": "East Africa Biodesign Fellowship 2027-2028",
@@ -4114,22 +4130,6 @@
       "field": "evidence:funding:participation_fee",
       "old": null,
       "new": "Paid directly by organiser"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "european-forum-alpbach-scholarships",
-      "title": "European Forum Alpbach scholarship programme",
-      "field": "evidence:funding:accommodation",
-      "old": null,
-      "new": "Paid directly by organiser"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "european-forum-alpbach-scholarships",
-      "title": "European Forum Alpbach scholarship programme",
-      "field": "evidence:funding:airfare",
-      "old": null,
-      "new": "Not covered"
     }
   ]
 }

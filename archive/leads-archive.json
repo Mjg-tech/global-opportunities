@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "leads": [
     {
       "id": "937c76f80105",
@@ -4399,6 +4399,40 @@
       "flags": [],
       "last_seen": "2026-11-13",
       "archived_on": "2026-12-29",
+      "archive_reason": "not reviewed within 45 days",
+      "status_before_archive": "NEW"
+    },
+    {
+      "id": "42a4ca291da4",
+      "title": "Summer Programs in Europe in 2027 (Fully Funded)",
+      "url": "https://opportunitiescorners.com/summer-programs-in-europe-in-2027/",
+      "source": "Opportunities Corners",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-11-14",
+      "first_seen": "2026-11-14",
+      "status": "ARCHIVED",
+      "score": 60,
+      "flags": [],
+      "last_seen": "2026-11-23",
+      "archived_on": "2026-12-30",
+      "archive_reason": "not reviewed within 45 days",
+      "status_before_archive": "NEW"
+    },
+    {
+      "id": "1075b7978eeb",
+      "title": "OD Impact Challenge 2026 for Young Changemakers (Win cash prizes & more)",
+      "url": "https://opportunitydesk.org/2026/11/13/od-impact-challenge-2026/",
+      "source": "Opportunity Desk",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-11-13",
+      "first_seen": "2026-11-14",
+      "status": "ARCHIVED",
+      "score": 45,
+      "flags": [],
+      "last_seen": "2026-11-14",
+      "archived_on": "2026-12-30",
       "archive_reason": "not reviewed within 45 days",
       "status_before_archive": "NEW"
     }
