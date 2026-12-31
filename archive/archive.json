@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "opportunities": [
     {
       "id": "mckinsey-forward-fall-2026",
@@ -5959,6 +5959,144 @@
       ],
       "archive_id": "noha-erasmus-mundus-humanitarian-action-2027@2026-12-15",
       "archived_on": "2026-12-30"
+    },
+    {
+      "id": "french-african-foundation-young-leaders",
+      "title": "French-African Foundation Young Leaders programme",
+      "organization": "French-African Foundation",
+      "overview": "Annual French-African Foundation programme for young leaders from Africa and France: two weeks of meetings, training and exchanges with public and private decision-makers, one week in France and one in an African country. Applicants must be 28 to 40 with at least five years of professional experience. Applications for the 2027 edition close on 16 December 2026 at 15:00 GMT.",
+      "category": [
+        "Leadership",
+        "Fellowship"
+      ],
+      "subcategory": [
+        "Young leaders",
+        "France-Africa"
+      ],
+      "education_levels": [
+        "Professional"
+      ],
+      "country": "Multiple countries (France and Africa)",
+      "city": "Unknown / Not specified",
+      "region": "Unknown / Not specified",
+      "continent": "Unknown / Not specified",
+      "location_type": "International travel",
+      "delivery_mode": "In-person",
+      "program_dates": "Two weeks: one in France and one in an African country (dates and host country of the 2027 edition not stated)",
+      "application_deadline": "2026-12-16",
+      "deadline_utc": "2026-12-16T15:00:00Z",
+      "deadline_text": "Young Leaders page: 'Édition 2027 du programme Young Leaders' / 'Candidatez avant le 16 décembre 2026 à 15H GMT' (English version: '2027 edition of the Young Leaders program' / 'Apply before December 16, 2026 at 3:00 PM GMT').",
+      "deadline_timezone": "GMT",
+      "opens_on": "",
+      "open_now": true,
+      "rolling": false,
+      "recurring": true,
+      "expected_next_cycle": "",
+      "last_cycle_deadline": "",
+      "status": "DEADLINE PASSED",
+      "funding_type": "Funding Unclear",
+      "funding_details": [
+        "Not stated on the page read."
+      ],
+      "coverage": {
+        "tuition": "Not specified",
+        "stipend": "Not specified",
+        "flight": "Not specified",
+        "accommodation": "Not specified",
+        "meals": "Not specified",
+        "visa": "Not specified",
+        "insurance": "Not specified",
+        "local_transport": "Not specified"
+      },
+      "travel_funded": false,
+      "flight_funded": false,
+      "accommodation_funded": false,
+      "meals_funded": false,
+      "visa_funded": false,
+      "insurance_funded": false,
+      "local_transport_funded": false,
+      "participation_fee": "Unknown / Not specified",
+      "stipend": "Unknown / Not specified",
+      "eligibility": [
+        "Âge : avoir entre 28 et 40 ans (aged 28 to 40)",
+        "Langue : parler couramment anglais (fluent in English)",
+        "Expérience professionnelle : justifier d'au moins 5 années d'expérience professionnelle avec des compétences en leadership et un impact démontrables (at least five years of professional experience with demonstrable leadership skills and impact)",
+        "Vision : a clear wish to build bridges between African countries and France",
+        "Nationality of a country of the African continent, or French nationality",
+        "Selection by an independent high-level jury, renewed each year, on excellence, commitment and potential"
+      ],
+      "nationality_requirements": [
+        "Any African country, or France"
+      ],
+      "age_requirement": "28 to 40",
+      "education_requirement": "Unknown / Not specified",
+      "experience_requirement": "At least five years of professional experience with demonstrable leadership skills and impact",
+      "language_requirement": "Fluent English ('Parler couramment anglais' / 'Be fluent in English'); French is no longer mentioned among the criteria",
+      "other_requirements": [],
+      "documents_required": [],
+      "application_process": [
+        "Apply online through the 'Candidatez' link on the Young Leaders page (an online form hosted on Typeform) before 16 December 2026, 15:00 GMT",
+        "Applications are assessed by an independent high-level jury, renewed each year"
+      ],
+      "official_application_url": "https://french-african.org/young-leaders/",
+      "official_information_url": "https://french-african.org/young-leaders/",
+      "source_url": "https://french-african.org/young-leaders/",
+      "source_type": "Official",
+      "source_confidence": "HIGH",
+      "verification": "PARTIALLY VERIFIED",
+      "sources": [
+        {
+          "label": "Young Leaders programme",
+          "url": "https://french-african.org/young-leaders/",
+          "type": "Official"
+        },
+        {
+          "label": "Young Leaders programme (English version)",
+          "url": "https://french-african.org/en/young-leaders/",
+          "type": "Official"
+        }
+      ],
+      "eligibility_for_me": "NOT ELIGIBLE",
+      "eligibility_reason": "The programme requires at least five years of professional experience with demonstrable leadership and impact, and an age of 28 to 40; the profile records under one year of internships and field assignments. Nationality is open to any country of the African continent or France, with no country list, so the DRC is not excluded.",
+      "potential_issues": [
+        "Five years of professional experience required",
+        "Minimum age of 28; alumni average age 34",
+        "Over 8,000 applications in one month in 2025",
+        "Funding and costs are not stated on the page",
+        "The application form is hosted on Typeform (linked from the Foundation's page)"
+      ],
+      "benefits": [
+        "High-level network between Africa and France"
+      ],
+      "relevance": {
+        "academic": "Low",
+        "career": "High",
+        "travel": "High",
+        "networking": "Very High",
+        "funding": "Medium",
+        "accessibility": "Low",
+        "profile_fit": "Low"
+      },
+      "relevance_reason": "A strong francophone network, but aimed at people several years into their career.",
+      "travel_value": "High",
+      "career_value": "High",
+      "academic_value": "Low",
+      "networking_value": "Very High",
+      "visa": {
+        "required": "Unknown / Not specified",
+        "support": "Unknown / Not specified"
+      },
+      "upfront_cost_risk": "Unknown / Not specified",
+      "action": "Not eligible now: the 2027 call (deadline 16 December 2026, 15:00 GMT) requires at least five years of professional experience and an age of 28 to 40. Revisit in a later edition once you have five years of experience.",
+      "last_verified": "2026-12-07",
+      "date_discovered": "2026-10-02",
+      "notes": "9 November 2026: Young Leaders page re-read. It lists criteria the record lacked (five years of professional experience, bilingual English) and shows 'EDITION 2025 - Candidatures clôturées !'. Label changed from POSSIBLY ELIGIBLE to NOT ELIGIBLE. 19 November 2026 (source_changed flag and 'seen again' in Opportunity Desk and Opportunities for Africans feeds): the French and English Young Leaders pages now announce the 2027 edition: 'Candidatez avant le 16 décembre 2026 à 15H GMT' / 'Apply before December 16, 2026 at 3:00 PM GMT'. The apply link goes to a Typeform form (form.typeform.com/to/IG4sh2v4; not opened). Criteria re-read: age 28-40, five years of professional experience, building bridges, African or French nationality unchanged; the language line is now only 'Parler couramment anglais' (French no longer listed as an asset). The page gives no 2027 dates or host country and says nothing about funding; one feed title calls the programme 'Fully Funded to France', which the organiser's pages do not state, so the funding label stays Funding Unclear. The 2025 edition drew 'plus de 8 000 candidatures en un mois'.",
+      "match_keywords": [
+        "french-african foundation",
+        "french african foundation"
+      ],
+      "archive_id": "french-african-foundation-young-leaders@2026-12-16",
+      "archived_on": "2026-12-31"
     }
   ]
 }

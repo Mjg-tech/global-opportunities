@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "entries": [
     {
       "id": "724c7aa70a44",
@@ -5158,6 +5158,123 @@
       "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/commerce/le-cabinet-tchad-consulting-center-tcc-recrute-2-commerciaux-de-zone-pour-le-compte-dune-entreprise-cliente-basee-a-ndjamena-au-tchad/",
       "reason": "not_opportunity",
       "detail": "recrut"
+    },
+    {
+      "id": "724f3a5fecc2",
+      "date": "2026-12-31",
+      "source": "African Union announcements",
+      "title": "40th AU Summit",
+      "url": "https://au.int/en/trending/40th-au-summit",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "53ca7009ad6e",
+      "date": "2026-12-31",
+      "source": "African Union announcements",
+      "title": "50th Ordinary Session of the Executive Council",
+      "url": "https://au.int/en/newsevents/20260127/50th-ordinary-session-executive-council",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "032be1ce9a9e",
+      "date": "2026-12-31",
+      "source": "African Union announcements",
+      "title": "40th Ordinary Session of the Assembly",
+      "url": "https://au.int/en/newsevents/20260130/40th-ordinary-session-assembly",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "5fba4829fe33",
+      "date": "2026-12-31",
+      "source": "Opportunity Desk",
+      "title": "How to Plan for a New Year: Making 2027 a Year of Intentional Growth",
+      "url": "https://opportunitydesk.org/2026/12/31/how-to-plan-for-a-new-year-making-2027-a-year-of-intentional-growth/",
+      "reason": "not_opportunity",
+      "detail": "How to"
+    },
+    {
+      "id": "d9273261b3d5",
+      "date": "2026-12-31",
+      "source": "Opportunities for Africans",
+      "title": "The Centre for Journalism Innovation and Development (CJID)/DUBAWA Practical AI for Ghanaian Media Professionals.",
+      "url": "https://www.opportunitiesforafricans.com/the-centre-for-journalism-innovation-and-development-cjid-dubawa-practical-ai-for-ghanaian-media-professionals/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "58373f3e81a4",
+      "date": "2026-12-31",
+      "source": "Opportunities for Youth",
+      "title": "Hungary Government Scholarships for Ghanaian Students 2027/2028: Fully Detailed Application Guide for Undergraduate, Master’s and PhD Studies",
+      "url": "https://opportunitiesforyouth.org/2026/12/31/hungary-government-scholarships-for-ghanaian-students-2027-2028-fully-detailed-application-guide-for-undergraduate-masters-and-phd-studies/",
+      "reason": "not_opportunity",
+      "detail": "Guide"
+    },
+    {
+      "id": "3aa1a8f5f679",
+      "date": "2026-12-31",
+      "source": "Opportunities for Youth",
+      "title": "Asian Development Bank (ADB) Gender Specialist Job 2027 in the Philippines: Apply for a Senior International Development Career in Gender Equality and Women’s Empowerment",
+      "url": "https://opportunitiesforyouth.org/2026/12/31/asian-development-bank-adb-gender-specialist-job-2027-in-the-philippines-apply-for-a-senior-international-development-career-in-gender-equality-and-womens-empowerment/",
+      "reason": "not_opportunity",
+      "detail": "Job"
+    },
+    {
+      "id": "8b0ec214595e",
+      "date": "2026-12-31",
+      "source": "Opportunites du Monde",
+      "title": "ACORD Tchad lance un avis d’appel d’offres pour les travaux de construction d’une pharmacie vétérinaire à Méléa, dans la province du Kanem",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/appel-doffres/construction/acord-tchad-lance-un-avis-dappel-doffres-pour-les-travaux-de-construction-dune-pharmacie-veterinaire-a-melea-dans-la-province-du-kanem/",
+      "reason": "not_opportunity",
+      "detail": "avis d’appel"
+    },
+    {
+      "id": "915b1863fad3",
+      "date": "2026-12-31",
+      "source": "Opportunites du Monde",
+      "title": "Le Cabinet CALSO recrute, pour le compte de l’ONG AKADES, un Stagiaire Responsable des Programmes et Projets (H/F) à N’Djamena, au Tchad",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/stages/developpement-international/le-cabinet-calso-recrute-pour-le-compte-de-long-akades-un-stagiaire-responsable-des-programmes-et-projets-h-f-a-ndjamena-au-tchad/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "0e46caf05729",
+      "date": "2026-12-31",
+      "source": "Opportunites du Monde",
+      "title": "Le Cabinet CALSO recrute, pour le compte de l’ONG AKADES, un Stagiaire Responsable Administratif et Financier (H/F) à N’Djamena, au Tchad",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/administration/le-cabinet-calso-recrute-pour-le-compte-de-long-akades-un-stagiaire-responsable-administratif-et-financier-h-f-a-ndjamena-au-tchad/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "4b827251650b",
+      "date": "2026-12-31",
+      "source": "Opportunites du Monde",
+      "title": "ACORD Tchad lance un appel d’offres pour l’aménagement de (2) périmètres maraîchers à Méléa 1 et Méléa 2, dans la province du Kanem",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/appel-doffres/construction/acord-tchad-lance-un-appel-doffres-pour-lamenagement-de-2-perimetres-maraichers-a-melea-1-et-melea-2-dans-la-province-du-kanem/",
+      "reason": "not_opportunity",
+      "detail": "appel d’offres"
+    },
+    {
+      "id": "65ade7fa7c53",
+      "date": "2026-12-31",
+      "source": "Opportunites du Monde",
+      "title": "Noé Tchad lance un avis d’appel d’offres pour l’acquisition de 4 véhicules Pick-up tout-terrain 4×4",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/appel-doffres/achat-transport/noe-tchad-lance-un-avis-dappel-doffres-pour-lacquisition-de-4-vehicules-pick-up-tout-terrain-4x4/",
+      "reason": "not_opportunity",
+      "detail": "avis d’appel"
+    },
+    {
+      "id": "7142dcfa11a3",
+      "date": "2026-12-31",
+      "source": "East African Community - Press releases feed",
+      "title": "NOTICE OF INQUIRY INTO MERGER INVOLVING PROPOSED TRANSACTION BETWEEN ATELIER EXPRESSIONS PTE LTD LIMITED AND BODAPLUS LIMITED",
+      "url": "https://www.eac.int/press-releases/157-trade/3719-notice-of-inquiry-into-merger-involving-proposed-transaction-between-atelier-expressions-pte-ltd-limited-and-bodaplus-limited",
+      "reason": "no_opportunity_word",
+      "detail": ""
     }
   ]
 }

@@ -2,6 +2,14 @@
   "schema_version": 1,
   "entries": [
     {
+      "date": "2026-12-31",
+      "id": "french-african-foundation-young-leaders",
+      "title": "French-African Foundation Young Leaders programme",
+      "field": "(cycle closed)",
+      "old": "2026-12-16",
+      "new": "rolled to next cycle"
+    },
+    {
       "date": "2026-12-30",
       "id": "auc-african-graduate-fellowship-2027",
       "title": "American University in Cairo African Graduate Fellowship (Fall 2027)",
@@ -4122,14 +4130,6 @@
       "field": "evidence:other",
       "old": null,
       "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "european-forum-alpbach-scholarships",
-      "title": "European Forum Alpbach scholarship programme",
-      "field": "evidence:funding:participation_fee",
-      "old": null,
-      "new": "Paid directly by organiser"
     }
   ]
 }
