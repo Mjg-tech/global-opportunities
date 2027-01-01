@@ -2,6 +2,14 @@
   "schema_version": 1,
   "entries": [
     {
+      "date": "2027-01-01",
+      "id": "mozilla-foundation-fellowship-2027-2028",
+      "title": "Mozilla Foundation Fellowship 2027-2028",
+      "field": "(cycle closed)",
+      "old": "2026-12-17",
+      "new": "rolled to next cycle"
+    },
+    {
       "date": "2026-12-31",
       "id": "french-african-foundation-young-leaders",
       "title": "French-African Foundation Young Leaders programme",
@@ -4120,14 +4128,6 @@
       "id": "european-forum-alpbach-scholarships",
       "title": "European Forum Alpbach scholarship programme",
       "field": "evidence:language_certificate",
-      "old": null,
-      "new": "UNKNOWN"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "european-forum-alpbach-scholarships",
-      "title": "European Forum Alpbach scholarship programme",
-      "field": "evidence:other",
       "old": null,
       "new": "UNKNOWN"
     }

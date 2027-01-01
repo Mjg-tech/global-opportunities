@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "entries": [
     {
       "id": "724c7aa70a44",
@@ -5275,6 +5275,51 @@
       "url": "https://www.eac.int/press-releases/157-trade/3719-notice-of-inquiry-into-merger-involving-proposed-transaction-between-atelier-expressions-pte-ltd-limited-and-bodaplus-limited",
       "reason": "no_opportunity_word",
       "detail": ""
+    },
+    {
+      "id": "e24e70b8e913",
+      "date": "2027-01-01",
+      "source": "Opportunity Desk",
+      "title": "One Family Foundation Regional Engagement Fellow – Europe 2027",
+      "url": "https://opportunitydesk.org/2027/01/01/one-family-foundation-regional-engagement-fellow-europe-2027/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "36bb94114bb2",
+      "date": "2027-01-01",
+      "source": "Opportunity Desk",
+      "title": "National Geographic Society & The Nature Conservancy Marine and Community Conservation Externship 2027",
+      "url": "https://opportunitydesk.org/2027/01/01/marine-and-community-conservation-externship-2027/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "434701638162",
+      "date": "2027-01-01",
+      "source": "Opportunity Desk",
+      "title": "NSF Research Experiences for Undergraduates (REU) at the Smithsonian Conservation Biology Institute 2027",
+      "url": "https://opportunitydesk.org/2027/01/01/nsf-research-experiences-for-undergraduates-2027/",
+      "reason": "no_opportunity_word",
+      "detail": ""
+    },
+    {
+      "id": "b1f97a3a897f",
+      "date": "2027-01-01",
+      "source": "Opportunity Desk",
+      "title": "20 Hot Job Opportunities Across Various Sectors Currently Open – December 31, 2026",
+      "url": "https://opportunitydesk.org/2026/12/31/20-hot-job-opportunities-across-various-sectors-currently-open-december-31-2026/",
+      "reason": "not_opportunity",
+      "detail": "Job"
+    },
+    {
+      "id": "dbbc50944c99",
+      "date": "2027-01-01",
+      "source": "Opportunities for Youth",
+      "title": "Expertise France RTIA Foundational Learning and Numeracy Thematic Expert 2027: Apply for a 12-Month International Education Consultancy Contract Supporting Teacher Development Across Africa",
+      "url": "https://opportunitiesforyouth.org/2026/12/31/expertise-france-rtia-foundational-learning-and-numeracy-thematic-expert-2027-apply-for-a-12-month-international-education-consultancy-contract-supporting-teacher-development-across-africa/",
+      "reason": "not_opportunity",
+      "detail": "Consultan"
     }
   ]
 }

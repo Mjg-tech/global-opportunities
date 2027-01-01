@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "leads": [
     {
       "id": "fdd9afdcc7e3",
@@ -11,7 +11,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-30",
+      "last_seen": "2027-01-01",
       "status": "NOT CURRENTLY OPEN",
       "score": 85,
       "flags": [],
@@ -78,7 +78,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-30",
+      "last_seen": "2027-01-01",
       "status": "NOT CURRENTLY OPEN",
       "score": 78,
       "flags": [],
@@ -484,6 +484,163 @@
       "official_page": "https://opportunitydesk.org/2026/11/11/afdb-group-shou-scholarship-masters-degree-program-2027/"
     },
     {
+      "id": "ffa909971c10",
+      "title": "White House Fellowship 2027–2028: Paid Leadership and Public Service Opportunity in Washington, D.C. for U.S. Citizens",
+      "url": "https://opportunitiesforyouth.org/2026/12/31/white-house-fellowship-2027-2028-paid-leadership-and-public-service-opportunity-in-washington-d-c-for-u-s-citizens/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-31",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "e299e04de377",
+      "title": "The New York Community Trust 2027 Paid Philanthropy Fellowships: Earn $25 Per Hour Through a One-Year Fellowship in New York, USA",
+      "url": "https://opportunitiesforyouth.org/2027/01/01/the-new-york-community-trust-2027-paid-philanthropy-fellowships-earn-25-per-hour-through-a-one-year-fellowship-in-new-york-usa/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "c4c88424ce48",
+      "title": "Swire Summer Internship 2027 in Hong Kong (Fully Funded)",
+      "url": "https://opportunitiescorners.com/swire-summer-internship-2027/",
+      "source": "Opportunities Corners",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "b9e847c58a7c",
+      "title": "University of St Andrews Global Fellowship 2027–2028 in the UK | Fully Funded Research Fellowship",
+      "url": "https://oyaop.com/opportunity/scholarships-and-fellowships/university-of-st-andrews-global-fellowship-2027-2028-in-the-uk-fully-funded-research-fellowship/",
+      "source": "OYA Opportunities",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "89bf4a17ee2a",
+      "title": "GREAT Scholarships 2027–2028 in the UK | £10,000+ Scholarships for International Students",
+      "url": "https://oyaop.com/opportunity/scholarships-and-fellowships/great-scholarships-2027-2028-in-the-uk-10000-scholarships-for-international-students/",
+      "source": "OYA Opportunities",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "6824ce9d919a",
+      "title": "Petroleum Technology Development Fund (PTDF) 2027/2028 Overseas Postgraduate (Masters & PhD) Scholarship Scheme for study in the United Kingdom, Germany, France and Malaysia (Fully Funded)",
+      "url": "https://www.opportunitiesforafricans.com/petroleum-technology-development-fund-ptdf-2027-2028-overseas-postgraduate-masters-phd-scholarship-scheme/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-31",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "49a74d9553e6",
+      "title": "Smithsonian-Mason School of Conservation Summer 2027 Research Opportunity: Fully Funded 10-Week Conservation Research Programme Offering $7,000 Stipend, Travel Support, Accommodation and Meals",
+      "url": "https://opportunitiesforyouth.org/2026/12/31/smithsonian-mason-school-of-conservation-summer-2027-research-opportunity-fully-funded-10-week-conservation-research-programme-offering-7000-stipend-travel-support-accommodation-and-meals/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-31",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "status": "NEW",
+      "score": 60,
+      "flags": [
+        "recurring:seen-before"
+      ],
+      "seen_before": "1ed92e8e9a6e"
+    },
+    {
+      "id": "2ab41a014d45",
+      "title": "One Family Foundation Regional Engagement Fellowship 2027 in Europe: Full-Time Opportunity for Policy, International Development and Social Innovation Professionals",
+      "url": "https://opportunitiesforyouth.org/2026/12/31/one-family-foundation-regional-engagement-fellowship-2027-in-europe-full-time-opportunity-for-policy-international-development-and-social-innovation-professionals/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-31",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "1c84c52ff414",
+      "title": "Baldy Center Fellowship 2027–2028 in the USA: Earn $2,200 Monthly Research Funding at the University at Buffalo – International Scholars Eligible",
+      "url": "https://opportunitiesforyouth.org/2027/01/01/baldy-center-fellowship-2027-2028-in-the-usa-earn-2200-monthly-research-funding-at-the-university-at-buffalo-international-scholars-eligible/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "16cfcfa01e7f",
+      "title": "Top 20 Master’s Scholarships in the USA for 2027 (Fully Funded & Partial Scholarships)",
+      "url": "https://oyaop.com/opportunity/scholarships-and-fellowships/top-20-masters-scholarships-in-the-usa-for-2027-fully-funded-partial-scholarships/",
+      "source": "OYA Opportunities",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "148b16cd9163",
+      "title": "Harvard Berkman Klein Center 2027–2028 Fellowship Program: Apply for a Research Fellowship in Artificial Intelligence, Youth Safety and AI Transparency with Funding of Up to $75,000",
+      "url": "https://opportunitiesforyouth.org/2026/12/31/harvard-berkman-klein-center-2027-2028-fellowship-program-apply-for-a-research-fellowship-in-artificial-intelligence-youth-safety-and-ai-transparency-with-funding-of-up-to-75000/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-31",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
       "id": "fbce418aae2b",
       "title": "FutureHouse Millennium Fellowship Program 2027 ($250,000 stipend)",
       "url": "https://opportunitydesk.org/2026/12/31/futurehouse-millennium-fellowship-program-2027/",
@@ -520,10 +677,13 @@
       "language": "en",
       "published": "2026-12-30",
       "first_seen": "2026-12-31",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "status": "NEW",
       "score": 60,
-      "flags": []
+      "flags": [],
+      "also_seen_in": [
+        "OYA Opportunities"
+      ]
     },
     {
       "id": "14dbf5821019",
@@ -534,7 +694,7 @@
       "language": "en",
       "published": "2026-12-30",
       "first_seen": "2026-12-31",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -562,7 +722,7 @@
       "language": "en",
       "published": "2026-12-30",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -576,12 +736,13 @@
       "language": "en",
       "published": "2026-12-30",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "status": "NEW",
       "score": 60,
       "flags": [],
       "also_seen_in": [
-        "Opportunities for Africans"
+        "Opportunities for Africans",
+        "OYA Opportunities"
       ]
     },
     {
@@ -607,7 +768,7 @@
       "language": "en",
       "published": "2026-12-30",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -649,7 +810,7 @@
       "language": "en",
       "published": "2026-12-29",
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -697,7 +858,7 @@
       "language": "en",
       "published": "2026-12-29",
       "first_seen": "2026-12-29",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -714,7 +875,7 @@
       "language": "en",
       "published": "2026-12-28",
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -731,7 +892,7 @@
       "language": "en",
       "published": "2026-12-27",
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "status": "NEW",
       "score": 60,
       "flags": [
@@ -790,7 +951,7 @@
       "language": "en",
       "published": "2026-12-27",
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "status": "NEW",
       "score": 60,
       "flags": [
@@ -1645,7 +1806,7 @@
       "language": "en",
       "published": "2026-12-11",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -2075,7 +2236,7 @@
       "language": "pt",
       "published": "2026-12-07",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -2089,7 +2250,7 @@
       "language": "pt",
       "published": "2026-12-07",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -3128,41 +3289,6 @@
       "last_seen": "2026-11-17"
     },
     {
-      "id": "edcb3e8997a7",
-      "title": "HZDR Summer Student Program 2027 in Germany (Fully Funded)",
-      "url": "https://opportunitiescorners.com/hzdr-summer-student-program-2027/",
-      "source": "Opportunities Corners",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-15",
-      "first_seen": "2026-11-16",
-      "status": "NEW",
-      "also_seen_in": [
-        "OYA Opportunities"
-      ],
-      "score": 60,
-      "flags": [],
-      "last_seen": "2026-11-28"
-    },
-    {
-      "id": "755639a52780",
-      "title": "UNIQLO Global Management Program 2027 in Japan (Fully Funded)",
-      "url": "https://opportunitiescorners.com/uniqlo-global-management-program-2027/",
-      "source": "Opportunities Corners",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-16",
-      "first_seen": "2026-11-16",
-      "status": "NEW",
-      "also_seen_in": [
-        "OYA Opportunities",
-        "Opportunities for Youth"
-      ],
-      "score": 60,
-      "flags": [],
-      "last_seen": "2026-12-26"
-    },
-    {
       "id": "09e3fac1dcd7",
       "title": "Bayer Foundation Fellowships 2026: Apply for Up to €10,000 in International Research and Internship Funding",
       "url": "https://opportunitiesforyouth.org/2026/11/13/bayer-foundation-fellowships-2026-apply-for-up-to-e10000-in-international-research-and-internship-funding/",
@@ -3971,6 +4097,76 @@
       "official_page": "https://www.youngsecurityconference.com/"
     },
     {
+      "id": "c554b1006e98",
+      "title": "IESE Business School: Explore World-Class MBA, Master’s, PhD and Executive Education Programmes Across Five Global Campuses",
+      "url": "https://opportunitiesforyouth.org/2026/12/31/iese-business-school-explore-world-class-mba-masters-phd-and-executive-education-programmes-across-five-global-campuses/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-31",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "status": "NEW",
+      "score": 53,
+      "flags": []
+    },
+    {
+      "id": "b7ed51e35eb5",
+      "title": "White House Fellows Program 2027-2028",
+      "url": "https://opportunitydesk.org/2027/01/01/white-house-fellows-program-2027-2028/",
+      "source": "Opportunity Desk",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "status": "NEW",
+      "score": 53,
+      "flags": []
+    },
+    {
+      "id": "aafb1863f350",
+      "title": "10 Grant Opportunities for NGOs and Businesses in 2027 – December 31, 2027",
+      "url": "https://opportunitydesk.org/2026/12/31/10-grant-opportunities-for-ngos-and-businesses-in-2027-december-31-2027/",
+      "source": "Opportunity Desk",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-31",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "status": "NEW",
+      "score": 53,
+      "flags": []
+    },
+    {
+      "id": "86a55055f393",
+      "title": "AWS Student Builder Group Leaders Program 2027: Applications Open for Students to Lead Campus Tech Communities, Build Cloud and AI Skills, and Connect with AWS Professionals",
+      "url": "https://opportunitiesforyouth.org/2027/01/01/aws-student-builder-group-leaders-program-2027-applications-open-for-students-to-lead-campus-tech-communities-build-cloud-and-ai-skills-and-connect-with-aws-professionals/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "status": "NEW",
+      "score": 53,
+      "flags": []
+    },
+    {
+      "id": "2dc6245348ee",
+      "title": "Nike N7 Fund 2026–2027: Annual Grant Funding to Empower Indigenous Youth Through Sports in North America",
+      "url": "https://opportunitiesforyouth.org/2026/12/31/nike-n7-fund-2026-2027-annual-grant-funding-to-empower-indigenous-youth-through-sports-in-north-america/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-31",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "status": "NEW",
+      "score": 53,
+      "flags": []
+    },
+    {
       "id": "fc149863f0c0",
       "title": "EmpowerED Youth Advisory Group 2027: Apply for a €150 Monthly Stipend to Shape Global Comprehensive Sexuality Education",
       "url": "https://opportunitiesforyouth.org/2026/12/30/empowered-youth-advisory-group-2027-apply-for-a-e150-monthly-stipend-to-shape-global-comprehensive-sexuality-education/",
@@ -4035,7 +4231,7 @@
       "language": "fr",
       "published": "2026-12-31",
       "first_seen": "2026-12-31",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -4049,10 +4245,13 @@
       "language": "en",
       "published": "2026-12-30",
       "first_seen": "2026-12-31",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "status": "NEW",
       "score": 53,
-      "flags": []
+      "flags": [],
+      "also_seen_in": [
+        "OYA Opportunities"
+      ]
     },
     {
       "id": "26c18e2ffb70",
@@ -6242,6 +6441,40 @@
       "official_page": "https://www.eyecity.africa/hei-call-for-applications"
     },
     {
+      "id": "ae1ed080a591",
+      "title": "African Skills Hubs Competition 2027 ($10,000 award)",
+      "url": "https://opportunitydesk.org/2027/01/01/african-skills-hubs-competition-2027/",
+      "source": "Opportunity Desk",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "status": "NEW",
+      "score": 50,
+      "flags": [],
+      "also_seen_in": [
+        "Opportunities for Africans"
+      ]
+    },
+    {
+      "id": "3b506c8aa457",
+      "title": "AfricaTech Prize 2027 for African Startups",
+      "url": "https://opportunitydesk.org/2027/01/01/africatech-prize-2027/",
+      "source": "Opportunity Desk",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "status": "NEW",
+      "score": 50,
+      "flags": [],
+      "also_seen_in": [
+        "Opportunities for Africans"
+      ]
+    },
+    {
       "id": "3f1e271e6223",
       "title": "The Pan-African Re/Insurance Journalism Awards 2027 for Business Journalists",
       "url": "https://www.opportunitiesforafricans.com/the-pan-african-re-insurance-journalism-awards-2027-for-business-journalists/",
@@ -6250,7 +6483,7 @@
       "language": "en",
       "published": "2026-12-30",
       "first_seen": "2026-12-31",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "status": "NEW",
       "score": 50,
       "flags": [
@@ -6390,6 +6623,20 @@
       "last_seen": "2026-10-23",
       "reviewed_on": "2026-11-24",
       "official_page": "https://www.geaf.foundation/ambassador"
+    },
+    {
+      "id": "81d4ccc3a50f",
+      "title": "Seeding The Future Global Food System Challenge 2027 ($250,000 prize)",
+      "url": "https://opportunitydesk.org/2027/01/01/seeding-the-future-global-food-system-challenge-2027/",
+      "source": "Opportunity Desk",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2027-01-01",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "status": "NEW",
+      "score": 45,
+      "flags": []
     },
     {
       "id": "d117b9716ee9",
@@ -6914,7 +7161,7 @@
       "language": "fr",
       "published": "2026-12-11",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -7172,7 +7419,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-30",
+      "last_seen": "2027-01-01",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -7631,6 +7878,22 @@
       ]
     },
     {
+      "id": "82dcb81d4cb3",
+      "title": "The Masakhane Research Foundation paid research fellowship 2027 for early-career African researchers ($10,000 stipend)",
+      "url": "https://www.opportunitiesforafricans.com/the-masakhane-research-foundation-paid-research-fellowship-2027/",
+      "source": "Opportunities for Africans",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-12-31",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "status": "NEW",
+      "score": 40,
+      "flags": [
+        "audience:level-only:researchers"
+      ]
+    },
+    {
       "id": "d7897ac04e6d",
       "title": "Appel à candidatures | Bénéficier d'une formation en droit international à l’ADI (La Haye)",
       "url": "https://www.wbi.be/fr/actualites/appel-candidatures-beneficier-dune-formation-droit-international-ladi-haye-2",
@@ -7709,7 +7972,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-30",
+      "last_seen": "2027-01-01",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7742,7 +8005,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-30",
+      "last_seen": "2027-01-01",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7756,7 +8019,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-30",
+      "last_seen": "2027-01-01",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7800,7 +8063,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-30",
-      "last_seen": "2026-12-30",
+      "last_seen": "2027-01-01",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -7980,7 +8243,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-30",
+      "last_seen": "2027-01-01",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -8008,7 +8271,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-30",
+      "last_seen": "2027-01-01",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -8022,7 +8285,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-30",
+      "last_seen": "2027-01-01",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -8036,7 +8299,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-30",
+      "last_seen": "2027-01-01",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -8092,7 +8355,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-30",
+      "last_seen": "2027-01-01",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -8148,7 +8411,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-30",
+      "last_seen": "2027-01-01",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -8224,7 +8487,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-30",
+      "last_seen": "2027-01-01",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -8238,7 +8501,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-30",
+      "last_seen": "2027-01-01",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -8266,7 +8529,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-12-30",
+      "last_seen": "2027-01-01",
       "status": "NOT CURRENTLY OPEN",
       "score": 40,
       "flags": [],
@@ -9071,7 +9334,7 @@
       "language": "en",
       "published": "2026-12-29",
       "first_seen": "2026-12-30",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "status": "NEW",
       "score": 23,
       "flags": [
@@ -9474,7 +9737,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-30",
+      "last_seen": "2027-01-01",
       "status": "NEW",
       "score": 15,
       "flags": [

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "leads": [
     {
       "id": "937c76f80105",
@@ -4594,6 +4594,47 @@
       "flags": [],
       "last_seen": "2026-11-15",
       "archived_on": "2026-12-31",
+      "archive_reason": "not reviewed within 45 days",
+      "status_before_archive": "NEW"
+    },
+    {
+      "id": "edcb3e8997a7",
+      "title": "HZDR Summer Student Program 2027 in Germany (Fully Funded)",
+      "url": "https://opportunitiescorners.com/hzdr-summer-student-program-2027/",
+      "source": "Opportunities Corners",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-11-15",
+      "first_seen": "2026-11-16",
+      "status": "ARCHIVED",
+      "also_seen_in": [
+        "OYA Opportunities"
+      ],
+      "score": 60,
+      "flags": [],
+      "last_seen": "2026-11-28",
+      "archived_on": "2027-01-01",
+      "archive_reason": "not reviewed within 45 days",
+      "status_before_archive": "NEW"
+    },
+    {
+      "id": "755639a52780",
+      "title": "UNIQLO Global Management Program 2027 in Japan (Fully Funded)",
+      "url": "https://opportunitiescorners.com/uniqlo-global-management-program-2027/",
+      "source": "Opportunities Corners",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2026-11-16",
+      "first_seen": "2026-11-16",
+      "status": "ARCHIVED",
+      "also_seen_in": [
+        "OYA Opportunities",
+        "Opportunities for Youth"
+      ],
+      "score": 60,
+      "flags": [],
+      "last_seen": "2026-12-26",
+      "archived_on": "2027-01-01",
       "archive_reason": "not reviewed within 45 days",
       "status_before_archive": "NEW"
     }

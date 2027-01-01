@@ -649,7 +649,7 @@
       "recurring": true,
       "expected_next_cycle": "",
       "last_cycle_deadline": "",
-      "status": "CLOSING SOON",
+      "status": "DEADLINE PASSED",
       "funding_type": "Self Funded",
       "funding_details": [
         "AU portal posting: 'The AU will have no financial obligation towards interns - travel arrangements and cost of accommodation and living expenses will be the responsibility of the interns.'",
@@ -4462,7 +4462,7 @@
       "recurring": true,
       "expected_next_cycle": "",
       "last_cycle_deadline": "",
-      "status": "CLOSING SOON",
+      "status": "DEADLINE PASSED",
       "funding_type": "Partially Funded",
       "funding_details": [
         "'FAO provides a monthly stipend to interns if they are not sponsored by sending universities or other entities.' (vacancy). The Internship FAQ: 'Interns will receive a stipend in local currency and not exceeding US$ 700 per month'; sponsored interns are paid by their sponsor",
@@ -6302,7 +6302,7 @@
       "recurring": true,
       "expected_next_cycle": "",
       "last_cycle_deadline": "",
-      "status": "OPEN",
+      "status": "CLOSING SOON",
       "funding_type": "Partially Funded",
       "funding_details": [
         "The ICMA Scholarship Programme will fully cover the course and examination fees for the relevant Diploma.",
@@ -9348,17 +9348,17 @@
       "location_type": "Hybrid",
       "delivery_mode": "Hybrid",
       "program_dates": "Starts 1 June 2027 and runs for 12 months.",
-      "application_deadline": "2026-12-17",
-      "deadline_utc": "2026-12-18T07:59:00Z",
-      "deadline_text": "Letter of Intent deadline: December 17, 2026 at 11:59 PM Pacific (UTC-8). Invitation to submit full application: February 16, 2027. Full application deadline: March 12, 2027 at 11:59 PM Pacific (UTC-8).",
+      "application_deadline": "",
+      "deadline_utc": "",
+      "deadline_text": "Last cycle closed on 2026-12-17. Next cycle not announced yet.",
       "deadline_timezone": "Pacific (UTC-8)",
       "opens_on": "",
       "open_now": true,
       "rolling": false,
       "recurring": true,
-      "expected_next_cycle": "",
-      "last_cycle_deadline": "",
-      "status": "DEADLINE PASSED",
+      "expected_next_cycle": "Recurring programme; previous cycle closed on 2026-12-17.",
+      "last_cycle_deadline": "2026-12-17",
+      "status": "OPEN",
       "funding_type": "Substantially Funded",
       "funding_details": [
         "Embedded track: USD 100,000 in total, as a USD 75,000 stipend and a USD 25,000 project budget",
@@ -9465,7 +9465,7 @@
       "action": "Decide by 17 December 2026 whether you have a concrete technology project that fits a focus area; if so, read the full RFP and submit the Letter of Intent on the Mozilla Foundation page. Skip if you have no such project.",
       "last_verified": "2026-12-07",
       "date_discovered": "2026-12-07",
-      "notes": "Found through a web search for foundation fellowships; the first-stage deadline is 10 days away.",
+      "notes": "Found through a web search for foundation fellowships; the first-stage deadline is 10 days away. [auto 2027-01-01] Cycle closed. The details below describe the previous cycle and must be re-verified when the next call opens.",
       "match_keywords": [
         "mozilla foundation fellowship",
         "mozilla foundation fellowships 2027",
@@ -12610,7 +12610,7 @@
       "recurring": true,
       "expected_next_cycle": "",
       "last_cycle_deadline": "2026-02-25",
-      "status": "OPEN",
+      "status": "CLOSING SOON",
       "funding_type": "Fully Funded",
       "funding_details": [
         "'Full tuition fee coverage. The fee is paid directly by SI to your Swedish university each semester.'",
@@ -12930,7 +12930,7 @@
       "recurring": true,
       "expected_next_cycle": "",
       "last_cycle_deadline": "",
-      "status": "UPCOMING",
+      "status": "OPEN",
       "funding_type": "Partially Funded",
       "funding_details": [
         "Official page: selected participants get access to TEF training, pairing with mentors and coaching; those who complete the investment-readiness phase and pass the document review are 'deemed eligible to receive their $5,000 non-refundable seed capital', paid into the business account",
@@ -15398,5 +15398,5 @@
       ]
     }
   ],
-  "status_computed_on": "2026-12-31"
+  "status_computed_on": "2027-01-01"
 }
