@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "entries": [
     {
       "id": "724c7aa70a44",
@@ -5320,6 +5320,33 @@
       "url": "https://opportunitiesforyouth.org/2026/12/31/expertise-france-rtia-foundational-learning-and-numeracy-thematic-expert-2027-apply-for-a-12-month-international-education-consultancy-contract-supporting-teacher-development-across-africa/",
       "reason": "not_opportunity",
       "detail": "Consultan"
+    },
+    {
+      "id": "2b730608b0e2",
+      "date": "2027-01-02",
+      "source": "Opportunities for Youth",
+      "title": "UNFPA Social Media Specialist Consultancy 2027: Apply for an International Communications Opportunity with the United Nations in New York",
+      "url": "https://opportunitiesforyouth.org/2027/01/01/unfpa-social-media-specialist-consultancy-2027-apply-for-an-international-communications-opportunity-with-the-united-nations-in-new-york/",
+      "reason": "not_opportunity",
+      "detail": "Consultan"
+    },
+    {
+      "id": "dbcd065421e6",
+      "date": "2027-01-02",
+      "source": "Opportunites du Monde",
+      "title": "Le Conseil Norvégien pour les Réfugiés (NRC) recrute un(e) Responsable des Ressources Humaines et de l’Administration à N’Djamena, au Tchad",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/ressources-humaines/le-conseil-norvegien-pour-les-refugies-nrc-recrute-une-responsable-des-ressources-humaines-et-de-ladministration-a-ndjamena-au-tchad/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
+    },
+    {
+      "id": "5e3418a2c011",
+      "date": "2027-01-02",
+      "source": "Opportunites du Monde",
+      "title": "Le Conseil Norvégien pour les Réfugiés (NRC) au Tchad recrute un(e) Coordonnateur(trice) des partenariats à N’Djamena",
+      "url": "https://www.lesopportunites.com/opportunite/tchad/avis-de-recrutement/gestion-de-projets/le-conseil-norvegien-pour-les-refugies-nrc-au-tchad-recrute-une-coordonnateurtrice-des-partenariats-a-ndjamena/",
+      "reason": "not_opportunity",
+      "detail": "recrut"
     }
   ]
 }

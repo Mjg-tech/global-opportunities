@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "leads": [
     {
       "id": "fdd9afdcc7e3",
@@ -11,7 +11,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NOT CURRENTLY OPEN",
       "score": 85,
       "flags": [],
@@ -78,7 +78,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NOT CURRENTLY OPEN",
       "score": 78,
       "flags": [],
@@ -484,6 +484,34 @@
       "official_page": "https://opportunitydesk.org/2026/11/11/afdb-group-shou-scholarship-masters-degree-program-2027/"
     },
     {
+      "id": "f733685dc653",
+      "title": "O’Shaughnessy Fellowships & Grants 2027: Up to $100,000 in Equity-Free Funding for Scientists, Entrepreneurs & Creatives Worldwide",
+      "url": "https://opportunitiesforyouth.org/2027/01/02/call-for-applications-oshaughnessy-fellowships-2024receive-100000-grant-and-awards/",
+      "source": "Opportunities for Youth",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2027-01-02",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
+      "id": "436ffa009e2a",
+      "title": "MBZUAI Research Internship 2027 in UAE (Fully Funded)",
+      "url": "https://opportunitiescorners.com/mbzuai-research-internship-2027/",
+      "source": "Opportunities Corners",
+      "source_tier": 3,
+      "language": "en",
+      "published": "2027-01-01",
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "status": "NEW",
+      "score": 60,
+      "flags": []
+    },
+    {
       "id": "ffa909971c10",
       "title": "White House Fellowship 2027–2028: Paid Leadership and Public Service Opportunity in Washington, D.C. for U.S. Citizens",
       "url": "https://opportunitiesforyouth.org/2026/12/31/white-house-fellowship-2027-2028-paid-leadership-and-public-service-opportunity-in-washington-d-c-for-u-s-citizens/",
@@ -492,7 +520,7 @@
       "language": "en",
       "published": "2026-12-31",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -506,7 +534,7 @@
       "language": "en",
       "published": "2027-01-01",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -520,7 +548,7 @@
       "language": "en",
       "published": "2027-01-01",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -534,7 +562,7 @@
       "language": "en",
       "published": "2027-01-01",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -548,7 +576,7 @@
       "language": "en",
       "published": "2027-01-01",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -562,7 +590,7 @@
       "language": "en",
       "published": "2026-12-31",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -593,7 +621,7 @@
       "language": "en",
       "published": "2026-12-31",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -607,7 +635,7 @@
       "language": "en",
       "published": "2027-01-01",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -621,7 +649,7 @@
       "language": "en",
       "published": "2027-01-01",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -635,7 +663,7 @@
       "language": "en",
       "published": "2026-12-31",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -677,7 +705,7 @@
       "language": "en",
       "published": "2026-12-30",
       "first_seen": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -694,7 +722,7 @@
       "language": "en",
       "published": "2026-12-30",
       "first_seen": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -722,7 +750,7 @@
       "language": "en",
       "published": "2026-12-30",
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -736,7 +764,7 @@
       "language": "en",
       "published": "2026-12-30",
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -768,7 +796,7 @@
       "language": "en",
       "published": "2026-12-30",
       "first_seen": "2026-12-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -810,7 +838,7 @@
       "language": "en",
       "published": "2026-12-29",
       "first_seen": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -858,7 +886,7 @@
       "language": "en",
       "published": "2026-12-29",
       "first_seen": "2026-12-29",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -875,7 +903,7 @@
       "language": "en",
       "published": "2026-12-28",
       "first_seen": "2026-12-28",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 60,
       "flags": [],
@@ -951,7 +979,7 @@
       "language": "en",
       "published": "2026-12-27",
       "first_seen": "2026-12-27",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 60,
       "flags": [
@@ -1806,7 +1834,7 @@
       "language": "en",
       "published": "2026-12-11",
       "first_seen": "2026-12-11",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -2236,7 +2264,7 @@
       "language": "pt",
       "published": "2026-12-07",
       "first_seen": "2026-12-07",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -2250,7 +2278,7 @@
       "language": "pt",
       "published": "2026-12-07",
       "first_seen": "2026-12-07",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 60,
       "flags": []
@@ -3240,55 +3268,6 @@
       "last_seen": "2026-11-19"
     },
     {
-      "id": "83848f3ea82f",
-      "title": "International Court of Justice Judicial Fellowship Programme 2027-2028",
-      "url": "https://opportunitydesk.org/2026/11/16/icj-judicial-fellowship-2027-2028/",
-      "source": "Opportunity Desk",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-16",
-      "first_seen": "2026-11-17",
-      "status": "NEW",
-      "also_seen_in": [
-        "Opportunities for Africans",
-        "OYA Opportunities"
-      ],
-      "score": 60,
-      "flags": [],
-      "last_seen": "2026-11-20"
-    },
-    {
-      "id": "8162981a9ca5",
-      "title": "Erasmus Mundus EMLE Scholarship 2027/29 (Fully Funded)",
-      "url": "https://opportunitiescorners.com/erasmus-mundus-emle-scholarship-2027/",
-      "source": "Opportunities Corners",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-17",
-      "first_seen": "2026-11-17",
-      "status": "NEW",
-      "score": 60,
-      "flags": [],
-      "last_seen": "2026-11-29",
-      "also_seen_in": [
-        "OYA Opportunities"
-      ]
-    },
-    {
-      "id": "718b6b0c8c32",
-      "title": "Appel à candidatures internationale – Programme conjoint de Bourses d’études supérieures Japon/Banque Mondiale",
-      "url": "https://www.lesopportunites.com/opportunite/japon/bourses/recherche-innovationdeveloppt/appel-a-candidatures-internationale-programme-conjoint-de-bourses-detudes-superieures-japon-banque-mondiale/",
-      "source": "Opportunites du Monde",
-      "source_tier": 3,
-      "language": "fr",
-      "published": "2026-11-17",
-      "first_seen": "2026-11-17",
-      "status": "NEW",
-      "score": 60,
-      "flags": [],
-      "last_seen": "2026-11-17"
-    },
-    {
       "id": "09e3fac1dcd7",
       "title": "Bayer Foundation Fellowships 2026: Apply for Up to €10,000 in International Research and Internship Funding",
       "url": "https://opportunitiesforyouth.org/2026/11/13/bayer-foundation-fellowships-2026-apply-for-up-to-e10000-in-international-research-and-internship-funding/",
@@ -4012,23 +3991,6 @@
       "official_page": "https://afrodad.org/opportunities/vacancies"
     },
     {
-      "id": "24584cd1d078",
-      "title": "EJN Story Grants to Report on Mining, Environment and Human Rights in Africa 2027 (up to $2,000)",
-      "url": "https://opportunitydesk.org/2026/11/17/ejn-story-grants-to-report-on-mining-environment-and-human-rights-in-africa-2027/",
-      "source": "Opportunity Desk",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-17",
-      "first_seen": "2026-11-17",
-      "status": "NEW",
-      "also_seen_in": [
-        "Opportunities for Africans"
-      ],
-      "score": 58,
-      "flags": [],
-      "last_seen": "2026-11-19"
-    },
-    {
       "id": "e442e6c19da2",
       "title": "Becas para estudiar en Suecia",
       "url": "https://masoportunidades.org/becas-estudiar-suecia/",
@@ -4105,7 +4067,7 @@
       "language": "en",
       "published": "2026-12-31",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -4119,7 +4081,7 @@
       "language": "en",
       "published": "2027-01-01",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -4133,7 +4095,7 @@
       "language": "en",
       "published": "2026-12-31",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -4147,7 +4109,7 @@
       "language": "en",
       "published": "2027-01-01",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -4161,7 +4123,7 @@
       "language": "en",
       "published": "2026-12-31",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -4231,7 +4193,7 @@
       "language": "fr",
       "published": "2026-12-31",
       "first_seen": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 53,
       "flags": []
@@ -4245,7 +4207,7 @@
       "language": "en",
       "published": "2026-12-30",
       "first_seen": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 53,
       "flags": [],
@@ -6367,48 +6329,6 @@
       "last_seen": "2026-11-18"
     },
     {
-      "id": "b69fe1d94953",
-      "title": "Ashoka Young Changemakers Program 2026 | Nominate Young Social Innovators",
-      "url": "https://oyaop.com/opportunity/exchange-programs/ashoka-young-changemakers-program-2026-nominate-young-social-innovators/",
-      "source": "OYA Opportunities",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-15",
-      "first_seen": "2026-11-17",
-      "status": "NEW",
-      "score": 53,
-      "flags": [],
-      "last_seen": "2026-11-17"
-    },
-    {
-      "id": "996307a52a70",
-      "title": "Fast Retailing Global Management Program 2027",
-      "url": "https://opportunitydesk.org/2026/11/17/fast-retailing-global-management-program-2027/",
-      "source": "Opportunity Desk",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-17",
-      "first_seen": "2026-11-17",
-      "status": "NEW",
-      "score": 53,
-      "flags": [],
-      "last_seen": "2026-11-17"
-    },
-    {
-      "id": "8935d7dfe588",
-      "title": "Memorial Foundation Global Impact Fellows Program 2027",
-      "url": "https://opportunitydesk.org/2026/11/16/memorial-foundation-global-impact-fellows-program-2027/",
-      "source": "Opportunity Desk",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-16",
-      "first_seen": "2026-11-17",
-      "status": "NEW",
-      "score": 53,
-      "flags": [],
-      "last_seen": "2026-11-17"
-    },
-    {
       "id": "ab2295c00cc7",
       "title": "AllPeopleBeHappy Volunteer Service Award Program 2027 (Funded)",
       "url": "https://opportunitydesk.org/2026/11/12/allpeoplebehappy-volunteer-service-award-program-2027/",
@@ -6449,7 +6369,7 @@
       "language": "en",
       "published": "2027-01-01",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 50,
       "flags": [],
@@ -6466,7 +6386,7 @@
       "language": "en",
       "published": "2027-01-01",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 50,
       "flags": [],
@@ -6483,7 +6403,7 @@
       "language": "en",
       "published": "2026-12-30",
       "first_seen": "2026-12-31",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 50,
       "flags": [
@@ -6633,7 +6553,7 @@
       "language": "en",
       "published": "2027-01-01",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -7161,7 +7081,7 @@
       "language": "fr",
       "published": "2026-12-11",
       "first_seen": "2026-12-11",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -7419,7 +7339,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-03",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 45,
       "flags": []
@@ -7833,51 +7753,6 @@
       "flags": []
     },
     {
-      "id": "e97c48328efd",
-      "title": "FAO Award for Achievement 2027 – International Award (US$10,000 Prize)",
-      "url": "https://oyaop.com/opportunity/competitions-and-awards/fao-award-for-achievement-2027-international-award-us10000-prize/",
-      "source": "OYA Opportunities",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-17",
-      "first_seen": "2026-11-17",
-      "status": "NEW",
-      "score": 45,
-      "flags": [],
-      "last_seen": "2026-11-19"
-    },
-    {
-      "id": "319acb8f14e4",
-      "title": "L’Agence Française de Développement (AFD) propose une formation gratuite et certifiante en Suivi-Évaluation et Redevabilité dans la Nutrition (100% en ligne)",
-      "url": "https://www.lesopportunites.com/opportunite/afrique/formation/nutrition/lagence-francaise-de-developpement-afd-propose-une-formation-gratuite-et-certifiante-en-suivi-evaluation-et-redevabilite-dans-la-nutrition-100-en-ligne/",
-      "source": "Opportunites du Monde",
-      "source_tier": 3,
-      "language": "fr",
-      "published": "2026-11-17",
-      "first_seen": "2026-11-17",
-      "status": "NEW",
-      "score": 45,
-      "flags": [],
-      "last_seen": "2026-11-17"
-    },
-    {
-      "id": "09c746f3b2ea",
-      "title": "Nigeria Sustainability Competition 2026 (₦1,000,000 prize)",
-      "url": "https://opportunitydesk.org/2026/11/17/nigeria-sustainability-competition-2026/",
-      "source": "Opportunity Desk",
-      "source_tier": 3,
-      "language": "en",
-      "published": "2026-11-17",
-      "first_seen": "2026-11-17",
-      "status": "NEW",
-      "score": 45,
-      "flags": [],
-      "last_seen": "2026-12-29",
-      "also_seen_in": [
-        "Opportunities for Youth"
-      ]
-    },
-    {
       "id": "82dcb81d4cb3",
       "title": "The Masakhane Research Foundation paid research fellowship 2027 for early-career African researchers ($10,000 stipend)",
       "url": "https://www.opportunitiesforafricans.com/the-masakhane-research-foundation-paid-research-fellowship-2027/",
@@ -7886,7 +7761,7 @@
       "language": "en",
       "published": "2026-12-31",
       "first_seen": "2027-01-01",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 40,
       "flags": [
@@ -7972,7 +7847,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-08",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -8005,7 +7880,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-04",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -8019,7 +7894,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-04",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -8063,7 +7938,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-30",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -8243,7 +8118,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -8271,7 +8146,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -8285,7 +8160,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -8299,7 +8174,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -8355,7 +8230,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -8411,7 +8286,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -8487,7 +8362,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -8501,7 +8376,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 40,
       "flags": []
@@ -8529,7 +8404,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-11-18",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NOT CURRENTLY OPEN",
       "score": 40,
       "flags": [],
@@ -9737,7 +9612,7 @@
       "language": "fr",
       "published": "",
       "first_seen": "2026-12-04",
-      "last_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
       "status": "NEW",
       "score": 15,
       "flags": [

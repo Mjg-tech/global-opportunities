@@ -2,6 +2,14 @@
   "schema_version": 1,
   "entries": [
     {
+      "date": "2027-01-02",
+      "id": "internet-society-fellowship-2027",
+      "title": "Internet Society Fellowship Program 2027",
+      "field": "(cycle closed)",
+      "old": "2026-12-18",
+      "new": "rolled to next cycle"
+    },
+    {
       "date": "2027-01-01",
       "id": "mozilla-foundation-fellowship-2027-2028",
       "title": "Mozilla Foundation Fellowship 2027-2028",
@@ -4122,14 +4130,6 @@
       "field": "evidence:education",
       "old": null,
       "new": "MET"
-    },
-    {
-      "date": "2026-11-24",
-      "id": "european-forum-alpbach-scholarships",
-      "title": "European Forum Alpbach scholarship programme",
-      "field": "evidence:language_certificate",
-      "old": null,
-      "new": "UNKNOWN"
     }
   ]
 }
